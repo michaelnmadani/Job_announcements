@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Australian jobs: employment change vs restructuring announcements</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="viz-root">
+  <header>
+    <h1>Jobs gained and lost, against what employers announced</h1>
+    <p class="lede">Monthly change in employment from the Australian Bureau of Statistics, set above the
+      redundancy and restructuring announcements reported that month. Hover a block for the story behind it; click to pin it and open the sources.</p>
+    <p class="stamp" id="stamp"></p>
+  </header>
+
+  <section class="filters" aria-label="Filters">
+    <div class="group" role="group" aria-label="Region"><span class="glabel">Region</span><div id="regions" class="seg"></div></div>
+    <div class="group" role="group" aria-label="Period"><span class="glabel">Period</span><div id="periods" class="seg"></div></div>
+    <div class="group" role="group" aria-label="Measure"><span class="glabel">Announcements by</span><div id="metrics" class="seg"></div></div>
+    <label class="check" id="natwrap"><input type="checkbox" id="national"> Include national / location-not-stated announcements</label>
+  </section>
+
+  <section class="tiles" id="tiles" aria-label="Headline figures"></section>
+
+  <section class="card">
+    <div class="scroll" id="scroll">
+      <div id="charts">
+        <h2 id="t1"></h2>
+        <p class="sub" id="s1"></p>
+        <div class="legend" id="legend1"></div>
+        <svg id="chart1" role="img" aria-labelledby="t1"></svg>
+        <h2 id="t2"></h2>
+        <p class="sub" id="s2"></p>
+        <div class="legend" id="legend2"></div>
+        <svg id="chart2" role="img" aria-labelledby="t2"></svg>
+      </div>
+    </div>
+    <p class="note" id="note"></p>
+  </section>
+
+  <section class="card" id="detail" hidden aria-live="polite"></section>
+
+  <section class="card">
+    <h2>All announcements in view</h2>
+    <p class="sub">The same data as the chart, as a table. Select a row to pin it.</p>
+    <div class="tablewrap"><table id="table"></table></div>
+  </section>
+
+  <section class="card method">
+    <h2>Where this comes from</h2>
+    <ul>
+      <li><b>Employment:</b> ABS <a href="https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release">Labour Force, Australia</a>,
+        employed persons, month-on-month change. Seasonally adjusted for Australia and the states; trend for NT and ACT, where the ABS publishes no seasonally adjusted series. Released monthly, about three weeks after the reference month.</li>
+      <li><b>Announcements:</b> headlines collected daily from an allowlist of Australian news outlets, wire services, trade press, unions, regulators and company newsrooms. Each block groups the coverage of one employer's announcement.</li>
+      <li><b>Job figures</b> are the numbers reported in that coverage, not audited counts. Announcements with no figure are shown as small squares under the columns.</li>
+      <li><b>Reading the two together:</b> announced cuts are a fraction of monthly labour-market flows and often take months to happen, so the charts show timing and context, not cause.</li>
+    </ul>
+  </section>
+  <div id="tip" role="tooltip" hidden></div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+# Australian jobs: employment change vs restructuring announcements
+
+An interactive page that sets the ABS monthly change in employment (Australia and each
+state/territory) above the redundancy and restructuring announcements reported in the same
+month. Announcements are stacked columns: one block per employer, coloured by industry,
+labelled with the company name. Hovering a block shows a summary of the coverage and the
+themes in it; clicking pins it and lists every source with links, plus the company's own channels.
+
+Data refreshes every day through GitHub Actions and the page is published with GitHub Pages.
+
+## Where the data comes from
+
+| What | Source | How |
+|---|---|---|
+| Jobs gained / lost | ABS *Labour Force, Australia* (dataflow `ABS:LF`) | Free SDMX API at `data.api.abs.gov.au`, no key. Employed persons, month-on-month change. Seasonally adjusted for Australia and the six states; trend for NT and ACT (the ABS publishes no seasonally adjusted series for them). |
+| Announcements | Google News RSS search (Australian edition), plus GDELT as a second index | Free, no key. Filtered to an allowlist of verified publishers in `config/sources.json`: national and metro news, wire services, trade press, unions, regulators, ASX. |
+| Company channels | `config/companies.json` | About 180 tracked employers with industry, aliases, website, ASX page and LinkedIn page. Articles published on a company's own domain are accepted as sources; the links are shown in the pinned panel. |
+
+ABS figures come out monthly, roughly three weeks after the reference month, so the most recent
+one or two columns show announcements before the matching employment figure exists.
+
+### What is not covered
+
+* **Social media posts are not scraped.** LinkedIn has no public API and X's is paid. The page links
+  to each tracked company's official channels instead, and company statements are picked up when
+  they are reported or published on the company's own site.
+* **Job figures are as reported in headlines**, not audited. For multinationals only figures that
+  the headline ties to Australia are used.
+* Announced cuts are small next to monthly labour-market flows and often take months to occur.
+  The two charts share a time axis for context; they do not show cause.
+
+## How it works
+
+```
+pipeline/fetch_abs.py      ABS API            -> site/data/employment.json
+pipeline/fetch_news.py     news feeds         -> data/articles.json        (grows daily, de-duplicated)
+pipeline/build_events.py   articles -> events -> site/data/announcements.json
+pipeline/llm.py            optional Claude pass: written summaries, Australian job figure, themes
+pipeline/run.py            runs all of the above (the daily entry point)
+site/                      static page (no build step, no dependencies)
+.github/workflows/daily.yml   daily schedule, commits data, deploys Pages
+```
+
+`build_events.py` keeps a headline only if it describes job cuts, a closure or a restructure,
+matches it to an employer (the registry first, then the subject of the headline), groups each
+employer's coverage into one event, and derives the job figure, states and themes from keyword
+rules in `config/taxonomy.json`. An event needs a tracked employer, a job figure, or two
+independent outlets.
+
+### Better summaries with Claude (optional)
+
+Without an API key the hover text is a digest of the headlines. Add a repository secret named
+`ANTHROPIC_API_KEY` (Settings -> Secrets and variables -> Actions) and each new event is also read
+by Claude, which drops false positives, separates Australian from global job figures, and writes a
+short summary and themes. Results are cached in `data/llm_cache.json`, so a daily run only
+sends events that are new or have new coverage. The first run sends the whole history.
+
+## Running it
+
+```bash
+python pipeline/run.py
+```
+
+```bash
+python -m http.server 8000 --directory site
+```
+
+Backfill history from a given month (slow: about ten minutes per year):
+
+```bash
+python pipeline/fetch_news.py --backfill-from 2025-01
+```
+
+Only the Python standard library is needed unless you use the Claude step (`pip install -r requirements.txt`).
+
+## One-time setup on GitHub
+
+1. The workflow file must be on the repository's default branch for the daily schedule to run.
+2. Settings -> Pages -> Source: **GitHub Actions**.
+3. Optional: add the `ANTHROPIC_API_KEY` secret.
+
+## Tuning
+
+* Add or fix employers, aliases and links in `config/companies.json`.
+* Add trusted publishers in `config/sources.json`.
+* Adjust industries, theme keywords and place names in `config/taxonomy.json`.

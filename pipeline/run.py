@@ -1,0 +1,30 @@
+"""Daily entry point: refresh ABS data, collect new headlines, rebuild events."""
+import subprocess
+import sys
+from pathlib import Path
+
+import build_events
+import fetch_abs
+from common import DATA, save_json
+
+HERE = Path(__file__).resolve().parent
+
+
+def main():
+    failures = []
+    try:
+        save_json(DATA / "employment.json", fetch_abs.fetch())
+        print("ABS employment refreshed")
+    except Exception as exc:  # keep yesterday's file and carry on
+        failures.append(f"ABS: {exc}")
+    news = subprocess.run([sys.executable, str(HERE / "fetch_news.py"), *sys.argv[1:]])
+    if news.returncode:
+        failures.append("news collection failed")
+    build_events.build()
+    if failures:
+        print("FAILURES:", *failures, sep="\n  ")
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,48 @@
+{
+ "industries": {
+  "finance": "Finance, insurance & professional services",
+  "resources": "Mining, energy & resources",
+  "tech": "Technology, telecom & media",
+  "manufacturing": "Manufacturing & food processing",
+  "retail": "Retail, hospitality & gaming",
+  "public": "Public sector & education",
+  "health": "Health & community services",
+  "transport": "Transport, construction & logistics",
+  "other": "Other / unclassified"
+ },
+ "industry_keywords": {
+  "finance": "bank|insurer|insurance|super fund|wealth|accounting firm|consult|law firm|broker|fintech|lender",
+  "resources": "mine\\b|mines\\b|miner|mining|coal|iron ore|lithium|nickel|gold|smelter|refinery|alumina|gas\\b|oil\\b|energy|power station|solar|wind farm",
+  "tech": "tech|software|startup|start-up|telco|telecom|media|newspaper|newsroom|journalis|broadcaster|\\btv\\b|radio|agency|advertis|gaming studio|app\\b",
+  "manufacturing": "manufactur|factory|plant\\b|steel|brewery|dairy|abattoir|meatworks|food processor|cannery|mill\\b|glass|paper|chemical|car maker|carmaker",
+  "retail": "retail|store|shop|supermarket|fashion|chain|restaurant|cafe|hotel|pub\\b|casino|brewer|franchise",
+  "public": "universit|tafe|public serv|department|council|government|agency staff|school|teacher|academic|\\bvc\\b|vice-chancellor",
+  "health": "hospital|health|aged care|disability|ndis provider|charity|clinic|patholog|pharma|medical",
+  "transport": "airline|airport|freight|logistics|trucking|rail|port\\b|shipping|builder|construction|developer|courier|bus\\b|ferry"
+ },
+ "themes": {
+  "AI & automation": "\\bai\\b|artificial intelligence|automat|robot|chatbot|machine learning",
+  "Offshoring & outsourcing": "offshor|overseas|outsourc|\\bindia\\b|philippines|manila",
+  "Cost cutting": "cost|saving|efficien|budget|profit|margin|belt|austerity|deficit|black hole",
+  "Restructure": "restructur|reorganis|overhaul|shake-up|shakeup|simplif|transform|streamlin|operating model|review",
+  "Closure": "clos|shut|mothball|wind down|wind-down|cease|exit|pull out|pulls out",
+  "Insolvency": "administrat|liquidat|collaps|receiver|insolven|goes bust|bankrupt",
+  "Merger & acquisition": "merger|merge|takeover|acquisition|acquire|integration|buyout|sale\\b|sold\\b",
+  "Weak demand & market conditions": "demand|downturn|slump|prices?\\b|tariff|market|sales fall|weak|slowdown|glut",
+  "Government funding & policy": "funding|government|minister|policy|student cap|levy|subsid|bailout|taxpayer|public service",
+  "Energy & input costs": "energy|gas price|power price|electricity|input cost",
+  "Union response": "union|strike|fair work|consultation|\\bfsu\\b|\\bcpsu\\b|\\bnteu\\b|\\bamwu\\b|\\bawu\\b|\\bmeaa\\b|\\btwu\\b",
+  "Regional impact": "\\btown\\b|community|regional|rural"
+ },
+ "states": {
+  "NSW": "new south wales|sydney|newcastle|wollongong|illawarra|hunter valley|port kembla|tomago|central coast|broken hill|dubbo|wagga|albury|tamworth",
+  "VIC": "victoria\\b|victorian|melbourne|geelong|ballarat|bendigo|gippsland|latrobe valley|shepparton|altona|dandenong|warrnambool|mildura",
+  "QLD": "queensland|brisbane|gold coast|townsville|cairns|mackay|gladstone|rockhampton|mount isa|mt isa|bowen basin|toowoomba|sunshine coast|ipswich",
+  "SA": "south australia|adelaide|whyalla|port pirie|port augusta|olympic dam|mount gambier|barossa",
+  "WA": "western australia|perth|pilbara|kwinana|kalgoorlie|goldfields|bunbury|kimberley|karratha|port hedland|fremantle|geraldton|ravensthorpe|collie\\b",
+  "TAS": "tasmania|hobart|launceston|burnie|devonport|bell bay|tastafe",
+  "NT": "northern territory|darwin|alice springs|\\bgove\\b",
+  "ACT": "canberra|federal public serv|commonwealth public serv"
+ },
+ "state_codes": "State and territory abbreviations (NSW, VIC, QLD, SA, WA, TAS, NT, ACT) are also matched, case-sensitively."
+}
