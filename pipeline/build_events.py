@@ -81,7 +81,9 @@ def load_registry():
     matchers = []
     for c in comps:
         for name in [c["name"], *c.get("aliases", [])]:
-            tail = r"(?! (?:Uni\b|University|Park|Street|Harbour|Island|Fields))" if name == "Macquarie" else ""
+            tail = (r"(?! (?:Uni\b|University|Park|Street|Harbour|Island|Fields))" if name == "Macquarie"
+                    else r"(?=(?:['’]s)? (?:to |cuts|axes|slashes|staff|job|restructur|redundan|lays|sheds|confirms))"
+                    if name == "ASX" else "")
             matchers.append((re.compile(rf"(?<![\w-]){re.escape(name)}(?![\w-]){tail}"), c, name))
     matchers.sort(key=lambda m: -len(m[2]))
     return tax, {c["name"]: c for c in comps}, matchers

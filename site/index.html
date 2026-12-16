@@ -11,15 +11,14 @@
   <header>
     <h1>Jobs gained and lost, against what employers announced</h1>
     <p class="lede">Monthly change in employment from the Australian Bureau of Statistics, set above the
-      redundancy and restructuring announcements reported that month. Hover a block for the story behind it; click to pin it and open the sources.</p>
+      redundancy and restructuring announcements reported that month. Hover a block for a summary; click an industry to see the companies behind it, then a company for its sources.</p>
     <p class="stamp" id="stamp"></p>
   </header>
 
   <section class="filters" aria-label="Filters">
-    <div class="group" role="group" aria-label="Region"><span class="glabel">Region</span><div id="regions" class="seg"></div></div>
     <div class="group" role="group" aria-label="Period"><span class="glabel">Period</span><div id="periods" class="seg"></div></div>
     <div class="group" role="group" aria-label="Measure"><span class="glabel">Announcements by</span><div id="metrics" class="seg"></div></div>
-    <label class="check" id="natwrap"><input type="checkbox" id="national"> Include national / location-not-stated announcements</label>
+    <div class="group" role="group" aria-label="Stack by"><span class="glabel">Stack by</span><div id="groups" class="seg"></div></div>
   </section>
 
   <section class="tiles" id="tiles" aria-label="Headline figures"></section>
@@ -52,7 +51,7 @@
     <h2>Where this comes from</h2>
     <ul>
       <li><b>Employment:</b> ABS <a href="https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release">Labour Force, Australia</a>,
-        employed persons, month-on-month change. Seasonally adjusted for Australia and the states; trend for NT and ACT, where the ABS publishes no seasonally adjusted series. Released monthly, about three weeks after the reference month.</li>
+        employed persons, month-on-month change. Seasonally adjusted, national. Released monthly, about three weeks after the reference month.</li>
       <li><b>Announcements:</b> headlines collected daily from an allowlist of Australian news outlets, wire services, trade press, unions, regulators and company newsrooms. Each block groups the coverage of one employer's announcement.</li>
       <li><b>Job figures</b> are the numbers reported in that coverage, not audited counts. Announcements with no figure are shown as small squares under the columns.</li>
       <li><b>Reading the two together:</b> announced cuts are a fraction of monthly labour-market flows and often take months to happen, so the charts show timing and context, not cause.</li>

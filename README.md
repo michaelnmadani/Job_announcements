@@ -1,10 +1,9 @@
 # Australian jobs: employment change vs restructuring announcements
 
-An interactive page that sets the ABS monthly change in employment (Australia and each
-state/territory) above the redundancy and restructuring announcements reported in the same
-month. Announcements are stacked columns: one block per employer, coloured by industry,
-labelled with the company name. Hovering a block shows a summary of the coverage and the
-themes in it; clicking pins it and lists every source with links, plus the company's own channels.
+An interactive page that sets the ABS monthly change in employment for Australia above the redundancy and restructuring announcements reported in the same
+month. Announcements are stacked columns by industry; clicking an industry lists the companies behind
+it, and clicking a company shows a summary of the coverage, its themes and every source with
+links, plus the company's own channels. The chart can also be stacked by company.
 
 Data refreshes every day through GitHub Actions and the page is published with GitHub Pages.
 

@@ -5,7 +5,9 @@
 
   const REGIONS = ['AUS', 'NSW', 'VIC', 'QLD', 'SA', 'WA', 'TAS', 'NT', 'ACT'];
   const IND = ann.industries, IND_KEYS = Object.keys(IND);
-  const state = { region: 'AUS', period: 12, metric: 'jobs', national: false, off: new Set(), pinned: null };
+  const state = { region: 'AUS', period: 12, metric: 'jobs', group: 'industry', national: false, off: new Set(), pinned: null };
+  const SHORT = { finance: 'Finance', resources: 'Mining & energy', tech: 'Tech & media', manufacturing: 'Manufacturing', retail: 'Retail', public: 'Public sector', health: 'Health', transport: 'Transport', other: 'Other' };
+  let lastGroup = null;
   const $ = id => document.getElementById(id);
   const NS = 'http://www.w3.org/2000/svg';
   const el = (tag, attrs = {}, text) => {
@@ -41,10 +43,9 @@
       box.appendChild(b);
     });
   }
-  seg('regions', REGIONS.map(r => [r, r === 'AUS' ? 'Australia' : r]), 'region');
   seg('periods', [[12, '12 months'], [24, '24 months'], [999, 'All']], 'period');
+  seg('groups', [['industry', 'Industry'], ['company', 'Company']], 'group');
   seg('metrics', [['jobs', 'Jobs affected'], ['count', 'Number of announcements']], 'metric');
-  $('national').onchange = e => { state.national = e.target.checked; render(); };
   $('stamp').innerHTML = `ABS data to ${mlabel(emp.latest_month, true)} · announcements updated ${new Date(ann.updated).toLocaleDateString('en-AU', { day: 'numeric', month: 'short', year: 'numeric' })} · ${fmt(ann.article_count)} articles scanned`;
 
   // ----- tooltip
@@ -58,7 +59,7 @@
     tip.style.left = Math.max(8, x) + 'px'; tip.style.top = y + 'px';
   }
   const hideTip = () => { tip.hidden = true; };
-  const stateText = e => e.states.length ? e.states.join(', ') : 'National / location not stated';
+  const stateText = e => e.states.length ? 'Places named: ' + e.states.join(', ') : 'National';
   const figText = e => e.jobs ? `${fmt(e.jobs)} jobs` : (e.jobs_note && e.jobs_note !== 'not reported' ? `Job figure: ${esc(e.jobs_note)}` : 'No job figure reported');
   function eventCard(e, full) {
     const pubs = [...new Set(e.sources.map(s => s.publisher))];
@@ -69,20 +70,48 @@
       ${e.themes.length ? `<div class="chips">${e.themes.map(t => `<span class="chip">${esc(t)}</span>`).join('')}</div>` : ''}
       ${full ? '' : `<div class="hint">${e.sources.length} source${e.sources.length > 1 ? 's' : ''}: ${esc(pubs.slice(0, 4).join(', '))}${pubs.length > 4 ? '…' : ''} · click to pin and open</div>`}`;
   }
-  function pin(e) {
+  const jobsOf = e => e.jobs ? fmt(e.jobs) + ' jobs' : 'no figure';
+  function groupCard(g) {
+    const ms = g.members.slice().sort((a, b) => (b.jobs || 0) - (a.jobs || 0));
+    const nf = ms.filter(e => !e.jobs).length;
+    return `<h3>${esc(IND[g.industry])}</h3>
+      <div class="meta"><span class="sw" style="background:var(--${g.industry})"></span>${mlabel(g.month, true)} · ${ms.length} announcement${ms.length > 1 ? 's' : ''}</div>
+      <div class="fig">${g.jobs ? fmt(g.jobs) + ' jobs reported' : 'No job figures reported'}${nf && g.jobs ? ` <span class="src-meta">(${nf} more with no figure)</span>` : ''}</div>
+      <ul class="tiplist">${ms.slice(0, 6).map(e => `<li><span>${esc(e.company)}</span><span>${jobsOf(e)}</span></li>`).join('')}</ul>
+      ${ms.length > 6 ? `<div class="src-meta">and ${ms.length - 6} more</div>` : ''}
+      <div class="hint">Click to list the companies</div>`;
+  }
+  function pinGroup(g) {
+    lastGroup = g; state.pinned = g.id;
+    const d = $('detail'), ms = g.members.slice().sort((a, b) => (b.jobs || 0) - (a.jobs || 0));
+    document.querySelectorAll('.blk').forEach(b => b.classList.toggle('on', b.dataset.id === g.id));
+    d.innerHTML = `<button class="close" type="button">Close</button>
+      <h3>${esc(IND[g.industry])}, ${mlabel(g.month, true)}</h3>
+      <div class="meta"><span class="sw" style="background:var(--${g.industry})"></span>${ms.length} announcement${ms.length > 1 ? 's' : ''} · ${g.jobs ? fmt(g.jobs) + ' jobs reported' : 'no job figures reported'}. Select a company for its summary and sources.</div>
+      <ul class="members">${ms.map(e => `<li><button type="button" data-id="${e.id}"><div class="top"><span>${esc(e.company)}</span><span>${jobsOf(e)}</span></div>
+        <div class="src-meta">${esc(stateText(e))} · ${e.sources.length} source${e.sources.length > 1 ? 's' : ''}</div>
+        ${e.themes.length ? `<div class="chips">${e.themes.map(t => `<span class="chip">${esc(t)}</span>`).join('')}</div>` : ''}</button></li>`).join('')}</ul>`;
+    d.hidden = false;
+    d.querySelector('.close').onclick = () => pin(null);
+    d.querySelectorAll('.members button').forEach(b => b.onclick = () => pin(ms.find(e => e.id === b.dataset.id), g));
+    d.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+  function pin(e, from) {
+    if (e && e.members) return pinGroup(e);
     state.pinned = e ? e.id : null;
     const d = $('detail');
     document.querySelectorAll('.blk').forEach(b => b.classList.toggle('on', !!e && b.dataset.id === e.id));
     if (!e) { d.hidden = true; return; }
     const L = e.links || {}, names = { website: 'Company website', asx: 'ASX announcements', linkedin: 'LinkedIn', x: 'X', newsroom: 'Newsroom' };
     const links = Object.keys(L).map(k => `<a href="${safeUrl(L[k])}" target="_blank" rel="noopener">${names[k] || esc(k)}</a>`).join('');
-    d.innerHTML = `<button class="close" type="button">Close</button><div class="cols"><div>${eventCard(e, true)}
+    d.innerHTML = `<button class="close" type="button">Close</button>${from ? `<button class="back" type="button">← ${esc(IND[from.industry])}, ${mlabel(from.month, true)}</button>` : ''}<div class="cols"><div>${eventCard(e, true)}
       <p class="src-meta">Summary method: ${esc(e.summary_method)}. First reported ${esc(e.date)}; latest ${esc(e.last_reported)}.</p>
       ${links ? `<p class="links"><b>Official channels:</b><br>${links}</p>` : ''}</div>
       <div><b>Sources (${e.sources.length})</b><ol>${e.sources.slice().sort((a, b) => a.date < b.date ? -1 : 1).map(s =>
         `<li><a href="${safeUrl(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a><br><span class="src-meta">${esc(s.publisher)} · ${esc(s.type)} · ${esc(s.date)}</span></li>`).join('')}</ol></div></div>`;
     d.hidden = false;
     d.querySelector('.close').onclick = () => pin(null);
+    if (from) d.querySelector('.back').onclick = () => pinGroup(from);
   }
 
   // ----- data for current view
@@ -107,7 +136,6 @@
   function render() {
     const v = view(), { months, events, series } = v;
     const reg = emp.regions[state.region];
-    $('natwrap').style.display = state.region === 'AUS' ? 'none' : '';
 
     // tiles
     const latest = reg.series[reg.series.length - 1], yr = reg.series.slice(-12).reduce((a, s) => a + s.change, 0);
@@ -161,24 +189,32 @@
     // ---------- chart 2: announcements
     const byJobs = state.metric === 'jobs';
     $('t2').textContent = byJobs ? 'Announced redundancies and restructures, by jobs affected' : 'Announced redundancies and restructures, by number of announcements';
-    $('s2').textContent = (byJobs ? 'Each block is one employer; height is the jobs reported. Squares below are announcements with no figure. ' : 'Each block is one employer\'s announcement. ') +
-      `Colour is industry. ${state.region === 'AUS' ? 'All of Australia.' : 'Announcements naming ' + reg.name + (state.national ? ', plus national ones.' : '.')}`;
+    const byInd = state.group === 'industry';
+    $('s2').textContent = (byInd ? (byJobs ? 'Each block is an industry; height is the jobs reported that month. Click a block for the companies in it. Squares below are announcements with no figure. ' : 'Each block is an industry; height is the number of announcements. Click a block for the companies in it. ')
+      : byJobs ? 'Each block is one employer; height is the jobs reported. Squares below are announcements with no figure. ' : 'Each block is one employer\'s announcement. ') +
+      'Colour is industry.';
     const lg = $('legend2'); lg.replaceChildren();
     IND_KEYS.forEach(k => {
       if (!v.regional.some(e => e.industry === k)) return;
       const b = document.createElement('button');
       b.type = 'button'; b.className = state.off.has(k) ? 'off' : ''; b.setAttribute('aria-pressed', !state.off.has(k));
       b.innerHTML = `<span class="sw" style="background:var(--${k})"></span>${esc(IND[k])}`;
-      b.onclick = () => { state.off.has(k) ? state.off.delete(k) : state.off.add(k); render(); };
+      b.onclick = () => { state.off.has(k) ? state.off.delete(k) : state.off.add(k); state.pinned = null; render(); };
       lg.appendChild(b);
     });
 
     const order = (a, b) => IND_KEYS.indexOf(a.industry) - IND_KEYS.indexOf(b.industry) || (b.jobs || 0) - (a.jobs || 0) || a.company.localeCompare(b.company);
     const cols = months.map(m => {
       const evs = events.filter(e => e.month === m).sort(order);
-      return { main: byJobs ? evs.filter(e => e.jobs) : evs, extra: byJobs ? evs.filter(e => !e.jobs) : [] };
+      let main = byJobs ? evs.filter(e => e.jobs) : evs;
+      if (byInd) main = IND_KEYS.map(k => {
+        const members = evs.filter(e => e.industry === k);
+        return { id: 'g-' + m + '-' + k, industry: k, month: m, members, company: SHORT[k], jobs: members.reduce((a, e) => a + (e.jobs || 0), 0) };
+      }).filter(g => g.members.length && (!byJobs || g.jobs));
+      return { main, extra: byJobs ? evs.filter(e => !e.jobs) : [] };
     });
-    const size = e => byJobs ? e.jobs : 1;
+    const size = e => byJobs ? e.jobs : (e.members ? e.members.length : 1);
+    const card = e => e.members ? groupCard(e) : eventCard(e);
     const maxTotal = Math.max(...cols.map(c => c.main.reduce((a, e) => a + size(e), 0)), byJobs ? 100 : 4);
     const step = byJobs ? niceMax(maxTotal / 4) : Math.ceil(maxTotal / 4);
     const nt = Math.max(2, Math.ceil(maxTotal * 1.04 / step)), top = step * nt;
@@ -194,10 +230,10 @@
     }
     const block = (e, attrs) => {
       const r = el('rect', Object.assign({ class: 'blk' + (state.pinned === e.id ? ' on' : ''), fill: `var(--${e.industry})`, tabindex: 0, role: 'button', 'data-id': e.id,
-        'aria-label': `${e.company}, ${IND[e.industry]}, ${mlabel(e.month, true)}, ${e.jobs ? fmt(e.jobs) + ' jobs' : 'no job figure'}` }, attrs));
-      r.addEventListener('mousemove', evt => showTip(eventCard(e), evt));
+        'aria-label': e.members ? `${IND[e.industry]}, ${mlabel(e.month, true)}, ${e.members.length} announcements, ${e.jobs ? fmt(e.jobs) + ' jobs' : 'no job figures'}` : `${e.company}, ${IND[e.industry]}, ${mlabel(e.month, true)}, ${e.jobs ? fmt(e.jobs) + ' jobs' : 'no job figure'}` }, attrs));
+      r.addEventListener('mousemove', evt => showTip(card(e), evt));
       r.addEventListener('mouseleave', hideTip);
-      r.addEventListener('focus', () => { const b = r.getBoundingClientRect(); showTip(eventCard(e), { clientX: b.right, clientY: b.top }); });
+      r.addEventListener('focus', () => { const b = r.getBoundingClientRect(); showTip(card(e), { clientX: b.right, clientY: b.top }); });
       r.addEventListener('blur', hideTip);
       r.addEventListener('click', () => pin(e));
       r.addEventListener('keydown', k => { if (k.key === 'Enter' || k.key === ' ') { k.preventDefault(); pin(e); } });
@@ -231,14 +267,15 @@
 
     // ---------- table
     const rows = events.slice().sort((a, b) => a.date < b.date ? 1 : -1);
-    $('table').innerHTML = `<thead><tr><th>First reported</th><th>Employer</th><th>Industry</th><th class="n">Jobs</th><th>Where</th><th>Themes</th><th class="n">Sources</th></tr></thead><tbody>` +
-      rows.map(e => `<tr tabindex="0" data-id="${e.id}"><td>${esc(e.date)}</td><td><b>${esc(e.company)}</b></td><td><span class="sw" style="background:var(--${e.industry})"></span> ${esc(IND[e.industry])}</td><td class="n">${e.jobs ? fmt(e.jobs) : '–'}</td><td>${esc(e.states.join(', ') || 'National / n.s.')}</td><td>${esc(e.themes.join(', '))}</td><td class="n">${e.sources.length}</td></tr>`).join('') +
-      (rows.length ? '' : '<tr><td colspan="7">No announcements match these filters.</td></tr>') + '</tbody>';
+    $('table').innerHTML = `<thead><tr><th>First reported</th><th>Employer</th><th>Industry</th><th class="n">Jobs</th><th>Themes</th><th class="n">Sources</th></tr></thead><tbody>` +
+      rows.map(e => `<tr tabindex="0" data-id="${e.id}"><td>${esc(e.date)}</td><td><b>${esc(e.company)}</b></td><td><span class="sw" style="background:var(--${e.industry})"></span> ${esc(IND[e.industry])}</td><td class="n">${e.jobs ? fmt(e.jobs) : '–'}</td><td>${esc(e.themes.join(', '))}</td><td class="n">${e.sources.length}</td></tr>`).join('') +
+      (rows.length ? '' : '<tr><td colspan="6">No announcements match these filters.</td></tr>') + '</tbody>';
     $('table').querySelectorAll('tbody tr[data-id]').forEach(tr => {
       const go = () => { pin(events.find(e => e.id === tr.dataset.id)); $('detail').scrollIntoView({ behavior: 'smooth', block: 'nearest' }); };
       tr.onclick = go; tr.onkeydown = k => { if (k.key === 'Enter') go(); };
     });
-    pin(events.find(e => e.id === state.pinned) || null);
+    const keep = events.find(e => e.id === state.pinned);
+    if (keep) pin(keep, lastGroup && lastGroup.members.includes(keep) ? lastGroup : null); else if (!(state.pinned && String(state.pinned).startsWith('g-'))) pin(null);
   }
 
   let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(render, 150); });

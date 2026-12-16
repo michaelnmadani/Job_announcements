@@ -86,3 +86,12 @@ tbody tr{cursor:pointer}
 tbody tr:hover{background:var(--grid)}
 .method ul{margin:8px 0 0;padding-left:18px;color:var(--text-secondary);font-size:13.5px}
 .method li{margin-bottom:6px}
+.members{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
+.members button{font:inherit;text-align:left;width:100%;height:100%;background:none;color:var(--text-primary);border:1px solid var(--border);border-radius:8px;padding:10px 12px;cursor:pointer}
+.members button:hover{background:var(--grid)}
+.members .top{display:flex;justify-content:space-between;gap:10px;font-weight:650}
+.members .top span:last-child{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tiplist{margin:6px 0 0;padding:0;list-style:none}
+.tiplist li{display:flex;justify-content:space-between;gap:12px}
+.tiplist li span:last-child{font-variant-numeric:tabular-nums;color:var(--text-secondary)}
+.back{font:inherit;background:none;border:0;color:var(--accent);padding:0;margin-bottom:8px;cursor:pointer}

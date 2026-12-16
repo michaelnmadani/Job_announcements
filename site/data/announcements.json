@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:13:56+00:00",
+ "updated": "2026-12-16T12:16:42+00:00",
  "industries": {
   "finance": "Finance, insurance & professional services",
   "resources": "Mining, energy & resources",
@@ -12,7 +12,7 @@
   "other": "Other / unclassified"
  },
  "article_count": 5151,
- "relevant_article_count": 897,
+ "relevant_article_count": 893,
  "events": [
   {
    "id": "6b0c1192d2",
@@ -2240,37 +2240,6 @@
    ]
   },
   {
-   "id": "65b4ca4dbf",
-   "signature": "26ed1e55f892",
-   "company": "ASX",
-   "tracked": true,
-   "industry": "finance",
-   "date": "2025-08-21",
-   "month": "2025-08",
-   "last_reported": "2025-08-21",
-   "jobs": null,
-   "jobs_note": "not reported",
-   "states": [],
-   "themes": [
-    "Weak demand & market conditions"
-   ],
-   "summary": "1 report from Australian Financial Review; no job figure in headlines. Key headlines: Brambles (ASX BXB) to cut jobs, CEO Graham Chipchase prepares for global slowdown",
-   "summary_method": "headline digest",
-   "links": {
-    "website": "https://www.asx.com.au",
-    "asx": "https://www.asx.com.au/markets/company/ASX"
-   },
-   "sources": [
-    {
-     "title": "Brambles (ASX BXB) to cut jobs, CEO Graham Chipchase prepares for global slowdown",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTW1feXdpTkdDZzR0LWNKMjF0VDBnWW1SaEszY2ZuN01TNkFDSm5VNzRMaXVleFRaaFdvR0t2ekEyazZzSTJnYlNCTGlmamFBTHY4RGtLUUVqYTJ4QTF3UmROVkdIc3MtOF9qczVaaGZKVS1jSUF4cnJwTVdVS0xmcUFmN0RtU1d5U0VWLWMxSGNvN1B2dE4ta2JiWE9kYlEtQnlXV1pSSjdMYzZHYXc?oc=5",
-     "publisher": "Australian Financial Review",
-     "type": "news",
-     "date": "2025-08-21"
-    }
-   ]
-  },
-  {
    "id": "ddffb2d7ed",
    "signature": "1eeb808490e7",
    "company": "NSW Government",
@@ -4440,20 +4409,21 @@
   },
   {
    "id": "0dca2f0cae",
-   "signature": "3389c9121efe",
+   "signature": "82bb912f1827",
    "company": "NAB",
    "tracked": true,
    "industry": "finance",
    "date": "2026-01-29",
    "month": "2026-01",
-   "last_reported": "2026-01-29",
+   "last_reported": "2026-02-18",
    "jobs": null,
    "jobs_note": "not reported",
    "states": [],
    "themes": [
+    "Closure",
     "Merger & acquisition"
    ],
-   "summary": "1 report from Capital Brief; no job figure in headlines. Key headlines: NAB axes consumer finance roles post Citi Australia retail integration",
+   "summary": "2 reports from Capital Brief, The Sydney Morning Herald; no job figure in headlines. Key headlines: NAB axes consumer finance roles post Citi Australia retail integration | ASX closes higher for third day straight as NAB jumps; Santos cuts jobs",
    "summary_method": "headline digest",
    "links": {
     "website": "https://www.nab.com.au",
@@ -4467,6 +4437,13 @@
      "publisher": "Capital Brief",
      "type": "trade",
      "date": "2026-01-29"
+    },
+    {
+     "title": "ASX closes higher for third day straight as NAB jumps; Santos cuts jobs",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ1R5c2Z0dkxoeHF2ODA5OGxTYWhDZ2RjTy11X3hZZ2cyd1V0c2JUN1hzWnZlc0JFbDNRVUFjM3ppbWt6dTNDX0JfYnlWdWk3TW5Kek4wbzBnNW5WdXAwZFZJdTYxN1lURVVEaXdxOENveEJQREFSZ3VRY19aT2VSMzdjQnVsbWZ0dTZhUjJFeTFsalI3RXVibHlDaUNvVTZxTWtVbkVic2FiYXZwOHlHVUpRY2FGdw?oc=5",
+     "publisher": "The Sydney Morning Herald",
+     "type": "news",
+     "date": "2026-02-18"
     }
    ]
   },
@@ -4714,37 +4691,6 @@
     {
      "title": "Gas giant Santos to axe 10% of staff, consider asset sales",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPejgwSHBoZXdZbkFzcUdHYVQwMXl1LVFtc21rNkdKNzRkb3J0WjA2SzFKemJfa3V5SzM2WmlaOXJhYzFtdFpNZ0pIZlVia2hKTFpYYmt3UnFqMmpXYV9BTEM4cEdQaUp4dm1ZY3p2SVBBcmkyc1Y0dHBIaUs0VFdzRnpkQURoNk9uQ1Z6bHE5ck9jck1XZ2FuRkZIRVZ0TF9fV3ZTcGhoZ19MbjYwaGJ2djM0UDZlemRzbHZ2TTRB?oc=5",
-     "publisher": "The Sydney Morning Herald",
-     "type": "news",
-     "date": "2026-02-18"
-    }
-   ]
-  },
-  {
-   "id": "03d5754af9",
-   "signature": "b133988d724b",
-   "company": "ASX",
-   "tracked": true,
-   "industry": "finance",
-   "date": "2026-02-18",
-   "month": "2026-02",
-   "last_reported": "2026-02-18",
-   "jobs": null,
-   "jobs_note": "not reported",
-   "states": [],
-   "themes": [
-    "Closure"
-   ],
-   "summary": "1 report from The Sydney Morning Herald; no job figure in headlines. Key headlines: ASX closes higher for third day straight as NAB jumps; Santos cuts jobs",
-   "summary_method": "headline digest",
-   "links": {
-    "website": "https://www.asx.com.au",
-    "asx": "https://www.asx.com.au/markets/company/ASX"
-   },
-   "sources": [
-    {
-     "title": "ASX closes higher for third day straight as NAB jumps; Santos cuts jobs",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ1R5c2Z0dkxoeHF2ODA5OGxTYWhDZ2RjTy11X3hZZ2cyd1V0c2JUN1hzWnZlc0JFbDNRVUFjM3ppbWt6dTNDX0JfYnlWdWk3TW5Kek4wbzBnNW5WdXAwZFZJdTYxN1lURVVEaXdxOENveEJQREFSZ3VRY19aT2VSMzdjQnVsbWZ0dTZhUjJFeTFsalI3RXVibHlDaUNvVTZxTWtVbkVic2FiYXZwOHlHVUpRY2FGdw?oc=5",
      "publisher": "The Sydney Morning Herald",
      "type": "news",
      "date": "2026-02-18"
@@ -5664,37 +5610,6 @@
      "publisher": "Mumbrella",
      "type": "trade",
      "date": "2026-04-08"
-    }
-   ]
-  },
-  {
-   "id": "3367131b1d",
-   "signature": "26d4b7a3c626",
-   "company": "ASX",
-   "tracked": true,
-   "industry": "finance",
-   "date": "2026-04-10",
-   "month": "2026-04",
-   "last_reported": "2026-04-10",
-   "jobs": null,
-   "jobs_note": "not reported",
-   "states": [],
-   "themes": [
-    "AI & automation"
-   ],
-   "summary": "1 report from The Courier-Mail; no job figure in headlines. Key headlines: ‘Goodbye’: AI job cut cull hits major ASX tech company",
-   "summary_method": "headline digest",
-   "links": {
-    "website": "https://www.asx.com.au",
-    "asx": "https://www.asx.com.au/markets/company/ASX"
-   },
-   "sources": [
-    {
-     "title": "‘Goodbye’: AI job cut cull hits major ASX tech company",
-     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOazVxcjBrUW80OXRBcWN5SWFsR0k1R1JISXg5YmMycUdBUmRQQnhzNTRpa3pDYVNqdzdOVkJoaWFVV1h2S1o1c2J6b0lYV1REcFRTcHhUSVZOVERuck1DOGIwYkN6RVY1U0FRZ3RsM0RCN2g3anBPZDNCN3AycTZqMGhZTXhLVGFPYktPOUM1MlZnWW9UODNaT3JaY0NTYXk3bHZNVFp0RkJnOUZBSWo2VjRWZEhqTGtRaEloSWNkUEROdmNYel8zY1poSnF0cVNMb21QeVBGTnNOeEJmYWR0ZVowbkZiam5XcExIQWdBQjlYZ2k5WURoTy1ITUR3N2pydV9seUVXX3g?oc=5",
-     "publisher": "The Courier-Mail",
-     "type": "news",
-     "date": "2026-04-10"
     }
    ]
   },
@@ -7417,35 +7332,6 @@
    ]
   },
   {
-   "id": "f526da1b69",
-   "signature": "466e8384f14e",
-   "company": "ASX",
-   "tracked": true,
-   "industry": "finance",
-   "date": "2026-07-22",
-   "month": "2026-07",
-   "last_reported": "2026-07-22",
-   "jobs": null,
-   "jobs_note": "not reported",
-   "states": [],
-   "themes": [],
-   "summary": "1 report from Australian Financial Review; no job figure in headlines. Key headlines: A wave of job cuts is coming. Goldman says watch these 16 ASX firms",
-   "summary_method": "headline digest",
-   "links": {
-    "website": "https://www.asx.com.au",
-    "asx": "https://www.asx.com.au/markets/company/ASX"
-   },
-   "sources": [
-    {
-     "title": "A wave of job cuts is coming. Goldman says watch these 16 ASX firms",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNemMwRVlZZGpvelcwekRfeXBUZWQ5MlZLNTM1c1Jya0tpUlB5aUQwX3h0YTVfczNSbV9qQ0RuVkh2dWc0eDZ0UkxSeE81aVhsVWhMNVVBYWd2QVFqcVlNNk5uWGNtRFgxLUZhWFNNZV9YVkNReXg2REZkbmRXaDBwdE9ONmMzV3BMZTRrVk9ka3BTbGZZUmotUDhzd2RSQVhBX1RNNUNZZk1OMzVNODhlV2s0anE?oc=5",
-     "publisher": "Australian Financial Review",
-     "type": "news",
-     "date": "2026-07-22"
-    }
-   ]
-  },
-  {
    "id": "96d28efa9c",
    "signature": "adf879754658",
    "company": "Qantas",
@@ -8090,7 +7976,7 @@
   },
   {
    "id": "c25324af33",
-   "signature": "168aa203f92f",
+   "signature": "ba4f36999cef",
    "company": "Westpac",
    "tracked": true,
    "industry": "finance",
@@ -8104,9 +7990,9 @@
     "AI & automation",
     "Cost cutting",
     "Restructure",
-    "Union response"
+    "Weak demand & market conditions"
    ],
-   "summary": "17 reports from Finance Sector Union, Australian Financial Review, People Matters ANZ, HRD Australia and others; about 140 jobs reported. Key headlines: Westpac to cut 102 jobs as Catalyst programme triggers workforce restructure | Westpac Axes 140 More Roles as Australia Bank Job Cuts Intensify | Westpac cuts over 250 roles in latest restructuring phase",
+   "summary": "19 reports from Finance Sector Union, Australian Financial Review, People Matters ANZ, HRD Australia and others; about 140 jobs reported. Key headlines: Westpac to cut 102 jobs as Catalyst programme triggers workforce restructure | Westpac Axes 140 More Roles as Australia Bank Job Cuts Intensify | Westpac cuts over 250 roles in latest restructuring phase",
    "summary_method": "headline digest",
    "links": {
     "website": "https://www.westpac.com.au",
@@ -8185,10 +8071,24 @@
      "date": "2026-10-22"
     },
     {
+     "title": "ASX retreats as energy shares slump; Nick Scali tanks; Westpac axes jobs",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOLVQyOU1tSW5KdU52X1BYWk9RN2MyLWZ3NDV0M2NEZV93M0ZMckQ5TW1BbjR6UV9hY0swMDg5bkE3cFBhZmRWTnZYM0NwNXpoSHozSG9xNnJidkVKRHgyUzRpbi1ScWlmVDVaVXhvSDlUTWVUYnd1bDV1MGRaQ09FUmd3Z1NPZGVwNDRoRTFJTGxmY2JHWjVac043TXRjeFRTa202QUhmSDRyX1hpdFp1SjZfSUJMbmFxWjJ2amdmQ2lfdEpvWFBKTV9sNzZ4R05EaWFTa0tWdXZEMXRXbnppeEk3Wm9MdzhkcVYySWhFX0lFTFppeTJpLUx3cnpCdw?oc=5",
+     "publisher": "The Sydney Morning Herald",
+     "type": "news",
+     "date": "2026-10-22"
+    },
+    {
      "title": "Westpac announces more job cuts, revealing true intentions with Catalyst",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUW1QNXZPTjR0b3VDbzd6eVE5UkdvQUNac0k4YlFIRGZYcDhaZDdXbUxkNjlqM0FHNnFzMllNclRudmwtWkVKMTRDSzN5TzNHc0l4LU1FdUJhSjNDOXprMi0wZEVyWjFzOUFGXzhFR2tFVVZJOVlnZzF2RURla3Btd3BpbHdldl9yVFpHQkNYTmtWZ2lKLThSTEg2V09sQzNa?oc=5",
      "publisher": "Finance Sector Union",
      "type": "union",
+     "date": "2026-10-22"
+    },
+    {
+     "title": "ASX retreats as energy shares slump; Nick Scali tanks; Westpac axes jobs",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPQngzdzhEdkZYdWxiS215TmozN1FxSVJEY25pZGY5d09SUFdFS2lvM2piU3VyUEo2TjlTZnk1MFFSNEN1RDBqRkFLRHEyWVpMQXdWWG56RnFzcjJEUWFSVmtkUGxrS0JwN0ZWb2RKbzZHbGFoOW82Si1XZENzNl9RbDlDcTRScVBnYUV4c1M0aEtNbnBaMURERWRVdnlZQnY0a3pnVTBuWE51NE5WZGRoYnBWb3hOdm8xSFFYalNCc0dHT1dkTmcyTTdBMDlvVDB4b0xiZThQOHdzWVZwT25vMDZoY1lGazF4ZFRscEVLVnZQdWh4VjMyNlBQNVhQSzJhbXc?oc=5",
+     "publisher": "The Age",
+     "type": "news",
      "date": "2026-10-22"
     },
     {
@@ -8387,55 +8287,8 @@
    ]
   },
   {
-   "id": "a117f20d4a",
-   "signature": "9e4bc0c9839e",
-   "company": "ASX",
-   "tracked": true,
-   "industry": "finance",
-   "date": "2026-10-19",
-   "month": "2026-10",
-   "last_reported": "2026-10-22",
-   "jobs": 2500,
-   "jobs_note": "figure from headlines",
-   "states": [],
-   "themes": [
-    "Restructure",
-    "Weak demand & market conditions",
-    "Energy & input costs"
-   ],
-   "summary": "3 reports from Yahoo Finance Australia, The Sydney Morning Herald, The Age; about 2,500 jobs reported. Key headlines: ASX Preview: Australian Shares to Fall Amid Middle East Tensions; National Australia Bank to Cut Up to 2,500 Jobs in Fiscal 2027 | ASX retreats as energy shares slump; Nick Scali tanks; Westpac axes jobs",
-   "summary_method": "headline digest",
-   "links": {
-    "website": "https://www.asx.com.au",
-    "asx": "https://www.asx.com.au/markets/company/ASX"
-   },
-   "sources": [
-    {
-     "title": "ASX Preview: Australian Shares to Fall Amid Middle East Tensions; National Australia Bank to Cut Up to 2,500 Jobs in Fiscal 2027",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd0dIQW56MDdiVWpsR2QtZEg2a2hJLVhzR2FQMllITGJVcGc1WlBudDBUbU4ySkNiem5kWnF0bF9ZeXEyM1FTREhMWXhVRUphSVI3cEJnT2dGSkVZRTlTV3pJRGlCcndMd0tyZHBiS1JVd2doUTlpT2ZFdkxpNXJlNVZYdmZiOTU5b1Q4?oc=5",
-     "publisher": "Yahoo Finance Australia",
-     "type": "news",
-     "date": "2026-10-19"
-    },
-    {
-     "title": "ASX retreats as energy shares slump; Nick Scali tanks; Westpac axes jobs",
-     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOLVQyOU1tSW5KdU52X1BYWk9RN2MyLWZ3NDV0M2NEZV93M0ZMckQ5TW1BbjR6UV9hY0swMDg5bkE3cFBhZmRWTnZYM0NwNXpoSHozSG9xNnJidkVKRHgyUzRpbi1ScWlmVDVaVXhvSDlUTWVUYnd1bDV1MGRaQ09FUmd3Z1NPZGVwNDRoRTFJTGxmY2JHWjVac043TXRjeFRTa202QUhmSDRyX1hpdFp1SjZfSUJMbmFxWjJ2amdmQ2lfdEpvWFBKTV9sNzZ4R05EaWFTa0tWdXZEMXRXbnppeEk3Wm9MdzhkcVYySWhFX0lFTFppeTJpLUx3cnpCdw?oc=5",
-     "publisher": "The Sydney Morning Herald",
-     "type": "news",
-     "date": "2026-10-22"
-    },
-    {
-     "title": "ASX retreats as energy shares slump; Nick Scali tanks; Westpac axes jobs",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPQngzdzhEdkZYdWxiS215TmozN1FxSVJEY25pZGY5d09SUFdFS2lvM2piU3VyUEo2TjlTZnk1MFFSNEN1RDBqRkFLRHEyWVpMQXdWWG56RnFzcjJEUWFSVmtkUGxrS0JwN0ZWb2RKbzZHbGFoOW82Si1XZENzNl9RbDlDcTRScVBnYUV4c1M0aEtNbnBaMURERWRVdnlZQnY0a3pnVTBuWE51NE5WZGRoYnBWb3hOdm8xSFFYalNCc0dHT1dkTmcyTTdBMDlvVDB4b0xiZThQOHdzWVZwT25vMDZoY1lGazF4ZFRscEVLVnZQdWh4VjMyNlBQNVhQSzJhbXc?oc=5",
-     "publisher": "The Age",
-     "type": "news",
-     "date": "2026-10-22"
-    }
-   ]
-  },
-  {
    "id": "b55e2d0cc9",
-   "signature": "93a7c8cac8b3",
+   "signature": "be92c673ea72",
    "company": "NAB",
    "tracked": true,
    "industry": "finance",
@@ -8451,7 +8304,7 @@
     "Cost cutting",
     "Restructure"
    ],
-   "summary": "72 reports from The West Australian, Reuters, ABC News, The Canberra Times and others; about 2,500 jobs reported. Key headlines: NAB slashes 2500 jobs amid ‘deeper’ banking shake-up | National Australia Bank to cut 2,500 jobs in cost overhaul as credit growth slows | NAB to Cut 2,500 Staff, Use Fewer Consultants and Contractors",
+   "summary": "73 reports from The West Australian, Reuters, ABC News, The Canberra Times and others; about 2,500 jobs reported. Key headlines: NAB slashes 2500 jobs amid ‘deeper’ banking shake-up | National Australia Bank to cut 2,500 jobs in cost overhaul as credit growth slows | NAB to Cut 2,500 Staff, Use Fewer Consultants and Contractors",
    "summary_method": "headline digest",
    "links": {
     "website": "https://www.nab.com.au",
@@ -8525,6 +8378,13 @@
     {
      "title": "NAB to cut 2,500 jobs as bank moves to simplify operations",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZUklzQlV1YkJXdnpTMU9QRGJwblRNcFdrZ2xad3Z3cGVmaWswX3V4NEJjclJ2ZmZlSTVWVkVDeEstdHVTanppV0NzdXlyNDdDNnJKenlRSU82YnpMUThDVHg5d2Zoa19KU3R2eWt0M0VlRlc3X2c?oc=5",
+     "publisher": "Yahoo Finance Australia",
+     "type": "news",
+     "date": "2026-10-19"
+    },
+    {
+     "title": "ASX Preview: Australian Shares to Fall Amid Middle East Tensions; National Australia Bank to Cut Up to 2,500 Jobs in Fiscal 2027",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd0dIQW56MDdiVWpsR2QtZEg2a2hJLVhzR2FQMllITGJVcGc1WlBudDBUbU4ySkNiem5kWnF0bF9ZeXEyM1FTREhMWXhVRUphSVI3cEJnT2dGSkVZRTlTV3pJRGlCcndMd0tyZHBiS1JVd2doUTlpT2ZFdkxpNXJlNVZYdmZiOTU5b1Q4?oc=5",
      "publisher": "Yahoo Finance Australia",
      "type": "news",
      "date": "2026-10-19"
@@ -10489,35 +10349,6 @@
      "publisher": "Yahoo Finance Australia",
      "type": "news",
      "date": "2026-11-30"
-    }
-   ]
-  },
-  {
-   "id": "5265e156d1",
-   "signature": "4ef57b38c03c",
-   "company": "ASX",
-   "tracked": true,
-   "industry": "finance",
-   "date": "2026-12-01",
-   "month": "2026-12",
-   "last_reported": "2026-12-01",
-   "jobs": 100,
-   "jobs_note": "figure from headlines",
-   "states": [],
-   "themes": [],
-   "summary": "1 report from HRD Australia; about 100 jobs reported. Key headlines: ASX 100 job cuts hit the giants while smaller listed firms keep hiring",
-   "summary_method": "headline digest",
-   "links": {
-    "website": "https://www.asx.com.au",
-    "asx": "https://www.asx.com.au/markets/company/ASX"
-   },
-   "sources": [
-    {
-     "title": "ASX 100 job cuts hit the giants while smaller listed firms keep hiring",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOR1Jqd0UzaGQweUNuSk5GNE1YU3FCcXFmcGgxWkZacGFFcnVKWWYzcURTUFA2aFZIV0NzeVQ5ZUZWaG8xamZPZVJCVnJDTlVCNU1jVEtGYk53REFzVDBwX2NSTzIxSHNCLVZLMHdwZGVGN1lXcmg4cHlLV1lxLWh2cnhrWkdaR0l2c2hwOURoV3dIN1dpNXZrc3BQOE9nbm9uUHFrS0J2b3MzMGgtb05DbzBvZzY2dGhsbi1pX3hKd2wwbUF3T0daVHJn?oc=5",
-     "publisher": "HRD Australia",
-     "type": "trade",
-     "date": "2026-12-01"
     }
    ]
   },
