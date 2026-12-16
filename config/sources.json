@@ -102,6 +102,19 @@
   "meaa.org": ["MEAA", "union"],
   "cwu.org.au": ["CWU", "union"],
   "professionalsaustralia.org.au": ["Professionals Australia", "union"],
-  "asu.asn.au": ["ASU", "union"]
+  "asu.asn.au": ["ASU", "union"],
+  "bankingday.com": ["Banking Day", "trade"],
+  "brokerdaily.au": ["Broker Daily", "trade"],
+  "brokernews.com.au": ["Australian Broker", "trade"],
+  "mpamag.com": ["MPA", "trade"],
+  "theadviser.com.au": ["The Adviser", "trade"],
+  "mortgagebusiness.com.au": ["Mortgage Business", "trade"],
+  "retailbankerinternational.com": ["Retail Banker International", "trade"],
+  "anz.peoplemattersglobal.com": ["People Matters ANZ", "trade"],
+  "financialstandard.com.au": ["Financial Standard", "trade"],
+  "professionalplanner.com.au": ["Professional Planner", "trade"],
+  "moneymanagement.com.au": ["Money Management", "trade"],
+  "technologydecisions.com.au": ["Technology Decisions", "trade"],
+  "fintechbusiness.com": ["Fintech Business", "trade"]
  }
 }

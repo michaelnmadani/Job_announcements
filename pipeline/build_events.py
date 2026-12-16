@@ -236,9 +236,26 @@ def build():
                              "type": a["source_type"], "date": a["published"]} for a in cl],
             })
 
+    for m in load_json(CONFIG / "manual_events.json", {"events": []})["events"]:
+        if not m.get("sources") or not m.get("company") or not m.get("date"):
+            print("manual event skipped (needs company, date and a source):", m.get("company"))
+            continue
+        comp = registry.get(m["company"])
+        events.append({
+            "id": hashlib.sha1(f"manual|{m['company']}|{m['date']}".encode()).hexdigest()[:10],
+            "signature": "manual", "company": m["company"], "tracked": bool(comp),
+            "industry": m.get("industry") or (comp or {}).get("industry", "other"),
+            "date": m["date"], "month": m["date"][:7], "last_reported": m["date"],
+            "jobs": m.get("jobs"), "jobs_note": m.get("jobs_note", "added manually"),
+            "states": m.get("states", []), "themes": m.get("themes", []),
+            "summary": m.get("summary", ""), "summary_method": "written manually",
+            "links": (comp or {}).get("links", {}), "sources": m["sources"],
+        })
+    auto = [e for e in events if e["signature"] != "manual"]
+    manual = [e for e in events if e["signature"] == "manual"]
     try:
         import llm
-        events = llm.enrich(events, tax)
+        events = llm.enrich(auto, tax) + manual
     except ImportError as exc:  # anthropic SDK not installed
         print("LLM enrichment skipped:", exc)
 

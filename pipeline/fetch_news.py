@@ -124,6 +124,16 @@ def collect(queries, store, allow, pause=1.0, gdelt_span=None):
     return added
 
 
+def watch_queries():
+    """One dedicated search per employer flagged watch: true in companies.json."""
+    for c in load_json(CONFIG / "companies.json")["companies"]:
+        if c.get("watch"):
+            names = " OR ".join(f'"{n}"' for n in [c["name"], *c.get("aliases", [])][:4])
+            yield f'({names}) "job cuts" OR redundancies OR jobs OR staff OR restructure'
+            for term in c.get("watch_terms", []):
+                yield f'"{c["name"]}" "{term}" jobs OR roles OR redundancies OR restructure OR staff'
+
+
 def month_windows(start, end):
     """Half-month windows (Google News caps each search at ~100 items)."""
     cur = date(start.year, start.month, 1)
@@ -138,6 +148,8 @@ def month_windows(start, end):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--backfill-from", help="YYYY-MM: backfill history from this month")
+    ap.add_argument("--watch-only", action="store_true",
+                    help="with --backfill-from: only the per-employer watch searches, in two-month windows")
     ap.add_argument("--days", type=int, default=7, help="daily mode look-back window")
     args = ap.parse_args()
 
@@ -148,14 +160,19 @@ def main():
 
     if args.backfill_from:
         y, m = map(int, args.backfill_from.split("-"))
-        for a, b in month_windows(date(y, m, 1), date.today()):
-            qs = [f"{q} after:{a.isoformat()} before:{b.isoformat()}" for q in QUERIES]
-            n = collect(qs, store, allow)
+        wins = list(month_windows(date(y, m, 1), date.today()))
+        if args.watch_only:  # merge the half-month windows into two-month ones
+            wins = [(wins[i][0], wins[min(i + 3, len(wins) - 1)][1]) for i in range(0, len(wins), 4)]
+        for a, b in wins:
+            base = list(watch_queries()) if args.watch_only else QUERIES
+            qs = [f"{q} after:{a.isoformat()} before:{b.isoformat()}" for q in base]
+            n = collect(qs, store, allow, pause=0.4)
             print(f"{a} .. {b}: +{n}", flush=True)
     else:
         qs = [f"{q} when:{args.days}d" for q in QUERIES]
         qs += [f"redundancies OR \"job cuts\" OR layoffs {s} when:{args.days}d" for s in STATE_QUERIES]
-        collect(qs, store, allow)
+        qs += [f"{q} when:{args.days}d" for q in watch_queries()]
+        collect(qs, store, allow, pause=0.5)
         collect(["(redundancies OR \"job cuts\" OR layoffs) sourcecountry:AS"], store, allow,
                 gdelt_span=f"{args.days}d")
 

@@ -1,0 +1,4 @@
+{
+ "_comment": "Announcements you add by hand, e.g. from a company statement, LinkedIn post or ASX release the feeds missed. Each needs at least one source URL. Fields: company, industry (key from taxonomy.json), date (YYYY-MM-DD), jobs (number or null), states (list of codes), summary, themes (list), sources: [{title, url, publisher, type, date}].",
+ "events": []
+}
