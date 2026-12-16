@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T11:56:10+00:00",
+ "updated": "2026-12-16T11:57:12+00:00",
  "articles": [
   {
    "title": "Luxury Melb building group chased over dodgy works before collapse",
@@ -32702,6 +32702,26 @@
    "source_type": "trade"
   },
   {
+   "title": "Adam Triggs | Anthony Albanese , Jim Chalmers four possible 2027 economic scenarios | The Canberra Times",
+   "url": "https://www.canberratimes.com.au/story/9405987/adam-triggs-anthony-albanese-jim-chalmers-four-possible-2027-economic-scenarios/",
+   "domain": "canberratimes.com.au",
+   "published": "2026-12-09",
+   "via": "gdelt",
+   "id": "195e5a482efe83",
+   "publisher": "The Canberra Times",
+   "source_type": "news"
+  },
+  {
+   "title": "Letters : call for a safer crossing on Alexandrina Drive | The Canberra Times",
+   "url": "https://www.canberratimes.com.au/story/9406075/letters-call-for-a-safer-crossing-on-alexandrina-drive/",
+   "domain": "canberratimes.com.au",
+   "published": "2026-12-09",
+   "via": "gdelt",
+   "id": "3ef370f6f2c0d3",
+   "publisher": "The Canberra Times",
+   "source_type": "news"
+  },
+  {
    "title": "Labor’s gaslighting move to add David Jones staff to public service",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVW9xbGZYSUtST0FOd2x3OWw3QkVPakdKV0JjeE1SZFhIVUQ2OF84VkpMR2xSUFVlV25NWXdJYndPRGgxSTlBZ2stX1YxNG5EWkJ1RkNDdTRqZVpSbGIzSmlvRmdpMHhYMDlUTE05djliVy1kMU9KRnNLYzd4WlVRdTVYSDJEUnE5emZRUUF0S0t5UHdzUUhTcklVU3BGNHRCaDJuMHRPdlRfeUZFMmlLZEl0U3lxb0FCakZjcnN3bU05aDFtamgxakFWalA2VXZrOC1GMlBrMkJTT0t1TkFz?oc=5",
    "domain": "theaustralian.com.au",
@@ -32750,6 +32770,16 @@
    "id": "dcc2b0407e01fe",
    "publisher": "The West Australian",
    "source_type": "news"
+  },
+  {
+   "title": "Woolworths cyber attack shuts online shopping and its Norwest support office, as finance roles go to India",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOGstZ2FvQnFXMVBHQ2tOSGViTE5ZYmppQ1p6WUdCS2xCVzNsQmZzSURnTG8yRFc4SmV3NFlVclc1R3RSRE55QnFMMW52X2p6QnItMUdEM3dEY2JSeWxzZEJvb2ZaQXZBSTFielNZdWFwYkhiM1VDaFotRkVSYmE5ak5mS1BTRVE?oc=5",
+   "domain": "theaussiecorporate.com",
+   "published": "2026-12-10",
+   "via": "google-news",
+   "id": "0901787ef790fc",
+   "publisher": "The Aussie Corporate",
+   "source_type": "trade"
   },
   {
    "title": "The Snoop: Foxtel moves to cut jobs, get your Barnaby rum orders in, and more",
@@ -33200,6 +33230,16 @@
    "id": "fbc01854af4910",
    "publisher": "HR Leader",
    "source_type": "trade"
+  },
+  {
+   "title": "Sandpapergate and a quiet defence law: Australia's movers and shakers on the stories overcooked and overlooked",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVDdscW9sdEdsOWZablM2NXRRYXluc3ZjV3pURGtzRmlWX0Jxa2FMSFpOTkNCMWE2WFpDYUZNYVBzem5kbXdKb1JsNWJnbUY2eTVhQTZKMnVTT1k5OTRNWV9BdUpGaERPbUVhSzRvUXJIcXJMamZjTkcydkxWN2RyZThETFY3YTVObjAxQ1Y5ZF8tTFpETjVxa0hxM0RldEdSa0JnU1prRXBGc2UwVktjWkdWQS1mNjZ6?oc=5",
+   "domain": "crikey.com.au",
+   "published": "2026-12-15",
+   "via": "google-news",
+   "id": "04ed942c1feab9",
+   "publisher": "Crikey",
+   "source_type": "news"
   },
   {
    "title": "Compare the Market tells staff of a P1 security issue, with credentials rotated across all its platforms",

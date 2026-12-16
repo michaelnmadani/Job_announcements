@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T11:56:11+00:00",
+ "updated": "2026-12-16T11:57:13+00:00",
  "industries": {
   "finance": "Finance, insurance & professional services",
   "resources": "Mining, energy & resources",
@@ -11,8 +11,8 @@
   "transport": "Transport, construction & logistics",
   "other": "Other / unclassified"
  },
- "article_count": 3346,
- "relevant_article_count": 781,
+ "article_count": 3350,
+ "relevant_article_count": 782,
  "events": [
   {
    "id": "6b0c1192d2",
@@ -9786,6 +9786,39 @@
     {
      "title": "Salesforce redundancies in Sydney from 31 January are unconfirmed",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSHBDcmJoV1NUN3l3MmpmYzVmSVplaElJb3ZzakNORlYtaEx1ZFVZOHlDYWc5Q1luRHQ4WWhwRF9vOGFaalg1T25JQ0gyaldDYWg0X3hZS3hIRVNKM1lUNUVmYjBtT2E2c1J3ZlNvV2dIRDdPV0ZZWkttVU03emViZmJYbVVDV0gyanVrUE04bi02QXQtWk1LM041aGg?oc=5",
+     "publisher": "The Aussie Corporate",
+     "type": "trade",
+     "date": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "cc23014b47",
+   "signature": "c9f7ed361f74",
+   "company": "Woolworths",
+   "tracked": true,
+   "industry": "retail",
+   "date": "2026-12-10",
+   "month": "2026-12",
+   "last_reported": "2026-12-10",
+   "jobs": null,
+   "jobs_note": "not reported",
+   "states": [],
+   "themes": [
+    "Offshoring & outsourcing",
+    "Closure"
+   ],
+   "summary": "1 report from The Aussie Corporate; no job figure in headlines. Key headlines: Woolworths cyber attack shuts online shopping and its Norwest support office, as finance roles go to India",
+   "summary_method": "headline digest",
+   "links": {
+    "website": "https://www.woolworthsgroup.com.au",
+    "asx": "https://www.asx.com.au/markets/company/WOW",
+    "linkedin": "https://www.linkedin.com/company/woolworths-group"
+   },
+   "sources": [
+    {
+     "title": "Woolworths cyber attack shuts online shopping and its Norwest support office, as finance roles go to India",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOGstZ2FvQnFXMVBHQ2tOSGViTE5ZYmppQ1p6WUdCS2xCVzNsQmZzSURnTG8yRFc4SmV3NFlVclc1R3RSRE55QnFMMW52X2p6QnItMUdEM3dEY2JSeWxzZEJvb2ZaQXZBSTFielNZdWFwYkhiM1VDaFotRkVSYmE5ak5mS1BTRVE?oc=5",
      "publisher": "The Aussie Corporate",
      "type": "trade",
      "date": "2026-12-10"
