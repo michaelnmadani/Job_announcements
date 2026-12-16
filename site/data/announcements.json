@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:01:32+00:00",
+ "updated": "2026-12-16T12:12:16+00:00",
  "industries": {
   "finance": "Finance, insurance & professional services",
   "resources": "Mining, energy & resources",
@@ -11,8 +11,8 @@
   "transport": "Transport, construction & logistics",
   "other": "Other / unclassified"
  },
- "article_count": 3350,
- "relevant_article_count": 782,
+ "article_count": 5104,
+ "relevant_article_count": 899,
  "events": [
   {
    "id": "6b0c1192d2",
@@ -844,26 +844,22 @@
    ]
   },
   {
-   "id": "fd39193a0d",
-   "signature": "fd5d23f5b972",
-   "company": "Commonwealth Bank",
+   "id": "0704889b73",
+   "signature": "a8511708f5ed",
+   "company": "Bankwest",
    "tracked": true,
    "industry": "finance",
    "date": "2025-05-18",
    "month": "2025-05",
-   "last_reported": "2025-05-19",
-   "jobs": 163,
+   "last_reported": "2025-05-18",
+   "jobs": 160,
    "jobs_note": "figure from headlines",
    "states": [],
-   "themes": [
-    "Cost cutting"
-   ],
-   "summary": "2 reports from The West Australian, Finance Sector Union; about 163 jobs reported. Key headlines: CBA axes 163 jobs days after posting $2.6bn quarterly profit | More Bankwest jobs to go as owner CBA culls over 160 roles",
+   "themes": [],
+   "summary": "1 report from The West Australian; about 160 jobs reported. Key headlines: More Bankwest jobs to go as owner CBA culls over 160 roles",
    "summary_method": "headline digest",
    "links": {
-    "website": "https://www.commbank.com.au",
-    "asx": "https://www.asx.com.au/markets/company/CBA",
-    "linkedin": "https://www.linkedin.com/company/commonwealthbank"
+    "website": "https://www.bankwest.com.au"
    },
    "sources": [
     {
@@ -872,7 +868,32 @@
      "publisher": "The West Australian",
      "type": "news",
      "date": "2025-05-18"
-    },
+    }
+   ]
+  },
+  {
+   "id": "fd39193a0d",
+   "signature": "d8ce5ddb27c0",
+   "company": "Commonwealth Bank",
+   "tracked": true,
+   "industry": "finance",
+   "date": "2025-05-19",
+   "month": "2025-05",
+   "last_reported": "2025-05-19",
+   "jobs": 163,
+   "jobs_note": "figure from headlines",
+   "states": [],
+   "themes": [
+    "Cost cutting"
+   ],
+   "summary": "1 report from Finance Sector Union; about 163 jobs reported. Key headlines: CBA axes 163 jobs days after posting $2.6bn quarterly profit",
+   "summary_method": "headline digest",
+   "links": {
+    "website": "https://www.commbank.com.au",
+    "asx": "https://www.asx.com.au/markets/company/CBA",
+    "linkedin": "https://www.linkedin.com/company/commonwealthbank"
+   },
+   "sources": [
     {
      "title": "CBA axes 163 jobs days after posting $2.6bn quarterly profit",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPak5GeTNPZHB0WHNXTzlNYWswUDZDTHFvREhCU3BkVlB5a3JLUWFwajNaeV9neUV5VURXR2I3RXpKY3hWem5kcGRxbm16QjdxS2pCS1ppUDVZdUpodjRzcUNSMHV3SEpPNWhLSXBvb29YaDhGbG9CV2pTaVZIdlhxckpZbDE0VTRkT0M4RC1xU0s?oc=5",
@@ -884,21 +905,22 @@
   },
   {
    "id": "ea8dbb1465",
-   "signature": "305b433b0f10",
+   "signature": "5d360c27e930",
    "company": "Westpac",
    "tracked": true,
    "industry": "finance",
    "date": "2025-05-20",
    "month": "2025-05",
-   "last_reported": "2025-05-20",
+   "last_reported": "2025-05-22",
    "jobs": 1500,
    "jobs_note": "figure from headlines",
    "states": [],
    "themes": [
     "Cost cutting",
-    "Restructure"
+    "Restructure",
+    "Union response"
    ],
-   "summary": "6 reports from Australian Financial Review, 7NEWS, Yahoo Finance Australia, Nine and others; about 1,500 jobs reported. Key headlines: Westpac to cut over 1,500 jobs, simplify operations, AFR says | Westpac Bank slammed over reports it will ‘brutally cut’ more than 1500 jobs despite massive profits | Westpac to cull 1,500 jobs as new boss takes the reins: ‘Need fewer resources’",
+   "summary": "7 reports from Australian Financial Review, 7NEWS, Yahoo Finance Australia, Nine and others; about 1,500 jobs reported. Key headlines: Westpac to cut over 1,500 jobs, simplify operations, AFR says | Westpac set to slash 1,500 jobs: Union calls for the move to be ‘immediately shelved’ | Westpac Bank slammed over reports it will ‘brutally cut’ more than 1500 jobs despite massive profits",
    "summary_method": "headline digest",
    "links": {
     "website": "https://www.westpac.com.au",
@@ -947,6 +969,13 @@
      "publisher": "Bloomberg",
      "type": "wire",
      "date": "2025-05-20"
+    },
+    {
+     "title": "Westpac set to slash 1,500 jobs: Union calls for the move to be ‘immediately shelved’",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVHBnVlBhQnlCZ2ZycTZZcHQ0WHRXYjlyWGVOSFZvTGNqMXl0eUVYX2U4UXJFWWdmSHNINmF0aVVBdWc1VGhvbmJkVGZvNjhVSGdvX3NmaHdPNW1JNnVCcFNuUkZ6Ti1YeS1Dd1NqRm5vYTU2Z2s4NjNxS0tWZlRsaEtFdlRQdjFMOGJxWjdBNzkzU1d6bE90Q01lUjYyMDZ2TV9GckNmV0ZSTUdyZnpiTWU0MVFjQ1ZW?oc=5",
+     "publisher": "Broker Daily",
+     "type": "trade",
+     "date": "2025-05-22"
     }
    ]
   },
@@ -1533,22 +1562,22 @@
   },
   {
    "id": "e7fe803643",
-   "signature": "8c591fd08cad",
+   "signature": "543ba64a2650",
    "company": "Commonwealth Bank",
    "tracked": true,
    "industry": "finance",
    "date": "2025-07-18",
    "month": "2025-07",
    "last_reported": "2025-07-28",
-   "jobs": null,
-   "jobs_note": "dozens",
+   "jobs": 45,
+   "jobs_note": "figure from headlines",
    "states": [],
    "themes": [
     "AI & automation",
     "Offshoring & outsourcing",
     "Union response"
    ],
-   "summary": "3 reports from 7NEWS, Finance Sector Union, Australian Financial Review; dozens of jobs reported. Key headlines: Union takes action against Commonwealth Bank for alleged ‘sham’ redundancies | EXPOSED: CBA advertising jobs in India just axed in Australia | CBA cuts dozens of call centre jobs citing AI",
+   "summary": "4 reports from 7NEWS, Finance Sector Union, Australian Financial Review, Reuters; about 45 jobs reported. Key headlines: Australian lender CBA to cut 45 jobs in AI shift, draws union backlash | Union takes action against Commonwealth Bank for alleged ‘sham’ redundancies | EXPOSED: CBA advertising jobs in India just axed in Australia",
    "summary_method": "headline digest",
    "links": {
     "website": "https://www.commbank.com.au",
@@ -1575,6 +1604,13 @@
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRjZhRTBGd1FHeURrTG94VzEzeDRmLUV3eDBFWVVPVDR3UkZNQXI2dWx5OFQ5ZHlCbWRNOVZlOXZwc2VpS1lib1h6SlBYRV9qdWlqUHBva09WYnZWMEUtVnNFWkZ0SGJvcWliTG13Q3Z1d1Q3eEN5bDRUREdYcUppbUxQdTJWS0xpSE1iR2lPMmtwRXlNTGVQVTJOQWhvelNKOGgyZEU0SXp3NkI0SFNj?oc=5",
      "publisher": "Australian Financial Review",
      "type": "news",
+     "date": "2025-07-28"
+    },
+    {
+     "title": "Australian lender CBA to cut 45 jobs in AI shift, draws union backlash",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOWlNXzJVeVZKSlA5cENqMWc5ZXQ1YzZSY2N6b3BUNmRGa1l4ZWkweW9SNmw4dklyTTdrbk1Kd2syUzBpbHV4MXdUUFh5TWtZTTRvZWJ4QzZZTEUyQW1IRWFvVFNqT3FKNUEyS3o1VXFEeVRueVdjVVFxQU9ITGxQU3daZnVMMmdmMzUya2ZnVFpMY2lHT3lGZjZGLXpvazVsRWpuaEgtTWR5azhGNG1EMVNuaXhyNGVhLUZEQnJBTQ?oc=5",
+     "publisher": "Reuters",
+     "type": "wire",
      "date": "2025-07-28"
     }
    ]
@@ -1841,17 +1877,18 @@
   },
   {
    "id": "e57b7ec04b",
-   "signature": "eec7c1aa7d0f",
+   "signature": "6fcf85f41ade",
    "company": "ANZ",
    "tracked": true,
    "industry": "finance",
    "date": "2025-08-19",
    "month": "2025-08",
-   "last_reported": "2025-09-15",
+   "last_reported": "2025-09-23",
    "jobs": 3500,
    "jobs_note": "figure from headlines",
    "states": [
-    "VIC"
+    "VIC",
+    "SA"
    ],
    "themes": [
     "AI & automation",
@@ -1859,7 +1896,7 @@
     "Restructure",
     "Closure"
    ],
-   "summary": "21 reports from iTnews, Reuters, Australian Financial Review, HR Leader and others; about 3,500 jobs reported. Key headlines: 'This is the right thing to do': ANZ to cut 3,500 jobs in next year | ANZ bank to axe 3500 jobs in major restructure under CEO Nuno Matos prompting savage nickname | ‘Unhinged’: ANZ to cut 4500 roles across Aus",
+   "summary": "37 reports from iTnews, Reuters, Australian Financial Review, HR Leader and others; about 3,500 jobs reported. Key headlines: 'This is the right thing to do': ANZ to cut 3,500 jobs in next year | ANZ bank to axe 3500 jobs in major restructure under CEO Nuno Matos prompting savage nickname | ‘Unhinged’: ANZ to cut 4500 roles across Aus",
    "summary_method": "headline digest",
    "links": {
     "website": "https://www.anz.com.au",
@@ -1896,6 +1933,13 @@
      "date": "2025-08-29"
     },
     {
+     "title": "ANZ threatens pay cuts as it demands staff return to office",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSnJMNGE2VEI0OTBzU2FEZGhFWkVnSFNtcEFJOXZDOG9OWUQ0b3hMaVZSNFhieVoyLVpEekJpYXdLU3ZEeVVwS01fRUEwMlA3TzVzaTR2OVFOTnhQRHRJZnhFbW5kRGwxZjBCZUo0T25TcURoMzlDcVYxY0RJc19WQ2pvY1UwVS1QbWppdk56LXFJeWd5QlUybVh3bEswZ18wbXpOUUtfLXdVMi1Ubm42T3ZMVlhZX1BsSlJnUllxMDhVUzBJLWFhZDJn?oc=5",
+     "publisher": "Australian Financial Review",
+     "type": "news",
+     "date": "2025-08-29"
+    },
+    {
      "title": "ANZ CEO says automated redundancy email was 'indefensible'",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRkw2TVVpaTdlNkxDU2kxYWstMjBNd2djMGswbER2V3JMeTBKSVc0MlE3T0tOV0gzOHNMcHdHbVBIeUY1RVdJVHdEb2dmMUdpZFZGU01mVWZqMUdsVHFyN1Q5WjFHWlBQYUUwSEtRZEFYMHZ4a1FfQzVVdms1ZGYzLUcwWXRXNWdyLW9BWU9Ua1VSbVNqRmtybXlTQmIxTGo1MDBsLUtHZw?oc=5",
      "publisher": "ABC News",
@@ -1924,8 +1968,22 @@
      "date": "2025-09-01"
     },
     {
+     "title": "ANZ Starts Cutting Jobs in Institutional Banking Division",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWW1KbnR3cnhBTDgyMGxyZllZenJFYTB1eWJJazhsV01GVHFlY2JLLTBvQUc0ck9Cb1JVVDJEcHo0MzU5cHR1b29ZN0xUR25RMEZpdnRHNjVleDQ3ZmJDMHMxQlFHU19ITncxdklDb1k4Mlhfb2o2Z2duYjluQk9Vdm9iaTBZM01mM3I0bWdPSW51VDktSWxhZlhEc1I5MEdIeUR6YnV1dGdIWXc1?oc=5",
+     "publisher": "Bloomberg",
+     "type": "wire",
+     "date": "2025-09-02"
+    },
+    {
      "title": "'This is the right thing to do': ANZ to cut 3,500 jobs in next year",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcWRWOGZLV2Iwd3ZCTE4xcFpIMVFkM2tPRkJmVC1LcEVsc0t5elRVVmxZbjFyU2JfSXFiVVJuZnF3THZrSGs3U0xEZXdSNDFGMHFxS2lnenJYR2JDY0dHVlNVTmVKWE5qVElSOTg4eC02dXFNdHk1emxYNzVaZWV1b1dudHhuR3JzSGhaOU9UbHlCdw?oc=5",
+     "publisher": "ABC News",
+     "type": "news",
+     "date": "2025-09-08"
+    },
+    {
+     "title": "'Greed' driving planned ANZ job cuts says SA's Finance Sector Union",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOFBHSF9ueHlndW5wcTN4YWdGUUxVSXpkLThMdU11T2phbzdxbGpYdVZrWXkxMFVsOUtJT0hhd3lDZHVoQjFFNzZVcFVhU1E1eVBOLWxrWnB5REY5bkFVZ1RWX3hYTlIzcWlCc0pMSjdEeVQtOC11TlNzeTNvR1NlTzNPallqUUtjVGc?oc=5",
      "publisher": "ABC News",
      "type": "news",
      "date": "2025-09-08"
@@ -1945,6 +2003,13 @@
      "date": "2025-09-08"
     },
     {
+     "title": "ANZ Group Set to Cut 3,500 Employees by Next Year",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPc3NTRlU2ZUlHZXlGUndraUFLT3F5S25XM1BRNXJmTWpMVmZhYXRGdWdTcGhONThIYzlpY0xJR2dxTkU5bFdyUXE4M2FKcFo3QzNpS1d2aFl3dHV0RXY3MFNxSll6RXpDckdHcHA4aEMydmtZOUd5MnkzODVBeDhDUm1WLWV5SkhuR013azZJY1NyN0lEeUhNenFBX2FQTTg4RUdIU2hlX0twWGdablNwTFc1azBaUFBPSXc?oc=5",
+     "publisher": "Bloomberg",
+     "type": "wire",
+     "date": "2025-09-08"
+    },
+    {
      "title": "ANZ bank to axe 3500 jobs in major restructure under CEO Nuno Matos prompting savage nickname",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSXF0enVub1lWdEY1VGxvdTRQdzJ0MHlMcnlzRVVWeEsxNHRUdkxfQzg4eW43dGdCQnlFVXpjZGhzSlktbkFsSUpPSUstSFNnT3ZRa1lCYjdQZXJjOGRDMy1LVXJJSHZkVlVVS0s0SzFRYjZYVFNORnlrRmZLSHVzTko2YVlhcHo4SDBJaHB2ZXlONHpNR2lHRlRfN011SXdrQ0dCaEF3c9IBrAFBVV95cUxQNjY3b1BMUkdMLUxpRU1hcG5VcmwwY3RZajFIanNDT1BoVjhjT09TenJhZ2VFSFJSYmFZbk1RdUhpM1JRUWNEdzhUYll6OVlnbGN3bFBqLWxUa2ZqaU14VDRiMEFkZW9odndpWGhhUU45ZVpLU3NnWldoVG9vQnFCc3dsUmZZcVM5ZV9NQ09uRlZwVE5VMU9UUGN6OE5CTkc5U1FPVGRVbExOdHBV?oc=5",
      "publisher": "7NEWS",
@@ -1952,9 +2017,23 @@
      "date": "2025-09-08"
     },
     {
+     "title": "ANZ Bank boss says 3500 job cuts are last resort but needed",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU2JXOUxXNlM1WmQtcV9WNE5LR0ZrM1hVbzg1VlBkclRmZ2IyTjBpQWZadkhodDB6eUlBaHJSakZlVXh6MFFkYTJWdDRSYjJCV21PT1ZQWE5oZy1Vek9QWGFuTG1QcnVhU2R3eXVSM1dLMEpIVnFCVjdkMzBpb0NoVF95b00tYzdsUjNMbm43YWNBNnFaSnEzeVJ3Y1VDMC1oUzZsWDdXZlloWkc2NjNpNWlKNVVTTjZyOGc?oc=5",
+     "publisher": "The Age",
+     "type": "news",
+     "date": "2025-09-09"
+    },
+    {
      "title": "‘Unhinged’: ANZ to cut 4500 roles across Aus",
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSENnaXNPZFFuM0lHVkVzUDNjQWRWakdMWllidFo0NlQtdkgwT1NSdFg2V0tLRXJqcng1aUp4M3U5QWdrWThUR1FkNDd1T2RHTHgydmg2bGdmZWZmUEluUlV4Y0dIeWdOSUQ1MGFPcXlVVUZGRmhtUkxaRlJvcXNBQzJmWFQ1bERRRnJTYW1uNi1HU3RtNmQ5UExyUjRYcTVhbGhSN0NqSXdUVHVDUFRGTEVTeVA1RlRDTHR6YjZyTzAzNVkwR3pkdU9jY9IB0AFBVV95cUxQbHhNWjlRcF9zOHZYMGxmcm85Q21vVFRSNXpQNkJBYVBvTHhxSEt4M1NHMzBQTVdLSnhhT21ZeFRKYlBsU18yVTMwYnJTdjhUYXV0dWRhS1U1UXQwYnUwQ0NwcndwWjM5R0RheDJrc3NOS3h0RFcxM1RvTHRIbTZvS0c3Zk5OS3A1RUJUQzdQTnZMMXBiS1VJM2hTMFh6ejZjbmpEcUlSb1BhbXhaNjlEY2c0dnVpaHdhcjJLSHNPZUVmeWpCOEFmeEJXN0kxNWh1?oc=5",
      "publisher": "news.com.au",
+     "type": "news",
+     "date": "2025-09-09"
+    },
+    {
+     "title": "ANZ Bank boss says 3500 job cuts are last resort but needed",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaGZtMk9LUURwdnBGcHpXQUpqWEt5a0RFeGdmVXQ0YWctNEdETlU3bzBkb1lIbkFVQjFDLWxaYjJzMHd2c09GMTlDUVNzdkZkdXpKb2VmTnlhYWREcUdrcXYtMmNoT0Z0OHVEM2t0YlE0c1NHVHdQblU1X3Y4MldXRThXN2hZX1BXLUYtMy1xVWt2UFBwajZOSm5Vdk9ZWm53TU9DMjVvVklSSnRqVGlYUHdxMFJtdw?oc=5",
+     "publisher": "The Sydney Morning Herald",
      "type": "news",
      "date": "2025-09-09"
     },
@@ -1973,6 +2052,27 @@
      "date": "2025-09-09"
     },
     {
+     "title": "ANZ announces major job cuts as part of new strategy",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSG1sLVN2bGVQZ1JsQVdfX0phQ1k3eVNyb01lcVhDUy1lbWVlb2lWRnZiYkN4QnhaYkM1Sjg5X21LaWFnSXpnOWpwbjVENklSdDZWZXphajZHVkRJYUJULWduQVNtVzJkVE9sZlBPbm4yY0N4eUIxcDVTMU85VW95ZGYxc3djakhHLU15YnV2bVFwaXRiS0szV3lWWQ?oc=5",
+     "publisher": "The Adviser",
+     "type": "trade",
+     "date": "2025-09-09"
+    },
+    {
+     "title": "ANZ drops axe on 4500 workers",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcGdCYm40U1ZXRlFNMkpoWXJEMkc4THB4dHpkTWE4Ym02cTBKM2tsWk1IN05peGl1Vmo4X3hKaVVidVAzZkJmN05WcFJhSjJZQjhNMWJvZ0lCLTFOVHR1OFJzMG5uSDJDNGpPWk1TcXNDYXpUdDRCVU4tVExzLXJtakRrN05EN2lLVUR3emFYeDZxeEQtRVhqektORmZ5UFlGVGhJbWFGYm44QXEydmhuNzJJbnNlSFBkQ0tpMTZoRUZjWVNrRVkyTWZoR0FMdw?oc=5",
+     "publisher": "The Australian",
+     "type": "news",
+     "date": "2025-09-09"
+    },
+    {
+     "title": "ANZ to lay off 3,500 employees",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlRlAzQ3dMM0ZfeTVkbmNSMmFOY2Qxc0g0MURoTk5qNVJpekMyVU5XcXFGYVpLc1l2SUl2Vy12Z2xuemZ2S2VfcGxNRzdRX0ZpY3VmZjZKQzdvZGM3aUt4Mk1xVDhPQTZMVzFfbFV0ZGEtMng2a2t1T3Z1dzQ4UDg?oc=5",
+     "publisher": "Retail Banker International",
+     "type": "trade",
+     "date": "2025-09-09"
+    },
+    {
      "title": "ANZ massive job cuts ‘not about profits’",
      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeVhkWVQyN2Z1dm5RVlFkclN1dlEyeHRMd3d3dlhhSlpTSEc3b3dSV2ZDTWZCMFlqVEtKZUE4ZThuVjVicW9jUW5fUmJwb2tXcFBSREU4N2k2NFRoZ0dJWE5qUXlhVS1sR2lTek9xVVZ5b3pmem5YMlpOWHNCSURpNDlTT1k0TE5jbHZUcXFzN0k4a2w2TE5QRHZGQ0lPNUIxNlo5VXl4TjVzV2Y3NXAyVlpOWTZ6emFRbXkzVDNVY25lVmV0MHJSb2puOXloUGRMM2FKOUl3YmpSbzV5UEhrTFJ0cGhROWwzM0pITnpla0VjVENoSTFOSm9CTQ?oc=5",
      "publisher": "The Australian",
@@ -1980,10 +2080,31 @@
      "date": "2025-09-09"
     },
     {
+     "title": "‘Unhinged’: 4500 jobs to be slashed in ANZ restructure",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVnBLQUhSYjA1U0szRUpYN3pPbkowcjhCNkJuN0dEU3BHbVpIVTJsczR1UkoxUUc0WUZvV21DR1NqZjYtZGxqTGMzT2Y2aGU5alNzMW50eDU0Qm1NUG1wSTFYS0s4ekcxYXFQRG5BbklhZV85QUdxRlRPeUhlbEQ3clBXejRjVE1NcjFnZ01NS1Y5TG5Jc202cHNJNA?oc=5",
+     "publisher": "The New Daily",
+     "type": "news",
+     "date": "2025-09-09"
+    },
+    {
+     "title": "ANZ to cut 3,500 jobs by September 2026",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVUN4RUpIM2tFWnd1S09RVThnWkhNMEpXM3VkM0gyd1NLNjdQTl9VLWQ1T3dhMkhFUWdOdmRsZmtSMi1fZlc4dmRXNG52Mm9QZ2MzTV8waGlpQXJFdk95UEFBZmxYSUxIY1ZEaGRoUGsyRkZLREhUd09aZFpDbExYeGhUcFJ1Qk5HcXc?oc=5",
+     "publisher": "HR Leader",
+     "type": "trade",
+     "date": "2025-09-09"
+    },
+    {
      "title": "Matos unpicks Suncorp Bank vision as sector reels from job cuts",
      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZmpVdExtWTh0cE9pTGxMMVU0WmEwekxPMWI0SlFfdnhMSFlBWnNBc0JnTFU4d0lvcExZWTNaNjBGalRkWVBJblBmdlNMMXNnci1WNF9YTlA3Ql82ZlVfMUhJRHVZYmZ2LTNZcnlSTjlNWUdhSDM4dkJOUmFSMHdBSWNjeGhYTE93ZkQzaFBEUUJUbmRMS1B3bWRnU1J3TVFhSjd2bXZjdHh0SDkyT09TWTlaWEljNVFqZ3NhSmR0NnJHLXhrMnR6OGJnUHlla0l0dkdwbGszZktadlNvX21tT3hCRXAxOWd0ZmRoSUJ0MmlPODVJOXc?oc=5",
      "publisher": "The Australian",
      "type": "news",
+     "date": "2025-09-10"
+    },
+    {
+     "title": "ANZ to slash 3,500 jobs over the next year",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLThMdXRFYlZKMDR2R0F4VUNsZVJwU1VpcTdsNUw3UkRxZzVJaV95SVdaTjNkc09QNzVaWW95eGlBVWtYTUNPYmtub2l3TENsQ2laZWxLQ2QteTNwNkNHMEI3T2JfTzloNkMtcjBSemE0cmlleGpJNWNXT1c4YWhJTE94Y2loMGN6Rkxsc1diNzlDc3lFeXZ6aDdiTXlOMHJHcmZoRQ?oc=5",
+     "publisher": "Australian Broker",
+     "type": "trade",
      "date": "2025-09-10"
     },
     {
@@ -2001,6 +2122,13 @@
      "date": "2025-09-11"
     },
     {
+     "title": "ANZ CEO Unleashes ‘Nunogeddon’ on Bankers Alarmed by Job Cuts",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY3lBNlRMS2NDMWR2ZnVUcGdaNE1sTnFjeEhyOWlDSG1HdllVUnY5LWRkYW5rTW9JNzNLMjJHQjlzT3VEeHJwNVlkSHBReGxDWWE5OE1taTJpaWFvcmJBX3h1VkYzTndKNFVZNHk5V3dtNlk0dldaRFk3dHByZnVGRXZHRURxWXVlUEtuQUdvdnRnWkpnaF96UlVPTVBtVldRTm9WLXhzSHhrZm5fSkJz?oc=5",
+     "publisher": "Bloomberg",
+     "type": "wire",
+     "date": "2025-09-11"
+    },
+    {
      "title": "Tech workers face job cuts at ANZ, NAB, Bendigo Bank",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbmlqQlk4ZE9VZXNKakIxbVIyQTM0T0hXOF9GeGNCRjNSdGFLOWNmdWk2Q3EwNVV5N1pyMEMxcUJuaHVWdXV6UFpydm1WN2ZnSjdUVWE4YUFMdElLZXREaWFxNFJyUHJfNUlZeEF3SUJVSTJ0dTNib1VyMWE2ekxvZEVraTE?oc=5",
      "publisher": "ACS Information Age",
@@ -2008,11 +2136,32 @@
      "date": "2025-09-11"
     },
     {
+     "title": "Australia's Finance Sector Union seeks intervention in ANZ's plan to cut 3,500 jobs",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcnF5VUJUQmh4WVBVR01ELThLTmc4WHZ1NTlFRzRKQnFZN1RkTEYtRFBsWVd4Umt5SDJKM2NQMTg4dW90Z0cwbUkzYUdjNVhkUEpGUzA2ckFYSjNIX2htTHJEOEZZRDFMWVRnd0RnMkRJczdvTVhsMDI0VUVlTlowa0F0dXc1RTB3NW1pNWtXTWRIdkREWUptRTU5dFoyWWQ5T1F5WGQ0Tm5PclliNkdRY0xMak01MFhYZ0Zjb1lzZkRzbDRBVFJiNG8yeHJ2UQ?oc=5",
+     "publisher": "Reuters",
+     "type": "wire",
+     "date": "2025-09-14"
+    },
+    {
      "title": "ANZ taken to Fair Work over 4500 job cuts",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPc0RmeVM1NVZQVXBXV3ZGMHlMMDVrRngtaGVvX0dEZXNIZzlyU1pGcW1NSzZnWTUyYklRcTdpd2xucWhpNDRDZXYwT0NiV1ZnLWZnT1ZuOFJCMHY1Y1Mya1ltRFRESTdfczRJaWY2ZmQzdVkwbFJxc0cyTkpQUGdXZUN2YWFlOElzLWxHZDhOejFidHZURU1QZHpiM092OUJuMm5VQml6NVdOdWEyVURnZ1ZkNlVrNm9jMXFWMjBRQ3RTVk5SdXdCd3F2cktmb3drS0pPZUItUWtDUFo5SHNnRtIB5gFBVV95cUxQcDVGblZncEI1ZGhGeGVYT0xjZlNXZ0ZVUlZrWnlhV2RicG5KZmdJRWRLWk4yOUQ2SlctVDJKN2hIRm5Bbks0akY3QURBSGp3M09Gb0EwUHc2X0JXRnZyTXRTMXNjbHdOS1I1MnRWZ3AxbXNvRDZNX183cTBidFNJMExuY3M4VXU0eGdUZUFYYUd4M2g5ck91NnBIVlhZSW9zVkZSS3VCSzViRDNtbFpCV2pld1pQN0xITG4yc3lqeVU5Y3JDOEZncFFBVENKbkZvZm96U1MwQ0pLUU9rczNidHNTeUt3QQ?oc=5",
      "publisher": "news.com.au",
      "type": "news",
      "date": "2025-09-15"
+    },
+    {
+     "title": "'ANZ in crisis:' $240M fine, 3,500 job cuts and union backlash rock major bank",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOHdqem1MX0NfLXFQenJESDZmVXRUMUlxTUdWZ3hMZ1Fra1pNYjVTdE5WZzd1TFM0VXQ0WG93WGpWVXdlMXJrOWNTUHJlUVg2LUl6d3NnQk1RSmduc000eU4tZ21kdUZHWlFRSlVmV2xlWDBKNl9OY0N1X2RtR0dPQ2tLTmFXNEVCazc2QlQ4bEcwUmlhUzFSQXVnSG9NZDdIRWc3ODRCQlRxNU56dUFqTE9uaDVQLWZDTEVqTEVWOE12SERmYmNyS0xWcjVBZw?oc=5",
+     "publisher": "Australian Broker",
+     "type": "trade",
+     "date": "2025-09-17"
+    },
+    {
+     "title": "'Ludicrous': Tensions build inside ANZ over risk budgets and job cuts",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcHAzbm9QbWJxV01oUXZWbVBKZWlucVRFTlVBQnUxZW5sVVNDVk5RLUxWQnRCSkxMREhEaUhrenRKRlExclZqaFNpY0hMUVBWSHNIU1dSLUJEZFg2ckJTZTNDNzA1ZzNDbkY3d3VLOVFneGVQZFRicEdNMEJuX3JTakNFY2ZNRG1iSHNpUTh1NEpFRXJpZFdDS1ZTODJ6bnlGVEkzck90S0RtS2Z3OGtEeVltaklGVFBWVHFBdlJPLVNhbURUNm5XTy1DRWpObEVBT29LU0hISEU?oc=5",
+     "publisher": "Capital Brief",
+     "type": "trade",
+     "date": "2025-09-23"
     }
    ]
   },
@@ -2159,8 +2308,38 @@
    ]
   },
   {
+   "id": "2cb59de54b",
+   "signature": "96a279539ff5",
+   "company": "HSBC Australia",
+   "tracked": true,
+   "industry": "finance",
+   "date": "2025-08-24",
+   "month": "2025-08",
+   "last_reported": "2025-08-24",
+   "jobs": null,
+   "jobs_note": "not reported",
+   "states": [],
+   "themes": [
+    "Restructure"
+   ],
+   "summary": "1 report from Australian Financial Review; no job figure in headlines. Key headlines: HSBC restructures Australian corporate lending business; job cuts loom",
+   "summary_method": "headline digest",
+   "links": {
+    "website": "https://www.hsbc.com.au"
+   },
+   "sources": [
+    {
+     "title": "HSBC restructures Australian corporate lending business; job cuts loom",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbGo4S2VsZ3NNVzgwT0Q0Z3VZYXR1c25GWjFJVUY2dU9oTEtTRTBfR25TTHBSUG9hMGR0ZDRVVnlVY3g3RXVyVlNHUGxJMUpPa21wN0piQzdwUGNXSnllVE5sNWNrTWJSeVdsdWRpQkM3UFlkWXpEUjVuc00wSEtVVUQ5eXZadzh1UjhyM0ZTaGtlR05PTm50WDRITmhJSlM1TmVmS1YyMDNBZzRHYmJMbW9R?oc=5",
+     "publisher": "Australian Financial Review",
+     "type": "news",
+     "date": "2025-08-24"
+    }
+   ]
+  },
+  {
    "id": "b76532c173",
-   "signature": "3dd60dbd6aef",
+   "signature": "8d8f464efa13",
    "company": "Bank of Queensland",
    "tracked": true,
    "industry": "finance",
@@ -2169,11 +2348,14 @@
    "last_reported": "2025-09-01",
    "jobs": 200,
    "jobs_note": "figure from headlines",
-   "states": [],
+   "states": [
+    "QLD"
+   ],
    "themes": [
+    "AI & automation",
     "Offshoring & outsourcing"
    ],
-   "summary": "1 report from Finance Sector Union; about 200 jobs reported. Key headlines: BOQ axing 200 jobs and offshoring half its Australian contact centre",
+   "summary": "3 reports from The Age, The Sydney Morning Herald, Finance Sector Union; about 200 jobs reported. Key headlines: BOQ axing 200 jobs and offshoring half its Australian contact centre | Hundreds of Bank of Queensland jobs to be lost to outsourcing, AI",
    "summary_method": "headline digest",
    "links": {
     "website": "https://www.boq.com.au",
@@ -2181,11 +2363,55 @@
    },
    "sources": [
     {
+     "title": "Hundreds of Bank of Queensland jobs to be lost to outsourcing, AI",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb0ZKeFdVb3FybUY3ZzRIcVctUm1NQWI1S29uRmdYby1OWTlDc3VTaHhvcmNJZi1QSV9hb1Y1VE84NnAyTVo5Q1FMdzFoTTIxWjFDVFA2dXJ1eE5Nd0lLYjYxRUZDdzROWTdORHhXeUFkdWpqRHNLNzNOTVU2R0lobklPUk5SeTBwaXJTUTVkYWhsekhfTTE0bVJDMTdZS09RS1JVZVhEMzF2WkZQdktzVFBrMU1vUEltOFVnUXN3Z1NJUDB3bXN3UG1xeHp0bjh1YnVn?oc=5",
+     "publisher": "The Age",
+     "type": "news",
+     "date": "2025-09-01"
+    },
+    {
+     "title": "Hundreds of Bank of Queensland jobs to be lost to outsourcing, AI",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNl91eDA0X1lfVHlCYmdBTnV3Rlc4TlhZeGNtSGRwWkV4czRrQXZsZm9sajNCMHNkdnA4NmVxMGk4TUFuZEdqWUMtX3J6LWlJck51TS1IU0xMRldXYWktazZoeERMTDhZZW96NzlYcmoyUk1oNVNmakZYRTJPaENTaVJtVDBXV3FZZFB0dWVzaWYyNmFSSUZMZ1Y2STMxUU90blRhTERkWHVRcjhpd3ZUZTFzWjJfUk9paUNaUmhhOW43YUlXY1hGQ2lvV0JWMkE?oc=5",
+     "publisher": "The Sydney Morning Herald",
+     "type": "news",
+     "date": "2025-09-01"
+    },
+    {
      "title": "BOQ axing 200 jobs and offshoring half its Australian contact centre",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY3hFdURaZnZHc3B3QXRxV2JNQXBnRkVpS0hiekY4UXlrNllLNTFncXJUN3FrQ3NPd2pGdVYtQjdzVUF6MXM4TlBVTmh3bElGa3FQSEV6WjF3R0UxLTY5Y19jcXVTWU12Yms2UUt5dFBYQ2M0MTREOG0tem1qZ1hidWlQOVJlTmZIVGFVdWMyaDRVU2xwc1JpLTQyQTM?oc=5",
      "publisher": "Finance Sector Union",
      "type": "union",
      "date": "2025-09-01"
+    }
+   ]
+  },
+  {
+   "id": "8fc2b45f9e",
+   "signature": "421e814be3a3",
+   "company": "Lion",
+   "tracked": true,
+   "industry": "manufacturing",
+   "date": "2025-09-03",
+   "month": "2025-09",
+   "last_reported": "2025-09-03",
+   "jobs": null,
+   "jobs_note": "not reported",
+   "states": [],
+   "themes": [
+    "Restructure"
+   ],
+   "summary": "1 report from Food & Drink Business; no job figure in headlines. Key headlines: Lion appoints first female CEO, restructures ANZ business",
+   "summary_method": "headline digest",
+   "links": {
+    "website": "https://www.lionco.com"
+   },
+   "sources": [
+    {
+     "title": "Lion appoints first female CEO, restructures ANZ business",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeFJOaUJ2TXNFalVBT3FmZGJHaHl0Ull5SENINnBpdHRJRDRRbTlETll6ZWRqRm1XM3NodUJVclVTMHR5TXFmNXVTOTY3QlZ5cEpLUDdlNHpRNHg4VW1SMGJhejZvMVNHMnQtVWdjM0VNOGVvRmk0UlJWbHFGWTU4MS1qWTdfdnlTZE1uTFFqV0FUa2h2RVdEbVBVQ3FTREhVV2Fr?oc=5",
+     "publisher": "Food & Drink Business",
+     "type": "trade",
+     "date": "2025-09-03"
     }
    ]
   },
@@ -2245,20 +2471,20 @@
   },
   {
    "id": "e584304f7f",
-   "signature": "f1d7281200a6",
+   "signature": "6563aadc6caf",
    "company": "NAB",
    "tracked": true,
    "industry": "finance",
    "date": "2025-09-09",
    "month": "2025-09",
-   "last_reported": "2025-09-10",
+   "last_reported": "2025-09-11",
    "jobs": 400,
    "jobs_note": "figure from headlines",
    "states": [],
    "themes": [
     "Offshoring & outsourcing"
    ],
-   "summary": "4 reports from Nine, ABC News, The West Australian, HRD Australia; about 400 jobs reported. Key headlines: 'Two banks in two days': More bank workers face axe as NAB cuts 400 roles | NAB to cut more than 400 jobs | NAB slashes hundreds of roles, moves jobs overseas",
+   "summary": "7 reports from Reuters, Nine, ABC News, The West Australian and others; about 400 jobs reported. Key headlines: National Australia Bank cuts 410 jobs, to hire in India and Vietnam | 'Two banks in two days': More bank workers face axe as NAB cuts 400 roles | NAB to cut more than 400 jobs",
    "summary_method": "headline digest",
    "links": {
     "website": "https://www.nab.com.au",
@@ -2266,6 +2492,13 @@
     "linkedin": "https://www.linkedin.com/company/national-australia-bank"
    },
    "sources": [
+    {
+     "title": "National Australia Bank cuts 410 jobs, to hire in India and Vietnam",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORjcxX3dKQVRoQnRkSmFTbVlWdEpqM243QXh5Mmo1UENCNkozMDVzU1BsdGtiandNV21fdm02UzVvekFrR3RZRGdhMVhMOE1pNERGcXI3d3c3MTRsQjlqZ0JPT25TLWVCdm15dnZVTDh3STBOdlVIcVk1b0dWM0p4czRkSXZVdm4xaW0xZWQ3bmVGT2hEUEtZOUEzV0cwdlh4TzdueDJwemtQUXYwS2s0T3NVeDM0UQ?oc=5",
+     "publisher": "Reuters",
+     "type": "wire",
+     "date": "2025-09-09"
+    },
     {
      "title": "NAB slashes hundreds of roles, moves jobs overseas",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTXZtVHE2TGVTbEZwRk5KZGk1Nlo5VktBWU9HYTVwY1dqd2JjaXVTVE1kbkdoRmhIdHNMc2g3OG51dktmeHNOR1BCTlhDNWpSOHpUbDlmVUpCS2l1TVlnR2UxaDlUTW5PcWR4aFhSRUxrbGFpQ2JJRmY5ZVBYb0lUTng3U3ZLMUZXV2h4RjlWM3ZVM0VSY1N0VVFOYzJCdGNRbVQtTGtkd2pxRHdLSFZTTlhSd01Ua1pu?oc=5",
@@ -2293,12 +2526,26 @@
      "publisher": "HRD Australia",
      "type": "trade",
      "date": "2025-09-10"
+    },
+    {
+     "title": "NAB joins banks’ job cutting spree, axing over 400 roles",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ2xza2kyNXhtSU5sMEZYWXZwS0NENGxPQUFZTk9fNVJVM3ByVmhHbU9mSTVJX0d4NDA2cTNVOEtQTUhmdFI0azhpb3h1RS1NSEQwbG5HSmhMWDNIeWxoSFFWc24tWUxfQVVvYldlWXZwWXFTZTVuS3UwTlM1Tjd3QmFKckV6OWl5cW9oV1hLOVlpZzJZSUpXWWJDUk9aUFNUNXJTNG5MVGo0Ui13bkU0NnJuaUpGU3BUQ2Y4?oc=5",
+     "publisher": "Australian Financial Review",
+     "type": "news",
+     "date": "2025-09-10"
+    },
+    {
+     "title": "NAB to cut over 400 jobs amid sector-wide layoffs",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9jMzlpem9IT1BmaEJqMmtiM2tYZzZ1eHp1dDdFUXNLTmIwaFRSRGdvZzFDRTZnZ3ROTFB0aUpLcVdHM0RLWExXXzNwNDN2QkJKYzFucXEwZlpvMUpIVTRlaDZYZWZia1pyY3poSDRDeU12MEd1S3Z2cjgxTEI?oc=5",
+     "publisher": "Retail Banker International",
+     "type": "trade",
+     "date": "2025-09-11"
     }
    ]
   },
   {
    "id": "9875e61ea1",
-   "signature": "ed94dfbdd234",
+   "signature": "232c4933e20c",
    "company": "Bendigo Bank",
    "tracked": true,
    "industry": "finance",
@@ -2311,7 +2558,7 @@
     "VIC"
    ],
    "themes": [],
-   "summary": "2 reports from Nine, iTnews; about 145 jobs reported. Key headlines: 'Tidal wave': Bendigo Bank becomes latest to slash jobs with 145 roles feared affected | Bendigo Bank set to axe 145 \"jobs\" in technology division",
+   "summary": "3 reports from Nine, iTnews; about 145 jobs reported. Key headlines: 'Tidal wave': Bendigo Bank becomes latest to slash jobs with 145 roles feared affected | Bendigo Bank set to axe 145 \"jobs\" in technology division",
    "summary_method": "headline digest",
    "links": {
     "website": "https://www.bendigobank.com.au",
@@ -2330,6 +2577,13 @@
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMG9HYnA1UENlRjIyXzduVWZXbUZ3M2U2UTdtcm9qZGltMkkwanN5dmtkSHFRbzFvM1h2emhFaDcydk1qVFJMdG8yUlB0Skd3bjFPSEhXODlqLWVvSFEyVVdub1pJOGhHNUZiZGh2eVJ3cUJIdlBoamllQkxEUHJiU2JVbVBQOTRJWWJQaVEtcExYdkNGd1dnLQ?oc=5",
      "publisher": "iTnews",
      "type": "trade",
+     "date": "2025-09-11"
+    },
+    {
+     "title": "Bendigo Bank becomes latest to slash jobs with 145 roles feared affected",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPV205UDVOMjIwd0l1eUJJRGFiYXRONnctWGNrQXU2V0dvU2M2RUFoS1I1R2lsakJVcnRqT2wzVEtvSGMxS1owb0JjTlBwcjRCZGdaMGdEdk1GX2N1ZzdKd3lTeUgyRU9JNDVPaVRQczZBNFk3a0hCOXRjNWtxM0NGWXd3aXVRa0dqR29HMEFmVmpPb3JlMHdHVlNSVUFnalNtckNzT2FVWnQxMlR0WjZyV01EdGl1VDk1V0IzbUJNYTFVVkdtUXNOS19wTjFoRnREcjFsRnhBM1VQdW0t?oc=5",
+     "publisher": "Nine",
+     "type": "news",
      "date": "2025-09-11"
     }
    ]
@@ -2571,7 +2825,7 @@
   },
   {
    "id": "98bdde035d",
-   "signature": "cc6a2035d7d4",
+   "signature": "f24a7a9b3c67",
    "company": "Westpac",
    "tracked": true,
    "industry": "finance",
@@ -2584,7 +2838,7 @@
    "themes": [
     "Restructure"
    ],
-   "summary": "5 reports from Nine, Yahoo Finance Australia, Australian Financial Review, The Australian and others; about 200 jobs reported. Key headlines: Westpac axes 200 teller jobs in big restructure | Westpac slashing 200 jobs in major blow for everyday banking customers: 'Callous and short-sighted' | Westpac cuts 200 bank teller jobs",
+   "summary": "8 reports from Nine, Yahoo Finance Australia, Australian Financial Review, The Adviser and others; about 200 jobs reported. Key headlines: Westpac axes 200 teller jobs in big restructure | Westpac slashing 200 jobs in major blow for everyday banking customers: 'Callous and short-sighted' | Westpac plans to cut 200 jobs",
    "summary_method": "headline digest",
    "links": {
     "website": "https://www.westpac.com.au",
@@ -2614,10 +2868,31 @@
      "date": "2025-09-24"
     },
     {
+     "title": "Westpac to cull teller roles, appoint more bankers",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRENmWlk2VlZ2dThQUWhpS0RiUk4yRlRic0lvRFEya1B4WVZMRjkxWExKUGxOa3lSNGhfY2w5WnpodGxNNFdoa1FhdWJWUmQ2RGN4cFVOb0JLS2M3U25zc0dBVUJJU3hjYmU3bVZ5V0dKUm9rUjJjNXpEdDBLRjZVdnNsNVdLNjVXckdrWmY2YkdCekYxc1Fn?oc=5",
+     "publisher": "The Adviser",
+     "type": "trade",
+     "date": "2025-09-24"
+    },
+    {
+     "title": "Westpac plans to cut 200 jobs",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYW9Mak1UOWhmaU0tNFd0YzBpLXRfQ3dXa3B3cjBKeE8yenlLam5DOU41dFRZaHJJY1ZnRGpkSEZhN1g1OVc4UW1MMTNxT1AyMzg2T29EM0xKaVJ3d2MyY1F0bnB0em5YMnZwU2VCMG5pRF9FMEY1WTFxX0NBSjdhREhPMXI5eE1uNXBXQ0xwUS1qOWY2?oc=5",
+     "publisher": "Australian Broker",
+     "type": "trade",
+     "date": "2025-09-24"
+    },
+    {
      "title": "Westpac slashes 200 teller jobs in major restructure",
      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZDZnWVZRWFctM2NhRU40a2c1MW04UGtkUTRYVV9vQlJnTmlVdlZ4dVNHOU91cG51Rl9IdXA0QXZYay1NRklRcGo2R19feGtHOE1PUXBTWUVzQm11aWZpekk4RGZqTzRzZGs2R3VlUVRvSGVXQlZQbTNDQVJDUVRERjZWNlBtRkNzQkZoZlpwZzN2Qm9RQVA5Qkg3UEN2YTZmU3hFVDB1cWZvM2poWHpTYXR4TGpMODdSU0Y0cTV0RUswa2VXRVFZR2pYbzEySGt2YXdCVmN6Y3c0RzNqYXlsUFpLQ2ZaeFBaQlo2TXNNOHczZDA5Ry10aHFvSQ?oc=5",
      "publisher": "The Australian",
      "type": "news",
+     "date": "2025-09-24"
+    },
+    {
+     "title": "Westpac to cut 200 teller roles as customers shift to digital channels – report",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX0FMeWwtQW4waHA3d2ZTZ1RXNllwNUw3VWFLTUU3dnZnM2lDNGFGam5qM05vY0dJM29JeDNOdFppYXJCZjc5MDd2dlRZWTFleVFqbDA1aE5CcmxpVnd3eFYybzg2S2ZLVFBkTlZCUkdjVjllYm10NVYwajVZdG1GZQ?oc=5",
+     "publisher": "Retail Banker International",
+     "type": "trade",
      "date": "2025-09-24"
     },
     {
@@ -2740,20 +3015,20 @@
   },
   {
    "id": "8579b0f49d",
-   "signature": "c9faab4b12b7",
+   "signature": "be701ed87e78",
    "company": "Commonwealth Bank",
    "tracked": true,
    "industry": "finance",
    "date": "2025-10-02",
    "month": "2025-10",
-   "last_reported": "2025-10-02",
+   "last_reported": "2025-10-03",
    "jobs": null,
    "jobs_note": "not reported",
    "states": [],
    "themes": [
     "Offshoring & outsourcing"
    ],
-   "summary": "1 report from Australian Financial Review; no job figure in headlines. Key headlines: CBA caught advertising roles in India for redundant positions",
+   "summary": "2 reports from Australian Financial Review, Australian Broker; no job figure in headlines. Key headlines: CBA caught advertising roles in India for redundant positions | CBA under pressure over redundancies",
    "summary_method": "headline digest",
    "links": {
     "website": "https://www.commbank.com.au",
@@ -2767,6 +3042,13 @@
      "publisher": "Australian Financial Review",
      "type": "news",
      "date": "2025-10-02"
+    },
+    {
+     "title": "CBA under pressure over redundancies",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTVI1WEJNeXVhbjJQU21aaDdCZEJLYkNtcGFta09ZYnB4RkNiMlpPVGFUaFpndG1fQlY0OTVKRU5oSFlBemNIbVNsN0xubjVJZGxHZUU0TnBvOEFNRjlscGFWWE1Udkw2WlVZd3Fidm9iVVctR19Fb05PNUJ1U1h1Yk44eWx0ME8zckRuTy1JUlJLT0tkSHZySTZ6eEZsUQ?oc=5",
+     "publisher": "Australian Broker",
+     "type": "trade",
+     "date": "2025-10-03"
     }
    ]
   },
@@ -3029,6 +3311,36 @@
    ]
   },
   {
+   "id": "87ecfb8b1d",
+   "signature": "dd3e9a1fe2cb",
+   "company": "NAB",
+   "tracked": true,
+   "industry": "finance",
+   "date": "2025-10-23",
+   "month": "2025-10",
+   "last_reported": "2025-10-23",
+   "jobs": null,
+   "jobs_note": "not reported",
+   "states": [],
+   "themes": [],
+   "summary": "1 report from Australian Broker; no job figure in headlines. Key headlines: NAB updates C-suite, reshuffling tech sector amid job cuts",
+   "summary_method": "headline digest",
+   "links": {
+    "website": "https://www.nab.com.au",
+    "asx": "https://www.asx.com.au/markets/company/NAB",
+    "linkedin": "https://www.linkedin.com/company/national-australia-bank"
+   },
+   "sources": [
+    {
+     "title": "NAB updates C-suite, reshuffling tech sector amid job cuts",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdXNtcURDTnJUSjhfWTNZaFFHdVl0b29TVjZQcThGdllXekRXOF9lYkVic044YndjbktwMDZ0TjVNa1F4ZTB2emhhQ0gwV1ZzYXBILUJNWUlQb2ZFSVlRRWJCczI5d1ZWRVlFQkRuT0dPeER0b3haX0w4ZWlwaU5RcXhqdXN1Mk1nSGw4WHVYMjEzTUFlZjkwd2hUTGlJWWJqUWE1N1NfR2NTZXd5dks2MFFlMVBDeEdM?oc=5",
+     "publisher": "Australian Broker",
+     "type": "trade",
+     "date": "2025-10-23"
+    }
+   ]
+  },
+  {
    "id": "0d659ce4b6",
    "signature": "1e81167d2872",
    "company": "Target",
@@ -3176,6 +3488,46 @@
    ]
   },
   {
+   "id": "83a28c204b",
+   "signature": "fe83eb012e34",
+   "company": "Westpac",
+   "tracked": true,
+   "industry": "finance",
+   "date": "2025-10-27",
+   "month": "2025-10",
+   "last_reported": "2025-10-29",
+   "jobs": 134,
+   "jobs_note": "figure from headlines",
+   "states": [],
+   "themes": [
+    "Restructure",
+    "Closure"
+   ],
+   "summary": "2 reports from Australian Financial Review, Yahoo Finance Australia; about 134 jobs reported. Key headlines: Westpac axes 134 retail jobs as grim trend sees major banks cull thousands of jobs | Senior leaders exit Westpac’s business bank in major restructure",
+   "summary_method": "headline digest",
+   "links": {
+    "website": "https://www.westpac.com.au",
+    "asx": "https://www.asx.com.au/markets/company/WBC",
+    "linkedin": "https://www.linkedin.com/company/westpac"
+   },
+   "sources": [
+    {
+     "title": "Senior leaders exit Westpac’s business bank in major restructure",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPU1MzU0E5b2o3T2RsTldjVEZMLUI4LTdsTFc2YU9wbmxrSTJ3ZEZrR0FqZnVGOS1oNFdTTWE5Q2tUc1lSMkJuY01ELWV1cXZCTHg0MnBzVGdjVmJoa2RsWFQxNlhKOGgwTDNaTk5mVVl5YU9kTE5NVWd0U05IYkdOam8xMUgxcnJScklvdXNoSnVnTGFDelhXcXlwNlpIR0JxaHM2ZzA5RFgtYlVsUUhzZXN1X3hEekg3SVdwdFVXeXFsRTJXZk5HMg?oc=5",
+     "publisher": "Australian Financial Review",
+     "type": "news",
+     "date": "2025-10-27"
+    },
+    {
+     "title": "Westpac axes 134 retail jobs as grim trend sees major banks cull thousands of jobs",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNDFuSHBtaTZibUJHSGxtXy1OOGFJOWp6Uld5SFRMeHhqb0RIZlQyeXFsUGNneGo1ejJkcjVnaUlCUjFHLVR6cFIyWXhWVF8zNUN6bTZpNWF0SFJrb1BXS3VzSWJJTkw2NFhWN1pxTUhlYjQ5X2hVMVdpVTFrUnlEaGV4c0hFRXZFX2lXV0xuTjVsZGlXejFTNTdGdmRtTUU1OTZEN213bTV0b2dTaHIwS1NVZ2N1d2daSTEwMGVXRmNzT3lmQ2F1dmN5aXBJNjNfeGNOeVc5UkRCLUJWb2R3LXllNA?oc=5",
+     "publisher": "Yahoo Finance Australia",
+     "type": "news",
+     "date": "2025-10-29"
+    }
+   ]
+  },
+  {
    "id": "9cde520369",
    "signature": "ceaf08992f58",
    "company": "Flinders University",
@@ -3198,36 +3550,6 @@
      "title": "‘Shocking’: Algal bloom expert among 27 Flinders staff axed",
      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOX05IaUtXRWZlOVV6eG5nNWtYeERQNEg4WUZROVQ0WUpFRDFOOTl5Q2JROUJGNkRMZ1lQVFNxTERuY0cxdVlFVjNIR0dRZnNQS3h1VTE4N3F1WGJRcXhUMjZLbFNOTmdvWlBPV2l1SVhPOTQ5QU4zbVkzRDlJUWVwMHE0RHRBWEZWQUZqMkZScDROM2lNTUtVQ00tQUt4c0EwMFNBRWNSUWRDOE1mOWtSWVhIb0FJRlNEY25lQVlXVkxNYXBOWkJDUWQ3aWtKZGxNaU9CSjVGQlRQQVcxNEVTN3V5SUY0eUdPZFBCTUZXQ0xqc21vN04yeWFXWS1qVUtkY05XNjBJSUlCbVJvR2JDMk1UNERZQVpNblBNbGVfWkRYV0JmcVE?oc=5",
      "publisher": "The Advertiser",
-     "type": "news",
-     "date": "2025-10-29"
-    }
-   ]
-  },
-  {
-   "id": "83a28c204b",
-   "signature": "1c0b5b2bd3fb",
-   "company": "Westpac",
-   "tracked": true,
-   "industry": "finance",
-   "date": "2025-10-29",
-   "month": "2025-10",
-   "last_reported": "2025-10-29",
-   "jobs": 134,
-   "jobs_note": "figure from headlines",
-   "states": [],
-   "themes": [],
-   "summary": "1 report from Yahoo Finance Australia; about 134 jobs reported. Key headlines: Westpac axes 134 retail jobs as grim trend sees major banks cull thousands of jobs",
-   "summary_method": "headline digest",
-   "links": {
-    "website": "https://www.westpac.com.au",
-    "asx": "https://www.asx.com.au/markets/company/WBC",
-    "linkedin": "https://www.linkedin.com/company/westpac"
-   },
-   "sources": [
-    {
-     "title": "Westpac axes 134 retail jobs as grim trend sees major banks cull thousands of jobs",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNDFuSHBtaTZibUJHSGxtXy1OOGFJOWp6Uld5SFRMeHhqb0RIZlQyeXFsUGNneGo1ejJkcjVnaUlCUjFHLVR6cFIyWXhWVF8zNUN6bTZpNWF0SFJrb1BXS3VzSWJJTkw2NFhWN1pxTUhlYjQ5X2hVMVdpVTFrUnlEaGV4c0hFRXZFX2lXV0xuTjVsZGlXejFTNTdGdmRtTUU1OTZEN213bTV0b2dTaHIwS1NVZ2N1d2daSTEwMGVXRmNzT3lmQ2F1dmN5aXBJNjNfeGNOeVc5UkRCLUJWb2R3LXllNA?oc=5",
-     "publisher": "Yahoo Finance Australia",
      "type": "news",
      "date": "2025-10-29"
     }
@@ -3628,6 +3950,34 @@
    ]
   },
   {
+   "id": "946b4a2920",
+   "signature": "6b305105f931",
+   "company": "Culture Amp",
+   "tracked": false,
+   "industry": "other",
+   "date": "2025-11-20",
+   "month": "2025-11",
+   "last_reported": "2025-11-20",
+   "jobs": 60,
+   "jobs_note": "figure from headlines",
+   "states": [],
+   "themes": [
+    "AI & automation"
+   ],
+   "summary": "1 report from Startup Daily; about 60 jobs reported. Key headlines: Culture Amp cuts 60 jobs as AI focus grows",
+   "summary_method": "headline digest",
+   "links": {},
+   "sources": [
+    {
+     "title": "Culture Amp cuts 60 jobs as AI focus grows",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPazVYX2pBcjFKRWNhZC1uZHkxMjVzUUxBcWQ5T3JwTWlxT1dfRmMzMkxCX0E2LW5MZmF1UkhsSy0weUlNSk9oaVlJbW01dVpIdHJhamNsNTBrdlM4U243alIzUmlISXJyakJkU0RmOXRHTFpFcVVOQlIxRlpjeEJkMHlGeVVGcXkzWlJrc1hKY3Q?oc=5",
+     "publisher": "Startup Daily",
+     "type": "trade",
+     "date": "2025-11-20"
+    }
+   ]
+  },
+  {
    "id": "f5b6826af5",
    "signature": "8ecf31775cca",
    "company": "EnergyAustralia",
@@ -3745,6 +4095,37 @@
      "publisher": "Finance Sector Union",
      "type": "union",
      "date": "2025-12-02"
+    }
+   ]
+  },
+  {
+   "id": "bf38a8cb5b",
+   "signature": "7ba1096b9641",
+   "company": "Bendigo Bank",
+   "tracked": true,
+   "industry": "finance",
+   "date": "2025-12-04",
+   "month": "2025-12",
+   "last_reported": "2025-12-04",
+   "jobs": null,
+   "jobs_note": "not reported",
+   "states": [
+    "VIC"
+   ],
+   "themes": [],
+   "summary": "1 report from Australian Financial Review; no job figure in headlines. Key headlines: Bendigo Bank’s quiet jobs cull shows banking’s long winter is here",
+   "summary_method": "headline digest",
+   "links": {
+    "website": "https://www.bendigobank.com.au",
+    "asx": "https://www.asx.com.au/markets/company/BEN"
+   },
+   "sources": [
+    {
+     "title": "Bendigo Bank’s quiet jobs cull shows banking’s long winter is here",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWG1mSzdYMWdxdFUwQ3FFdVRIVnhrVlhpUDN3VExnY3ZmWFV2TXF3TzExVkRWbG1qb0dwY3hzdl9Wejl1UzliZm5ELWZYX2ZjaU5wMTNnZlFLVnhqRXpVSjVnRWR5VkJNaS1ETU01NHFBbEg5b1Q1dlBmR0RWUWxKcVUwY05XZ29WUUNuTmJYcmJ0WUZDcTlaRGUwT2NXNlZUVFhqX1J3MUVYVXFvMGF2Qy16akk?oc=5",
+     "publisher": "Australian Financial Review",
+     "type": "news",
+     "date": "2025-12-04"
     }
    ]
   },
@@ -3911,6 +4292,34 @@
      "publisher": "Australian Financial Review",
      "type": "news",
      "date": "2026-01-04"
+    }
+   ]
+  },
+  {
+   "id": "bbbb2970f6",
+   "signature": "651107b31afc",
+   "company": "People First Bank",
+   "tracked": true,
+   "industry": "finance",
+   "date": "2026-01-15",
+   "month": "2026-01",
+   "last_reported": "2026-01-15",
+   "jobs": null,
+   "jobs_note": "not reported",
+   "states": [],
+   "themes": [],
+   "summary": "1 report from The Australian; no job figure in headlines. Key headlines: Customers, staff second at People First Bank as branches culled",
+   "summary_method": "headline digest",
+   "links": {
+    "website": "https://www.peoplefirstbank.com.au"
+   },
+   "sources": [
+    {
+     "title": "Customers, staff second at People First Bank as branches culled",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPa0o1QjlROTN5Qi04QXJjbE90d3FOYUZKckR5R1RUM0dzeVJubldjck83UC0xVUlQbTZEdkxTMU5PSmRSdmduaHNSNFlNWDN5Ml9NaU90dWwxckc1U2dqamNkRncxLXlaS0JNT2xxRklfbmQtTWI4RW5CUUpBRHh0YnRDNmNEeXEyS2ZER1VrYmZEZVBiY0NqVjZndDREaVF2cHpXUFBYX3liSHRzbDlFVDF0azA4VFczV1AzWV9WQ3VhOVp1TzZ1REU3aGctLWVtS0NHSGdNb2xieWhqbkRhUjNLMkxfbXNvNUVVWmdUOXE3UHc1RVhLY0FMc3NPRjFEWThlZFA2bFpNODFRUjVsd1p3?oc=5",
+     "publisher": "The Australian",
+     "type": "news",
+     "date": "2026-01-15"
     }
    ]
   },
@@ -4434,11 +4843,11 @@
   },
   {
    "id": "2e911f407b",
-   "signature": "bdf0e8a3f211",
+   "signature": "29e317754902",
    "company": "Commonwealth Bank",
    "tracked": true,
    "industry": "finance",
-   "date": "2026-02-24",
+   "date": "2026-02-23",
    "month": "2026-02",
    "last_reported": "2026-02-25",
    "jobs": 300,
@@ -4449,7 +4858,7 @@
     "Cost cutting",
     "Union response"
    ],
-   "summary": "6 reports from Australian Financial Review, The Age, The Sydney Morning Herald, Nine and others; about 300 jobs reported. Key headlines: CBA cuts 300 jobs as it prepares workers for an AI-driven ‘shift’ | Commonwealth Bank: Union says CBA plan to cut 300 jobs 'totally unacceptable' | CBA cuts 300 jobs amid $5bn profit",
+   "summary": "8 reports from Bloomberg, Australian Financial Review, The Age, The Sydney Morning Herald and others; about 300 jobs reported. Key headlines: Commonwealth Bank of Australia to Cut 300 Jobs Amid AI Push | CBA cuts 300 jobs as it prepares workers for an AI-driven ‘shift’ | CBA cuts 300 jobs amid $5bn profit",
    "summary_method": "headline digest",
    "links": {
     "website": "https://www.commbank.com.au",
@@ -4457,6 +4866,13 @@
     "linkedin": "https://www.linkedin.com/company/commonwealthbank"
    },
    "sources": [
+    {
+     "title": "Commonwealth Bank of Australia to Cut 300 Jobs Amid AI Push",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaU5VUXlfWUV5NlJ5T3h4MXE3clJjTFRJV0d1SXVEVWJsampCRm5RSGNubXZ4WlItNG5XOXVsZVNqSTh3YUVjT3lTd1pqOE5MN0tVNzRtUjhqM3lDVkVOYUg0YmM1ZlFoWTQ4bnF4T1B2RUhHaHNVb01UZ1ZKLTd0YXE0VU5WZ2RnRWNLLXlYZHdYMHc0NTBGNUhqREtnNlhuaHFuQkZaNVl0TXFpclZj?oc=5",
+     "publisher": "Bloomberg",
+     "type": "wire",
+     "date": "2026-02-23"
+    },
     {
      "title": "CBA sets out plan to retrain workers in AI age and as job cuts loom",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWmRGUmU3VWZsTTlXRjFSOGVMdHBUelJoMnduUmtSNm5jbXQ0YkpHTlVCV2hfTEVTVDZQLUlQeE92UVRJRDFtVk9TLU0xVmdSa0FSbVIwVUI4QVdreWFIMFJnNWx0NFAtY0VLZnRPN0RGUlZMU19CYkNnZ2tsb0plNU15ZjA4eW5vclFMV1ZyM241WVlKMk4zaE9ud2FuS1FHQndCdk1idlFVMm8tNXdKOElZRU9PbEd6UTFDbkFtdVRaVXpRMkJnU3AyTDY?oc=5",
@@ -4497,6 +4913,13 @@
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yLTVBYmRNaFhrVHFwVjdDWXZqVVVIalBiaFEzQm9zektHX1p1bGJIOTF4YXVpZU1oLUllXzAwODVXMVhyWENrbUxVTEVGT2hNdV9hbzdXQm5yMVF0cElSMFRqVnptQTdYNGJSa1lIRnQ4d3Z6ZFE?oc=5",
      "publisher": "InvestorDaily",
      "type": "trade",
+     "date": "2026-02-25"
+    },
+    {
+     "title": "Commonwealth Bank Australia cuts 300 jobs as it announces $90m plan for AI-ready workforce",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWUYzSlF1WVNXcm1LZlpOZGdTajNtb0tMUmxxZEpzSHduZFJwdXJFZHVfQnNRcHZKSXNwSWJXN1hkVGd6aVV2YkphRTBUZGhlNkFpZlU3a1B0UHpmRnVWMmFlQ19ic2FXMGNRLWJKb1FtOW9kM1FiMmJDRVdGU3dkUUNyWUZuTktsZ2JLUDBDdm1SbVphZHU4MWZsR29FQmhDaG5rR2QzdEttcFlmQlpXTjlHZldmWWE0QUIwTXE2c3NYQko10gHEAUFVX3lxTE1ZRjNKUXVZU1dybUtmWk5kZ1NqM21vS0xSbHFkSnNId25kUnB1ckVkdV9Cc1FwdkpJc3BJYlc3WGRUZ3ppVXZiSmFFMFRkaGU2QWlmVTdrUHRQemZGdVYyYWVDX2JzYVcwY1EtYkpvUW05b2QzUWIyYkNFV0ZTd2RRQ3JZRm5OS2xnYktQMEN2bVJtWmFkdTgxZmxHb0VCaENobmtHZDN0S21wWWZCWldOOUdmV2ZZYTRBQjBNcTZzc1hCSjU?oc=5",
+     "publisher": "PerthNow",
+     "type": "news",
      "date": "2026-02-25"
     }
    ]
@@ -5017,7 +5440,7 @@
   },
   {
    "id": "472ae06cc8",
-   "signature": "5c954649d47f",
+   "signature": "442adcf4b829",
    "company": "NAB",
    "tracked": true,
    "industry": "finance",
@@ -5028,9 +5451,10 @@
    "jobs_note": "figure from headlines",
    "states": [],
    "themes": [
-    "Offshoring & outsourcing"
+    "Offshoring & outsourcing",
+    "Restructure"
    ],
-   "summary": "2 reports from Reuters, Australian Financial Review; about 170 jobs reported. Key headlines: National Australia Bank to cut 170 jobs amid offshore expansion | NAB to cut 170 jobs in business division, add international roles",
+   "summary": "4 reports from Reuters, The Australian, Retail Banker International, Australian Financial Review; about 170 jobs reported. Key headlines: National Australia Bank to cut 170 jobs amid offshore expansion | NAB axes 447 Aussie jobs as part of shift to India, Vietnam | NAB restructuring to cut 170 jobs Update",
    "summary_method": "headline digest",
    "links": {
     "website": "https://www.nab.com.au",
@@ -5044,6 +5468,20 @@
      "publisher": "Reuters",
      "type": "wire",
      "date": "2026-03-25"
+    },
+    {
+     "title": "NAB axes 447 Aussie jobs as part of shift to India, Vietnam",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNWHpXakFFcm9Jd2JHQVlDaXNsUWZtMElYcjVTT281YTdTY3RVcWhlQjhLejRxMEtMejg1QjVDUVdmU3pGNHh1T0NKdlluWlJzZFFSNG5DZ1IzX0hZRlhENDhDVGhJMTFiOGZ2ZjRLcFU3Skh5dlcwQ1lhYjlOeFR0Y003cTRGMVp5WWE2T0VlNGU2M0VTVjV4LXktMDM3WWE4c3NJNEoyb1BwZy1uaV9ZcGhnOFJxczI5QXl1VkN2QWpqNVNGQlBEOU1JVXRmTHQ2S0hJOVUyZUQxUmxydVVZWGJDVm42T3dLLU5ZcUZ6YUpvcy1haUpmWXY5eUJpYVl4VEE?oc=5",
+     "publisher": "The Australian",
+     "type": "news",
+     "date": "2026-03-26"
+    },
+    {
+     "title": "NAB restructuring to cut 170 jobs Update",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBQcVhmdVN6Q1A3SkFTNVdyTkh5WUJVb19rTEl2dUJKbEoxZXI3cjk5U1J6djNTQlA2ZlROYzNhdGpPb1FXMWFwM29BUkl1RnNfU0Q5X2Q1cW1kMXY0ZmRRMW42Q2VZUVZhNGZPM2ZEZ3F0QQ?oc=5",
+     "publisher": "Retail Banker International",
+     "type": "trade",
+     "date": "2026-03-26"
     },
     {
      "title": "NAB to cut 170 jobs in business division, add international roles",
@@ -5175,7 +5613,7 @@
   },
   {
    "id": "c96066c70c",
-   "signature": "47c0014acd07",
+   "signature": "c413763330de",
    "company": "Bendigo Bank",
    "tracked": true,
    "industry": "finance",
@@ -5189,10 +5627,11 @@
    ],
    "themes": [
     "AI & automation",
+    "Restructure",
     "Government funding & policy",
     "Union response"
    ],
-   "summary": "5 reports from 7NEWS, The Age, InvestorDaily, ACS Information Age and others; no job figure in headlines. Key headlines: Bendigo Bank axing an unknown number of jobs after signing tow new technology deals | Bendigo Bank redundancies: The ‘race to the bottom’ on AI job cuts has already started | Tech workers face new layoffs at Bendigo Bank",
+   "summary": "6 reports from 7NEWS, iTnews, The Age, InvestorDaily and others; no job figure in headlines. Key headlines: Bendigo Bank axing an unknown number of jobs after signing tow new technology deals | Bendigo Bank IT restructure continues with Infosys, Genpact deals | Bendigo Bank redundancies: The ‘race to the bottom’ on AI job cuts has already started",
    "summary_method": "headline digest",
    "links": {
     "website": "https://www.bendigobank.com.au",
@@ -5205,6 +5644,13 @@
      "publisher": "7NEWS",
      "type": "news",
      "date": "2026-04-08"
+    },
+    {
+     "title": "Bendigo Bank IT restructure continues with Infosys, Genpact deals",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMEx3Wk9LaFlVeGdFQmRqelZVMHg4RHlPOU1HQnQ0QUplNWd5UFpFUFpjWllKdnJoLUI5SUxSU0xtS0NpSHlJQk9XMEE2ODlLMkFsR0YtUFp2dUJZVDBJamtBbW1hckM0RzlfSzJrRm04elZXa0JGU0Fra05GNDdXbm9NdXBPTE5pSG9ncGlzYUd1MTJlekVhYUF6QnNQXzlSbFFsaA?oc=5",
+     "publisher": "iTnews",
+     "type": "trade",
+     "date": "2026-04-09"
     },
     {
      "title": "Bendigo Bank redundancies: The ‘race to the bottom’ on AI job cuts has already started",
@@ -5408,27 +5854,54 @@
    ]
   },
   {
-   "id": "445fb69113",
-   "signature": "e91499d8e51b",
-   "company": "Commonwealth Bank",
+   "id": "1f3fe2767e",
+   "signature": "aa89200784d5",
+   "company": "Newcastle Permanent",
+   "tracked": true,
+   "industry": "finance",
+   "date": "2026-04-20",
+   "month": "2026-04",
+   "last_reported": "2026-04-20",
+   "jobs": null,
+   "jobs_note": "not reported",
+   "states": [
+    "NSW"
+   ],
+   "themes": [
+    "Offshoring & outsourcing"
+   ],
+   "summary": "1 report from Newcastle Herald; no job figure in headlines. Key headlines: Seven jobs axed by Newcastle Permanent outsourcing decision",
+   "summary_method": "headline digest",
+   "links": {
+    "website": "https://www.newcastlepermanent.com.au"
+   },
+   "sources": [
+    {
+     "title": "Seven jobs axed by Newcastle Permanent outsourcing decision",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeU5TVkNldDJvUFNFZWtzd3VuWURzWHl0UUV2Qm4zdVgzNTN6UmtPNDhXS3BEVFdqQW5ERm9RODZRZE5yWUNwRXlSTFRJRVpWOXd1cTZEdkJnOG9hNW5YcjVRR2RGUGx6cF9mX0w5bFJvcmlNNGFqdkFMMUw2OWZnMGl5c195OFRWTXB3N0hRTTBMRWtGR3dMQkFRLTl3N3Vjd3NNVGZBdTFHRFVnY0xLa2FYOA?oc=5",
+     "publisher": "Newcastle Herald",
+     "type": "news",
+     "date": "2026-04-20"
+    }
+   ]
+  },
+  {
+   "id": "778e22f1e5",
+   "signature": "99a2803c93ec",
+   "company": "Bankwest",
    "tracked": true,
    "industry": "finance",
    "date": "2026-04-22",
    "month": "2026-04",
-   "last_reported": "2026-04-27",
-   "jobs": 100,
-   "jobs_note": "figure from headlines",
+   "last_reported": "2026-04-22",
+   "jobs": null,
+   "jobs_note": "not reported",
    "states": [],
-   "themes": [
-    "AI & automation",
-    "Restructure"
-   ],
-   "summary": "5 reports from The West Australian, Bloomberg, Finance Sector Union, The Sydney Morning Herald and others; about 100 jobs reported. Key headlines: CBA to axe over 100 more jobs in AI push | More jobs axed as Bankwest rout continues | Frontline services to be hollowed out as CBA ramps up job cuts",
+   "themes": [],
+   "summary": "1 report from The West Australian; no job figure in headlines. Key headlines: More jobs axed as Bankwest rout continues",
    "summary_method": "headline digest",
    "links": {
-    "website": "https://www.commbank.com.au",
-    "asx": "https://www.asx.com.au/markets/company/CBA",
-    "linkedin": "https://www.linkedin.com/company/commonwealthbank"
+    "website": "https://www.bankwest.com.au"
    },
    "sources": [
     {
@@ -5437,34 +5910,6 @@
      "publisher": "The West Australian",
      "type": "news",
      "date": "2026-04-22"
-    },
-    {
-     "title": "Commonwealth Bank to Cut More Jobs Amid Broader AI Push",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb3BSVFdsZlhzR2VJdXJOVHFLNWVJSENsR1QxSFNWU2NKdjBOU2NOM1JpX1NQektOdmNCb1VDQi1yTTA2bVBXLWVfOWVMRnVsNEJMYTFFdzBYakN2VWxvdHRlbVBPdG0xcDRXMTBBS25IWW1TRGFnaGJxMnJQLXRPRUhwNnMtTUV1djBLcjg1S1pkamZvM2U1OHVQVW5pNFA1c1IzZDNSaldlYWt5OHIwMEd1bzQ0dGxkQ0E?oc=5",
-     "publisher": "Bloomberg",
-     "type": "wire",
-     "date": "2026-04-23"
-    },
-    {
-     "title": "Frontline services to be hollowed out as CBA ramps up job cuts",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcThDdW5uUDZrdk1wMmRRVnkwM1pjMVNhOEJUaEQ3SS0wQVppRTlLTzhNYk8tTnRpdTRmdW0zVnVsMDdsWGJnYVFZQlkwU1pyQWpQMnU2dnpHN2ZZc25zdFVvd1Q4aWhiaFpZTWZGMXp5NW5aQmNHbHVaZDllVmFUMzQtRkRURldRbFRJTXB2S1BORWIz?oc=5",
-     "publisher": "Finance Sector Union",
-     "type": "union",
-     "date": "2026-04-23"
-    },
-    {
-     "title": "CBA cuts more jobs, citing changing needs and ‘simplification’",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNkV6S19ublNnSEdwWGx3cXdOZ0h3YmFqT0ZEa3hpdVFyeDNPd3N0SzZrWjBEY3Y3NFBoVHpERGlrYmVPNjNzNUhid1M4cGIyd0M3LUpPSkFQSWZDM093eDFWR2V1c2RrQ05tVUp2dldBYXlGYTBXRGlYaHNMQlplYkluSVdIUWVTLXN5ZzZ2bTRkcG1NMmlHelYwNThCMkxnekN4cmpsLUprc24yRWFrWWxoNS1KTG9pREhfdXlTYXBfYW9PT2xkdHo5Z1p3LWhjb3dV?oc=5",
-     "publisher": "The Sydney Morning Herald",
-     "type": "news",
-     "date": "2026-04-23"
-    },
-    {
-     "title": "CBA to axe over 100 more jobs in AI push",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1VW1md2t3SG5NaWNvZ1MzU1Vid3dmMF9pQnRGenhBeHg0dlBhYkpsR0x1OU9vdTY1SzA1bTJhMXRNeHJHMHRERFU2M0oxV1JMWUtoak9sSmVocU54QVZVQmZ3eW51Nlo4V1JiUEhsazBFSmhub1BkSUE1Zm1vX00?oc=5",
-     "publisher": "InvestorDaily",
-     "type": "trade",
-     "date": "2026-04-27"
     }
    ]
   },
@@ -5498,6 +5943,74 @@
      "publisher": "Startup Daily",
      "type": "trade",
      "date": "2026-04-23"
+    }
+   ]
+  },
+  {
+   "id": "445fb69113",
+   "signature": "107d333346c6",
+   "company": "Commonwealth Bank",
+   "tracked": true,
+   "industry": "finance",
+   "date": "2026-04-23",
+   "month": "2026-04",
+   "last_reported": "2026-04-27",
+   "jobs": 100,
+   "jobs_note": "figure from headlines",
+   "states": [],
+   "themes": [
+    "AI & automation",
+    "Restructure"
+   ],
+   "summary": "6 reports from Bloomberg, Finance Sector Union, The Sydney Morning Herald, HR Leader and others; about 100 jobs reported. Key headlines: Commonwealth Bank to cut 119 jobs across Australia | CBA to axe over 100 more jobs in AI push | CBA confirms more than 100 further job losses",
+   "summary_method": "headline digest",
+   "links": {
+    "website": "https://www.commbank.com.au",
+    "asx": "https://www.asx.com.au/markets/company/CBA",
+    "linkedin": "https://www.linkedin.com/company/commonwealthbank"
+   },
+   "sources": [
+    {
+     "title": "Commonwealth Bank to Cut More Jobs Amid Broader AI Push",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb3BSVFdsZlhzR2VJdXJOVHFLNWVJSENsR1QxSFNWU2NKdjBOU2NOM1JpX1NQektOdmNCb1VDQi1yTTA2bVBXLWVfOWVMRnVsNEJMYTFFdzBYakN2VWxvdHRlbVBPdG0xcDRXMTBBS25IWW1TRGFnaGJxMnJQLXRPRUhwNnMtTUV1djBLcjg1S1pkamZvM2U1OHVQVW5pNFA1c1IzZDNSaldlYWt5OHIwMEd1bzQ0dGxkQ0E?oc=5",
+     "publisher": "Bloomberg",
+     "type": "wire",
+     "date": "2026-04-23"
+    },
+    {
+     "title": "Frontline services to be hollowed out as CBA ramps up job cuts",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcThDdW5uUDZrdk1wMmRRVnkwM1pjMVNhOEJUaEQ3SS0wQVppRTlLTzhNYk8tTnRpdTRmdW0zVnVsMDdsWGJnYVFZQlkwU1pyQWpQMnU2dnpHN2ZZc25zdFVvd1Q4aWhiaFpZTWZGMXp5NW5aQmNHbHVaZDllVmFUMzQtRkRURldRbFRJTXB2S1BORWIz?oc=5",
+     "publisher": "Finance Sector Union",
+     "type": "union",
+     "date": "2026-04-23"
+    },
+    {
+     "title": "CBA cuts more jobs, citing changing needs and ‘simplification’",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNkV6S19ublNnSEdwWGx3cXdOZ0h3YmFqT0ZEa3hpdVFyeDNPd3N0SzZrWjBEY3Y3NFBoVHpERGlrYmVPNjNzNUhid1M4cGIyd0M3LUpPSkFQSWZDM093eDFWR2V1c2RrQ05tVUp2dldBYXlGYTBXRGlYaHNMQlplYkluSVdIUWVTLXN5ZzZ2bTRkcG1NMmlHelYwNThCMkxnekN4cmpsLUprc24yRWFrWWxoNS1KTG9pREhfdXlTYXBfYW9PT2xkdHo5Z1p3LWhjb3dV?oc=5",
+     "publisher": "The Sydney Morning Herald",
+     "type": "news",
+     "date": "2026-04-23"
+    },
+    {
+     "title": "CBA confirms more than 100 further job losses",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWEYyRk5VMGlQOHJpaFM4MDlORWstQjJQZlRIYU53bjlEZHBHd0dwamJsanFmcmoxVVNmQldqQXA3Y3NaZGJqRkpyNjlGLWRUUWVVRUZ6M1gwU0R6SkVxVnZfcDBfckkxM3EwY1RLc0xtOEtvbkFteXhJU1NidEp3ZVpiRzVLZkJzQlJxTVljcmlmQQ?oc=5",
+     "publisher": "HR Leader",
+     "type": "trade",
+     "date": "2026-04-24"
+    },
+    {
+     "title": "Commonwealth Bank to cut 119 jobs across Australia",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPeHRwdl9hWG9ocHQ5azJOSU9vNE5vT3RxcTJURngwd3pqZFdueXoxTzVmWk5JakpUNk9aZnNUZ2M0Xzc0Mk1WTEFpS1dtSm01TDZzelZRTTBWQ3IwNTBSdEhfOXBHU053a2ZfMU5kNGFXbnJ1WXF3U0g4VjZjY2s?oc=5",
+     "publisher": "Retail Banker International",
+     "type": "trade",
+     "date": "2026-04-24"
+    },
+    {
+     "title": "CBA to axe over 100 more jobs in AI push",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1VW1md2t3SG5NaWNvZ1MzU1Vid3dmMF9pQnRGenhBeHg0dlBhYkpsR0x1OU9vdTY1SzA1bTJhMXRNeHJHMHRERFU2M0oxV1JMWUtoak9sSmVocU54QVZVQmZ3eW51Nlo4V1JiUEhsazBFSmhub1BkSUE1Zm1vX00?oc=5",
+     "publisher": "InvestorDaily",
+     "type": "trade",
+     "date": "2026-04-27"
     }
    ]
   },
@@ -5647,6 +6160,46 @@
      "publisher": "Mediaweek",
      "type": "trade",
      "date": "2026-05-01"
+    }
+   ]
+  },
+  {
+   "id": "76619f3c64",
+   "signature": "3261988475df",
+   "company": "ANZ",
+   "tracked": true,
+   "industry": "finance",
+   "date": "2026-05-01",
+   "month": "2026-05",
+   "last_reported": "2026-05-06",
+   "jobs": null,
+   "jobs_note": "thousands",
+   "states": [],
+   "themes": [
+    "Cost cutting",
+    "Restructure"
+   ],
+   "summary": "2 reports from InvestorDaily, AdNews; thousands of jobs reported. Key headlines: ANZ profit surges as thousands of roles axed | MiQ restructures ANZ commercial team",
+   "summary_method": "headline digest",
+   "links": {
+    "website": "https://www.anz.com.au",
+    "asx": "https://www.asx.com.au/markets/company/ANZ",
+    "linkedin": "https://www.linkedin.com/company/anz"
+   },
+   "sources": [
+    {
+     "title": "ANZ profit surges as thousands of roles axed",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONXpOZWc1cW5kTkZHX1VDVERURllIeDc3NmhDdi1hUGJJd0hLaGgwMGMzNEZ5MHdxRk1SUXRGeFZZbkdjT2x1bTNDUzh4SXJGbHVpUV9zcW1PNFJhLWVjVk9NV3ZfWEFaQmZjcWx5ZmtlRVctWVV5bU5zV2k5WVRjWXdoMkg?oc=5",
+     "publisher": "InvestorDaily",
+     "type": "trade",
+     "date": "2026-05-01"
+    },
+    {
+     "title": "MiQ restructures ANZ commercial team",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41QWRIU0pra09jZHczalVqcHo2RzdHR2NRTDdua3lOR1NLQTdQSTZDcm1JVmdPVEZaZy01dXdRM3lLWEZoNld2VDRIejhpSlZnbVRaSC1ma0xVWGhFZGNJeG5tWFJTV1NXSE5RUUNKUTE2RFMtRHc?oc=5",
+     "publisher": "AdNews",
+     "type": "trade",
+     "date": "2026-05-06"
     }
    ]
   },
@@ -5961,8 +6514,40 @@
    ]
   },
   {
+   "id": "dbeebf4750",
+   "signature": "54640649c628",
+   "company": "NAB",
+   "tracked": true,
+   "industry": "finance",
+   "date": "2026-05-25",
+   "month": "2026-05",
+   "last_reported": "2026-05-25",
+   "jobs": null,
+   "jobs_note": "not reported",
+   "states": [],
+   "themes": [
+    "Offshoring & outsourcing"
+   ],
+   "summary": "1 report from People Matters ANZ; no job figure in headlines. Key headlines: NAB plans 1,000 more India, Vietnam hires as Australian job cuts continue",
+   "summary_method": "headline digest",
+   "links": {
+    "website": "https://www.nab.com.au",
+    "asx": "https://www.asx.com.au/markets/company/NAB",
+    "linkedin": "https://www.linkedin.com/company/national-australia-bank"
+   },
+   "sources": [
+    {
+     "title": "NAB plans 1,000 more India, Vietnam hires as Australian job cuts continue",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVUdUWS1oYWtvNFBIVmhIVUFCZ1dTUmR5U0w3elZaLVBseXNSNGFzd2Zza3dWbEdZRkM0SU5BMThnd2RsZXhzbVBJVnpNZzB4ZzU4WkFMZ1Bjb1FtWVh4cHdvRV91MmpZajlRcDRWVlpjSU1lV19XYzhFbENuaXVRTGw4dWgxMXBZTmdQWTRRYzZqX3BNWEt1V0U5NUVoTHRaRzJyTGRTU19neHp4a3k4azFTd1dyN0pCQjBuOTlaZTJBcm14XzJoV1dlTQ?oc=5",
+     "publisher": "People Matters ANZ",
+     "type": "trade",
+     "date": "2026-05-25"
+    }
+   ]
+  },
+  {
    "id": "569f97ad4b",
-   "signature": "e0a2e4f3c838",
+   "signature": "cee01e3b107f",
    "company": "Commonwealth Bank",
    "tracked": true,
    "industry": "finance",
@@ -5975,7 +6560,7 @@
    "themes": [
     "AI & automation"
    ],
-   "summary": "1 report from Australian Financial Review; no job figure in headlines. Key headlines: CBA boss warns of job losses from AI, argues to protect copyright",
+   "summary": "2 reports from HRD Australia, Australian Financial Review; no job figure in headlines. Key headlines: CBA chief Matt Comyn warns against 'false reassurance' on AI job losses | CBA boss warns of job losses from AI, argues to protect copyright",
    "summary_method": "headline digest",
    "links": {
     "website": "https://www.commbank.com.au",
@@ -5983,6 +6568,13 @@
     "linkedin": "https://www.linkedin.com/company/commonwealthbank"
    },
    "sources": [
+    {
+     "title": "CBA chief Matt Comyn warns against 'false reassurance' on AI job losses",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTHRMM0w5bEZlUXdPNDB5a3hQZThXaWdONFltWEswWmU2dE9icTRleE1tUHZzVktDd29VNnl3UnZ6TlFoN1N1TV91OG0xcjJOLU91SnBzNkMzcEJrQWZkcWpiTDhBaG9rZnVlN3A4Ujhzb29xd0NCckN2M2Z1RVdHTmRuMzN1TkJGWjFBeGRsMTFPZ0dTTWhyaGU1b1NNaVlBZGVDOXdSNWZGcnZObWdKbFoyUTQ3TkNCZ3FaUmxlYlJXSHhRbkRN?oc=5",
+     "publisher": "HRD Australia",
+     "type": "trade",
+     "date": "2026-05-26"
+    },
     {
      "title": "CBA boss warns of job losses from AI, argues to protect copyright",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNU2VtMTI3MHV2V285b2RpaktrOXRMTTJHcXVkR084Ym44a1o1Rzh5NVAzcUdseXV6bmdaMVdScnMtaEE1eXFkSkZoMHNUX1BrS2FtRjBJcmJTR0ZYV0ZVZ1BtclF1NkRWMl9IeTI2VngtZTBkZGdlc1NFdnFjX1VaVDBHY1NQdG9MblVmNEpWVGZUR3loR2V6aS16YzNTek9seDR4TnlRTXh5WkthaHU1ZjhHbnlha0thOXY4dlBYaDJ1blIwdm93SQ?oc=5",
@@ -6356,11 +6948,11 @@
   },
   {
    "id": "d11349bd6a",
-   "signature": "b9029afac65b",
+   "signature": "f3cdddf6928b",
    "company": "Acenda",
    "tracked": false,
    "industry": "other",
-   "date": "2026-06-19",
+   "date": "2026-06-18",
    "month": "2026-06",
    "last_reported": "2026-06-19",
    "jobs": 280,
@@ -6369,16 +6961,137 @@
    "themes": [
     "Union response"
    ],
-   "summary": "1 report from ifa; about 280 jobs reported. Key headlines: Acenda staff entitlements ‘stripped’ after 280 job cuts: FSU",
+   "summary": "2 reports from Finance Sector Union, ifa; about 280 jobs reported. Key headlines: Acenda staff entitlements ‘stripped’ after 280 job cuts: FSU | Acenda staff asked to accept pay cut, no RDOs or WFH guarantees in new agreement",
    "summary_method": "headline digest",
    "links": {},
    "sources": [
+    {
+     "title": "Acenda staff asked to accept pay cut, no RDOs or WFH guarantees in new agreement",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQWhGanZhNkNBdGFwZU50VzIwdFlXc1lpbkNNbDczbmJyd01jZHVDV0NCLTVjb0YzR2tnSjFmamlqWlIwZnNrdUQ3RGhqS0NlQUxBX1Jfek83TWswT083M0NFUlhOb1lQLXJoNGVEdkx1RWFjckpTLVQxUGlib1hxaUN2cmhWdVlDY2pNNVE4cEV6SEtuZm1sRXB4RUtiQW5DNzYyQ0VxQzVvUkE?oc=5",
+     "publisher": "Finance Sector Union",
+     "type": "union",
+     "date": "2026-06-18"
+    },
     {
      "title": "Acenda staff entitlements ‘stripped’ after 280 job cuts: FSU",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV3dRWTN3N1NpTF9pYnVXMXUxWlBvTWQ4VFNhNTlvM0E2N1hTdWtiQU9HWDhsQVowbFYtUWNpaWYzRVc0V1JDb1BtZm1kR1VfUE5Bd0wwNmZUSE03bFV2alVqdEpwNk5sRmNJRk4tRWhlcFQ0clZaZEt3WFZfd2o3NTVrVkwtVTZz?oc=5",
      "publisher": "ifa",
      "type": "trade",
      "date": "2026-06-19"
+    }
+   ]
+  },
+  {
+   "id": "2830f24753",
+   "signature": "cf569dbfdf8b",
+   "company": "Commonwealth Bank",
+   "tracked": true,
+   "industry": "finance",
+   "date": "2026-06-24",
+   "month": "2026-06",
+   "last_reported": "2026-07-30",
+   "jobs": 176,
+   "jobs_note": "figure from headlines",
+   "states": [],
+   "themes": [
+    "AI & automation",
+    "Offshoring & outsourcing",
+    "Government funding & policy",
+    "Union response"
+   ],
+   "summary": "8 reports from Capital Brief, The Australian, ACS Information Age, iTnews and others; about 176 jobs reported. Key headlines: CBA to cut 176 technology and engineering roles | CBA subsidiary Bankwest scraps LMI for big tech workers in bid to take on Macquarie | CBA readvertised local ‘redundant’ roles in India, claims union",
+   "summary_method": "headline digest",
+   "links": {
+    "website": "https://www.commbank.com.au",
+    "asx": "https://www.asx.com.au/markets/company/CBA",
+    "linkedin": "https://www.linkedin.com/company/commonwealthbank"
+   },
+   "sources": [
+    {
+     "title": "CBA subsidiary Bankwest scraps LMI for big tech workers in bid to take on Macquarie",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOWG5faVpvb1Q4M0p1eTdPZnFzYnpmdjdybGZxZjdXWm9BUmlkeE9zX0o0UUNTUS0zd1Q1TWFpZm9BNWh4OEI3czFGTmhLX0ZsYnltdm5rVEtEUlMzQURfb3pxNmlRRkhHN0hTTUJPcDhlOXljaWE2Uy0zeDFYbWtISWtHNFBPOU9faTFmbW53dHVHcnRPclZSRUgzaDhKVEdyNExBSWJzSDVEY09MeGhLSXo1ZGFJaGEzdXM4RWVzYW51Q3haYndhODZfR0VaSFpyRlNlaXNWT3NQQlpFTlVLQzFLdGNnVlZJWUxIcEVVYUNIdw?oc=5",
+     "publisher": "Capital Brief",
+     "type": "trade",
+     "date": "2026-06-24"
+    },
+    {
+     "title": "CBA readvertised local ‘redundant’ roles in India, claims union",
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPei1uTXE0cVZnR3NWSTlRTHp5dHJTaUtVNnVBWEpnZ3FJUnJ1MnJQVUtUTExhOVBuN1hNOXZ4cFNyaVBQQ1RyNW9MbkxqVldTWEtQX2JNTVFfVVFDMy1BYXZFYlotcHhkeGVQZ1BrZGJ5WENZZkVnMlRvTmtzTWUtODBGNmI5NTNkd05aWXplR29HSmF3Nms1Nmx3U3IxcHoxS1BUeW5yRDBwVDdfek8tb3NuVFg2enVoNzAyVjRKdXNKRjZFcU5zTmhXVm00SWJUUGxsNXVvSGp3c3VhZUNnWXdMU2djMXNpOThLMkFuN1pWS2lsOWdvUDRmcmlXMy0wUGdYZXB6MGRUVGRhQ0E?oc=5",
+     "publisher": "The Australian",
+     "type": "news",
+     "date": "2026-07-10"
+    },
+    {
+     "title": "Commonwealth Bank cuts more tech jobs",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPX0RibkJDTXk3Zk4zZTRxT2NWaUdBWW4tQmJBZkJVUWltWERqdG5hbXNueVc3Si1jc3BrXzYyYWtrQjdPam8yNDZNLVA2R3JVbXZGeGJEOFFhNVpxN3FlMVZjVXJ4b25uZ1Qzc0s5QjVYMVlOb3ZwQzMzQVlYM3ZSQXRFRQ?oc=5",
+     "publisher": "ACS Information Age",
+     "type": "trade",
+     "date": "2026-07-10"
+    },
+    {
+     "title": "CBA to cut 176 technology and engineering roles",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQXQ0Nkd3VHE3TVBOQUsta2xyMnA0a2FCNkZsZWZRY1VqeUhmenF2aFoySVNEQnJmYjd4TmptUjF6eHNwU1dLdFlKY1VXR3dYS1J6YzluMm04UzZUdEpsbnY5ZjJ2cm1ESDJkbEg0LW9MYTdQaWdVMkp0Z2RNMlE2U0szSWtzb3VYNDNtVktn?oc=5",
+     "publisher": "iTnews",
+     "type": "trade",
+     "date": "2026-07-10"
+    },
+    {
+     "title": "CBA accused of using fake redundancies to offshore more Australian jobs",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb09CZjZRTkJ1Q2N1WkdKRDVkd0F1cDhnbldacW55c3lVV19JM04yclJYdzJFNE5TNXlkTEVGZWlkMTF3dk9fcVU5N3hnaDZHNFMtbmtaSTVVS2hjN3EtTnE5aFBVVWU4MEJjTExLM0FuWlVMNEFKc0FiaElQcVRYb2gzcm1aenRJNFdYaGVPZFFVcjVGajBkNVhZTmJPOXRu?oc=5",
+     "publisher": "Finance Sector Union",
+     "type": "union",
+     "date": "2026-07-10"
+    },
+    {
+     "title": "CBA accused of using sham redundancies to offshore staff",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOVUxQ3NSVWtnQ2lFd2d0bkZsVmM4TjRVakxhUDFhWHVaRzIyQXJUZWVKbG5OWnBXR245YTJNSEJrX1FzbHlpREpwSGtrVFdwTWdOelRpS0QtWUJYNFFub2JpNWZpSVNfNXE0bF9EdWRfTXJBMk5vMEZrWWhFTkk4eDZCdm51MURaVTZVZkI2X2VuT3J0?oc=5",
+     "publisher": "InvestorDaily",
+     "type": "trade",
+     "date": "2026-07-10"
+    },
+    {
+     "title": "CBA axes contractor call centre jobs after AI rollout",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcjFRRlVkU0E0ejRueGZoRVZwdkVMZmtqQUVpMmk0LWlhUnNQcUV1Z1pvY3ZZMlVjcHFCcTZWaTVoZjRDTFZkU2NVM2xwYm5SbGJQck1BeU1CUkU0QUFkaXEzMVRMQ0JVakJlOFBUamZyMmdWZHVwbWFMTkJqRkdScDFNVjlOd212M0ZJTUxlRmF5ZTRObGgxX0pXMzBXYk5vVm83dG9OVDgzZERvY2w1UGNBOFZnUQ?oc=5",
+     "publisher": "HRD Australia",
+     "type": "trade",
+     "date": "2026-07-29"
+    },
+    {
+     "title": "AI drives fresh CommBank job cuts",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5RY3huREo1ZC1QSl9oT2VGUjlHV3Qxak9UNTMtLTNYRGVjcm1hTTNQVjFQbWxQckxkbEVXb1BuVVkyWnVsbzN6UkVBWlZFLWZiME15Z01CTkUtU29iOFZYV21SZll1MDF4cjVzcllsbFpXbDRiYm84YkNKam80Zw?oc=5",
+     "publisher": "ACS Information Age",
+     "type": "trade",
+     "date": "2026-07-30"
+    }
+   ]
+  },
+  {
+   "id": "102298830c",
+   "signature": "2d836c2ff8d9",
+   "company": "ANZ",
+   "tracked": true,
+   "industry": "finance",
+   "date": "2026-06-29",
+   "month": "2026-06",
+   "last_reported": "2026-06-29",
+   "jobs": null,
+   "jobs_note": "not reported",
+   "states": [],
+   "themes": [],
+   "summary": "1 report from The Australian; no job figure in headlines. Key headlines: ANZ sued by tech manager who claims redundancy was payback",
+   "summary_method": "headline digest",
+   "links": {
+    "website": "https://www.anz.com.au",
+    "asx": "https://www.asx.com.au/markets/company/ANZ",
+    "linkedin": "https://www.linkedin.com/company/anz"
+   },
+   "sources": [
+    {
+     "title": "ANZ sued by tech manager who claims redundancy was payback",
+     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPTEc1d0hiUktGTm1BVUlnMUhJYkZySkxiUEVPbFlwMXdzdDA4aTExSUxXdkNVeDNoeXdpR0RaT2ZLRHBfNDBMREZvX0xDdHJxZW5HMGMxbGFsLWlLNzV0R3hiSEdycTRmWVJ3S1lpWDlURElwaUVGX1ZKOTg0RXlaTVFLM2dIWmJ2T0pzS2EtMDRzNUNoSDZGc0IxRl9hVHl3bEwxTks0WjRFdEhMZVhsSzVpTVYxQm45aU03MlpXUnZmdTJ0N1VaemZBdFMzN2ZDSDVRTlZtU0lVWkF5M01WclJKM0t0czR2VUFqTUIxcTN4LUk0N25EU0ktUnNNbGh3NHFnOFEtWVIxY1lLa0dFNg?oc=5",
+     "publisher": "The Australian",
+     "type": "news",
+     "date": "2026-06-29"
     }
    ]
   },
@@ -6460,84 +7173,8 @@
    ]
   },
   {
-   "id": "acaecf9e20",
-   "signature": "ae252bf15073",
-   "company": "Commonwealth Bank",
-   "tracked": true,
-   "industry": "finance",
-   "date": "2026-07-10",
-   "month": "2026-07",
-   "last_reported": "2026-07-30",
-   "jobs": 176,
-   "jobs_note": "figure from headlines",
-   "states": [],
-   "themes": [
-    "AI & automation",
-    "Offshoring & outsourcing",
-    "Union response"
-   ],
-   "summary": "7 reports from The Australian, ACS Information Age, iTnews, Finance Sector Union and others; about 176 jobs reported. Key headlines: CBA to cut 176 technology and engineering roles | CBA readvertised local ‘redundant’ roles in India, claims union | Commonwealth Bank cuts more tech jobs",
-   "summary_method": "headline digest",
-   "links": {
-    "website": "https://www.commbank.com.au",
-    "asx": "https://www.asx.com.au/markets/company/CBA",
-    "linkedin": "https://www.linkedin.com/company/commonwealthbank"
-   },
-   "sources": [
-    {
-     "title": "CBA readvertised local ‘redundant’ roles in India, claims union",
-     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPei1uTXE0cVZnR3NWSTlRTHp5dHJTaUtVNnVBWEpnZ3FJUnJ1MnJQVUtUTExhOVBuN1hNOXZ4cFNyaVBQQ1RyNW9MbkxqVldTWEtQX2JNTVFfVVFDMy1BYXZFYlotcHhkeGVQZ1BrZGJ5WENZZkVnMlRvTmtzTWUtODBGNmI5NTNkd05aWXplR29HSmF3Nms1Nmx3U3IxcHoxS1BUeW5yRDBwVDdfek8tb3NuVFg2enVoNzAyVjRKdXNKRjZFcU5zTmhXVm00SWJUUGxsNXVvSGp3c3VhZUNnWXdMU2djMXNpOThLMkFuN1pWS2lsOWdvUDRmcmlXMy0wUGdYZXB6MGRUVGRhQ0E?oc=5",
-     "publisher": "The Australian",
-     "type": "news",
-     "date": "2026-07-10"
-    },
-    {
-     "title": "Commonwealth Bank cuts more tech jobs",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPX0RibkJDTXk3Zk4zZTRxT2NWaUdBWW4tQmJBZkJVUWltWERqdG5hbXNueVc3Si1jc3BrXzYyYWtrQjdPam8yNDZNLVA2R3JVbXZGeGJEOFFhNVpxN3FlMVZjVXJ4b25uZ1Qzc0s5QjVYMVlOb3ZwQzMzQVlYM3ZSQXRFRQ?oc=5",
-     "publisher": "ACS Information Age",
-     "type": "trade",
-     "date": "2026-07-10"
-    },
-    {
-     "title": "CBA to cut 176 technology and engineering roles",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQXQ0Nkd3VHE3TVBOQUsta2xyMnA0a2FCNkZsZWZRY1VqeUhmenF2aFoySVNEQnJmYjd4TmptUjF6eHNwU1dLdFlKY1VXR3dYS1J6YzluMm04UzZUdEpsbnY5ZjJ2cm1ESDJkbEg0LW9MYTdQaWdVMkp0Z2RNMlE2U0szSWtzb3VYNDNtVktn?oc=5",
-     "publisher": "iTnews",
-     "type": "trade",
-     "date": "2026-07-10"
-    },
-    {
-     "title": "CBA accused of using fake redundancies to offshore more Australian jobs",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb09CZjZRTkJ1Q2N1WkdKRDVkd0F1cDhnbldacW55c3lVV19JM04yclJYdzJFNE5TNXlkTEVGZWlkMTF3dk9fcVU5N3hnaDZHNFMtbmtaSTVVS2hjN3EtTnE5aFBVVWU4MEJjTExLM0FuWlVMNEFKc0FiaElQcVRYb2gzcm1aenRJNFdYaGVPZFFVcjVGajBkNVhZTmJPOXRu?oc=5",
-     "publisher": "Finance Sector Union",
-     "type": "union",
-     "date": "2026-07-10"
-    },
-    {
-     "title": "CBA accused of using sham redundancies to offshore staff",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOVUxQ3NSVWtnQ2lFd2d0bkZsVmM4TjRVakxhUDFhWHVaRzIyQXJUZWVKbG5OWnBXR245YTJNSEJrX1FzbHlpREpwSGtrVFdwTWdOelRpS0QtWUJYNFFub2JpNWZpSVNfNXE0bF9EdWRfTXJBMk5vMEZrWWhFTkk4eDZCdm51MURaVTZVZkI2X2VuT3J0?oc=5",
-     "publisher": "InvestorDaily",
-     "type": "trade",
-     "date": "2026-07-10"
-    },
-    {
-     "title": "CBA axes contractor call centre jobs after AI rollout",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcjFRRlVkU0E0ejRueGZoRVZwdkVMZmtqQUVpMmk0LWlhUnNQcUV1Z1pvY3ZZMlVjcHFCcTZWaTVoZjRDTFZkU2NVM2xwYm5SbGJQck1BeU1CUkU0QUFkaXEzMVRMQ0JVakJlOFBUamZyMmdWZHVwbWFMTkJqRkdScDFNVjlOd212M0ZJTUxlRmF5ZTRObGgxX0pXMzBXYk5vVm83dG9OVDgzZERvY2w1UGNBOFZnUQ?oc=5",
-     "publisher": "HRD Australia",
-     "type": "trade",
-     "date": "2026-07-29"
-    },
-    {
-     "title": "AI drives fresh CommBank job cuts",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5RY3huREo1ZC1QSl9oT2VGUjlHV3Qxak9UNTMtLTNYRGVjcm1hTTNQVjFQbWxQckxkbEVXb1BuVVkyWnVsbzN6UkVBWlZFLWZiME15Z01CTkUtU29iOFZYV21SZll1MDF4cjVzcllsbFpXbDRiYm84YkNKam80Zw?oc=5",
-     "publisher": "ACS Information Age",
-     "type": "trade",
-     "date": "2026-07-30"
-    }
-   ]
-  },
-  {
    "id": "951cde16fc",
-   "signature": "73fa98d1971f",
+   "signature": "81f9a8dc24f3",
    "company": "KPMG",
    "tracked": true,
    "industry": "finance",
@@ -6551,7 +7188,7 @@
     "Cost cutting",
     "Weak demand & market conditions"
    ],
-   "summary": "23 reports from Reuters, Australian Financial Review, Bloomberg, HRD Australia and others; hundreds of jobs reported. Key headlines: KPMG axes 500 staff, spares audit culprits | KPMG to cut almost 400 jobs after audit leaks scandal | Scandal-hit KPMG Australia to cut nearly 400 jobs, warns of difficult market",
+   "summary": "24 reports from Reuters, Australian Financial Review, Bloomberg, HRD Australia and others; hundreds of jobs reported. Key headlines: KPMG axes 500 staff, spares audit culprits | KPMG to cut almost 400 jobs after audit leaks scandal | Scandal-hit KPMG Australia to cut nearly 400 jobs, warns of difficult market",
    "summary_method": "headline digest",
    "links": {
     "website": "https://www.kpmg.com"
@@ -6673,6 +7310,13 @@
      "title": "‘Our failings’: KPMG boss on job cuts, trust",
      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOMURZR0FfcFhVX0NXUGIxcXVoMU91VVJaWjdDZWRTU0ZsWHhhdWZUeFJHV0tIZG5zZ2R2ZnY1TzRRQ21XSUUyc2RweExJcF9PaXVUR0dUc1FLT05aUHBSUVA2bmxjWXJWVE1xYzlyNXBVZWNEQ0FQb2l2OXRPbnVSanRRR3l0ODlxOGlZU2RqWlNTaDBXLUdxWUlGelg0UlR6eTBRdWpOQUw5cmV6dkNBTmZVYW53SWJuR2tvaEkzeXpkZndKS3ZScU5zNzI4aWpaczJVdnlyOGlzNmIyYnZ6cG9ERXNMVkZHNkJQY0d0TkdFaU5tdFlyVm40ejFNWUJx?oc=5",
      "publisher": "The Australian",
+     "type": "news",
+     "date": "2026-08-24"
+    },
+    {
+     "title": "KPMG slashes staff as ‘challenges created by our own failings’ start to bite",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNTVRRkk4QkEwUDAxZmtXZGhZemZ4R0Zmb0dzb2YtWDQ1VFQ4NndMVjVxOVhmdnhNS1dpTmd6QzEtdzRrYjFXUExyYmpXODNjdDhCcE13Z1VPS3A5YnpWWk82WnFmTFpJT2hvTG9ZWHZqaTFySGljT25nWENJdE9KVXhuanQtdkVuTDZDU3VFNXd4cWxrYXpkX3k3SkZtVTNsZThuVkhHcHlWcEY2Q2tZSDd6R25TMW1ROHNKcFFMdTRoTEM1VHN6dnpyY3lhM3FQNHd1WDNJUU4?oc=5",
+     "publisher": "WAtoday",
      "type": "news",
      "date": "2026-08-24"
     },
@@ -7010,13 +7654,13 @@
   },
   {
    "id": "67455fe822",
-   "signature": "f93964398cd7",
+   "signature": "9a1c7ef6da78",
    "company": "NAB",
    "tracked": true,
    "industry": "finance",
    "date": "2026-08-21",
    "month": "2026-08",
-   "last_reported": "2026-08-21",
+   "last_reported": "2026-09-08",
    "jobs": null,
    "jobs_note": "not reported",
    "states": [],
@@ -7024,7 +7668,7 @@
     "Restructure",
     "Union response"
    ],
-   "summary": "1 report from Finance Sector Union; no job figure in headlines. Key headlines: NAB restructures and job cuts – FSU support",
+   "summary": "2 reports from Finance Sector Union, Australian Financial Review; no job figure in headlines. Key headlines: NAB restructures and job cuts – FSU support | NAB sheds senior bankers as corporate, insto bank restructure lands",
    "summary_method": "headline digest",
    "links": {
     "website": "https://www.nab.com.au",
@@ -7038,6 +7682,13 @@
      "publisher": "Finance Sector Union",
      "type": "union",
      "date": "2026-08-21"
+    },
+    {
+     "title": "NAB sheds senior bankers as corporate, insto bank restructure lands",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOFo4THFfTUVPVjFjUmRXX1NIem5yYW85bDlwVGU2VHhWSkdNQkNYVXM3N0tWMVpnNnMtbVkyal85eFphQkFEbWdqRVJlelZIMXA5alRFS0p3Qkp2bjdtY3ZIakVfdER5WjZ6ZTJXTlR5bUhvWlJvcmhiQlFzN2IzNDdiaVp3Qmo1THhwTTUzWk1pYURaaHB5N3FHdHRPVEZJZGpGNzhldjdQaVluZHJ0MDBIV2M?oc=5",
+     "publisher": "Australian Financial Review",
+     "type": "news",
+     "date": "2026-09-08"
     }
    ]
   },
@@ -7195,14 +7846,14 @@
   },
   {
    "id": "5d12601dda",
-   "signature": "7f2e9cb8939d",
+   "signature": "d98c082289f1",
    "company": "ANZ",
    "tracked": true,
    "industry": "finance",
    "date": "2026-09-12",
    "month": "2026-09",
    "last_reported": "2026-09-29",
-   "jobs": 400,
+   "jobs": 3500,
    "jobs_note": "figure from headlines",
    "states": [],
    "themes": [
@@ -7211,7 +7862,7 @@
     "Restructure",
     "Merger & acquisition"
    ],
-   "summary": "5 reports from The Sydney Morning Herald, HRD Australia, Australian Financial Review, news.com.au and others; about 400 jobs reported. Key headlines: After axing 3500 jobs, ANZ chief’s grand plan has a long way to go | ANZ slashes 400 jobs, ominous trend emerges | ANZ restructures 400 tech roles as Matos pushes offshoring",
+   "summary": "7 reports from The Age, The Sydney Morning Herald, HRD Australia, Finance Sector Union and others; about 3,500 jobs reported. Key headlines: After axing 3500 jobs, ANZ chief’s grand plan has a long way to go | ANZ slashes 400 jobs, ominous trend emerges | ANZ restructures 400 tech roles as Matos pushes offshoring",
    "summary_method": "headline digest",
    "links": {
     "website": "https://www.anz.com.au",
@@ -7219,6 +7870,13 @@
     "linkedin": "https://www.linkedin.com/company/anz"
    },
    "sources": [
+    {
+     "title": "After axing 3500 jobs, ANZ chief’s grand plan has a long way to go",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSlViNTBRRXVYX0Fwc3ozUXAwS3dQSjM0SExBbkc3WDNsaTRseERfNlNSX3otMTBPTzI4WWpSM1NNUDJ5aXBLOEkzX2l0LVc0YUFCNGNRWkFEY2pYdmlRWTNLS2M5MTc1VnM5TnhIcmN5T3JTcGdSZWlJQVllaU9GSTNodFlzZDRweUNYU2dKaUhuMjVNbzFaeHBLQXA0LUgtQkJtVlJZMnlhU0JmS2xyZjlZQXBhR3llOUF0eGpheV9jNndvYXBZLXY3QQ?oc=5",
+     "publisher": "The Age",
+     "type": "news",
+     "date": "2026-09-12"
+    },
     {
      "title": "After axing 3500 jobs, ANZ chief’s grand plan has a long way to go",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZkdQbUowd2dlelhnclBIQmpBcG1XUGRpX1Q3em9zRURfcnhzOVo1cXNFVVZxaUNTWEt5SkxpQmVIVy1mZ3FmSFh3c05CN1U4TWZ6eGtmTTJ5RHR6ckVtZ3k2TVB1bUtZVENmNExwb0ZJc0cxa1JSM0gtOS1DcFQ0cDBoclhieGdFZXVFQ3ZZYldkRTFucDAzV01XckxmV0ZoWTMzeHBOZVNwQzJMcXZtYktRc043TVhLSmVUcVNZMFhwUE9WWDNV?oc=5",
@@ -7232,6 +7890,13 @@
      "publisher": "HRD Australia",
      "type": "trade",
      "date": "2026-09-16"
+    },
+    {
+     "title": "FSU consultation sessions – ANZ Group Technology restructure",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORmc3SmVhOWZQVFpBd0ZWSVdadHRaNjd6bTVDYTJxcVZLWHZFOHREdVRiV0xoLVQtU2g3cHo4azNrNzJRMVhlb3ZfcXM2VEp5cDZHTG9pT1pMZExqcS15YTZHemJDYjY3NEhPYXJDQ1d5ZlBZcmRjR2RCV3I1TjVpSjQ0dVh6X1B4VVJ1dDVmQQ?oc=5",
+     "publisher": "Finance Sector Union",
+     "type": "union",
+     "date": "2026-09-23"
     },
     {
      "title": "ANZ restructures 400 tech roles as Matos pushes offshoring",
@@ -7286,7 +7951,7 @@
   },
   {
    "id": "6b29b57da7",
-   "signature": "a01d356a23c0",
+   "signature": "c837d829c8b0",
    "company": "Commonwealth Bank",
    "tracked": true,
    "industry": "finance",
@@ -7297,9 +7962,10 @@
    "jobs_note": "figure from headlines",
    "states": [],
    "themes": [
+    "Restructure",
     "Union response"
    ],
-   "summary": "5 reports from HR Leader, Finance Sector Union, InvestorDaily, ACS Information Age; about 230 jobs reported. Key headlines: CBA faces union fury for cutting over 230 more jobs | CBA reportedly culling more staff as workers dispute negligible pay deals | Further CBA job cuts highlight the need for a stronger Agreement",
+   "summary": "6 reports from HR Leader, Finance Sector Union, People Matters ANZ, InvestorDaily and others; about 230 jobs reported. Key headlines: CBA faces union fury for cutting over 230 more jobs | CBA job cuts surpass 1,000 as 232 roles face restructure: FSU | CBA reportedly culling more staff as workers dispute negligible pay deals",
    "summary_method": "headline digest",
    "links": {
     "website": "https://www.commbank.com.au",
@@ -7319,6 +7985,13 @@
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQVpfd3VVRUxqdGJPTXh4NzJKb1FaU09pQTJyNTNzZHdqVms3RDNyQWtYQ21INjVHcklPYldqNmhCdm5WUXB6d1ptek82YnBXMjhIeEUwclNWLTZ5WHplcVBjdnJGMmtLY0lydUw5WHR3QkJwRTU0SjR4N1lXbFBOUngwamtqbElBTXJxcGs1eFFPU0NJSWtN?oc=5",
      "publisher": "Finance Sector Union",
      "type": "union",
+     "date": "2026-09-23"
+    },
+    {
+     "title": "CBA job cuts surpass 1,000 as 232 roles face restructure: FSU",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM1Z6ZVdINWd3MnlBbjRpSWxoazZTY3U2UjV0ZHN0ZXM0NF9BZVAtMzRYM3BvSF9JVWwwZ2J0V2U0cWF1bFR5NWpLd2c3TFAtVGpLRTcyQmNZSm9wQUVuVTBJQjdNREJrbzRRQWdoa2tldXk4MVVDNFRkaUhUNDRLVnFQTUQtb190WGUtQy1KZFdDTTZkbWU1UWFKSG9JRG41MnhZTlFLYkRITkYwWHFzc29USHNFbGFLdGh3bnBkR2F2dXc?oc=5",
+     "publisher": "People Matters ANZ",
+     "type": "trade",
      "date": "2026-09-23"
     },
     {
@@ -7346,13 +8019,13 @@
   },
   {
    "id": "4413e511b3",
-   "signature": "bb123a50c4bf",
+   "signature": "d8bb78fb1c10",
    "company": "Bendigo Bank",
    "tracked": true,
    "industry": "finance",
    "date": "2026-09-18",
    "month": "2026-09",
-   "last_reported": "2026-09-23",
+   "last_reported": "2026-10-01",
    "jobs": 140,
    "jobs_note": "figure from headlines",
    "states": [
@@ -7363,7 +8036,7 @@
     "Offshoring & outsourcing",
     "Union response"
    ],
-   "summary": "3 reports from Finance Sector Union, Australian Financial Review, HR Leader; about 140 jobs reported. Key headlines: Bendigo Bank to slash up to 140 jobs as outsourcing ramps up | Bendigo Bank Customer Care and Operations job cuts – FSU meeting and support | Bendigo Bank cuts could hit Adelaide workers hardest",
+   "summary": "4 reports from Finance Sector Union, Australian Financial Review, HR Leader; about 140 jobs reported. Key headlines: Bendigo Bank to slash up to 140 jobs as outsourcing ramps up | Bendigo Bank Customer Care and Operations job cuts – FSU meeting and support | Bendigo Bank cuts could hit Adelaide workers hardest",
    "summary_method": "headline digest",
    "links": {
     "website": "https://www.bendigobank.com.au",
@@ -7390,6 +8063,13 @@
      "publisher": "HR Leader",
      "type": "trade",
      "date": "2026-09-23"
+    },
+    {
+     "title": "Bendigo Bank cuts – your redundancy, redeployment and retrenchment rights",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUHpXdl9GbTJCU0cyUGIzWHNEZXk2SDF5V1M2eGpROGNNY2o0QVgtNUc4bWs4ZXNSQW9aS1pEdzlvNXlIU2J6UzloOFVCclpCdDlaaGNnOHE5UHdzRXkzR0dPcUZScWxLeGlCd0NyY3dVQnNXVlJDYXBHb0JkellUc0w3YUFrcXlRQm1oM3htYWY3NEJrVFp5Z2hrcWlNSkU?oc=5",
+     "publisher": "Finance Sector Union",
+     "type": "union",
+     "date": "2026-10-01"
     }
    ]
   },
@@ -7454,7 +8134,7 @@
   },
   {
    "id": "c25324af33",
-   "signature": "d521cb6634fc",
+   "signature": "168aa203f92f",
    "company": "Westpac",
    "tracked": true,
    "industry": "finance",
@@ -7470,7 +8150,7 @@
     "Restructure",
     "Union response"
    ],
-   "summary": "11 reports from Finance Sector Union, Australian Financial Review, HRD Australia, HR Leader and others; about 140 jobs reported. Key headlines: Westpac to cut over 100 jobs in Catalyst restructure | Westpac Axes 140 More Roles as Australia Bank Job Cuts Intensify | Westpac cuts around 140 jobs in fresh round of redundancies",
+   "summary": "17 reports from Finance Sector Union, Australian Financial Review, People Matters ANZ, HRD Australia and others; about 140 jobs reported. Key headlines: Westpac to cut 102 jobs as Catalyst programme triggers workforce restructure | Westpac Axes 140 More Roles as Australia Bank Job Cuts Intensify | Westpac cuts over 250 roles in latest restructuring phase",
    "summary_method": "headline digest",
    "links": {
     "website": "https://www.westpac.com.au",
@@ -7490,6 +8170,13 @@
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQXzlOYkFvNmJJOUVDMWRQaGp1YURvR1VRQjkyT011WW1YSkhvaUZVWnc0WnZMMDNKSWxBYjJLTVRLaTY4WTlQTU5iSmwxYWpRNHFUZ3Y5d04wdmRsVGZELUV5aGpvNG93bWVNT09oRU9CeGhPRWpIeG5qMC1uUGJvQU42T2ZPWEJBZ0hBSXY5aURnaUxGX0hTVFZYQ29weWZOZEo0d2xLTmRCQk1XZ0FhUVJaa01YQXhZUnVwVkxRYkpGN1JiT3hv?oc=5",
      "publisher": "Australian Financial Review",
      "type": "news",
+     "date": "2026-10-11"
+    },
+    {
+     "title": "Westpac to cut 102 jobs as Catalyst programme triggers workforce restructure",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSGhyOUM5dVFhQVI2bVh1bTVaWTh4YjBTbWVlMGZ4blBsY3dSVGJVVFowR3pCTWNta3ZUejU4OHRqT3dmc1Z2NW5DMjNoQ1lJUFU4YUNlazN6a2x4VlpjTmZEaEpuaWxZalMtZVdPLWQwbk5qS3ExMGdxVU1pZE1FM05aRjJHbXl2anlJdVhRWmYzQWZtTFBLdWVPS1c1VENPVWw2WkNFN0V6a0drb05SM0lUOTJXejRWUUllYnVYcUJlX2FweWNpYWg4T1l4dlYyYmc?oc=5",
+     "publisher": "People Matters ANZ",
+     "type": "trade",
      "date": "2026-10-11"
     },
     {
@@ -7521,11 +8208,39 @@
      "date": "2026-10-21"
     },
     {
+     "title": "Westpac to cut hundreds of jobs",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFSEJUdjZ0OGQ2V3gwT3NHR3U3Y0J2NmtJb0NPN2tCUF9EUzNzeWdoaDFESlJEUncyVk5mdE9ORUZ1UENaSlRHaDFYQldzaHJfUGFxLW84V2ZTQUZhSUF3UzBHUjNFOFBCOVdobndwS3E0TjM3eGdLTTFWUC1VdTQ?oc=5",
+     "publisher": "HR Leader",
+     "type": "trade",
+     "date": "2026-10-22"
+    },
+    {
      "title": "Westpac's latest job cuts not AI-driven, spokesperson says",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQmxqOVBrSGRvRWl3QzktTzZ3YnVZSWUtVkhtbVZsNWc5MHpOaU8yTmpJUUp4OFBIcHd6SUVaZE5Fb3lOWFJlOHNPaWM0NWZxT0tsdWlqb3dkMmREM2xybGxFLW5tQkhndmw4MFUtUUNrMUJDUkZfcWNzNG1zOEpuX3ZLcjNCYU4tbTdyS1RBVWRrUVJGSjEwTjh2YnhybUlZakpCeGZveEpsSGV3MWl0emNBakNldw?oc=5",
      "publisher": "Reuters",
      "type": "wire",
      "date": "2026-10-22"
+    },
+    {
+     "title": "Westpac redundancies exceed 250 as union raises concerns",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSG1rYlhjZGN3UEhyM2hGb3ZTc3FaeVE4OWVsR2pUR3hqd1ZzQW1pcnJvQlFCTWk1ZGRURVRMMGM5QXQtN0JTc2lYTEEwUWs2YTVWblhvMUk4U3VjcHhPYnUxb3FEbDIzRVdBbHlYbmZENUZZQmVlckhYSGtEbk1zdWREaU05VG1DMEJLUnhGZTZrVDFk?oc=5",
+     "publisher": "InvestorDaily",
+     "type": "trade",
+     "date": "2026-10-22"
+    },
+    {
+     "title": "Westpac announces more job cuts, revealing true intentions with Catalyst",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUW1QNXZPTjR0b3VDbzd6eVE5UkdvQUNac0k4YlFIRGZYcDhaZDdXbUxkNjlqM0FHNnFzMllNclRudmwtWkVKMTRDSzN5TzNHc0l4LU1FdUJhSjNDOXprMi0wZEVyWjFzOUFGXzhFR2tFVVZJOVlnZzF2RURla3Btd3BpbHdldl9yVFpHQkNYTmtWZ2lKLThSTEg2V09sQzNa?oc=5",
+     "publisher": "Finance Sector Union",
+     "type": "union",
+     "date": "2026-10-22"
+    },
+    {
+     "title": "Westpac cuts over 250 roles in latest restructuring phase",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYWtRN2JVX2FOOHhKTXJTVlI1NGFpYjhIVXpWeTNzUXhfMzVHeXF3RXdVWDk0NWhqZm1Bc0RqSEJOaHE3QXEwTS1KbGNtcDJvZjk4bkV3bjY3THVpalMxczV2YkE1eUNzU2JVNWpsM19BeHhpR3JId19LNXd2X1gtNjZNZE1fOHZUN0xvVmJFSXc0Z2VrN3FKSWgyeXVZeEZlazZkRXFTZno?oc=5",
+     "publisher": "Retail Banker International",
+     "type": "trade",
+     "date": "2026-10-23"
     },
     {
      "title": "Westpac cuts around 140 jobs in fresh round of redundancies",
@@ -7545,6 +8260,13 @@
      "title": "Westpac’s rolling job cuts near 300 positions as banks swing axe",
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMjF3d2FYa2w4YjV3MzNZb2lBR2JlYTRyQnAwMnZtZVJGVzNDNTlJYmFoVk80UFBueDg1NGYyLWtXT3djSDgxZmFFTjVSYlhYXzZKeUE0Z1hNWjc2NWI5N3hhV0JsY0tJX0dvQ3ZGaER4YTRUTzVEMnluRmVXeG5jd3pIekdNWGNXX0t4b0E1MnRaTGd2YzViNU1kR1BDeXR0UVBUa3dCTExKb3lrbF83eUh3d2c4SlVLeVlqX3VHZnVSZnBTQ2tNTERNcw?oc=5",
      "publisher": "WAtoday",
+     "type": "news",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Westpac’s rolling job cuts near 300 positions as banks swing axe",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd29PR1RaTi1XMEM4NGRqS0NaaE9qY2pJeTFZVFI0RGxkWks4ekJUWXVsUml3Nl9Xbm5ZM1I3bS1rZ3cxb2loQWh4SEdWeTd0SnM3UkwyWk9CMTRVckF0WWoxdVB1eEZKeUpJX1BzUXZjdW1kQmJ5SjV0SlBmb1dwdGN3cE0xYWZnQWplQXcwVk1VRG5YT0J6eElHbi1KdjhNcDlLbEpidlVyY29mY2FPMWV0MEdGSS02cVEzdjdMazNvS243bW5kc2RB?oc=5",
+     "publisher": "The Age",
      "type": "news",
      "date": "2026-11-17"
     },
@@ -7709,8 +8431,55 @@
    ]
   },
   {
+   "id": "a117f20d4a",
+   "signature": "9e4bc0c9839e",
+   "company": "ASX",
+   "tracked": true,
+   "industry": "finance",
+   "date": "2026-10-19",
+   "month": "2026-10",
+   "last_reported": "2026-10-22",
+   "jobs": 2500,
+   "jobs_note": "figure from headlines",
+   "states": [],
+   "themes": [
+    "Restructure",
+    "Weak demand & market conditions",
+    "Energy & input costs"
+   ],
+   "summary": "3 reports from Yahoo Finance Australia, The Sydney Morning Herald, The Age; about 2,500 jobs reported. Key headlines: ASX Preview: Australian Shares to Fall Amid Middle East Tensions; National Australia Bank to Cut Up to 2,500 Jobs in Fiscal 2027 | ASX retreats as energy shares slump; Nick Scali tanks; Westpac axes jobs",
+   "summary_method": "headline digest",
+   "links": {
+    "website": "https://www.asx.com.au",
+    "asx": "https://www.asx.com.au/markets/company/ASX"
+   },
+   "sources": [
+    {
+     "title": "ASX Preview: Australian Shares to Fall Amid Middle East Tensions; National Australia Bank to Cut Up to 2,500 Jobs in Fiscal 2027",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd0dIQW56MDdiVWpsR2QtZEg2a2hJLVhzR2FQMllITGJVcGc1WlBudDBUbU4ySkNiem5kWnF0bF9ZeXEyM1FTREhMWXhVRUphSVI3cEJnT2dGSkVZRTlTV3pJRGlCcndMd0tyZHBiS1JVd2doUTlpT2ZFdkxpNXJlNVZYdmZiOTU5b1Q4?oc=5",
+     "publisher": "Yahoo Finance Australia",
+     "type": "news",
+     "date": "2026-10-19"
+    },
+    {
+     "title": "ASX retreats as energy shares slump; Nick Scali tanks; Westpac axes jobs",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOLVQyOU1tSW5KdU52X1BYWk9RN2MyLWZ3NDV0M2NEZV93M0ZMckQ5TW1BbjR6UV9hY0swMDg5bkE3cFBhZmRWTnZYM0NwNXpoSHozSG9xNnJidkVKRHgyUzRpbi1ScWlmVDVaVXhvSDlUTWVUYnd1bDV1MGRaQ09FUmd3Z1NPZGVwNDRoRTFJTGxmY2JHWjVac043TXRjeFRTa202QUhmSDRyX1hpdFp1SjZfSUJMbmFxWjJ2amdmQ2lfdEpvWFBKTV9sNzZ4R05EaWFTa0tWdXZEMXRXbnppeEk3Wm9MdzhkcVYySWhFX0lFTFppeTJpLUx3cnpCdw?oc=5",
+     "publisher": "The Sydney Morning Herald",
+     "type": "news",
+     "date": "2026-10-22"
+    },
+    {
+     "title": "ASX retreats as energy shares slump; Nick Scali tanks; Westpac axes jobs",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPQngzdzhEdkZYdWxiS215TmozN1FxSVJEY25pZGY5d09SUFdFS2lvM2piU3VyUEo2TjlTZnk1MFFSNEN1RDBqRkFLRHEyWVpMQXdWWG56RnFzcjJEUWFSVmtkUGxrS0JwN0ZWb2RKbzZHbGFoOW82Si1XZENzNl9RbDlDcTRScVBnYUV4c1M0aEtNbnBaMURERWRVdnlZQnY0a3pnVTBuWE51NE5WZGRoYnBWb3hOdm8xSFFYalNCc0dHT1dkTmcyTTdBMDlvVDB4b0xiZThQOHdzWVZwT25vMDZoY1lGazF4ZFRscEVLVnZQdWh4VjMyNlBQNVhQSzJhbXc?oc=5",
+     "publisher": "The Age",
+     "type": "news",
+     "date": "2026-10-22"
+    }
+   ]
+  },
+  {
    "id": "b55e2d0cc9",
-   "signature": "a65caf3b48cd",
+   "signature": "93a7c8cac8b3",
    "company": "NAB",
    "tracked": true,
    "industry": "finance",
@@ -7726,7 +8495,7 @@
     "Cost cutting",
     "Restructure"
    ],
-   "summary": "60 reports from Reuters, ABC News, The Canberra Times, Bloomberg and others; about 2,500 jobs reported. Key headlines: National Australia Bank to cut 2,500 jobs in cost overhaul as credit growth slows | NAB to Cut 2,500 Staff, Use Fewer Consultants and Contractors | NAB to axe 2,500 jobs as boss insists cuts are not about AI",
+   "summary": "72 reports from The West Australian, Reuters, ABC News, The Canberra Times and others; about 2,500 jobs reported. Key headlines: NAB slashes 2500 jobs amid ‘deeper’ banking shake-up | National Australia Bank to cut 2,500 jobs in cost overhaul as credit growth slows | NAB to Cut 2,500 Staff, Use Fewer Consultants and Contractors",
    "summary_method": "headline digest",
    "links": {
     "website": "https://www.nab.com.au",
@@ -7734,6 +8503,13 @@
     "linkedin": "https://www.linkedin.com/company/national-australia-bank"
    },
    "sources": [
+    {
+     "title": "NAB slashes 2500 jobs amid ‘deeper’ banking shake-up",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMjlxdWt1N3QwbFJmTHhiTTJSWklmaGJNLXhZTDdlamljb0xrTG5aZVFMWUhMdVJGRGRfaDFsQU03RGU1S2k4bWl0ZGFYSFhtdmh4em5sdkV3Sjk2R0RvTkQ5NDlpclAzYXl3SnJHaGhzV1pUTkI1a25GcFR0cFlkaU5wYURHYXNZcWpPd2JRV1c5ekJuZHZ4aTk4SlpVcUVVRHBHZ082WTNDZENFQ2huUEhJbVdFNWpWekdEQS01VXI5d28zbVNmXzBWLW52SlBQNTRNOHdqYnpGMEdp?oc=5",
+     "publisher": "The West Australian",
+     "type": "news",
+     "date": "2026-10-19"
+    },
     {
      "title": "National Australia Bank to cut 2,500 jobs in cost overhaul as credit growth slows",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPV1NXdDBPdHE1QktYQVlGcFhraENxRlVHbEFSczlSS1RrLUtVcmJWOTZaN0Q3azVjbnowbzg3ZFpHTTZsY3hSNlRHQklyV2tfZldwMFJpVVNkdjRsYzRCV2FHQmo2WkdXOTVRTGI1NWlHaFcyeDdySUhIMGJveGtjY0JydWdNRThLaUFtOE1qdDlHV3RWNGgxYXdwWlkxTVY2anhJRHBzalB5VVhPYXZXMG1RYk5zVzZ0c0xnNQ?oc=5",
@@ -7791,11 +8567,32 @@
      "date": "2026-10-19"
     },
     {
+     "title": "NAB to cut 2,500 jobs as bank moves to simplify operations",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZUklzQlV1YkJXdnpTMU9QRGJwblRNcFdrZ2xad3Z3cGVmaWswX3V4NEJjclJ2ZmZlSTVWVkVDeEstdHVTanppV0NzdXlyNDdDNnJKenlRSU82YnpMUThDVHg5d2Zoa19KU3R2eWt0M0VlRlc3X2c?oc=5",
+     "publisher": "Yahoo Finance Australia",
+     "type": "news",
+     "date": "2026-10-19"
+    },
+    {
      "title": "Thousands of jobs to go as NAB announces ‘deeper changes’",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONFdRb21NcmFVenhJYnY5ZTF4TWJRbGFkR3RPaHRLUnh6aklTSW40V1B5Z3pTN0plSjR5LXhlcUFYck90VVVVMzd6T1J4U0V0SWlWTGg5Y1Iyck11dWpGQkQ4aGx4QUlmaXF0aG1CbHlXMFBxam5DSGhMcEc2LXVvUTJWd05VM1Uyd3Y3cGotYTZ1bXVoUmI1cTQzcFliaTg?oc=5",
      "publisher": "7NEWS",
      "type": "news",
      "date": "2026-10-19"
+    },
+    {
+     "title": "NAB to slash 2,500 jobs",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNa3J3WWFMRHdwWU0wTkVOU1QxLVEyYVJqM2V6LWJfVE5UcU9MTUNyT0FvaE54RU9JeDc4UzRvWVlMT0NSTE5MMnh6TmdSUkJRa3pFdVd6MUJTSmVPcTZyT0V3WWdzLUdnQVdVbnFzM1RORVBjVi1GdmY1eWFzaE8taW8xUnhGSFI1a2tr?oc=5",
+     "publisher": "Australian Broker",
+     "type": "trade",
+     "date": "2026-10-20"
+    },
+    {
+     "title": "NAB to axe thousands of jobs in massive restructure",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZEl6SXNfczl3ZXJTenpqRmh6VGJYVDRobWtoeUxhTU54SVRmd1o3SDVXVmRtclVrSHp4a2ludUdzNmVXT0JVWGRxY19CRGtDSGljN0xFVDhWMHRXOG52SlEtbHRpLTBrNUlDbHZZcTZzczFrV0xBSnN2Z0NKdWNXaTVVM1Z4MUtCM1B6RzE1LTJBUnh2dklUVEh0Y2lxUEZUN21pQWFUaw?oc=5",
+     "publisher": "The Sydney Morning Herald",
+     "type": "news",
+     "date": "2026-10-20"
     },
     {
      "title": "NAB job losses: The Grinch is stealing this Christmas from NAB workers, AI comes next",
@@ -7889,6 +8686,13 @@
      "date": "2026-10-20"
     },
     {
+     "title": "VIDEO: Why NAB is cutting 2,500 jobs",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMjV3bFpha0hVb1h4RHFaRkdLNmdmcC1YVmFWcnpMQjJTYl8wRExtWFJOd3Q3MG81T3l0RGxDU21meG9EYmI3NTlNYWFnbkJTdU5RblNhYVc4YkxMX1l1OUw4RHdGOXYtYzJTbVVGbmhBLTMzenB2QmFvUzY5eHNzTzVseXc3UG11Wk1MNTJBUVVJUXRya3Bkc1JaanBjbjhpdHc?oc=5",
+     "publisher": "ABC News",
+     "type": "news",
+     "date": "2026-10-20"
+    },
+    {
      "title": "We’re ready to fight NAB’s devastating job cuts – FSU info and support",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdVhkNUczVHdYaHlOSXJGNGhPMmVQeFlPYWIxbUZJWVppWnQxR0JtS3lwOTlUSFdEMmExcWFfbzJWMVFwaHN5Zm4xYUYzNGk2Y0lvUUo4Q2I1WXU5VksyNURhVzBVamxITVpxTG9lSzJHTlltV1l0ZlVHai0tUEtwT0hfOUU3ajMxbFJsLUVUYUQtaFgzbWpMemZ3?oc=5",
      "publisher": "Finance Sector Union",
@@ -7907,6 +8711,20 @@
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVmhRWGtiR0hxRWdtcElPRTVNREo0Tkh0VnhlRjhOS3RfcUdRc0I3NGZGOE5teXFXWHVDeW1qWG9FbkswQjZRTWRhVUpGbkZWSGRnYVRUUTJ6TFFIRUJTTFBNdk15TWlUYU9pNWptM3RXZklaVFUxMnpWbEdzY3ZaYVpDRFRneUw5RXpSS0dSZ0FET1VqcnhlMW1KUXNXblFQQUhjMzdQSy1uYmpEV1U1TDFwcXJBUGFCVUdVYmlpak8?oc=5",
      "publisher": "Nine",
      "type": "news",
+     "date": "2026-10-20"
+    },
+    {
+     "title": "AI or the economy? Either way, NAB job cuts a canary in the coalmine",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSGJtc2lPRjVKQUxfa2hEVjRQbHlRajNneHVOUXNCWXA3OHg4UWdFMmVObTlDQzk3cWd5RVBJQmFub0FSR3BOYmVmNG5vNVlWUnZqMkZXZXB6LURkNmpYVzJRNXNoRHd0MXZTdENuX0hKT3p0cHNPV1UtV0ZfV0JkcGlIMEs3RUZsOUV4TjdSVmtIXzhvZ2dZNVVFTFRGc2syMHh1bTJ4TzNySjZZNmlFNjZ3dU9IZw?oc=5",
+     "publisher": "Australian Financial Review",
+     "type": "news",
+     "date": "2026-10-20"
+    },
+    {
+     "title": "NAB shares slide after announcing plan to axe 2,500 roles",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWWp3bW9peTI1emwtdHF1UHItM2E1QU9ReFJXa2ZBQWtGbkFBMGlDbzZ2ckVycXlHYmx0bERTS05jUTZIN0FrSnJuQWQyQjQ4dlRoVTFUeDBMY0JfRk5Pa3VsWGJGMnFFaEwwMFl0S05COUlnQjVJc1lTLVZUMHNjX1R1WklHbGtBSER1dTVEWFZEVHRjMkloVXcycENvVVBwcGdfNEpsbXZtc1F6RndQNTdOTTJXbjY5WGlrZ1dDS1dlR3k5RnpNamxBVW4?oc=5",
+     "publisher": "Capital Brief",
+     "type": "trade",
      "date": "2026-10-20"
     },
     {
@@ -8001,6 +8819,13 @@
      "date": "2026-10-28"
     },
     {
+     "title": "NAB Ventures' future in doubt under Irvine's mass restructure",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOa2wwcGVUZHdMcFQyMWJkYTRqZDhPUEd3VkZrUnVwWWN6dldsNFF6VV9sWEFFcjF4bVNCVFJCYWxQTGhVVUxFWlN0R1RPd3ltZmFZMktzUW5wSlB6OXJmQUMyQTVUYmgyUGx5TlA4Y0ZmbzBxY2FBeXVqdEtwYnNWUVpRWEppTHk2aXhSUWZiRTM5UktOSFJBejJLTFhPNmFsOHVsaFRJM2syUy0zTV9INHM5cjdKcE9SZUI2M3I5VFlwSkpFaFp1dDFZbHJteEk?oc=5",
+     "publisher": "Capital Brief",
+     "type": "trade",
+     "date": "2026-11-02"
+    },
+    {
      "title": "NAB backs down: no forced redundancies before Christmas",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVjA0SDJuUXBTUTgwc1Zubm1kdVZPYnZVRkExeUh2SERWcjZGejB6Z0sySk1zNnFjdlctSnJGS0htUWU5R0RWTVEwd00tVkRIS1ZXX3dJZ1JMZjFjZk9id0VGelB3SzZ0SW5hTWRtT1RVTXM3WllnYXFMdGJyV0VUdWZmM09LVnhCOFE?oc=5",
      "publisher": "Finance Sector Union",
@@ -8012,6 +8837,13 @@
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeFNmczlqZGZydnVmcDF5bG9UbGtkc01VZUVjQ0JKM3gxT2NsS2hFUTBtcUNoTFA5b2Q5X0l0dnE0dlZ1WGFkb05HVk5tVGsyTDQzdHF4ZG12OXRVWUJuTmlzT0c0ZHZHTXlsd2I1UHdWaWN3X1dVaHFkY1M2TmFLQnl6MFB4ajhLMlRwdzNvOG1hM0xCMFFicmxteDYwSTBuek56Tm01R1U1RTJwN3l0UGRCUkVXcllISmtqOA?oc=5",
      "publisher": "Australian Financial Review",
      "type": "news",
+     "date": "2026-11-04"
+    },
+    {
+     "title": "NAB backs down on redundancies before Christmas, delays to 2027",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVmI0TXpOV1ZBdVl3a2daOHpyWHVXeXo2WGdyWUNkSVVaeHNHSHl4eGM5NzdQRlBub3Zyd0c3clBUcHFTVmJYaW9KWGdtZ1hobHBfaGdkeXhTVHFWblpFWTBoX1NqVHdoQ0lLVXlSQldla2tOOGxad255emFwNXlUbU1TYm1mWGRvMTVIRHpsaE50algwVWJFckNQZ0lsR1U1cWxzY3Z3aWx3SkpmNGRaYVdyMWF6YThtbmRiQm1jdGVlckQtQlpR?oc=5",
+     "publisher": "HR Leader",
+     "type": "trade",
      "date": "2026-11-04"
     },
     {
@@ -8064,10 +8896,24 @@
      "date": "2026-11-23"
     },
     {
+     "title": "NAB mistakenly notified staff of redundancies with revoked system access emails",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUVlpQ1BnYzYyUGdVRE94NmJCS0hLLXBWOXkzUDRsaEtIUmMzVk51Q0lmRzVWZHoyVURBN0ZmX01tZFllRWc3S3ZGRFFwaHFvMG5Sdi16cE5jcTcwekphWE9MV0kxRS13WV9UeWF0dGRlQzFuRnE0emY5b1pXTDFIWkNKa2RUTXpvQk5DSXVIZHZtMUlEZVRGa1J4Z1ltY0p4anJPNUNNVnUwSVVzbzJwc0traGNuS3dTQnFueW5pUzduUTRoZkdxNE11Vm9IcE4yNmNYMTB4aXVYSDg?oc=5",
+     "publisher": "HR Leader",
+     "type": "trade",
+     "date": "2026-11-24"
+    },
+    {
      "title": "NAB 'very sorry' after automated email reveals redundancies early",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdFpjT0IybXo1dzNqNUk3dndNSFFQSHIzcXNSc0ZOaGN6Vy02cHVUcVZHVUpaUHVPQk9iT01EN3UzNmtxRnpWeDJkbjdWSW8wX1hJcWJTMTZrUDRKNWdJWmlNU24yN0JQVXBvZmFoX0dqS2lPQ0JxUUZoWV9PLXFGekhjcHBTVm82dW9MTE9jcUZlTGw0OGVvc3p5UHR2bHRGOTU4R1otWkZQRUpaMUY3eFRXZVlvekZBWGgyakc0U3UtVW5ONFg1eg?oc=5",
      "publisher": "HRD Australia",
      "type": "trade",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "NAB’s redundancy email debacle – where to get support and what we’re doing",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTllGZmU4MkFfNXlHcGdlTnAyeUpVZXpXdXQtTFlzQllvSng2VWtuV28zVnlRd1o2R3hSNlZYTUV0ZUZHRjI1dDhSME1EajV1WG4xaFhFdlAxMmhka0wzUDQ3NXZsVW1IVkVvamRna0hjdFU3UXZpakJ0LV9LNmdzcFh3ZlBKdDNtNXpGaVROM2UyTGk3ZHBUd1lfQXpYVkE?oc=5",
+     "publisher": "Finance Sector Union",
+     "type": "union",
      "date": "2026-11-24"
     },
     {
@@ -8141,6 +8987,13 @@
      "date": "2026-12-07"
     },
     {
+     "title": "NAB CEO ‘rattled’ by Instagram, job losses spotlight at AGM",
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPNnFIM296d1VFVVVQQ2JfcmhSWHJObWRxMkp0NEM4enp4SmJwMXF3VTlCZGUzamlZalI4Tll1aVBLQkJtczg5MDBWemxHVUNfQVF5bFVkdUFITElhZVJoYzltOUptS01iT2NQZl96N01ESVRCOHVCZFN1Q2Q1ZWQ3OXI2d2Q1WDJ5LW16SE56VmQxVUpPWU1UN0ZXRUtxNUM2ZFpVemNEY2FEY1VZdEIzelNnNTMxc3VMZXVoV01DT08wbHBiTFVPUmpSR2w2ZkdVUGszM044NnRfSEtZRm5sTmctSUtLejFGdlR2OG0tQ2JHdWJZWXhoejk2WWJNT0hlTHh3X1ZwY0pRMlp2U2c?oc=5",
+     "publisher": "The Australian",
+     "type": "news",
+     "date": "2026-12-09"
+    },
+    {
      "title": "NAB boss defends job cuts after cyber attack",
      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdG9idHdmMjNKdk1hX256RVNRaW5vbE9ibEUybXViNUF1bXpSUW1jYjJrMkJSal8wbF9DS1diZUg3Zlo3UXloWmtZUzUtWlg5dXk3V3FpZmw3TUZsNW9FWDZyZnNnUFZaUU10cV9FTXlsOWluYjZpMG1fbzY5SElZbzY3aXEyWXNGZGo3YUlWT0I3dU12TnJMaHNXMjdVc0dnNTVZekVLcnRZaU9yX2ViYTNxZlJsMmdjXzgxa185MTJObHB2STc2Z2hGZ0k3Z2Nib2NOYw?oc=5",
      "publisher": "The West Australian",
@@ -8157,41 +9010,66 @@
    ]
   },
   {
-   "id": "a117f20d4a",
-   "signature": "f0c4e9b75b7e",
-   "company": "ASX",
+   "id": "907f53d637",
+   "signature": "3062b2250899",
+   "company": "Macquarie",
    "tracked": true,
    "industry": "finance",
-   "date": "2026-10-22",
+   "date": "2026-10-20",
    "month": "2026-10",
-   "last_reported": "2026-10-22",
+   "last_reported": "2026-10-20",
    "jobs": null,
    "jobs_note": "not reported",
    "states": [],
    "themes": [
-    "Weak demand & market conditions",
-    "Energy & input costs"
+    "Restructure"
    ],
-   "summary": "2 reports from The Sydney Morning Herald, The Age; no job figure in headlines. Key headlines: ASX retreats as energy shares slump; Nick Scali tanks; Westpac axes jobs",
+   "summary": "1 report from Bloomberg; no job figure in headlines. Key headlines: Macquarie Oil Traders Leave as Bank Restructures Commodity Units",
    "summary_method": "headline digest",
    "links": {
-    "website": "https://www.asx.com.au",
-    "asx": "https://www.asx.com.au/markets/company/ASX"
+    "website": "https://www.macquarie.com",
+    "asx": "https://www.asx.com.au/markets/company/MQG",
+    "linkedin": "https://www.linkedin.com/company/macquariegroup"
    },
    "sources": [
     {
-     "title": "ASX retreats as energy shares slump; Nick Scali tanks; Westpac axes jobs",
-     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOLVQyOU1tSW5KdU52X1BYWk9RN2MyLWZ3NDV0M2NEZV93M0ZMckQ5TW1BbjR6UV9hY0swMDg5bkE3cFBhZmRWTnZYM0NwNXpoSHozSG9xNnJidkVKRHgyUzRpbi1ScWlmVDVaVXhvSDlUTWVUYnd1bDV1MGRaQ09FUmd3Z1NPZGVwNDRoRTFJTGxmY2JHWjVac043TXRjeFRTa202QUhmSDRyX1hpdFp1SjZfSUJMbmFxWjJ2amdmQ2lfdEpvWFBKTV9sNzZ4R05EaWFTa0tWdXZEMXRXbnppeEk3Wm9MdzhkcVYySWhFX0lFTFppeTJpLUx3cnpCdw?oc=5",
-     "publisher": "The Sydney Morning Herald",
-     "type": "news",
-     "date": "2026-10-22"
-    },
+     "title": "Macquarie Oil Traders Leave as Bank Restructures Commodity Units",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeUNGeXBzVVd4SEFsZy1yNE5DNUQxaFlfWWlnTE1KSW1rYXNBWDNyQjhRa0hRQzNXWUlRUENLMW9XVW5lenFmdUhtY1lkR01VN1FLWm5WMENyOTBvZzBlZ1BPRjJmc2k1WWMxbGhVWEo2Sm14aEQtZi1JNlpGZnV5RlRwenZCN2oxNkZ3R1dqQlExeDdhRG9IcXQwY3QxREtLWHFQbUdpODgweHRnX0NVYVE5V1RKQQ?oc=5",
+     "publisher": "Bloomberg",
+     "type": "wire",
+     "date": "2026-10-20"
+    }
+   ]
+  },
+  {
+   "id": "3f34f11a41",
+   "signature": "3b16f503efe2",
+   "company": "AMP",
+   "tracked": true,
+   "industry": "finance",
+   "date": "2026-10-23",
+   "month": "2026-10",
+   "last_reported": "2026-10-23",
+   "jobs": null,
+   "jobs_note": "not reported",
+   "states": [],
+   "themes": [
+    "Restructure",
+    "Merger & acquisition"
+   ],
+   "summary": "1 report from The Australian; no job figure in headlines. Key headlines: AMP takeover talks build as bank considers restructure",
+   "summary_method": "headline digest",
+   "links": {
+    "website": "https://www.amp.com.au",
+    "asx": "https://www.asx.com.au/markets/company/AMP"
+   },
+   "sources": [
     {
-     "title": "ASX retreats as energy shares slump; Nick Scali tanks; Westpac axes jobs",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPQngzdzhEdkZYdWxiS215TmozN1FxSVJEY25pZGY5d09SUFdFS2lvM2piU3VyUEo2TjlTZnk1MFFSNEN1RDBqRkFLRHEyWVpMQXdWWG56RnFzcjJEUWFSVmtkUGxrS0JwN0ZWb2RKbzZHbGFoOW82Si1XZENzNl9RbDlDcTRScVBnYUV4c1M0aEtNbnBaMURERWRVdnlZQnY0a3pnVTBuWE51NE5WZGRoYnBWb3hOdm8xSFFYalNCc0dHT1dkTmcyTTdBMDlvVDB4b0xiZThQOHdzWVZwT25vMDZoY1lGazF4ZFRscEVLVnZQdWh4VjMyNlBQNVhQSzJhbXc?oc=5",
-     "publisher": "The Age",
+     "title": "AMP takeover talks build as bank considers restructure",
+     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPWml4V1BLd1R4WVZ6UE9YZXFONUV6QlQ0TG1BTmNwQ1pabllYSTV4eEhvdFdwYmdwZnRYT2FBQlJIM2lYMHZEMXhNUU5PYlpxV2p3VldkQWxQVkZFUk55V1QyT2lmMVI2UjFJdmNDOHpVd2lRdjdnYWJMak1OODlUNGJrc092cVJ2c0haTWRHdVlxN2RKMG82SUtvNUg3d3hRaF9UN0xRVkJUaDlDNUpWX1AwVTZzaHJkM2NvaXhyc0ppZUhlT1lscTRaRW1ySzlldDI2R21CTm1qTEh5SlphbTJqTkh6SDFURmx5aGJFZVV6d1Jxb1NNb290ZGZuTmpKbU1rUGNUTUM?oc=5",
+     "publisher": "The Australian",
      "type": "news",
-     "date": "2026-10-22"
+     "date": "2026-10-23"
     }
    ]
   },
@@ -8242,6 +9120,73 @@
    ]
   },
   {
+   "id": "b080bbaffd",
+   "signature": "f5a30eff50d9",
+   "company": "ING Australia",
+   "tracked": true,
+   "industry": "finance",
+   "date": "2026-10-29",
+   "month": "2026-10",
+   "last_reported": "2026-11-18",
+   "jobs": null,
+   "jobs_note": "not reported",
+   "states": [],
+   "themes": [
+    "Cost cutting",
+    "Restructure",
+    "Merger & acquisition"
+   ],
+   "summary": "6 reports from Bloomberg, Retail Banker International, The Aussie Corporate, HR Leader and others; no job figure in headlines. Key headlines: ING to cut 400 wholesale banking roles, and we hear Australia is part of it | ING Plans 400 Job Cuts as Quarterly Profit Misses Estimates | ING Australia's wholesale bank having a major restructure, 400 roles to go globally",
+   "summary_method": "headline digest",
+   "links": {
+    "website": "https://www.ing.com.au"
+   },
+   "sources": [
+    {
+     "title": "ING Plans 400 Job Cuts as Quarterly Profit Misses Estimates",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVE8wbDM2WHg1aVc5VFc2UEJPa1BOS2pxU3VKaTlYMTJvSE51SDZFZ1dGUWNjRWRQV1N3VU5DUUhSalY3OHY0dUVabXFqU2s1RVVydTd6QVQxN2VOVWZEemMyR2wzaXZEYkp0Rmd6SktJRGdGVFVfNzFnZm44YlVnS2k5dzVSaTNobU1BUUtpelRiMG5ianJtcGU3YUNaLTdwSVY0UXVWeldVQ0hoQU9YSWdHZGU4QQ?oc=5",
+     "publisher": "Bloomberg",
+     "type": "wire",
+     "date": "2026-10-29"
+    },
+    {
+     "title": "ING posts €1.85bn profit and announces separate 400 job cuts",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc29ZX1l5YTJUR3VYWlRiaG95VjE4dkEyR0V3TXdGRDBUTUlEZHNIZUtNTW91VGxxQ1I0aUJwOGM0WXVXbENVRlJSNEFzV3Eza1M2U3lFS0RTT2JmTV95WDJRZmRnZlN1QWNkU0RjUnlpZGVNdXdWQ2JpNVZJYTcxc3p6ekFTNUY0aVl4OWZoVFhNRHIxSWtteGMyRndZdw?oc=5",
+     "publisher": "Retail Banker International",
+     "type": "trade",
+     "date": "2026-10-30"
+    },
+    {
+     "title": "ING Australia's wholesale bank having a major restructure, 400 roles to go globally",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSWJpd1ByRC1JbHY4enhyRFhyajJWQ1Z6SnhPMDZnSXVsRTNVNlQwSGI3OUYwRVdHUGFvLVNYcm1OVDRPc3pZdWVOZ3Q1WkdRYVpyQk15SVA4VE9kOVgxTnh3M1JlX1RKMmMtODQxLXpCUW42UUJXT1FZN19CU2JDRUNJZk8yY1hweXlPSEdSd0dOZGdWWFdPMw?oc=5",
+     "publisher": "The Aussie Corporate",
+     "type": "trade",
+     "date": "2026-11-05"
+    },
+    {
+     "title": "ING to cut 400 wholesale banking roles, and we hear Australia is part of it",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOakdtclRKcmx3M05fdHVSaTZPSlRjX1NFQi1yUWRQcWd2LUc5V0YtTU1fNnhQa3lYMmZNa3BSNFhES0lIWGNrcDJHWmNWcFRnWlF3dXNRckNrSHRzTjFZQU1fdUs5eERCQTVWWUtYVl9wdWM1WjlOOG5mbWZsYnZUSGFSMHBMTUloSkJZd2RSMDI1VDZCM1p5NElQZFM?oc=5",
+     "publisher": "The Aussie Corporate",
+     "type": "trade",
+     "date": "2026-11-05"
+    },
+    {
+     "title": "ING confirms restructure rumours, says speculation on staff impact is ‘premature’",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcVJyMzVHRGpsOXc5M0ZrUzBTcnVLRWVteWRpUTFsMG9SV3ctOEVuUjk2Mmc2ZERaNGVCTWxsbXJTUm9PVklMX0VLeUtzdUtlRlBlS3JlMlBfVDBqRUJIdnB6RGN6bDk0SDlUbkY4ZFV1ZE5DbkRCQVlSTXc2cmFqakowaU1pQ2VHbXozcWdubzFBVmd5eGhDTG1qbUdvY3pSSXJDLWJfQjItQUpMMnRGMl9IVTRXaXFlaFFRampn?oc=5",
+     "publisher": "HR Leader",
+     "type": "trade",
+     "date": "2026-11-11"
+    },
+    {
+     "title": "ING’s global corporate, institutional restructure heads Down Under",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdE93YXprckxiRktzTTYyRTB1OW1hc21sNXR0WThhWjZjU0NnZnR2WmRudjNwaW01anFmX2tMemZPUVg2NXNVaTZQNEU2WmZRay1fbXN5NlFHSmQ1SGJiZkh1WWFpUXAtcHNBNzU2ZUh2WVg0a0I1MDBXWDBKNF9jZzZWV1hkMFlPbmtLMDc5UUFlcEVUR2lSUGxVZE1zMUZEZDNtejVTS016aFZyY3U0MUVqUQ?oc=5",
+     "publisher": "Australian Financial Review",
+     "type": "news",
+     "date": "2026-11-18"
+    }
+   ]
+  },
+  {
    "id": "f4e19fb692",
    "signature": "aa22b095f13e",
    "company": "PwC",
@@ -8282,7 +9227,7 @@
   },
   {
    "id": "aa9073bf85",
-   "signature": "78702b823712",
+   "signature": "9e18e3a5d13d",
    "company": "KPMG",
    "tracked": true,
    "industry": "finance",
@@ -8295,7 +9240,7 @@
    "themes": [
     "Government funding & policy"
    ],
-   "summary": "17 reports from Nine, The Age, Australian Financial Review, The Sydney Morning Herald and others; about 230 jobs reported. Key headlines: KPMG to cut up to 400 more roles as government ban bites | KPMG to axe 230 jobs in Australia as CEO labels it a ‘necessary step’ | KPMG cuts 230 jobs as fallout from whistleblower scandal deepens",
+   "summary": "18 reports from Nine, The Age, Australian Financial Review, The Sydney Morning Herald and others; about 230 jobs reported. Key headlines: KPMG to cut up to 400 more roles as government ban bites | KPMG to axe 230 jobs in Australia as CEO labels it a ‘necessary step’ | KPMG cuts 230 jobs as fallout from whistleblower scandal deepens",
    "summary_method": "headline digest",
    "links": {
     "website": "https://www.kpmg.com"
@@ -8328,6 +9273,13 @@
      "publisher": "The Sydney Morning Herald",
      "type": "news",
      "date": "2026-11-02"
+    },
+    {
+     "title": "Shaken and stirred: KPMG partner’s lavish reno amid job cuts",
+     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOMnJwV3AydWhNZEYzYzY0NGRzYm5vVktYeDhma1hKcVZ0aV9RcUtaR2lKWWxwUE41LU9kX01CYVpWeEozU1ZsMjZfU2liM2ZSVEtiQUkxZ3YwZ0hUVWZlV3poTGJSbHFGWTEyNTdOQ1BYVFA5WGRCVTVoZzlPYUNuWUcxUU9SSzVNanA3UUd3VGxTSEdoRy1kT251QXlieFpVUkVTUWtPVjBNWkxGX0VXb2dFaUVqMnJsSWpUaG1wX2kyeTZsU0lpUDZib1E1VTdJWDc1NkdaUTAtN09LZzNUdjhsNmNrek10alZqdV80QkprX2UwOHVWM3dIcHZOdzZxTjh4MVNfOTdCNEtrVHk3Wg?oc=5",
+     "publisher": "The Australian",
+     "type": "news",
+     "date": "2026-11-04"
     },
     {
      "title": "KPMG redundancies hit 230 roles, mostly in consulting, staff told",
@@ -8981,34 +9933,6 @@
      "publisher": "HRD Australia",
      "type": "trade",
      "date": "2026-11-06"
-    }
-   ]
-  },
-  {
-   "id": "139882e469",
-   "signature": "ef3d1270acd4",
-   "company": "ING",
-   "tracked": false,
-   "industry": "finance",
-   "date": "2026-11-05",
-   "month": "2026-11",
-   "last_reported": "2026-11-05",
-   "jobs": 400,
-   "jobs_note": "figure from headlines",
-   "states": [],
-   "themes": [
-    "Merger & acquisition"
-   ],
-   "summary": "1 report from The Aussie Corporate; about 400 jobs reported. Key headlines: ING to cut 400 wholesale banking roles, and we hear Australia is part of it",
-   "summary_method": "headline digest",
-   "links": {},
-   "sources": [
-    {
-     "title": "ING to cut 400 wholesale banking roles, and we hear Australia is part of it",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOakdtclRKcmx3M05fdHVSaTZPSlRjX1NFQi1yUWRQcWd2LUc5V0YtTU1fNnhQa3lYMmZNa3BSNFhES0lIWGNrcDJHWmNWcFRnWlF3dXNRckNrSHRzTjFZQU1fdUs5eERCQTVWWUtYVl9wdWM1WjlOOG5mbWZsYnZUSGFSMHBMTUloSkJZd2RSMDI1VDZCM1p5NElQZFM?oc=5",
-     "publisher": "The Aussie Corporate",
-     "type": "trade",
-     "date": "2026-11-05"
     }
    ]
   },
@@ -9670,6 +10594,38 @@
      "publisher": "The West Australian",
      "type": "news",
      "date": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "067e1f397f",
+   "signature": "a8d926a7ca3f",
+   "company": "AMP",
+   "tracked": true,
+   "industry": "finance",
+   "date": "2026-12-04",
+   "month": "2026-12",
+   "last_reported": "2026-12-04",
+   "jobs": null,
+   "jobs_note": "not reported",
+   "states": [],
+   "themes": [
+    "Restructure",
+    "Union response"
+   ],
+   "summary": "1 report from Finance Sector Union; no job figure in headlines. Key headlines: AMP announces restructure – Urgent FSU info session today",
+   "summary_method": "headline digest",
+   "links": {
+    "website": "https://www.amp.com.au",
+    "asx": "https://www.asx.com.au/markets/company/AMP"
+   },
+   "sources": [
+    {
+     "title": "AMP announces restructure – Urgent FSU info session today",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUjRrbkQ4NS1YNTZEbTFqMjNaVGUxcTFZeWd5TGkzVmVaRExJOE5lek9YZEo5Z3dJWDg0VmRjcVZicmk3S3gxSzNIUmNxWnhzTmpPU3NJLU1lYlQtY0hZRVg5d1dBMHV0RzdYdElGQkFvRHUwa0V5TVg3Ym9EbTJSOUJjZl95eGhTNlZJ?oc=5",
+     "publisher": "Finance Sector Union",
+     "type": "union",
+     "date": "2026-12-04"
     }
    ]
   },
