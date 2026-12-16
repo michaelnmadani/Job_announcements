@@ -81,7 +81,8 @@ def load_registry():
     matchers = []
     for c in comps:
         for name in [c["name"], *c.get("aliases", [])]:
-            matchers.append((re.compile(rf"(?<![\w-]){re.escape(name)}(?![\w-])"), c, name))
+            tail = r"(?! (?:Uni\b|University|Park|Street|Harbour|Island|Fields))" if name == "Macquarie" else ""
+            matchers.append((re.compile(rf"(?<![\w-]){re.escape(name)}(?![\w-]){tail}"), c, name))
     matchers.sort(key=lambda m: -len(m[2]))
     return tax, {c["name"]: c for c in comps}, matchers
 
@@ -191,7 +192,7 @@ def build():
                 continue  # unknown employer, nothing tying it to Australia
             prev = last_fig.get(company)
             repeat = bool(jobs and prev and prev[0] == jobs
-                          and (date.fromisoformat(cl[0]["published"]) - prev[1]).days < 240)
+                          and (date.fromisoformat(cl[0]["published"]) - prev[1]).days < 540)
             if jobs and not repeat:
                 last_fig[company] = (jobs, date.fromisoformat(cl[0]["published"]))
             if repeat:
