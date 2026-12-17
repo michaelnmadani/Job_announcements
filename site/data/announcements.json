@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:57:15+00:00",
+ "updated": "2026-12-17T22:48:59+00:00",
  "industries": {
   "finance": "Finance, insurance & professional services",
   "resources": "Mining, energy & resources",
@@ -11,8 +11,8 @@
   "transport": "Transport, construction & logistics",
   "other": "Other / unclassified"
  },
- "article_count": 5171,
- "relevant_article_count": 893,
+ "article_count": 5221,
+ "relevant_article_count": 897,
  "events": [
   {
    "id": "6b0c1192d2",
@@ -9346,13 +9346,13 @@
   },
   {
    "id": "0ccb4d06ac",
-   "signature": "5d55d7cc0e29",
+   "signature": "02464488ff05",
    "company": "David Jones",
    "tracked": true,
    "industry": "retail",
    "date": "2026-11-03",
    "month": "2026-11",
-   "last_reported": "2026-12-02",
+   "last_reported": "2026-12-17",
    "jobs": 1500,
    "jobs_note": "figure from headlines",
    "states": [
@@ -9365,7 +9365,7 @@
     "Insolvency",
     "Government funding & policy"
    ],
-   "summary": "42 reports from The Age, The Sydney Morning Herald, The Guardian, HRD Australia and others; about 1,500 jobs reported. Key headlines: David Jones to axe more than 1500 staff | David Jones to Cut 1,500 Jobs in Survival Fight, Union Says | Checking out: David Jones cutting 1500 staff",
+   "summary": "45 reports from The Age, The Sydney Morning Herald, The Guardian, HRD Australia and others; about 1,500 jobs reported. Key headlines: David Jones to axe more than 1500 staff | David Jones to Cut 1,500 Jobs in Survival Fight, Union Says | Checking out: David Jones cutting 1500 staff",
    "summary_method": "headline digest",
    "links": {
     "website": "https://www.davidjones.com"
@@ -9664,6 +9664,27 @@
      "publisher": "The West Australian",
      "type": "news",
      "date": "2026-12-02"
+    },
+    {
+     "title": "David Jones collapse: Blow for staff ahead of Christmas as administrators close another four stores",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeno1bUlmZ2tXLVRPYUFEa2ZiekMtM0FONmItbnlucXBxVlpIN3FCZkRjcjg1NUJOMDM3S0lCS1FjNEVzTnRQbEg2NEJPQmFSSjhMNEQ1SG44UlRxaFc2dHRyTmtIVlVXQnRNZXJPRTNlQ2NseE5rU3AxNXVlYU1BdFFjemw3VU5ubjQ5U0dsSGtkR0h6NW9OSG0zckNGS2JnSDJqeVlYQXRHNW1wY2UwZThRVEcwN2o3TjFWQTJESjBhbjdFY3dQLUJpRlNlWVV6RGtKVmVYM1QtX1pDWGwxblJn0gHnAUFVX3lxTFBwOTJzWHFndExwM2Z5YkszNGl1X1pGc0RJbDNRQjhCcm1IaTFKZlp0NGpONUg4dTJPWWdpZUpxM0pQY1dHZWZyTGo1QTdVTWpmYzhnTnB4NmwzUjd6QXE0NTkzMnU2UXI2Tkt5ZHJOTTVZaWgwbEdfUWZUaVM2Y1UwSG14UzlnRnFMaWlubjZ4a0NWaHJHXzNYYkVmMUVxclg4Uk9xVnZGclpDY0ZscmhMSU8taC1PNjFQVVZiWlpIMFc1amdQNlVvUDZzeGQyMFdGUHg5NVMxTGdhYU5jV2JpalZOOXNRTQ?oc=5",
+     "publisher": "The West Australian",
+     "type": "news",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "Christmas nightmare: 450 jobs gone as David Jones Rundle Mall closes",
+     "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOSGVqUHJoeDNNUE9MTDV2ejFsbXVGMUt0c3JfTVZycUxhQUN3MVZlTkFvVkJJZWNUdUc4eDRqSUg4VDZodHBwS1l6VlF3el9EX1RhdUhMWVZRc2FJc2ViclRZWnp1cnF5YUhHdnhLNWF4ZS1PckZ5ZzYzT3p2eEVqS3JHQ3BlTWhaQW9waTUzankyVWtYVDBwQVZBWk5hS3BFQ2ZfTUI3Z0lLdzZ2cE9kUGRfOE1xbEJMbWMyWWw1X1h4MnRHUzI1U2k0ay1wZk5qVEw4THVNemVOckR1MjctN1VrYWVmSG1PeHQ4a0xsMF92S0pSNWxTZmJEa2ROZ0xOM3BvTldLTEZuLUFaXzhyZ1hsZGtIbG9zX0YtRDZaUk5Odw?oc=5",
+     "publisher": "The Advertiser",
+     "type": "news",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "More bad news for retail workers with further David Jones stores to close",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa1RZM0h1SFNaZnJYTHZCWHlnS0Y5Q01EV3ktTEZxbnE3LVVRV1NOemZJTkcxYTBCMVZEMXBxVUpIaWw2SUQtZzlsTGJDUEdtQzFlaXl3NndFN0pBS0pLVi0zRzYzM3NZeWN6dEZJeXZYM3N2dXJhQVVDQnVrZ0swTzFGalM1OUJUY0E1VlpxSHNHS1Q1?oc=5",
+     "publisher": "ABC News",
+     "type": "news",
+     "date": "2026-12-17"
     }
    ]
   },
@@ -10628,6 +10649,34 @@
      "publisher": "The Aussie Corporate",
      "type": "trade",
      "date": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "f71ce1f82d",
+   "signature": "259fcf3d6154",
+   "company": "University of Wollongong",
+   "tracked": true,
+   "industry": "public",
+   "date": "2026-12-17",
+   "month": "2026-12",
+   "last_reported": "2026-12-17",
+   "jobs": null,
+   "jobs_note": "not reported",
+   "states": [],
+   "themes": [],
+   "summary": "1 report from Illawarra Mercury; no job figure in headlines. Key headlines: UOW to cut more jobs despite calls to halt a process 'tainted' by ICAC evidence",
+   "summary_method": "headline digest",
+   "links": {
+    "website": "https://www.uow.edu.au"
+   },
+   "sources": [
+    {
+     "title": "UOW to cut more jobs despite calls to halt a process 'tainted' by ICAC evidence",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQblRpd0ZCc2hvRXp4Z01xTW5kcWRzMUhWTHFLWFhZRXQ0T2NwSkEyUlFFRWpOck43UjlOSjNfRVM3Wlg3NTNPbGIya1JLNnc2MWdzR0ljY0ZJVm1Uc1ZYRkthNTl6b0ttZWpPMWw0WEpKLXR3clNXYTctQmN4OHVxSFlEOHVwQ3RaQXFzS0hDb0Z5dGJZZEFKTVF1dkVKZS1telJMdWhiUmRxdXNl?oc=5",
+     "publisher": "Illawarra Mercury",
+     "type": "news",
+     "date": "2026-12-17"
     }
    ]
   }

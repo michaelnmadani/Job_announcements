@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-17T00:56:23+00:00",
+ "updated": "2026-12-17T22:48:08+00:00",
  "source": "Australian Bureau of Statistics, Labour Force, Australia (dataflow ABS:LF)",
  "source_url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release",
  "unit": "thousands of employed persons",
- "latest_month": "2026-10",
+ "latest_month": "2026-11",
  "regions": {
   "AUS": {
    "name": "Australia",
@@ -12,350 +12,356 @@
     {
      "month": "2022-01",
      "employed": 13293.5,
-     "change": 64.9,
-     "unemployment_rate": 4.16
+     "change": 64.2,
+     "unemployment_rate": 4.17
     },
     {
      "month": "2022-02",
-     "employed": 13366.8,
-     "change": 73.3,
+     "employed": 13367.3,
+     "change": 73.8,
      "unemployment_rate": 4.03
     },
     {
      "month": "2022-03",
-     "employed": 13388.8,
-     "change": 22.0,
+     "employed": 13389.6,
+     "change": 22.3,
      "unemployment_rate": 3.99
     },
     {
      "month": "2022-04",
-     "employed": 13449.8,
-     "change": 60.9,
+     "employed": 13450.0,
+     "change": 60.4,
      "unemployment_rate": 3.86
     },
     {
      "month": "2022-05",
-     "employed": 13487.2,
-     "change": 37.4,
+     "employed": 13486.3,
+     "change": 36.3,
      "unemployment_rate": 3.95
     },
     {
      "month": "2022-06",
-     "employed": 13580.6,
-     "change": 93.4,
+     "employed": 13578.4,
+     "change": 92.1,
      "unemployment_rate": 3.62
     },
     {
      "month": "2022-07",
-     "employed": 13592.8,
-     "change": 12.2,
+     "employed": 13591.1,
+     "change": 12.8,
      "unemployment_rate": 3.46
     },
     {
      "month": "2022-08",
-     "employed": 13668.1,
-     "change": 75.3,
+     "employed": 13665.2,
+     "change": 74.1,
      "unemployment_rate": 3.52
     },
     {
      "month": "2022-09",
-     "employed": 13675.2,
-     "change": 7.1,
+     "employed": 13673.5,
+     "change": 8.3,
      "unemployment_rate": 3.61
     },
     {
      "month": "2022-10",
-     "employed": 13716.3,
-     "change": 41.1,
+     "employed": 13713.3,
+     "change": 39.8,
      "unemployment_rate": 3.43
     },
     {
      "month": "2022-11",
-     "employed": 13783.4,
-     "change": 67.1,
+     "employed": 13793.1,
+     "change": 79.7,
      "unemployment_rate": 3.51
     },
     {
      "month": "2022-12",
-     "employed": 13780.7,
-     "change": -2.6,
+     "employed": 13781.7,
+     "change": -11.3,
      "unemployment_rate": 3.52
     },
     {
      "month": "2023-01",
-     "employed": 13802.6,
-     "change": 21.9,
+     "employed": 13802.5,
+     "change": 20.7,
      "unemployment_rate": 3.66
     },
     {
      "month": "2023-02",
-     "employed": 13839.7,
-     "change": 37.1,
+     "employed": 13840.5,
+     "change": 38.0,
      "unemployment_rate": 3.61
     },
     {
      "month": "2023-03",
-     "employed": 13930.1,
-     "change": 90.5,
+     "employed": 13931.0,
+     "change": 90.6,
      "unemployment_rate": 3.6
     },
     {
      "month": "2023-04",
-     "employed": 13928.6,
-     "change": -1.5,
+     "employed": 13928.8,
+     "change": -2.3,
      "unemployment_rate": 3.71
     },
     {
      "month": "2023-05",
-     "employed": 14015.4,
-     "change": 86.8,
+     "employed": 14014.3,
+     "change": 85.5,
      "unemployment_rate": 3.6
     },
     {
      "month": "2023-06",
-     "employed": 14024.3,
-     "change": 8.8,
+     "employed": 14021.6,
+     "change": 7.3,
      "unemployment_rate": 3.53
     },
     {
      "month": "2023-07",
-     "employed": 14026.8,
-     "change": 2.6,
+     "employed": 14024.8,
+     "change": 3.2,
      "unemployment_rate": 3.73
     },
     {
      "month": "2023-08",
-     "employed": 14103.5,
-     "change": 76.7,
+     "employed": 14100.1,
+     "change": 75.4,
      "unemployment_rate": 3.67
     },
     {
      "month": "2023-09",
-     "employed": 14097.3,
-     "change": -6.2,
+     "employed": 14094.4,
+     "change": -5.7,
      "unemployment_rate": 3.57
     },
     {
      "month": "2023-10",
-     "employed": 14157.9,
-     "change": 60.6,
+     "employed": 14153.8,
+     "change": 59.4,
      "unemployment_rate": 3.76
     },
     {
      "month": "2023-11",
-     "employed": 14203.6,
-     "change": 45.7,
+     "employed": 14215.9,
+     "change": 62.1,
      "unemployment_rate": 3.92
     },
     {
      "month": "2023-12",
-     "employed": 14150.1,
-     "change": -53.5,
+     "employed": 14151.7,
+     "change": -64.2,
      "unemployment_rate": 3.98
     },
     {
      "month": "2024-01",
      "employed": 14147.2,
-     "change": -2.9,
+     "change": -4.4,
      "unemployment_rate": 4.09
     },
     {
      "month": "2024-02",
-     "employed": 14252.3,
-     "change": 105.1,
+     "employed": 14253.4,
+     "change": 106.2,
      "unemployment_rate": 3.74
     },
     {
      "month": "2024-03",
-     "employed": 14230.7,
-     "change": -21.6,
+     "employed": 14231.5,
+     "change": -21.8,
      "unemployment_rate": 3.9
     },
     {
      "month": "2024-04",
-     "employed": 14265.8,
-     "change": 35.1,
+     "employed": 14265.7,
+     "change": 34.2,
      "unemployment_rate": 4.09
     },
     {
      "month": "2024-05",
-     "employed": 14293.3,
-     "change": 27.5,
+     "employed": 14291.9,
+     "change": 26.2,
      "unemployment_rate": 4.02
     },
     {
      "month": "2024-06",
-     "employed": 14315.0,
-     "change": 21.7,
+     "employed": 14312.1,
+     "change": 20.2,
      "unemployment_rate": 4.05
     },
     {
      "month": "2024-07",
-     "employed": 14374.5,
-     "change": 59.5,
+     "employed": 14372.2,
+     "change": 60.1,
      "unemployment_rate": 4.22
     },
     {
      "month": "2024-08",
-     "employed": 14410.6,
-     "change": 36.1,
+     "employed": 14407.0,
+     "change": 34.8,
      "unemployment_rate": 4.12
     },
     {
      "month": "2024-09",
-     "employed": 14450.8,
-     "change": 40.2,
+     "employed": 14446.8,
+     "change": 39.8,
      "unemployment_rate": 4.02
     },
     {
      "month": "2024-10",
-     "employed": 14454.8,
-     "change": 4.0,
+     "employed": 14450.3,
+     "change": 3.5,
      "unemployment_rate": 4.07
     },
     {
      "month": "2024-11",
-     "employed": 14468.1,
-     "change": 13.3,
+     "employed": 14482.4,
+     "change": 32.1,
      "unemployment_rate": 3.92
     },
     {
      "month": "2024-12",
-     "employed": 14514.8,
-     "change": 46.7,
+     "employed": 14516.8,
+     "change": 34.4,
      "unemployment_rate": 3.99
     },
     {
      "month": "2025-01",
-     "employed": 14546.4,
-     "change": 31.6,
-     "unemployment_rate": 4.12
+     "employed": 14546.5,
+     "change": 29.8,
+     "unemployment_rate": 4.13
     },
     {
      "month": "2025-02",
-     "employed": 14467.8,
-     "change": -78.6,
+     "employed": 14469.1,
+     "change": -77.5,
      "unemployment_rate": 4.07
     },
     {
      "month": "2025-03",
-     "employed": 14500.5,
-     "change": 32.7,
+     "employed": 14501.4,
+     "change": 32.3,
      "unemployment_rate": 4.08
     },
     {
      "month": "2025-04",
-     "employed": 14602.5,
-     "change": 101.9,
+     "employed": 14602.4,
+     "change": 101.0,
      "unemployment_rate": 4.06
     },
     {
      "month": "2025-05",
-     "employed": 14591.1,
-     "change": -11.4,
-     "unemployment_rate": 4.12
+     "employed": 14589.5,
+     "change": -12.9,
+     "unemployment_rate": 4.11
     },
     {
      "month": "2025-06",
-     "employed": 14563.1,
-     "change": -28.0,
+     "employed": 14560.0,
+     "change": -29.5,
      "unemployment_rate": 4.34
     },
     {
      "month": "2025-07",
-     "employed": 14608.4,
-     "change": 45.2,
+     "employed": 14605.5,
+     "change": 45.6,
      "unemployment_rate": 4.27
     },
     {
      "month": "2025-08",
-     "employed": 14599.0,
-     "change": -9.3,
+     "employed": 14594.5,
+     "change": -11.0,
      "unemployment_rate": 4.23
     },
     {
      "month": "2025-09",
-     "employed": 14614.5,
-     "change": 15.5,
+     "employed": 14608.2,
+     "change": 13.7,
      "unemployment_rate": 4.45
     },
     {
      "month": "2025-10",
-     "employed": 14655.1,
-     "change": 40.6,
+     "employed": 14649.1,
+     "change": 40.9,
      "unemployment_rate": 4.3
     },
     {
      "month": "2025-11",
-     "employed": 14608.3,
-     "change": -46.8,
+     "employed": 14622.5,
+     "change": -26.7,
      "unemployment_rate": 4.3
     },
     {
      "month": "2025-12",
-     "employed": 14664.5,
-     "change": 56.1,
+     "employed": 14665.4,
+     "change": 42.9,
      "unemployment_rate": 4.11
     },
     {
      "month": "2026-01",
-     "employed": 14698.0,
-     "change": 33.5,
+     "employed": 14696.8,
+     "change": 31.4,
      "unemployment_rate": 4.08
     },
     {
      "month": "2026-02",
      "employed": 14718.1,
-     "change": 20.1,
+     "change": 21.3,
      "unemployment_rate": 4.3
     },
     {
      "month": "2026-03",
-     "employed": 14738.9,
-     "change": 20.8,
+     "employed": 14738.0,
+     "change": 19.9,
      "unemployment_rate": 4.29
     },
     {
      "month": "2026-04",
-     "employed": 14696.8,
-     "change": -42.1,
+     "employed": 14694.6,
+     "change": -43.4,
      "unemployment_rate": 4.5
     },
     {
      "month": "2026-05",
-     "employed": 14731.2,
-     "change": 34.4,
+     "employed": 14726.9,
+     "change": 32.3,
      "unemployment_rate": 4.4
     },
     {
      "month": "2026-06",
-     "employed": 14806.3,
+     "employed": 14801.9,
      "change": 75.1,
      "unemployment_rate": 4.45
     },
     {
      "month": "2026-07",
-     "employed": 14788.4,
-     "change": -17.9,
+     "employed": 14777.9,
+     "change": -24.1,
      "unemployment_rate": 4.5
     },
     {
      "month": "2026-08",
-     "employed": 14818.6,
-     "change": 30.2,
+     "employed": 14801.0,
+     "change": 23.1,
      "unemployment_rate": 4.67
     },
     {
      "month": "2026-09",
-     "employed": 14782.2,
-     "change": -36.4,
+     "employed": 14757.1,
+     "change": -43.9,
      "unemployment_rate": 4.74
     },
     {
      "month": "2026-10",
-     "employed": 14738.6,
-     "change": -43.5,
+     "employed": 14713.2,
+     "change": -43.9,
      "unemployment_rate": 4.86
+    },
+    {
+     "month": "2026-11",
+     "employed": 14731.1,
+     "change": 17.9,
+     "unemployment_rate": 4.83
     }
    ]
   },
@@ -365,20 +371,20 @@
    "series": [
     {
      "month": "2022-01",
-     "employed": 4096.4,
+     "employed": 4096.2,
      "change": 8.0,
      "unemployment_rate": 4.22
     },
     {
      "month": "2022-02",
-     "employed": 4141.2,
-     "change": 44.7,
+     "employed": 4141.0,
+     "change": 44.8,
      "unemployment_rate": 3.78
     },
     {
      "month": "2022-03",
-     "employed": 4151.9,
-     "change": 10.7,
+     "employed": 4151.8,
+     "change": 10.8,
      "unemployment_rate": 3.9
     },
     {
@@ -390,8 +396,8 @@
     {
      "month": "2022-05",
      "employed": 4202.8,
-     "change": 34.2,
-     "unemployment_rate": 4.09
+     "change": 34.3,
+     "unemployment_rate": 4.08
     },
     {
      "month": "2022-06",
@@ -402,55 +408,55 @@
     {
      "month": "2022-07",
      "employed": 4230.3,
-     "change": 3.8,
+     "change": 3.9,
      "unemployment_rate": 3.4
     },
     {
      "month": "2022-08",
-     "employed": 4252.0,
-     "change": 21.7,
-     "unemployment_rate": 3.42
+     "employed": 4252.2,
+     "change": 21.9,
+     "unemployment_rate": 3.41
     },
     {
      "month": "2022-09",
-     "employed": 4278.5,
-     "change": 26.5,
+     "employed": 4278.9,
+     "change": 26.6,
      "unemployment_rate": 3.39
     },
     {
      "month": "2022-10",
-     "employed": 4310.5,
-     "change": 32.1,
-     "unemployment_rate": 3.07
+     "employed": 4311.0,
+     "change": 32.2,
+     "unemployment_rate": 3.06
     },
     {
      "month": "2022-11",
-     "employed": 4331.5,
-     "change": 21.0,
-     "unemployment_rate": 3.31
+     "employed": 4331.1,
+     "change": 20.0,
+     "unemployment_rate": 3.32
     },
     {
      "month": "2022-12",
-     "employed": 4322.4,
-     "change": -9.2,
+     "employed": 4322.0,
+     "change": -9.0,
      "unemployment_rate": 3.26
     },
     {
      "month": "2023-01",
-     "employed": 4322.9,
-     "change": 0.5,
+     "employed": 4322.6,
+     "change": 0.6,
      "unemployment_rate": 3.18
     },
     {
      "month": "2023-02",
-     "employed": 4332.4,
+     "employed": 4332.1,
      "change": 9.5,
      "unemployment_rate": 3.24
     },
     {
      "month": "2023-03",
-     "employed": 4318.3,
-     "change": -14.1,
+     "employed": 4318.2,
+     "change": -14.0,
      "unemployment_rate": 3.29
     },
     {
@@ -462,254 +468,260 @@
     {
      "month": "2023-05",
      "employed": 4366.1,
-     "change": 27.3,
+     "change": 27.4,
      "unemployment_rate": 3.1
     },
     {
      "month": "2023-06",
      "employed": 4377.9,
-     "change": 11.9,
+     "change": 11.8,
      "unemployment_rate": 2.96
     },
     {
      "month": "2023-07",
      "employed": 4353.0,
-     "change": -25.0,
+     "change": -24.9,
      "unemployment_rate": 3.35
     },
     {
      "month": "2023-08",
-     "employed": 4386.3,
-     "change": 33.4,
-     "unemployment_rate": 3.58
+     "employed": 4386.6,
+     "change": 33.6,
+     "unemployment_rate": 3.57
     },
     {
      "month": "2023-09",
-     "employed": 4382.8,
-     "change": -3.6,
+     "employed": 4383.4,
+     "change": -3.2,
      "unemployment_rate": 3.38
     },
     {
      "month": "2023-10",
-     "employed": 4410.1,
-     "change": 27.4,
+     "employed": 4410.8,
+     "change": 27.5,
      "unemployment_rate": 3.45
     },
     {
      "month": "2023-11",
-     "employed": 4448.2,
-     "change": 38.0,
-     "unemployment_rate": 3.52
+     "employed": 4447.7,
+     "change": 36.8,
+     "unemployment_rate": 3.53
     },
     {
      "month": "2023-12",
-     "employed": 4410.9,
+     "employed": 4410.4,
      "change": -37.3,
-     "unemployment_rate": 3.57
+     "unemployment_rate": 3.58
     },
     {
      "month": "2024-01",
-     "employed": 4389.2,
-     "change": -21.7,
+     "employed": 4388.9,
+     "change": -21.5,
      "unemployment_rate": 4.13
     },
     {
      "month": "2024-02",
-     "employed": 4406.1,
-     "change": 16.9,
+     "employed": 4405.8,
+     "change": 17.0,
      "unemployment_rate": 3.66
     },
     {
      "month": "2024-03",
-     "employed": 4421.6,
-     "change": 15.5,
+     "employed": 4421.5,
+     "change": 15.6,
      "unemployment_rate": 3.78
     },
     {
      "month": "2024-04",
-     "employed": 4405.6,
+     "employed": 4405.5,
      "change": -16.0,
      "unemployment_rate": 3.94
     },
     {
      "month": "2024-05",
      "employed": 4416.5,
-     "change": 10.9,
+     "change": 11.0,
      "unemployment_rate": 3.78
     },
     {
      "month": "2024-06",
      "employed": 4411.8,
-     "change": -4.6,
-     "unemployment_rate": 3.93
+     "change": -4.7,
+     "unemployment_rate": 3.92
     },
     {
      "month": "2024-07",
      "employed": 4454.8,
-     "change": 42.9,
+     "change": 43.1,
      "unemployment_rate": 4.03
     },
     {
      "month": "2024-08",
-     "employed": 4439.7,
-     "change": -15.1,
-     "unemployment_rate": 4.03
+     "employed": 4440.0,
+     "change": -14.9,
+     "unemployment_rate": 4.02
     },
     {
      "month": "2024-09",
-     "employed": 4466.9,
-     "change": 27.2,
+     "employed": 4467.6,
+     "change": 27.6,
      "unemployment_rate": 3.79
     },
     {
      "month": "2024-10",
-     "employed": 4441.6,
-     "change": -25.4,
-     "unemployment_rate": 3.99
+     "employed": 4442.3,
+     "change": -25.3,
+     "unemployment_rate": 3.98
     },
     {
      "month": "2024-11",
-     "employed": 4470.3,
-     "change": 28.7,
-     "unemployment_rate": 3.97
+     "employed": 4470.0,
+     "change": 27.7,
+     "unemployment_rate": 3.98
     },
     {
      "month": "2024-12",
-     "employed": 4489.8,
-     "change": 19.5,
-     "unemployment_rate": 3.83
+     "employed": 4489.1,
+     "change": 19.1,
+     "unemployment_rate": 3.84
     },
     {
      "month": "2025-01",
-     "employed": 4494.1,
-     "change": 4.3,
+     "employed": 4493.6,
+     "change": 4.5,
      "unemployment_rate": 4.06
     },
     {
      "month": "2025-02",
-     "employed": 4465.4,
-     "change": -28.6,
+     "employed": 4465.1,
+     "change": -28.5,
      "unemployment_rate": 4.07
     },
     {
      "month": "2025-03",
-     "employed": 4476.8,
-     "change": 11.4,
+     "employed": 4476.6,
+     "change": 11.5,
      "unemployment_rate": 4.14
     },
     {
      "month": "2025-04",
-     "employed": 4507.1,
+     "employed": 4506.9,
      "change": 30.3,
      "unemployment_rate": 3.8
     },
     {
      "month": "2025-05",
-     "employed": 4476.8,
-     "change": -30.3,
-     "unemployment_rate": 4.15
+     "employed": 4476.7,
+     "change": -30.2,
+     "unemployment_rate": 4.14
     },
     {
      "month": "2025-06",
-     "employed": 4450.2,
-     "change": -26.6,
-     "unemployment_rate": 4.44
+     "employed": 4449.9,
+     "change": -26.8,
+     "unemployment_rate": 4.43
     },
     {
      "month": "2025-07",
-     "employed": 4485.9,
-     "change": 35.7,
-     "unemployment_rate": 4.07
+     "employed": 4485.4,
+     "change": 35.5,
+     "unemployment_rate": 4.06
     },
     {
      "month": "2025-08",
-     "employed": 4447.8,
-     "change": -38.1,
-     "unemployment_rate": 4.2
+     "employed": 4447.2,
+     "change": -38.3,
+     "unemployment_rate": 4.19
     },
     {
      "month": "2025-09",
-     "employed": 4462.1,
-     "change": 14.3,
+     "employed": 4461.6,
+     "change": 14.4,
      "unemployment_rate": 4.24
     },
     {
      "month": "2025-10",
-     "employed": 4504.3,
-     "change": 42.2,
+     "employed": 4503.7,
+     "change": 42.1,
      "unemployment_rate": 4.23
     },
     {
      "month": "2025-11",
-     "employed": 4487.4,
-     "change": -16.9,
-     "unemployment_rate": 3.87
+     "employed": 4485.5,
+     "change": -18.2,
+     "unemployment_rate": 3.88
     },
     {
      "month": "2025-12",
-     "employed": 4488.7,
-     "change": 1.3,
-     "unemployment_rate": 3.96
+     "employed": 4485.9,
+     "change": 0.4,
+     "unemployment_rate": 3.97
     },
     {
      "month": "2026-01",
-     "employed": 4495.0,
-     "change": 6.3,
+     "employed": 4492.3,
+     "change": 6.4,
      "unemployment_rate": 4.14
     },
     {
      "month": "2026-02",
-     "employed": 4535.9,
+     "employed": 4533.2,
      "change": 40.9,
-     "unemployment_rate": 4.11
+     "unemployment_rate": 4.12
     },
     {
      "month": "2026-03",
-     "employed": 4569.3,
-     "change": 33.4,
+     "employed": 4566.7,
+     "change": 33.5,
      "unemployment_rate": 4.27
     },
     {
      "month": "2026-04",
-     "employed": 4518.2,
-     "change": -51.1,
+     "employed": 4515.8,
+     "change": -50.9,
      "unemployment_rate": 4.42
     },
     {
      "month": "2026-05",
-     "employed": 4515.0,
-     "change": -3.2,
+     "employed": 4511.9,
+     "change": -3.9,
      "unemployment_rate": 4.33
     },
     {
      "month": "2026-06",
-     "employed": 4557.3,
-     "change": 42.3,
-     "unemployment_rate": 3.98
+     "employed": 4555.3,
+     "change": 43.3,
+     "unemployment_rate": 3.97
     },
     {
      "month": "2026-07",
-     "employed": 4547.7,
-     "change": -9.6,
+     "employed": 4543.5,
+     "change": -11.7,
      "unemployment_rate": 4.27
     },
     {
      "month": "2026-08",
-     "employed": 4547.2,
-     "change": -0.4,
-     "unemployment_rate": 4.36
+     "employed": 4541.1,
+     "change": -2.4,
+     "unemployment_rate": 4.35
     },
     {
      "month": "2026-09",
-     "employed": 4513.9,
-     "change": -33.4,
+     "employed": 4506.4,
+     "change": -34.7,
      "unemployment_rate": 4.73
     },
     {
      "month": "2026-10",
-     "employed": 4504.7,
-     "change": -9.1,
-     "unemployment_rate": 4.63
+     "employed": 4496.7,
+     "change": -9.8,
+     "unemployment_rate": 4.62
+    },
+    {
+     "month": "2026-11",
+     "employed": 4513.8,
+     "change": 17.1,
+     "unemployment_rate": 4.55
     }
    ]
   },
@@ -719,21 +731,21 @@
    "series": [
     {
      "month": "2022-01",
-     "employed": 3431.0,
-     "change": 1.5,
+     "employed": 3431.3,
+     "change": 1.6,
      "unemployment_rate": 4.09
     },
     {
      "month": "2022-02",
      "employed": 3446.2,
-     "change": 15.2,
+     "change": 14.9,
      "unemployment_rate": 4.17
     },
     {
      "month": "2022-03",
-     "employed": 3452.8,
-     "change": 6.6,
-     "unemployment_rate": 4.11
+     "employed": 3452.9,
+     "change": 6.7,
+     "unemployment_rate": 4.1
     },
     {
      "month": "2022-04",
@@ -743,327 +755,333 @@
     },
     {
      "month": "2022-05",
-     "employed": 3462.0,
-     "change": -9.1,
+     "employed": 3461.9,
+     "change": -9.3,
      "unemployment_rate": 3.78
     },
     {
      "month": "2022-06",
-     "employed": 3496.3,
-     "change": 34.2,
+     "employed": 3496.0,
+     "change": 34.1,
      "unemployment_rate": 3.31
     },
     {
      "month": "2022-07",
-     "employed": 3483.4,
-     "change": -12.8,
+     "employed": 3483.0,
+     "change": -13.0,
      "unemployment_rate": 3.26
     },
     {
      "month": "2022-08",
-     "employed": 3494.9,
+     "employed": 3494.6,
      "change": 11.5,
      "unemployment_rate": 3.84
     },
     {
      "month": "2022-09",
-     "employed": 3494.4,
+     "employed": 3494.1,
      "change": -0.5,
      "unemployment_rate": 3.49
     },
     {
      "month": "2022-10",
-     "employed": 3507.3,
-     "change": 12.9,
+     "employed": 3506.8,
+     "change": 12.6,
      "unemployment_rate": 3.69
     },
     {
      "month": "2022-11",
-     "employed": 3539.0,
-     "change": 31.7,
+     "employed": 3539.7,
+     "change": 33.0,
      "unemployment_rate": 3.64
     },
     {
      "month": "2022-12",
-     "employed": 3532.2,
-     "change": -6.8,
+     "employed": 3532.6,
+     "change": -7.1,
      "unemployment_rate": 3.5
     },
     {
      "month": "2023-01",
-     "employed": 3516.0,
+     "employed": 3516.4,
      "change": -16.2,
      "unemployment_rate": 4.06
     },
     {
      "month": "2023-02",
      "employed": 3568.8,
-     "change": 52.8,
+     "change": 52.4,
      "unemployment_rate": 3.77
     },
     {
      "month": "2023-03",
-     "employed": 3616.2,
-     "change": 47.4,
+     "employed": 3616.3,
+     "change": 47.5,
      "unemployment_rate": 3.73
     },
     {
      "month": "2023-04",
-     "employed": 3592.2,
+     "employed": 3592.3,
      "change": -24.0,
      "unemployment_rate": 3.92
     },
     {
      "month": "2023-05",
-     "employed": 3619.5,
-     "change": 27.3,
+     "employed": 3619.4,
+     "change": 27.1,
      "unemployment_rate": 3.73
     },
     {
      "month": "2023-06",
-     "employed": 3627.0,
-     "change": 7.6,
+     "employed": 3626.8,
+     "change": 7.4,
      "unemployment_rate": 3.7
     },
     {
      "month": "2023-07",
-     "employed": 3640.5,
-     "change": 13.5,
+     "employed": 3640.1,
+     "change": 13.4,
      "unemployment_rate": 3.66
     },
     {
      "month": "2023-08",
-     "employed": 3632.9,
+     "employed": 3632.6,
      "change": -7.6,
      "unemployment_rate": 3.57
     },
     {
      "month": "2023-09",
-     "employed": 3634.3,
+     "employed": 3633.9,
      "change": 1.4,
-     "unemployment_rate": 3.5
+     "unemployment_rate": 3.51
     },
     {
      "month": "2023-10",
-     "employed": 3665.9,
-     "change": 31.6,
-     "unemployment_rate": 3.81
+     "employed": 3665.1,
+     "change": 31.2,
+     "unemployment_rate": 3.82
     },
     {
      "month": "2023-11",
-     "employed": 3653.5,
-     "change": -12.4,
+     "employed": 3654.6,
+     "change": -10.5,
      "unemployment_rate": 4.0
     },
     {
      "month": "2023-12",
-     "employed": 3648.2,
-     "change": -5.3,
-     "unemployment_rate": 4.08
+     "employed": 3648.8,
+     "change": -5.8,
+     "unemployment_rate": 4.07
     },
     {
      "month": "2024-01",
-     "employed": 3653.9,
-     "change": 5.7,
+     "employed": 3654.4,
+     "change": 5.6,
      "unemployment_rate": 3.96
     },
     {
      "month": "2024-02",
-     "employed": 3684.3,
-     "change": 30.4,
+     "employed": 3684.2,
+     "change": 29.9,
      "unemployment_rate": 3.88
     },
     {
      "month": "2024-03",
-     "employed": 3688.3,
-     "change": 4.1,
+     "employed": 3688.4,
+     "change": 4.2,
      "unemployment_rate": 4.12
     },
     {
      "month": "2024-04",
-     "employed": 3691.6,
-     "change": 3.2,
+     "employed": 3691.7,
+     "change": 3.3,
      "unemployment_rate": 4.34
     },
     {
      "month": "2024-05",
-     "employed": 3705.1,
-     "change": 13.5,
-     "unemployment_rate": 4.42
+     "employed": 3705.0,
+     "change": 13.3,
+     "unemployment_rate": 4.41
     },
     {
      "month": "2024-06",
-     "employed": 3706.1,
-     "change": 1.0,
+     "employed": 3705.8,
+     "change": 0.8,
      "unemployment_rate": 4.51
     },
     {
      "month": "2024-07",
-     "employed": 3730.0,
-     "change": 23.8,
+     "employed": 3729.5,
+     "change": 23.7,
      "unemployment_rate": 4.55
     },
     {
      "month": "2024-08",
-     "employed": 3738.0,
+     "employed": 3737.6,
      "change": 8.1,
      "unemployment_rate": 4.47
     },
     {
      "month": "2024-09",
-     "employed": 3756.2,
+     "employed": 3755.8,
      "change": 18.2,
-     "unemployment_rate": 4.37
+     "unemployment_rate": 4.38
     },
     {
      "month": "2024-10",
-     "employed": 3753.8,
-     "change": -2.5,
-     "unemployment_rate": 4.48
+     "employed": 3752.9,
+     "change": -2.8,
+     "unemployment_rate": 4.49
     },
     {
      "month": "2024-11",
-     "employed": 3755.8,
-     "change": 2.0,
+     "employed": 3757.1,
+     "change": 4.1,
      "unemployment_rate": 4.14
     },
     {
      "month": "2024-12",
-     "employed": 3749.9,
-     "change": -5.9,
+     "employed": 3750.6,
+     "change": -6.5,
      "unemployment_rate": 4.45
     },
     {
      "month": "2025-01",
-     "employed": 3746.0,
-     "change": -3.9,
-     "unemployment_rate": 4.73
+     "employed": 3746.6,
+     "change": -4.0,
+     "unemployment_rate": 4.72
     },
     {
      "month": "2025-02",
-     "employed": 3729.8,
-     "change": -16.2,
-     "unemployment_rate": 4.64
+     "employed": 3729.7,
+     "change": -16.8,
+     "unemployment_rate": 4.63
     },
     {
      "month": "2025-03",
-     "employed": 3757.1,
-     "change": 27.4,
+     "employed": 3757.2,
+     "change": 27.5,
      "unemployment_rate": 4.35
     },
     {
      "month": "2025-04",
-     "employed": 3785.6,
+     "employed": 3785.7,
      "change": 28.5,
      "unemployment_rate": 4.25
     },
     {
      "month": "2025-05",
-     "employed": 3768.4,
-     "change": -17.2,
+     "employed": 3768.2,
+     "change": -17.5,
      "unemployment_rate": 4.39
     },
     {
      "month": "2025-06",
-     "employed": 3777.3,
-     "change": 8.8,
-     "unemployment_rate": 4.53
+     "employed": 3776.8,
+     "change": 8.6,
+     "unemployment_rate": 4.54
     },
     {
      "month": "2025-07",
-     "employed": 3772.6,
-     "change": -4.6,
+     "employed": 3772.0,
+     "change": -4.8,
      "unemployment_rate": 4.61
     },
     {
      "month": "2025-08",
-     "employed": 3803.4,
-     "change": 30.8,
+     "employed": 3802.7,
+     "change": 30.7,
      "unemployment_rate": 4.32
     },
     {
      "month": "2025-09",
-     "employed": 3800.5,
-     "change": -2.9,
-     "unemployment_rate": 4.77
+     "employed": 3799.8,
+     "change": -3.0,
+     "unemployment_rate": 4.78
     },
     {
      "month": "2025-10",
-     "employed": 3792.3,
-     "change": -8.2,
-     "unemployment_rate": 4.64
+     "employed": 3791.0,
+     "change": -8.7,
+     "unemployment_rate": 4.65
     },
     {
      "month": "2025-11",
-     "employed": 3808.7,
-     "change": 16.4,
+     "employed": 3809.8,
+     "change": 18.8,
      "unemployment_rate": 4.73
     },
     {
      "month": "2025-12",
-     "employed": 3801.7,
-     "change": -7.1,
-     "unemployment_rate": 4.57
+     "employed": 3801.9,
+     "change": -7.9,
+     "unemployment_rate": 4.56
     },
     {
      "month": "2026-01",
-     "employed": 3803.9,
-     "change": 2.2,
-     "unemployment_rate": 4.25
+     "employed": 3803.8,
+     "change": 1.9,
+     "unemployment_rate": 4.24
     },
     {
      "month": "2026-02",
-     "employed": 3805.7,
-     "change": 1.8,
+     "employed": 3804.8,
+     "change": 1.0,
      "unemployment_rate": 4.68
     },
     {
      "month": "2026-03",
-     "employed": 3776.0,
-     "change": -29.6,
+     "employed": 3775.3,
+     "change": -29.5,
      "unemployment_rate": 4.81
     },
     {
      "month": "2026-04",
-     "employed": 3775.7,
-     "change": -0.3,
-     "unemployment_rate": 4.85
+     "employed": 3774.8,
+     "change": -0.5,
+     "unemployment_rate": 4.84
     },
     {
      "month": "2026-05",
-     "employed": 3797.7,
-     "change": 22.0,
+     "employed": 3796.2,
+     "change": 21.4,
      "unemployment_rate": 4.91
     },
     {
      "month": "2026-06",
-     "employed": 3811.7,
+     "employed": 3810.3,
      "change": 14.0,
-     "unemployment_rate": 5.13
+     "unemployment_rate": 5.12
     },
     {
      "month": "2026-07",
-     "employed": 3814.3,
-     "change": 2.6,
+     "employed": 3810.6,
+     "change": 0.3,
      "unemployment_rate": 5.12
     },
     {
      "month": "2026-08",
-     "employed": 3826.6,
-     "change": 12.3,
+     "employed": 3821.7,
+     "change": 11.1,
      "unemployment_rate": 5.19
     },
     {
      "month": "2026-09",
-     "employed": 3822.4,
-     "change": -4.2,
+     "employed": 3816.0,
+     "change": -5.7,
      "unemployment_rate": 5.08
     },
     {
      "month": "2026-10",
-     "employed": 3825.8,
-     "change": 3.4,
+     "employed": 3818.1,
+     "change": 2.2,
      "unemployment_rate": 5.39
+    },
+    {
+     "month": "2026-11",
+     "employed": 3812.8,
+     "change": -5.4,
+     "unemployment_rate": 5.25
     }
    ]
   },
@@ -1073,19 +1091,19 @@
    "series": [
     {
      "month": "2022-01",
-     "employed": 2698.3,
-     "change": 12.8,
+     "employed": 2698.1,
+     "change": 12.9,
      "unemployment_rate": 4.3
     },
     {
      "month": "2022-02",
-     "employed": 2721.6,
-     "change": 23.3,
-     "unemployment_rate": 4.2
+     "employed": 2721.5,
+     "change": 23.4,
+     "unemployment_rate": 4.19
     },
     {
      "month": "2022-03",
-     "employed": 2731.2,
+     "employed": 2731.1,
      "change": 9.6,
      "unemployment_rate": 3.89
     },
@@ -1097,158 +1115,158 @@
     },
     {
      "month": "2022-05",
-     "employed": 2750.0,
-     "change": 15.3,
+     "employed": 2750.1,
+     "change": 15.4,
      "unemployment_rate": 3.99
     },
     {
      "month": "2022-06",
-     "employed": 2763.4,
+     "employed": 2763.5,
      "change": 13.4,
      "unemployment_rate": 3.97
     },
     {
      "month": "2022-07",
-     "employed": 2775.1,
-     "change": 11.7,
+     "employed": 2775.0,
+     "change": 11.5,
      "unemployment_rate": 3.6
     },
     {
      "month": "2022-08",
-     "employed": 2790.4,
-     "change": 15.3,
+     "employed": 2790.6,
+     "change": 15.6,
      "unemployment_rate": 3.32
     },
     {
      "month": "2022-09",
-     "employed": 2781.2,
+     "employed": 2781.4,
      "change": -9.2,
      "unemployment_rate": 3.71
     },
     {
      "month": "2022-10",
-     "employed": 2782.2,
-     "change": 1.0,
+     "employed": 2782.6,
+     "change": 1.2,
      "unemployment_rate": 3.3
     },
     {
      "month": "2022-11",
-     "employed": 2790.3,
-     "change": 8.2,
+     "employed": 2790.2,
+     "change": 7.6,
      "unemployment_rate": 3.26
     },
     {
      "month": "2022-12",
-     "employed": 2788.2,
-     "change": -2.1,
+     "employed": 2787.8,
+     "change": -2.3,
      "unemployment_rate": 3.64
     },
     {
      "month": "2023-01",
-     "employed": 2802.9,
-     "change": 14.6,
+     "employed": 2802.6,
+     "change": 14.8,
      "unemployment_rate": 3.77
     },
     {
      "month": "2023-02",
-     "employed": 2785.5,
-     "change": -17.4,
-     "unemployment_rate": 3.82
+     "employed": 2785.4,
+     "change": -17.2,
+     "unemployment_rate": 3.81
     },
     {
      "month": "2023-03",
-     "employed": 2820.8,
+     "employed": 2820.7,
      "change": 35.3,
      "unemployment_rate": 3.86
     },
     {
      "month": "2023-04",
      "employed": 2812.7,
-     "change": -8.1,
+     "change": -8.0,
      "unemployment_rate": 3.81
     },
     {
      "month": "2023-05",
-     "employed": 2835.3,
-     "change": 22.6,
+     "employed": 2835.4,
+     "change": 22.7,
      "unemployment_rate": 3.97
     },
     {
      "month": "2023-06",
-     "employed": 2834.1,
+     "employed": 2834.2,
      "change": -1.2,
-     "unemployment_rate": 3.74
+     "unemployment_rate": 3.73
     },
     {
      "month": "2023-07",
      "employed": 2827.5,
-     "change": -6.6,
+     "change": -6.7,
      "unemployment_rate": 4.29
     },
     {
      "month": "2023-08",
-     "employed": 2832.3,
-     "change": 4.8,
+     "employed": 2832.6,
+     "change": 5.1,
      "unemployment_rate": 4.02
     },
     {
      "month": "2023-09",
-     "employed": 2842.3,
-     "change": 9.9,
+     "employed": 2842.6,
+     "change": 10.0,
      "unemployment_rate": 3.79
     },
     {
      "month": "2023-10",
-     "employed": 2853.9,
-     "change": 11.7,
-     "unemployment_rate": 4.21
+     "employed": 2854.6,
+     "change": 12.1,
+     "unemployment_rate": 4.22
     },
     {
      "month": "2023-11",
-     "employed": 2877.8,
-     "change": 23.9,
-     "unemployment_rate": 4.3
+     "employed": 2877.5,
+     "change": 22.8,
+     "unemployment_rate": 4.31
     },
     {
      "month": "2023-12",
-     "employed": 2880.0,
-     "change": 2.2,
-     "unemployment_rate": 4.35
+     "employed": 2879.4,
+     "change": 1.9,
+     "unemployment_rate": 4.34
     },
     {
      "month": "2024-01",
-     "employed": 2878.1,
-     "change": -1.9,
+     "employed": 2877.7,
+     "change": -1.6,
      "unemployment_rate": 4.1
     },
     {
      "month": "2024-02",
-     "employed": 2914.0,
-     "change": 35.9,
-     "unemployment_rate": 3.97
+     "employed": 2913.8,
+     "change": 36.0,
+     "unemployment_rate": 3.96
     },
     {
      "month": "2024-03",
-     "employed": 2895.5,
-     "change": -18.5,
+     "employed": 2895.4,
+     "change": -18.4,
      "unemployment_rate": 4.17
     },
     {
      "month": "2024-04",
      "employed": 2939.4,
-     "change": 43.9,
+     "change": 44.0,
      "unemployment_rate": 4.1
     },
     {
      "month": "2024-05",
-     "employed": 2921.2,
-     "change": -18.2,
+     "employed": 2921.3,
+     "change": -18.1,
      "unemployment_rate": 4.1
     },
     {
      "month": "2024-06",
      "employed": 2937.0,
-     "change": 15.8,
+     "change": 15.7,
      "unemployment_rate": 3.86
     },
     {
@@ -1259,165 +1277,171 @@
     },
     {
      "month": "2024-08",
-     "employed": 2942.2,
-     "change": 32.0,
+     "employed": 2942.6,
+     "change": 32.4,
      "unemployment_rate": 4.13
     },
     {
      "month": "2024-09",
-     "employed": 2943.0,
-     "change": 0.8,
+     "employed": 2943.6,
+     "change": 0.9,
      "unemployment_rate": 4.0
     },
     {
      "month": "2024-10",
-     "employed": 2983.4,
-     "change": 40.4,
-     "unemployment_rate": 3.8
+     "employed": 2984.4,
+     "change": 40.8,
+     "unemployment_rate": 3.81
     },
     {
      "month": "2024-11",
-     "employed": 2975.3,
-     "change": -8.2,
+     "employed": 2974.9,
+     "change": -9.5,
      "unemployment_rate": 3.88
     },
     {
      "month": "2024-12",
-     "employed": 2987.7,
-     "change": 12.4,
+     "employed": 2986.8,
+     "change": 12.0,
      "unemployment_rate": 3.91
     },
     {
      "month": "2025-01",
-     "employed": 2978.2,
-     "change": -9.5,
-     "unemployment_rate": 3.96
+     "employed": 2977.7,
+     "change": -9.2,
+     "unemployment_rate": 3.95
     },
     {
      "month": "2025-02",
-     "employed": 2964.1,
-     "change": -14.1,
+     "employed": 2963.8,
+     "change": -13.8,
      "unemployment_rate": 4.05
     },
     {
      "month": "2025-03",
-     "employed": 2967.9,
-     "change": 3.8,
+     "employed": 2967.8,
+     "change": 4.0,
      "unemployment_rate": 3.98
     },
     {
      "month": "2025-04",
-     "employed": 3002.2,
+     "employed": 3002.1,
      "change": 34.3,
-     "unemployment_rate": 4.25
+     "unemployment_rate": 4.24
     },
     {
      "month": "2025-05",
-     "employed": 3004.8,
-     "change": 2.7,
+     "employed": 3005.0,
+     "change": 2.9,
      "unemployment_rate": 3.8
     },
     {
      "month": "2025-06",
      "employed": 2997.2,
-     "change": -7.7,
+     "change": -7.8,
      "unemployment_rate": 4.05
     },
     {
      "month": "2025-07",
-     "employed": 2992.8,
+     "employed": 2992.9,
      "change": -4.4,
      "unemployment_rate": 4.18
     },
     {
      "month": "2025-08",
-     "employed": 2988.9,
-     "change": -3.8,
+     "employed": 2989.6,
+     "change": -3.2,
      "unemployment_rate": 4.34
     },
     {
      "month": "2025-09",
-     "employed": 3003.5,
-     "change": 14.6,
+     "employed": 3004.5,
+     "change": 14.9,
      "unemployment_rate": 4.19
     },
     {
      "month": "2025-10",
-     "employed": 3005.4,
-     "change": 1.9,
-     "unemployment_rate": 4.13
+     "employed": 3007.1,
+     "change": 2.6,
+     "unemployment_rate": 4.14
     },
     {
      "month": "2025-11",
-     "employed": 2991.6,
-     "change": -13.8,
+     "employed": 2991.4,
+     "change": -15.7,
      "unemployment_rate": 4.21
     },
     {
      "month": "2025-12",
-     "employed": 3003.6,
-     "change": 12.1,
-     "unemployment_rate": 3.93
+     "employed": 3003.1,
+     "change": 11.8,
+     "unemployment_rate": 3.92
     },
     {
      "month": "2026-01",
-     "employed": 3020.6,
-     "change": 16.9,
-     "unemployment_rate": 4.34
+     "employed": 3020.5,
+     "change": 17.4,
+     "unemployment_rate": 4.33
     },
     {
      "month": "2026-02",
-     "employed": 3016.2,
-     "change": -4.4,
+     "employed": 3016.6,
+     "change": -4.0,
      "unemployment_rate": 4.44
     },
     {
      "month": "2026-03",
-     "employed": 3033.5,
-     "change": 17.3,
+     "employed": 3034.2,
+     "change": 17.6,
      "unemployment_rate": 3.75
     },
     {
      "month": "2026-04",
-     "employed": 3024.4,
+     "employed": 3025.0,
      "change": -9.1,
-     "unemployment_rate": 4.28
+     "unemployment_rate": 4.29
     },
     {
      "month": "2026-05",
-     "employed": 3041.4,
-     "change": 17.1,
+     "employed": 3042.5,
+     "change": 17.4,
      "unemployment_rate": 3.74
     },
     {
      "month": "2026-06",
-     "employed": 3037.0,
-     "change": -4.4,
+     "employed": 3038.7,
+     "change": -3.7,
      "unemployment_rate": 4.33
     },
     {
      "month": "2026-07",
-     "employed": 3045.7,
-     "change": 8.7,
-     "unemployment_rate": 4.25
+     "employed": 3045.8,
+     "change": 7.1,
+     "unemployment_rate": 4.26
     },
     {
      "month": "2026-08",
-     "employed": 3042.8,
+     "employed": 3043.1,
      "change": -2.8,
      "unemployment_rate": 4.54
     },
     {
      "month": "2026-09",
-     "employed": 3040.9,
-     "change": -1.9,
+     "employed": 3040.5,
+     "change": -2.6,
      "unemployment_rate": 4.56
     },
     {
      "month": "2026-10",
-     "employed": 3031.0,
-     "change": -9.9,
-     "unemployment_rate": 4.81
+     "employed": 3031.6,
+     "change": -8.8,
+     "unemployment_rate": 4.83
+    },
+    {
+     "month": "2026-11",
+     "employed": 3049.8,
+     "change": 18.1,
+     "unemployment_rate": 4.66
     }
    ]
   },
@@ -1428,7 +1452,7 @@
     {
      "month": "2022-01",
      "employed": 893.9,
-     "change": -6.2,
+     "change": -6.6,
      "unemployment_rate": 4.82
     },
     {
@@ -1445,75 +1469,75 @@
     },
     {
      "month": "2022-04",
-     "employed": 906.2,
-     "change": 0.5,
+     "employed": 906.3,
+     "change": 0.6,
      "unemployment_rate": 4.45
     },
     {
      "month": "2022-05",
      "employed": 908.0,
      "change": 1.7,
-     "unemployment_rate": 4.66
+     "unemployment_rate": 4.67
     },
     {
      "month": "2022-06",
-     "employed": 910.7,
-     "change": 2.7,
+     "employed": 910.6,
+     "change": 2.6,
      "unemployment_rate": 4.35
     },
     {
      "month": "2022-07",
-     "employed": 909.0,
-     "change": -1.7,
+     "employed": 908.8,
+     "change": -1.8,
      "unemployment_rate": 4.02
     },
     {
      "month": "2022-08",
-     "employed": 918.4,
+     "employed": 918.3,
      "change": 9.4,
-     "unemployment_rate": 4.01
+     "unemployment_rate": 4.02
     },
     {
      "month": "2022-09",
-     "employed": 911.3,
+     "employed": 911.2,
      "change": -7.1,
-     "unemployment_rate": 4.41
+     "unemployment_rate": 4.42
     },
     {
      "month": "2022-10",
-     "employed": 923.6,
+     "employed": 923.4,
      "change": 12.2,
-     "unemployment_rate": 4.13
+     "unemployment_rate": 4.14
     },
     {
      "month": "2022-11",
-     "employed": 922.4,
-     "change": -1.2,
-     "unemployment_rate": 4.12
+     "employed": 922.6,
+     "change": -0.8,
+     "unemployment_rate": 4.11
     },
     {
      "month": "2022-12",
-     "employed": 927.7,
-     "change": 5.3,
-     "unemployment_rate": 3.99
+     "employed": 928.3,
+     "change": 5.8,
+     "unemployment_rate": 3.98
     },
     {
      "month": "2023-01",
-     "employed": 932.9,
-     "change": 5.2,
+     "employed": 933.0,
+     "change": 4.7,
      "unemployment_rate": 4.13
     },
     {
      "month": "2023-02",
      "employed": 936.1,
-     "change": 3.2,
-     "unemployment_rate": 3.96
+     "change": 3.1,
+     "unemployment_rate": 3.95
     },
     {
      "month": "2023-03",
      "employed": 950.1,
      "change": 14.0,
-     "unemployment_rate": 3.8
+     "unemployment_rate": 3.81
     },
     {
      "month": "2023-04",
@@ -1529,56 +1553,56 @@
     },
     {
      "month": "2023-06",
-     "employed": 944.8,
-     "change": -9.5,
-     "unemployment_rate": 4.14
+     "employed": 944.7,
+     "change": -9.6,
+     "unemployment_rate": 4.15
     },
     {
      "month": "2023-07",
-     "employed": 949.2,
-     "change": 4.4,
+     "employed": 949.0,
+     "change": 4.3,
      "unemployment_rate": 4.0
     },
     {
      "month": "2023-08",
-     "employed": 954.7,
+     "employed": 954.5,
      "change": 5.5,
-     "unemployment_rate": 3.57
+     "unemployment_rate": 3.58
     },
     {
      "month": "2023-09",
-     "employed": 953.2,
+     "employed": 953.0,
      "change": -1.5,
-     "unemployment_rate": 3.69
+     "unemployment_rate": 3.7
     },
     {
      "month": "2023-10",
-     "employed": 954.2,
+     "employed": 953.9,
      "change": 0.9,
-     "unemployment_rate": 3.59
+     "unemployment_rate": 3.6
     },
     {
      "month": "2023-11",
-     "employed": 954.5,
-     "change": 0.4,
-     "unemployment_rate": 3.97
+     "employed": 954.7,
+     "change": 0.8,
+     "unemployment_rate": 3.95
     },
     {
      "month": "2023-12",
-     "employed": 942.9,
-     "change": -11.6,
-     "unemployment_rate": 4.0
+     "employed": 943.6,
+     "change": -11.1,
+     "unemployment_rate": 3.99
     },
     {
      "month": "2024-01",
-     "employed": 940.6,
-     "change": -2.3,
+     "employed": 940.7,
+     "change": -2.9,
      "unemployment_rate": 4.19
     },
     {
      "month": "2024-02",
      "employed": 951.7,
-     "change": 11.1,
+     "change": 11.0,
      "unemployment_rate": 3.36
     },
     {
@@ -1590,7 +1614,7 @@
     {
      "month": "2024-04",
      "employed": 944.5,
-     "change": 2.1,
+     "change": 2.2,
      "unemployment_rate": 4.12
     },
     {
@@ -1601,177 +1625,183 @@
     },
     {
      "month": "2024-06",
-     "employed": 941.4,
-     "change": 4.3,
-     "unemployment_rate": 3.83
+     "employed": 941.3,
+     "change": 4.2,
+     "unemployment_rate": 3.84
     },
     {
      "month": "2024-07",
-     "employed": 944.6,
+     "employed": 944.4,
      "change": 3.2,
      "unemployment_rate": 4.37
     },
     {
      "month": "2024-08",
-     "employed": 946.6,
+     "employed": 946.3,
      "change": 1.9,
-     "unemployment_rate": 3.71
+     "unemployment_rate": 3.72
     },
     {
      "month": "2024-09",
-     "employed": 948.9,
+     "employed": 948.7,
      "change": 2.3,
-     "unemployment_rate": 4.32
+     "unemployment_rate": 4.34
     },
     {
      "month": "2024-10",
-     "employed": 956.9,
+     "employed": 956.6,
      "change": 8.0,
-     "unemployment_rate": 4.1
+     "unemployment_rate": 4.11
     },
     {
      "month": "2024-11",
-     "employed": 948.6,
-     "change": -8.4,
-     "unemployment_rate": 3.94
+     "employed": 948.7,
+     "change": -7.9,
+     "unemployment_rate": 3.92
     },
     {
      "month": "2024-12",
-     "employed": 951.8,
-     "change": 3.2,
-     "unemployment_rate": 4.24
+     "employed": 952.6,
+     "change": 3.9,
+     "unemployment_rate": 4.23
     },
     {
      "month": "2025-01",
-     "employed": 972.0,
-     "change": 20.2,
-     "unemployment_rate": 4.3
+     "employed": 972.2,
+     "change": 19.6,
+     "unemployment_rate": 4.29
     },
     {
      "month": "2025-02",
-     "employed": 961.9,
-     "change": -10.1,
+     "employed": 962.0,
+     "change": -10.2,
      "unemployment_rate": 3.84
     },
     {
      "month": "2025-03",
-     "employed": 968.4,
+     "employed": 968.3,
      "change": 6.4,
      "unemployment_rate": 4.06
     },
     {
      "month": "2025-04",
-     "employed": 965.9,
+     "employed": 966.0,
      "change": -2.4,
      "unemployment_rate": 3.89
     },
     {
      "month": "2025-05",
      "employed": 975.6,
-     "change": 9.7,
+     "change": 9.6,
      "unemployment_rate": 4.29
     },
     {
      "month": "2025-06",
-     "employed": 976.3,
-     "change": 0.7,
-     "unemployment_rate": 4.38
+     "employed": 976.2,
+     "change": 0.6,
+     "unemployment_rate": 4.39
     },
     {
      "month": "2025-07",
-     "employed": 979.8,
-     "change": 3.4,
+     "employed": 979.5,
+     "change": 3.3,
      "unemployment_rate": 4.3
     },
     {
      "month": "2025-08",
-     "employed": 981.4,
-     "change": 1.7,
-     "unemployment_rate": 4.73
+     "employed": 981.2,
+     "change": 1.6,
+     "unemployment_rate": 4.74
     },
     {
      "month": "2025-09",
-     "employed": 985.9,
+     "employed": 985.7,
      "change": 4.5,
-     "unemployment_rate": 4.57
+     "unemployment_rate": 4.58
     },
     {
      "month": "2025-10",
-     "employed": 986.8,
-     "change": 0.9,
-     "unemployment_rate": 4.19
+     "employed": 986.5,
+     "change": 0.8,
+     "unemployment_rate": 4.21
     },
     {
      "month": "2025-11",
-     "employed": 991.0,
-     "change": 4.2,
-     "unemployment_rate": 3.95
+     "employed": 991.3,
+     "change": 4.8,
+     "unemployment_rate": 3.92
     },
     {
      "month": "2025-12",
-     "employed": 999.8,
-     "change": 8.8,
-     "unemployment_rate": 3.85
+     "employed": 1000.8,
+     "change": 9.5,
+     "unemployment_rate": 3.83
     },
     {
      "month": "2026-01",
-     "employed": 1000.7,
-     "change": 0.9,
+     "employed": 1000.9,
+     "change": 0.1,
      "unemployment_rate": 3.71
     },
     {
      "month": "2026-02",
-     "employed": 991.3,
-     "change": -9.4,
+     "employed": 991.4,
+     "change": -9.5,
      "unemployment_rate": 4.06
     },
     {
      "month": "2026-03",
      "employed": 990.8,
-     "change": -0.5,
+     "change": -0.6,
      "unemployment_rate": 4.0
     },
     {
      "month": "2026-04",
      "employed": 984.0,
-     "change": -6.9,
+     "change": -6.8,
      "unemployment_rate": 4.21
     },
     {
      "month": "2026-05",
-     "employed": 986.9,
-     "change": 2.9,
+     "employed": 986.8,
+     "change": 2.8,
      "unemployment_rate": 4.23
     },
     {
      "month": "2026-06",
-     "employed": 988.4,
-     "change": 1.5,
+     "employed": 988.2,
+     "change": 1.4,
      "unemployment_rate": 4.32
     },
     {
      "month": "2026-07",
-     "employed": 988.6,
-     "change": 0.2,
+     "employed": 988.1,
+     "change": -0.2,
      "unemployment_rate": 4.14
     },
     {
      "month": "2026-08",
-     "employed": 988.6,
-     "change": -0.0,
-     "unemployment_rate": 4.66
+     "employed": 987.7,
+     "change": -0.4,
+     "unemployment_rate": 4.67
     },
     {
      "month": "2026-09",
-     "employed": 990.8,
-     "change": 2.3,
-     "unemployment_rate": 4.24
+     "employed": 989.5,
+     "change": 1.8,
+     "unemployment_rate": 4.25
     },
     {
      "month": "2026-10",
-     "employed": 985.6,
-     "change": -5.2,
-     "unemployment_rate": 4.8
+     "employed": 984.2,
+     "change": -5.3,
+     "unemployment_rate": 4.82
+    },
+    {
+     "month": "2026-11",
+     "employed": 981.4,
+     "change": -2.7,
+     "unemployment_rate": 4.85
     }
    ]
   },
@@ -1782,350 +1812,356 @@
     {
      "month": "2022-01",
      "employed": 1494.5,
-     "change": 17.2,
+     "change": 17.1,
      "unemployment_rate": 3.75
     },
     {
      "month": "2022-02",
-     "employed": 1489.2,
-     "change": -5.3,
+     "employed": 1489.3,
+     "change": -5.2,
      "unemployment_rate": 4.03
     },
     {
      "month": "2022-03",
-     "employed": 1493.1,
+     "employed": 1493.2,
      "change": 3.8,
      "unemployment_rate": 3.49
     },
     {
      "month": "2022-04",
-     "employed": 1500.9,
-     "change": 7.8,
+     "employed": 1500.8,
+     "change": 7.7,
      "unemployment_rate": 3.04
     },
     {
      "month": "2022-05",
-     "employed": 1502.4,
+     "employed": 1502.3,
      "change": 1.5,
      "unemployment_rate": 3.27
     },
     {
      "month": "2022-06",
-     "employed": 1506.2,
-     "change": 3.8,
-     "unemployment_rate": 3.4
+     "employed": 1506.0,
+     "change": 3.7,
+     "unemployment_rate": 3.41
     },
     {
      "month": "2022-07",
-     "employed": 1510.3,
-     "change": 4.1,
+     "employed": 1510.2,
+     "change": 4.2,
      "unemployment_rate": 3.43
     },
     {
      "month": "2022-08",
-     "employed": 1517.0,
-     "change": 6.7,
+     "employed": 1516.7,
+     "change": 6.6,
      "unemployment_rate": 3.12
     },
     {
      "month": "2022-09",
-     "employed": 1515.2,
-     "change": -1.9,
-     "unemployment_rate": 3.54
+     "employed": 1514.9,
+     "change": -1.8,
+     "unemployment_rate": 3.55
     },
     {
      "month": "2022-10",
      "employed": 1513.3,
-     "change": -1.8,
+     "change": -1.7,
      "unemployment_rate": 3.58
     },
     {
      "month": "2022-11",
-     "employed": 1523.1,
-     "change": 9.8,
-     "unemployment_rate": 3.59
+     "employed": 1523.9,
+     "change": 10.6,
+     "unemployment_rate": 3.57
     },
     {
      "month": "2022-12",
-     "employed": 1528.2,
-     "change": 5.1,
+     "employed": 1528.3,
+     "change": 4.4,
      "unemployment_rate": 3.63
     },
     {
      "month": "2023-01",
      "employed": 1531.0,
      "change": 2.7,
-     "unemployment_rate": 3.53
+     "unemployment_rate": 3.54
     },
     {
      "month": "2023-02",
-     "employed": 1531.9,
-     "change": 0.9,
-     "unemployment_rate": 4.03
+     "employed": 1532.0,
+     "change": 1.0,
+     "unemployment_rate": 4.02
     },
     {
      "month": "2023-03",
-     "employed": 1543.9,
-     "change": 12.1,
+     "employed": 1544.0,
+     "change": 12.0,
      "unemployment_rate": 3.48
     },
     {
      "month": "2023-04",
-     "employed": 1551.0,
-     "change": 7.1,
+     "employed": 1550.9,
+     "change": 6.9,
      "unemployment_rate": 3.64
     },
     {
      "month": "2023-05",
      "employed": 1547.6,
-     "change": -3.4,
+     "change": -3.3,
      "unemployment_rate": 3.62
     },
     {
      "month": "2023-06",
-     "employed": 1538.2,
-     "change": -9.5,
+     "employed": 1537.9,
+     "change": -9.6,
      "unemployment_rate": 3.6
     },
     {
      "month": "2023-07",
-     "employed": 1559.1,
+     "employed": 1558.8,
      "change": 20.9,
-     "unemployment_rate": 3.4
+     "unemployment_rate": 3.41
     },
     {
      "month": "2023-08",
-     "employed": 1577.1,
-     "change": 18.0,
+     "employed": 1576.7,
+     "change": 17.9,
      "unemployment_rate": 3.64
     },
     {
      "month": "2023-09",
-     "employed": 1576.2,
-     "change": -1.0,
-     "unemployment_rate": 3.37
+     "employed": 1575.8,
+     "change": -0.9,
+     "unemployment_rate": 3.38
     },
     {
      "month": "2023-10",
-     "employed": 1587.0,
+     "employed": 1586.7,
      "change": 10.9,
-     "unemployment_rate": 3.72
+     "unemployment_rate": 3.73
     },
     {
      "month": "2023-11",
-     "employed": 1592.7,
-     "change": 5.7,
-     "unemployment_rate": 3.74
+     "employed": 1594.1,
+     "change": 7.4,
+     "unemployment_rate": 3.72
     },
     {
      "month": "2023-12",
-     "employed": 1579.9,
-     "change": -12.8,
+     "employed": 1580.0,
+     "change": -14.1,
      "unemployment_rate": 4.21
     },
     {
      "month": "2024-01",
-     "employed": 1586.0,
+     "employed": 1586.1,
      "change": 6.1,
      "unemployment_rate": 4.33
     },
     {
      "month": "2024-02",
-     "employed": 1609.8,
+     "employed": 1609.9,
      "change": 23.8,
      "unemployment_rate": 3.63
     },
     {
      "month": "2024-03",
-     "employed": 1608.2,
+     "employed": 1608.3,
      "change": -1.6,
      "unemployment_rate": 3.47
     },
     {
      "month": "2024-04",
-     "employed": 1594.1,
-     "change": -14.1,
+     "employed": 1593.9,
+     "change": -14.4,
      "unemployment_rate": 3.9
     },
     {
      "month": "2024-05",
-     "employed": 1619.4,
+     "employed": 1619.2,
      "change": 25.3,
      "unemployment_rate": 3.59
     },
     {
      "month": "2024-06",
-     "employed": 1610.0,
-     "change": -9.4,
+     "employed": 1609.7,
+     "change": -9.6,
      "unemployment_rate": 3.73
     },
     {
      "month": "2024-07",
-     "employed": 1625.1,
+     "employed": 1624.8,
      "change": 15.1,
      "unemployment_rate": 3.67
     },
     {
      "month": "2024-08",
-     "employed": 1626.1,
-     "change": 0.9,
+     "employed": 1625.5,
+     "change": 0.7,
      "unemployment_rate": 3.85
     },
     {
      "month": "2024-09",
-     "employed": 1628.0,
-     "change": 1.9,
-     "unemployment_rate": 3.59
+     "employed": 1627.6,
+     "change": 2.1,
+     "unemployment_rate": 3.6
     },
     {
      "month": "2024-10",
-     "employed": 1626.9,
-     "change": -1.1,
-     "unemployment_rate": 3.97
+     "employed": 1626.3,
+     "change": -1.3,
+     "unemployment_rate": 3.98
     },
     {
      "month": "2024-11",
-     "employed": 1642.6,
-     "change": 15.7,
-     "unemployment_rate": 3.24
+     "employed": 1644.8,
+     "change": 18.5,
+     "unemployment_rate": 3.22
     },
     {
      "month": "2024-12",
-     "employed": 1647.3,
-     "change": 4.8,
-     "unemployment_rate": 3.4
+     "employed": 1647.6,
+     "change": 2.8,
+     "unemployment_rate": 3.39
     },
     {
      "month": "2025-01",
-     "employed": 1645.2,
-     "change": -2.2,
+     "employed": 1645.3,
+     "change": -2.3,
      "unemployment_rate": 3.72
     },
     {
      "month": "2025-02",
-     "employed": 1655.3,
-     "change": 10.1,
+     "employed": 1655.5,
+     "change": 10.2,
      "unemployment_rate": 3.49
     },
     {
      "month": "2025-03",
      "employed": 1648.3,
-     "change": -7.0,
+     "change": -7.1,
      "unemployment_rate": 3.71
     },
     {
      "month": "2025-04",
-     "employed": 1643.0,
-     "change": -5.3,
+     "employed": 1642.8,
+     "change": -5.6,
      "unemployment_rate": 4.13
     },
     {
      "month": "2025-05",
-     "employed": 1662.9,
-     "change": 19.9,
+     "employed": 1662.7,
+     "change": 20.0,
      "unemployment_rate": 3.87
     },
     {
      "month": "2025-06",
-     "employed": 1648.9,
-     "change": -14.0,
+     "employed": 1648.5,
+     "change": -14.2,
      "unemployment_rate": 4.13
     },
     {
      "month": "2025-07",
-     "employed": 1656.2,
+     "employed": 1655.8,
      "change": 7.3,
      "unemployment_rate": 4.2
     },
     {
      "month": "2025-08",
-     "employed": 1645.9,
-     "change": -10.3,
-     "unemployment_rate": 3.78
+     "employed": 1645.4,
+     "change": -10.4,
+     "unemployment_rate": 3.79
     },
     {
      "month": "2025-09",
-     "employed": 1646.8,
-     "change": 1.0,
-     "unemployment_rate": 4.31
+     "employed": 1646.6,
+     "change": 1.2,
+     "unemployment_rate": 4.33
     },
     {
      "month": "2025-10",
-     "employed": 1655.7,
-     "change": 8.8,
-     "unemployment_rate": 4.1
+     "employed": 1655.0,
+     "change": 8.4,
+     "unemployment_rate": 4.11
     },
     {
      "month": "2025-11",
-     "employed": 1650.0,
-     "change": -5.7,
-     "unemployment_rate": 4.59
+     "employed": 1653.5,
+     "change": -1.5,
+     "unemployment_rate": 4.56
     },
     {
      "month": "2025-12",
-     "employed": 1675.7,
-     "change": 25.8,
-     "unemployment_rate": 3.98
+     "employed": 1676.7,
+     "change": 23.2,
+     "unemployment_rate": 3.97
     },
     {
      "month": "2026-01",
-     "employed": 1674.1,
+     "employed": 1675.0,
      "change": -1.7,
-     "unemployment_rate": 3.39
+     "unemployment_rate": 3.4
     },
     {
      "month": "2026-02",
-     "employed": 1670.1,
+     "employed": 1671.0,
      "change": -4.0,
      "unemployment_rate": 4.26
     },
     {
      "month": "2026-03",
-     "employed": 1680.5,
-     "change": 10.5,
+     "employed": 1681.4,
+     "change": 10.3,
      "unemployment_rate": 4.25
     },
     {
      "month": "2026-04",
-     "employed": 1693.7,
-     "change": 13.2,
+     "employed": 1693.9,
+     "change": 12.6,
      "unemployment_rate": 4.16
     },
     {
      "month": "2026-05",
-     "employed": 1677.6,
-     "change": -16.1,
-     "unemployment_rate": 4.57
+     "employed": 1678.3,
+     "change": -15.7,
+     "unemployment_rate": 4.56
     },
     {
      "month": "2026-06",
-     "employed": 1694.1,
-     "change": 16.6,
+     "employed": 1694.3,
+     "change": 16.0,
      "unemployment_rate": 4.24
     },
     {
      "month": "2026-07",
-     "employed": 1670.1,
-     "change": -24.0,
+     "employed": 1670.0,
+     "change": -24.2,
      "unemployment_rate": 4.37
     },
     {
      "month": "2026-08",
-     "employed": 1682.5,
-     "change": 12.3,
-     "unemployment_rate": 4.48
+     "employed": 1681.0,
+     "change": 11.0,
+     "unemployment_rate": 4.49
     },
     {
      "month": "2026-09",
-     "employed": 1707.9,
-     "change": 25.4,
-     "unemployment_rate": 4.24
+     "employed": 1705.8,
+     "change": 24.8,
+     "unemployment_rate": 4.26
     },
     {
      "month": "2026-10",
-     "employed": 1688.7,
-     "change": -19.1,
-     "unemployment_rate": 4.47
+     "employed": 1686.4,
+     "change": -19.4,
+     "unemployment_rate": 4.49
+    },
+    {
+     "month": "2026-11",
+     "employed": 1684.9,
+     "change": -1.5,
+     "unemployment_rate": 4.6
     }
    ]
   },
@@ -2143,7 +2179,7 @@
      "month": "2022-02",
      "employed": 283.7,
      "change": 5.1,
-     "unemployment_rate": 3.97
+     "unemployment_rate": 3.96
     },
     {
      "month": "2022-03",
@@ -2172,7 +2208,7 @@
     {
      "month": "2022-07",
      "employed": 281.2,
-     "change": 1.3,
+     "change": 1.2,
      "unemployment_rate": 3.57
     },
     {
@@ -2196,8 +2232,8 @@
     {
      "month": "2022-11",
      "employed": 289.1,
-     "change": 3.8,
-     "unemployment_rate": 3.86
+     "change": 3.9,
+     "unemployment_rate": 3.85
     },
     {
      "month": "2022-12",
@@ -2215,12 +2251,12 @@
      "month": "2023-02",
      "employed": 284.4,
      "change": -0.5,
-     "unemployment_rate": 3.68
+     "unemployment_rate": 3.67
     },
     {
      "month": "2023-03",
      "employed": 291.2,
-     "change": 6.8,
+     "change": 6.9,
      "unemployment_rate": 4.26
     },
     {
@@ -2233,13 +2269,13 @@
      "month": "2023-05",
      "employed": 286.9,
      "change": -1.5,
-     "unemployment_rate": 4.2
+     "unemployment_rate": 4.19
     },
     {
      "month": "2023-06",
-     "employed": 285.8,
+     "employed": 285.9,
      "change": -1.1,
-     "unemployment_rate": 3.75
+     "unemployment_rate": 3.76
     },
     {
      "month": "2023-07",
@@ -2251,7 +2287,7 @@
      "month": "2023-08",
      "employed": 284.6,
      "change": 2.2,
-     "unemployment_rate": 4.42
+     "unemployment_rate": 4.44
     },
     {
      "month": "2023-09",
@@ -2263,13 +2299,13 @@
      "month": "2023-10",
      "employed": 282.7,
      "change": -4.8,
-     "unemployment_rate": 4.1
+     "unemployment_rate": 4.11
     },
     {
      "month": "2023-11",
      "employed": 284.5,
      "change": 1.8,
-     "unemployment_rate": 3.88
+     "unemployment_rate": 3.87
     },
     {
      "month": "2023-12",
@@ -2287,7 +2323,7 @@
      "month": "2024-02",
      "employed": 281.0,
      "change": -0.9,
-     "unemployment_rate": 4.38
+     "unemployment_rate": 4.37
     },
     {
      "month": "2024-03",
@@ -2299,7 +2335,7 @@
      "month": "2024-04",
      "employed": 282.6,
      "change": 0.1,
-     "unemployment_rate": 4.09
+     "unemployment_rate": 4.1
     },
     {
      "month": "2024-05",
@@ -2309,39 +2345,39 @@
     },
     {
      "month": "2024-06",
-     "employed": 282.1,
+     "employed": 282.2,
      "change": -1.4,
      "unemployment_rate": 3.81
     },
     {
      "month": "2024-07",
-     "employed": 277.2,
-     "change": -5.0,
+     "employed": 277.1,
+     "change": -5.1,
      "unemployment_rate": 4.3
     },
     {
      "month": "2024-08",
      "employed": 278.8,
      "change": 1.7,
-     "unemployment_rate": 4.54
+     "unemployment_rate": 4.56
     },
     {
      "month": "2024-09",
      "employed": 280.9,
-     "change": 2.1,
+     "change": 2.0,
      "unemployment_rate": 3.96
     },
     {
      "month": "2024-10",
-     "employed": 277.7,
-     "change": -3.3,
-     "unemployment_rate": 4.11
+     "employed": 277.6,
+     "change": -3.2,
+     "unemployment_rate": 4.13
     },
     {
      "month": "2024-11",
      "employed": 279.5,
-     "change": 1.8,
-     "unemployment_rate": 3.97
+     "change": 1.9,
+     "unemployment_rate": 3.94
     },
     {
      "month": "2024-12",
@@ -2353,13 +2389,13 @@
      "month": "2025-01",
      "employed": 287.5,
      "change": 7.7,
-     "unemployment_rate": 3.57
+     "unemployment_rate": 3.56
     },
     {
      "month": "2025-02",
      "employed": 278.3,
      "change": -9.1,
-     "unemployment_rate": 4.03
+     "unemployment_rate": 4.02
     },
     {
      "month": "2025-03",
@@ -2370,32 +2406,32 @@
     {
      "month": "2025-04",
      "employed": 282.1,
-     "change": -0.4,
-     "unemployment_rate": 3.72
+     "change": -0.3,
+     "unemployment_rate": 3.73
     },
     {
      "month": "2025-05",
      "employed": 285.1,
      "change": 3.0,
-     "unemployment_rate": 3.89
+     "unemployment_rate": 3.87
     },
     {
      "month": "2025-06",
      "employed": 284.9,
-     "change": -0.2,
-     "unemployment_rate": 3.83
+     "change": -0.1,
+     "unemployment_rate": 3.84
     },
     {
      "month": "2025-07",
      "employed": 285.6,
      "change": 0.7,
-     "unemployment_rate": 3.83
+     "unemployment_rate": 3.84
     },
     {
      "month": "2025-08",
-     "employed": 288.1,
-     "change": 2.4,
-     "unemployment_rate": 3.34
+     "employed": 288.0,
+     "change": 2.5,
+     "unemployment_rate": 3.36
     },
     {
      "month": "2025-09",
@@ -2405,81 +2441,87 @@
     },
     {
      "month": "2025-10",
-     "employed": 287.2,
-     "change": -0.0,
-     "unemployment_rate": 3.96
+     "employed": 287.1,
+     "change": -0.1,
+     "unemployment_rate": 3.99
     },
     {
      "month": "2025-11",
      "employed": 285.2,
      "change": -2.0,
-     "unemployment_rate": 4.19
+     "unemployment_rate": 4.13
     },
     {
      "month": "2025-12",
-     "employed": 283.1,
-     "change": -2.1,
+     "employed": 283.0,
+     "change": -2.2,
      "unemployment_rate": 4.52
     },
     {
      "month": "2026-01",
-     "employed": 281.7,
+     "employed": 281.6,
      "change": -1.4,
-     "unemployment_rate": 4.85
+     "unemployment_rate": 4.84
     },
     {
      "month": "2026-02",
-     "employed": 282.9,
-     "change": 1.3,
-     "unemployment_rate": 4.64
+     "employed": 282.8,
+     "change": 1.2,
+     "unemployment_rate": 4.63
     },
     {
      "month": "2026-03",
-     "employed": 281.9,
+     "employed": 281.8,
      "change": -1.0,
      "unemployment_rate": 4.72
     },
     {
      "month": "2026-04",
-     "employed": 279.8,
-     "change": -2.2,
-     "unemployment_rate": 5.04
+     "employed": 279.5,
+     "change": -2.3,
+     "unemployment_rate": 5.05
     },
     {
      "month": "2026-05",
-     "employed": 279.3,
+     "employed": 279.0,
      "change": -0.5,
-     "unemployment_rate": 5.37
+     "unemployment_rate": 5.35
     },
     {
      "month": "2026-06",
-     "employed": 282.5,
-     "change": 3.2,
-     "unemployment_rate": 4.96
+     "employed": 281.9,
+     "change": 2.9,
+     "unemployment_rate": 4.95
     },
     {
      "month": "2026-07",
-     "employed": 284.3,
-     "change": 1.8,
-     "unemployment_rate": 5.03
+     "employed": 283.7,
+     "change": 1.7,
+     "unemployment_rate": 5.04
     },
     {
      "month": "2026-08",
-     "employed": 280.6,
-     "change": -3.6,
-     "unemployment_rate": 5.0
+     "employed": 280.2,
+     "change": -3.5,
+     "unemployment_rate": 5.04
     },
     {
      "month": "2026-09",
-     "employed": 278.6,
-     "change": -2.0,
-     "unemployment_rate": 4.99
+     "employed": 278.1,
+     "change": -2.1,
+     "unemployment_rate": 5.0
     },
     {
      "month": "2026-10",
-     "employed": 280.6,
-     "change": 2.0,
-     "unemployment_rate": 5.35
+     "employed": 279.9,
+     "change": 1.9,
+     "unemployment_rate": 5.4
+    },
+    {
+     "month": "2026-11",
+     "employed": 279.5,
+     "change": -0.4,
+     "unemployment_rate": 5.78
     }
    ]
   },
@@ -2525,7 +2567,7 @@
     },
     {
      "month": "2022-07",
-     "employed": 136.7,
+     "employed": 136.6,
      "change": 0.8,
      "unemployment_rate": 4.24
     },
@@ -2561,21 +2603,21 @@
     },
     {
      "month": "2023-01",
-     "employed": 138.3,
+     "employed": 138.4,
      "change": 0.4,
      "unemployment_rate": 4.27
     },
     {
      "month": "2023-02",
      "employed": 138.9,
-     "change": 0.6,
+     "change": 0.5,
      "unemployment_rate": 4.3
     },
     {
      "month": "2023-03",
      "employed": 139.4,
      "change": 0.5,
-     "unemployment_rate": 4.33
+     "unemployment_rate": 4.32
     },
     {
      "month": "2023-04",
@@ -2585,67 +2627,67 @@
     },
     {
      "month": "2023-05",
-     "employed": 139.7,
+     "employed": 139.6,
      "change": 0.0,
-     "unemployment_rate": 4.41
+     "unemployment_rate": 4.4
     },
     {
      "month": "2023-06",
-     "employed": 139.5,
+     "employed": 139.4,
      "change": -0.2,
-     "unemployment_rate": 4.45
+     "unemployment_rate": 4.44
     },
     {
      "month": "2023-07",
      "employed": 139.2,
      "change": -0.2,
-     "unemployment_rate": 4.48
+     "unemployment_rate": 4.47
     },
     {
      "month": "2023-08",
      "employed": 139.2,
-     "change": -0.1,
-     "unemployment_rate": 4.5
+     "change": -0.0,
+     "unemployment_rate": 4.49
     },
     {
      "month": "2023-09",
      "employed": 139.4,
      "change": 0.2,
-     "unemployment_rate": 4.49
+     "unemployment_rate": 4.48
     },
     {
      "month": "2023-10",
      "employed": 140.0,
      "change": 0.6,
-     "unemployment_rate": 4.46
+     "unemployment_rate": 4.44
     },
     {
      "month": "2023-11",
-     "employed": 140.8,
-     "change": 0.8,
-     "unemployment_rate": 4.4
+     "employed": 140.9,
+     "change": 0.9,
+     "unemployment_rate": 4.39
     },
     {
      "month": "2023-12",
-     "employed": 141.7,
+     "employed": 141.8,
      "change": 0.9,
-     "unemployment_rate": 4.34
+     "unemployment_rate": 4.33
     },
     {
      "month": "2024-01",
      "employed": 142.4,
      "change": 0.7,
-     "unemployment_rate": 4.28
+     "unemployment_rate": 4.27
     },
     {
      "month": "2024-02",
-     "employed": 142.7,
+     "employed": 142.8,
      "change": 0.4,
      "unemployment_rate": 4.22
     },
     {
      "month": "2024-03",
-     "employed": 142.8,
+     "employed": 142.9,
      "change": 0.1,
      "unemployment_rate": 4.18
     },
@@ -2669,13 +2711,13 @@
     },
     {
      "month": "2024-07",
-     "employed": 142.8,
+     "employed": 142.7,
      "change": 0.1,
      "unemployment_rate": 4.18
     },
     {
      "month": "2024-08",
-     "employed": 142.9,
+     "employed": 142.8,
      "change": 0.1,
      "unemployment_rate": 4.19
     },
@@ -2689,25 +2731,25 @@
      "month": "2024-10",
      "employed": 143.0,
      "change": 0.1,
-     "unemployment_rate": 4.19
+     "unemployment_rate": 4.2
     },
     {
      "month": "2024-11",
      "employed": 143.2,
      "change": 0.2,
-     "unemployment_rate": 4.17
+     "unemployment_rate": 4.18
     },
     {
      "month": "2024-12",
      "employed": 143.6,
-     "change": 0.3,
+     "change": 0.4,
      "unemployment_rate": 4.15
     },
     {
      "month": "2025-01",
      "employed": 144.1,
      "change": 0.5,
-     "unemployment_rate": 4.11
+     "unemployment_rate": 4.12
     },
     {
      "month": "2025-02",
@@ -2719,7 +2761,7 @@
      "month": "2025-03",
      "employed": 145.0,
      "change": 0.4,
-     "unemployment_rate": 4.07
+     "unemployment_rate": 4.08
     },
     {
      "month": "2025-04",
@@ -2737,101 +2779,107 @@
      "month": "2025-06",
      "employed": 145.3,
      "change": -0.0,
-     "unemployment_rate": 4.13
+     "unemployment_rate": 4.14
     },
     {
      "month": "2025-07",
      "employed": 145.3,
      "change": 0.0,
-     "unemployment_rate": 4.18
+     "unemployment_rate": 4.19
     },
     {
      "month": "2025-08",
      "employed": 145.4,
      "change": 0.2,
-     "unemployment_rate": 4.24
+     "unemployment_rate": 4.25
     },
     {
      "month": "2025-09",
-     "employed": 145.7,
-     "change": 0.3,
+     "employed": 145.8,
+     "change": 0.4,
      "unemployment_rate": 4.31
     },
     {
      "month": "2025-10",
-     "employed": 146.1,
+     "employed": 146.2,
      "change": 0.4,
-     "unemployment_rate": 4.37
+     "unemployment_rate": 4.38
     },
     {
      "month": "2025-11",
-     "employed": 146.5,
+     "employed": 146.7,
      "change": 0.4,
-     "unemployment_rate": 4.43
+     "unemployment_rate": 4.44
     },
     {
      "month": "2025-12",
-     "employed": 146.9,
+     "employed": 147.1,
      "change": 0.4,
      "unemployment_rate": 4.49
     },
     {
      "month": "2026-01",
-     "employed": 147.2,
-     "change": 0.3,
-     "unemployment_rate": 4.53
+     "employed": 147.5,
+     "change": 0.4,
+     "unemployment_rate": 4.54
     },
     {
      "month": "2026-02",
-     "employed": 147.5,
-     "change": 0.2,
+     "employed": 147.7,
+     "change": 0.3,
      "unemployment_rate": 4.57
     },
     {
      "month": "2026-03",
-     "employed": 147.6,
+     "employed": 147.8,
      "change": 0.1,
-     "unemployment_rate": 4.6
+     "unemployment_rate": 4.61
     },
     {
      "month": "2026-04",
-     "employed": 147.5,
-     "change": -0.1,
+     "employed": 147.8,
+     "change": -0.0,
      "unemployment_rate": 4.64
     },
     {
      "month": "2026-05",
-     "employed": 147.3,
+     "employed": 147.6,
      "change": -0.2,
-     "unemployment_rate": 4.68
+     "unemployment_rate": 4.67
     },
     {
      "month": "2026-06",
-     "employed": 146.9,
+     "employed": 147.2,
      "change": -0.4,
-     "unemployment_rate": 4.73
+     "unemployment_rate": 4.71
     },
     {
      "month": "2026-07",
-     "employed": 146.4,
-     "change": -0.5,
-     "unemployment_rate": 4.79
+     "employed": 146.6,
+     "change": -0.6,
+     "unemployment_rate": 4.75
     },
     {
      "month": "2026-08",
-     "employed": 145.8,
-     "change": -0.5,
-     "unemployment_rate": 4.85
+     "employed": 146.0,
+     "change": -0.6,
+     "unemployment_rate": 4.81
     },
     {
      "month": "2026-09",
-     "employed": 145.4,
-     "change": -0.5,
-     "unemployment_rate": 4.93
+     "employed": 145.3,
+     "change": -0.6,
+     "unemployment_rate": 4.87
     },
     {
      "month": "2026-10",
-     "employed": 145.0,
+     "employed": 144.9,
+     "change": -0.5,
+     "unemployment_rate": 4.94
+    },
+    {
+     "month": "2026-11",
+     "employed": 144.5,
      "change": -0.3,
      "unemployment_rate": 5.01
     }
@@ -2857,7 +2905,7 @@
      "month": "2022-03",
      "employed": 253.9,
      "change": 1.7,
-     "unemployment_rate": 3.54
+     "unemployment_rate": 3.53
     },
     {
      "month": "2022-04",
@@ -2897,7 +2945,7 @@
     },
     {
      "month": "2022-10",
-     "employed": 261.6,
+     "employed": 261.5,
      "change": 1.3,
      "unemployment_rate": 3.09
     },
@@ -2909,7 +2957,7 @@
     },
     {
      "month": "2022-12",
-     "employed": 264.3,
+     "employed": 264.2,
      "change": 1.3,
      "unemployment_rate": 3.07
     },
@@ -2923,13 +2971,13 @@
      "month": "2023-02",
      "employed": 266.3,
      "change": 0.9,
-     "unemployment_rate": 3.13
+     "unemployment_rate": 3.12
     },
     {
      "month": "2023-03",
      "employed": 266.9,
      "change": 0.6,
-     "unemployment_rate": 3.18
+     "unemployment_rate": 3.17
     },
     {
      "month": "2023-04",
@@ -2941,7 +2989,7 @@
      "month": "2023-05",
      "employed": 267.7,
      "change": 0.4,
-     "unemployment_rate": 3.33
+     "unemployment_rate": 3.32
     },
     {
      "month": "2023-06",
@@ -2953,37 +3001,37 @@
      "month": "2023-07",
      "employed": 268.9,
      "change": 0.7,
-     "unemployment_rate": 3.53
+     "unemployment_rate": 3.52
     },
     {
      "month": "2023-08",
      "employed": 269.5,
      "change": 0.6,
-     "unemployment_rate": 3.64
+     "unemployment_rate": 3.63
     },
     {
      "month": "2023-09",
      "employed": 269.8,
      "change": 0.3,
-     "unemployment_rate": 3.74
+     "unemployment_rate": 3.73
     },
     {
      "month": "2023-10",
      "employed": 269.6,
      "change": -0.2,
-     "unemployment_rate": 3.83
+     "unemployment_rate": 3.82
     },
     {
      "month": "2023-11",
-     "employed": 269.1,
+     "employed": 269.0,
      "change": -0.6,
-     "unemployment_rate": 3.9
+     "unemployment_rate": 3.89
     },
     {
      "month": "2023-12",
      "employed": 268.4,
      "change": -0.7,
-     "unemployment_rate": 3.95
+     "unemployment_rate": 3.94
     },
     {
      "month": "2024-01",
@@ -2993,31 +3041,31 @@
     },
     {
      "month": "2024-02",
-     "employed": 268.3,
+     "employed": 268.2,
      "change": 0.2,
-     "unemployment_rate": 3.92
+     "unemployment_rate": 3.91
     },
     {
      "month": "2024-03",
-     "employed": 269.1,
+     "employed": 269.0,
      "change": 0.8,
-     "unemployment_rate": 3.85
+     "unemployment_rate": 3.84
     },
     {
      "month": "2024-04",
      "employed": 270.2,
-     "change": 1.1,
+     "change": 1.2,
      "unemployment_rate": 3.75
     },
     {
      "month": "2024-05",
      "employed": 271.4,
      "change": 1.2,
-     "unemployment_rate": 3.63
+     "unemployment_rate": 3.64
     },
     {
      "month": "2024-06",
-     "employed": 272.4,
+     "employed": 272.5,
      "change": 1.0,
      "unemployment_rate": 3.51
     },
@@ -3025,47 +3073,47 @@
      "month": "2024-07",
      "employed": 273.2,
      "change": 0.8,
-     "unemployment_rate": 3.38
+     "unemployment_rate": 3.39
     },
     {
      "month": "2024-08",
      "employed": 273.8,
      "change": 0.6,
-     "unemployment_rate": 3.27
+     "unemployment_rate": 3.28
     },
     {
      "month": "2024-09",
-     "employed": 274.2,
-     "change": 0.5,
-     "unemployment_rate": 3.18
+     "employed": 274.3,
+     "change": 0.4,
+     "unemployment_rate": 3.19
     },
     {
      "month": "2024-10",
      "employed": 274.6,
      "change": 0.3,
-     "unemployment_rate": 3.12
+     "unemployment_rate": 3.13
     },
     {
      "month": "2024-11",
      "employed": 274.7,
      "change": 0.2,
-     "unemployment_rate": 3.09
+     "unemployment_rate": 3.1
     },
     {
      "month": "2024-12",
-     "employed": 274.8,
+     "employed": 274.7,
      "change": 0.0,
      "unemployment_rate": 3.1
     },
     {
      "month": "2025-01",
      "employed": 274.6,
-     "change": -0.1,
-     "unemployment_rate": 3.14
+     "change": -0.2,
+     "unemployment_rate": 3.15
     },
     {
      "month": "2025-02",
-     "employed": 274.4,
+     "employed": 274.3,
      "change": -0.2,
      "unemployment_rate": 3.22
     },
@@ -3079,7 +3127,7 @@
      "month": "2025-04",
      "employed": 274.1,
      "change": -0.1,
-     "unemployment_rate": 3.48
+     "unemployment_rate": 3.47
     },
     {
      "month": "2025-05",
@@ -3089,105 +3137,111 @@
     },
     {
      "month": "2025-06",
-     "employed": 274.1,
+     "employed": 274.0,
      "change": 0.0,
      "unemployment_rate": 3.76
     },
     {
      "month": "2025-07",
-     "employed": 274.1,
+     "employed": 274.0,
      "change": -0.0,
      "unemployment_rate": 3.89
     },
     {
      "month": "2025-08",
-     "employed": 273.9,
-     "change": -0.1,
-     "unemployment_rate": 3.99
+     "employed": 273.8,
+     "change": -0.2,
+     "unemployment_rate": 4.0
     },
     {
      "month": "2025-09",
-     "employed": 273.8,
+     "employed": 273.6,
      "change": -0.2,
-     "unemployment_rate": 4.07
+     "unemployment_rate": 4.08
     },
     {
      "month": "2025-10",
-     "employed": 273.7,
-     "change": -0.0,
-     "unemployment_rate": 4.11
+     "employed": 273.5,
+     "change": -0.1,
+     "unemployment_rate": 4.14
     },
     {
      "month": "2025-11",
-     "employed": 273.9,
-     "change": 0.2,
-     "unemployment_rate": 4.13
+     "employed": 273.6,
+     "change": 0.1,
+     "unemployment_rate": 4.16
     },
     {
      "month": "2025-12",
-     "employed": 274.4,
+     "employed": 274.1,
      "change": 0.5,
-     "unemployment_rate": 4.13
+     "unemployment_rate": 4.16
     },
     {
      "month": "2026-01",
-     "employed": 275.2,
+     "employed": 274.9,
      "change": 0.8,
-     "unemployment_rate": 4.11
+     "unemployment_rate": 4.14
     },
     {
      "month": "2026-02",
-     "employed": 276.2,
+     "employed": 275.9,
      "change": 1.0,
-     "unemployment_rate": 4.09
+     "unemployment_rate": 4.12
     },
     {
      "month": "2026-03",
-     "employed": 277.1,
+     "employed": 276.8,
      "change": 0.8,
-     "unemployment_rate": 4.07
+     "unemployment_rate": 4.1
     },
     {
      "month": "2026-04",
-     "employed": 277.5,
+     "employed": 277.2,
      "change": 0.5,
-     "unemployment_rate": 4.07
+     "unemployment_rate": 4.09
     },
     {
      "month": "2026-05",
-     "employed": 277.5,
+     "employed": 277.1,
      "change": -0.1,
      "unemployment_rate": 4.08
     },
     {
      "month": "2026-06",
-     "employed": 277.0,
+     "employed": 276.6,
      "change": -0.5,
-     "unemployment_rate": 4.1
+     "unemployment_rate": 4.09
     },
     {
      "month": "2026-07",
-     "employed": 276.5,
-     "change": -0.5,
-     "unemployment_rate": 4.13
+     "employed": 276.0,
+     "change": -0.6,
+     "unemployment_rate": 4.11
     },
     {
      "month": "2026-08",
-     "employed": 276.2,
+     "employed": 275.7,
      "change": -0.3,
-     "unemployment_rate": 4.16
+     "unemployment_rate": 4.13
     },
     {
      "month": "2026-09",
-     "employed": 276.3,
+     "employed": 275.8,
      "change": 0.1,
-     "unemployment_rate": 4.18
+     "unemployment_rate": 4.15
     },
     {
      "month": "2026-10",
-     "employed": 276.8,
-     "change": 0.4,
-     "unemployment_rate": 4.21
+     "employed": 276.2,
+     "change": 0.5,
+     "unemployment_rate": 4.17
+    },
+    {
+     "month": "2026-11",
+     "employed": 276.9,
+     "change": 0.6,
+     "unemployment_rate": 4.18
     }
    ]
   }
