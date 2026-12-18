@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:48:59+00:00",
+ "updated": "2026-12-18T22:46:46+00:00",
  "industries": {
   "finance": "Finance, insurance & professional services",
   "resources": "Mining, energy & resources",
@@ -11,8 +11,8 @@
   "transport": "Transport, construction & logistics",
   "other": "Other / unclassified"
  },
- "article_count": 5221,
- "relevant_article_count": 897,
+ "article_count": 5260,
+ "relevant_article_count": 899,
  "events": [
   {
    "id": "6b0c1192d2",
@@ -9346,13 +9346,13 @@
   },
   {
    "id": "0ccb4d06ac",
-   "signature": "02464488ff05",
+   "signature": "61746d349a4a",
    "company": "David Jones",
    "tracked": true,
    "industry": "retail",
    "date": "2026-11-03",
    "month": "2026-11",
-   "last_reported": "2026-12-17",
+   "last_reported": "2026-12-18",
    "jobs": 1500,
    "jobs_note": "figure from headlines",
    "states": [
@@ -9365,7 +9365,7 @@
     "Insolvency",
     "Government funding & policy"
    ],
-   "summary": "45 reports from The Age, The Sydney Morning Herald, The Guardian, HRD Australia and others; about 1,500 jobs reported. Key headlines: David Jones to axe more than 1500 staff | David Jones to Cut 1,500 Jobs in Survival Fight, Union Says | Checking out: David Jones cutting 1500 staff",
+   "summary": "46 reports from The Age, The Sydney Morning Herald, The Guardian, HRD Australia and others; about 1,500 jobs reported. Key headlines: David Jones to axe more than 1500 staff | David Jones to Cut 1,500 Jobs in Survival Fight, Union Says | Checking out: David Jones cutting 1500 staff",
    "summary_method": "headline digest",
    "links": {
     "website": "https://www.davidjones.com"
@@ -9685,6 +9685,13 @@
      "publisher": "ABC News",
      "type": "news",
      "date": "2026-12-17"
+    },
+    {
+     "title": "David Jones store closures reach 23 in second redundancy wave",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRFZWUU5xeC14dmVoVk1xT19QX2VoRnZVOGZweHFBckJKVU5nTW5JMUthNmM4aDZCZml2YW43dllhaThiVzA5UG1mMW9HZy1VUWNOWnNzR2ZRNm90ZElENFllUEo5NkpBcG1XVTd0V1pvei1UdWVGYzJoczFCaEM2WmtTSW5GSzRHWEZCaUdPZHBQMEpzdDhJdk5PWXdNcFUzNDdUU2I0OUhlMEhHSjJ6cHhNWl9za1U4OTJfOGFTMmpzT0o0bm1Ic0dB?oc=5",
+     "publisher": "HRD Australia",
+     "type": "trade",
+     "date": "2026-12-18"
     }
    ]
   },
@@ -10677,6 +10684,32 @@
      "publisher": "Illawarra Mercury",
      "type": "news",
      "date": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "c039648ce8",
+   "signature": "55a5142a5ea1",
+   "company": "DHL's Tasman Cargo Airlines",
+   "tracked": false,
+   "industry": "transport",
+   "date": "2026-12-18",
+   "month": "2026-12",
+   "last_reported": "2026-12-18",
+   "jobs": 30,
+   "jobs_note": "figure from headlines",
+   "states": [],
+   "themes": [],
+   "summary": "1 report from The Aussie Corporate; about 30 jobs reported. Key headlines: DHL's Tasman Cargo Airlines to cut 30 pilot jobs and its fleet from th",
+   "summary_method": "headline digest",
+   "links": {},
+   "sources": [
+    {
+     "title": "DHL's Tasman Cargo Airlines to cut 30 pilot jobs and its fleet from th",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMjIxclkyTVdWdVlkOWpZTHY3T0lNeTNiS3hwREZXUUNobmFUYVZGSDU4TW5Ua1RJSmdveU1MMVZvUk5jeVgtWmp3TDhnYzNXVEVHQ2wzUlpzWTBCTU9VWnJ5Ynp3R2dTM3NDeGdldm9qdF9PMXlrYlZaNUFwQmJUenVnLUV3VW11enpWUDllY0hmV0U4NGg1dmd3?oc=5",
+     "publisher": "The Aussie Corporate",
+     "type": "trade",
+     "date": "2026-12-18"
     }
    ]
   }
