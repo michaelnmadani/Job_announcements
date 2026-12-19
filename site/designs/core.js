@@ -3,6 +3,7 @@
 (function () {
   const JD = window.JD = {};
   const NS = 'http://www.w3.org/2000/svg';
+  JD.BASE = new URL('../data/', document.currentScript.src).href;
   JD.NAMES = ['Broadsheet', 'Terminal', 'Timeline', 'Bubble field', 'Heat grid', 'Mirror', 'Poster', 'Control room', 'Ledger', 'Radial'];
   JD.COL = { finance: '#257de0', resources: '#f47230', tech: '#00b894', manufacturing: '#f2a600', retail: '#ee7fac', public: '#008a17', health: '#6a4ce2', transport: '#ec4647', other: '#8f8f8f' };
   JD.SHORT = { finance: 'Finance', resources: 'Mining & energy', tech: 'Tech & media', manufacturing: 'Manufacturing', retail: 'Retail', public: 'Public sector', health: 'Health', transport: 'Transport', other: 'Other' };
@@ -19,7 +20,7 @@
   const esc = JD.esc, fmt = JD.fmt;
 
   JD.load = async function () {
-    const [emp, ann] = await Promise.all(['../data/employment.json', '../data/announcements.json'].map(u => fetch(u, { cache: 'no-cache' }).then(r => r.json())));
+    const [emp, ann] = await Promise.all([JD.BASE + 'employment.json', JD.BASE + 'announcements.json'].map(u => fetch(u, { cache: 'no-cache' }).then(r => r.json())));
     JD.IND = ann.industries; JD.KEYS = Object.keys(ann.industries); JD.events = ann.events; JD.ann = ann;
     const series = emp.regions.AUS.series, map = Object.fromEntries(series.map(s => [s.month, s]));
     JD.series = series; JD.latest = series[series.length - 1];
