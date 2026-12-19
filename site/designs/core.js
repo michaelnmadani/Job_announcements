@@ -57,12 +57,18 @@
 .jd-dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}
 #jd-tip{position:fixed;z-index:60;max-width:340px;pointer-events:none;background:var(--jd-bg,#fff);color:var(--jd-fg,#191919);font:13px/1.45 var(--jd-font,system-ui,sans-serif);border:1px solid var(--jd-line,#ddd);border-radius:8px;padding:10px 12px;box-shadow:0 8px 26px rgba(0,0,0,.25)}
 #jd-nav{position:fixed;z-index:40;left:50%;bottom:14px;transform:translateX(-50%);display:flex;gap:2px;align-items:center;background:#111;color:#fff;border-radius:99px;padding:5px 8px;font:13px system-ui,sans-serif;box-shadow:0 6px 20px rgba(0,0,0,.35)}
-#jd-nav a{color:#fff;text-decoration:none;padding:4px 11px;border-radius:99px}#jd-nav a:hover{background:#333}#jd-nav b{padding:0 8px;font-weight:600}`;
+#jd-nav a{color:#fff;text-decoration:none;padding:4px 11px;border-radius:99px}#jd-nav a:hover{background:#333}#jd-nav select{font:600 13px system-ui,sans-serif;background:#111;color:#fff;border:1px solid #444;border-radius:99px;padding:4px 8px;cursor:pointer}`;
     document.head.appendChild(JD.el(`<style>${css}</style>`));
     document.body.appendChild(JD.el('<aside id="jd-drawer" aria-live="polite"></aside>'));
     document.body.appendChild(JD.el('<div id="jd-tip" role="tooltip" hidden></div>'));
-    const n = +(location.pathname.match(/d(\d+)\.html/) || [])[1];
-    if (n) document.body.appendChild(JD.el(`<nav id="jd-nav"><a href="d${n === 1 ? 10 : n - 1}.html" aria-label="Previous design">‹</a><b>${n} / 10 · ${JD.NAMES[n - 1]}</b><a href="d${n === 10 ? 1 : n + 1}.html" aria-label="Next design">›</a><a href="index.html">All designs</a></nav>`));
+    const here = new URL('./', document.currentScript ? document.currentScript.src : JD.BASE).href, dir = new URL('../designs/', JD.BASE).href;
+    const n = +(location.pathname.match(/d(\d+)\.html/) || [])[1] || (location.href.replace(/[?#].*/, '').replace(/index\.html$/, '') === new URL('../', JD.BASE).href ? 8 : 0);
+    const url = i => i === 8 ? new URL('../', JD.BASE).href : dir + 'd' + i + '.html';
+    if (n) {
+      const nav = JD.el(`<nav id="jd-nav" aria-label="Layout"><a href="${url(n === 1 ? 10 : n - 1)}" aria-label="Previous layout">‹</a><select aria-label="Choose layout">${JD.NAMES.map((nm, i) => `<option value="${i + 1}"${i + 1 === n ? ' selected' : ''}>${i + 1} / 10 · ${nm}</option>`).join('')}</select><a href="${url(n === 10 ? 1 : n + 1)}" aria-label="Next layout">›</a><a href="${dir}">All layouts</a></nav>`);
+      nav.querySelector('select').onchange = e => { location.href = url(+e.target.value); };
+      document.body.appendChild(nav);
+    }
     addEventListener('keydown', e => { if (e.key === 'Escape') JD.close(); });
   }
   JD.close = () => document.getElementById('jd-drawer').classList.remove('open');
