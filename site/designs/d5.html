@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Heat grid · Jobs</title>
+<style>
+:root{--jd-bg:#fff;--jd-fg:#16202a;--jd-line:#dfe5ea;--jd-accent:#0b5cad}
+body{margin:0;background:#fff;color:#16202a;font:14px/1.45 'IBM Plex Sans','Segoe UI',system-ui,sans-serif}
+.wrap{max-width:1360px;margin:0 auto;padding:30px 26px 90px}h1{font-size:24px;margin:0 0 4px}p{color:#5a6772;margin:0 0 18px}
+.g{display:grid;gap:3px;align-items:stretch;overflow-x:auto}.g>div{min-height:44px;display:flex;align-items:center;justify-content:center;font-size:11.5px;font-variant-numeric:tabular-nums;border-radius:3px}
+.g .rl{justify-content:flex-start;font-size:13px;font-weight:600;padding-right:10px;white-space:nowrap;position:sticky;left:0;background:#fff;z-index:1}.g .ch{min-height:22px;color:#5a6772;font-size:11px}
+.g .cell:hover{outline:2px solid #16202a;outline-offset:-1px}.g .tot{justify-content:flex-start;gap:6px;padding-left:8px;font-weight:600}
+.g .tot i{display:block;height:12px;background:#0b5cad;border-radius:2px}.g .sep{grid-column:1/-1;min-height:8px}
+.scale{display:flex;align-items:center;gap:8px;font-size:12px;color:#5a6772;margin-top:14px}.scale i{display:block;width:180px;height:10px;border-radius:2px;background:linear-gradient(90deg,#e8f1fb,#0e3d7e)}
+</style></head><body><div class="wrap"><h1>Where the cuts landed: industry by month</h1><p>Darker cells mean more jobs in announced cuts. A dot marks announcements with no job figure. Top row: ABS change in employment (thousands). Click any cell for the companies. <span id="stamp"></span></p>
+<div class="g" id="g"></div><div class="scale">Fewer jobs <i></i> More jobs</div></div><script src="core.js"></script><script>
+JD.load().then(D=>{const M=D.months(24),f=D.fmt,g=document.getElementById('g');document.getElementById('stamp').textContent=D.stamp+'.';
+ g.style.gridTemplateColumns=`170px repeat(${M.length},minmax(32px,1fr)) 118px`;const add=(h)=>{const n=D.el(h);g.appendChild(n);return n;};
+ add('<div class="rl ch"></div>');M.forEach(m=>add(`<div class="ch">${D.mon(m)}<br>${m.slice(2,4)}</div>`));add('<div class="ch">Total</div>');
+ const ext=Math.max(...M.map(m=>Math.abs((D.emp(m)||{change:0}).change)));add('<div class="rl">Employment change</div>');
+ M.forEach(m=>{const s=D.emp(m);if(!s)return add('<div class="ch" title="Not yet released">·</div>');const a=Math.min(1,Math.abs(s.change)/ext),col=s.change>=0?`rgba(37,125,224,${.15+a*.85})`:`rgba(236,70,71,${.15+a*.85})`;add(`<div style="background:${col};color:${a>.5?'#fff':'#16202a'}" title="${D.ml(m,true)}: ${D.signed(s.change)}k employed">${D.signed(s.change,0)}</div>`);});
+ add(`<div class="tot">${D.signed(M.reduce((a,m)=>a+((D.emp(m)||{}).change||0),0),0)}k</div>`);add('<div class="sep"></div>');
+ const cell=(k,m)=>D.ev(m).filter(e=>e.industry===k),mx=Math.max(...D.KEYS.flatMap(k=>M.map(m=>D.jobs(cell(k,m)))));
+ const ramp=t=>{const a=[232,241,251],b=[14,61,126];return `rgb(${a.map((v,i)=>Math.round(v+(b[i]-v)*t)).join(',')})`;};
+ const rowTot=D.KEYS.map(k=>D.jobs(D.events.filter(e=>e.industry===k&&M.includes(e.month)))),mxr=Math.max(...rowTot);
+ D.KEYS.forEach((k,ki)=>{const all=D.events.filter(e=>e.industry===k&&M.includes(e.month));const rl=add(`<div class="rl"><span class="jd-dot" style="background:${D.COL[k]}"></span>${D.SHORT[k]}</div>`);if(all.length)D.bindGroup(rl,D.IND[k]+', 24 months',all);
+  M.forEach(m=>{const es=cell(k,m),j=D.jobs(es);if(!es.length)return add('<div style="background:#f6f8fa"></div>');const t=j?Math.sqrt(j/mx):0;const n=add(`<div class="cell" style="background:${j?ramp(t):'#f6f8fa'};color:${t>.5?'#fff':'#16202a'}">${j?(j>=1000?(j/1000).toFixed(1)+'k':j):'•'}</div>`);D.bindGroup(n,D.IND[k]+', '+D.ml(m,true),es);});
+  add(`<div class="tot"><i style="width:${rowTot[ki]/mxr*46}px"></i>${f(rowTot[ki])}</div>`);});
+ add('<div class="sep"></div>');add('<div class="rl">All industries</div>');M.forEach(m=>{const es=D.ev(m),j=D.jobs(es);const n=add(`<div class="cell" style="font-weight:700">${j>=1000?(j/1000).toFixed(1)+'k':j||'–'}</div>`);if(es.length)D.bindGroup(n,'All industries, '+D.ml(m,true),es);});
+ add(`<div class="tot">${f(D.jobs(D.events.filter(e=>M.includes(e.month))))}</div>`);});</script></body></html>

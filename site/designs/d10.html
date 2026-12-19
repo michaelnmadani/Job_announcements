@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Radial · Jobs</title>
+<style>
+:root{--jd-bg:#fffaf3;--jd-fg:#2a2233;--jd-line:#e1d6c8;--jd-accent:#7a3cc2}
+body{margin:0;background:#f6efe4;color:#2a2233;font:15px/1.5 'Avenir Next',Avenir,'Segoe UI',system-ui,sans-serif}
+.wrap{max-width:1250px;margin:0 auto;padding:30px 24px 90px;display:grid;grid-template-columns:1fr 300px;gap:30px;align-items:center}
+h1{font-size:28px;font-weight:600;margin:0 0 8px;letter-spacing:-.01em}p{color:#6b6076;margin:0 0 14px}.lg div{padding:2px 0;font-size:13.5px}
+svg{width:100%;max-height:calc(100vh - 80px)}svg text{font:11px 'Avenir Next',system-ui,sans-serif;fill:#6b6076}
+.ctr1{font-size:15px;font-weight:600;fill:#2a2233}.ctr2{font-size:44px;font-weight:700;fill:#2a2233;letter-spacing:-1px}.ctr3{font-size:13px}
+path.seg{stroke:#f6efe4;stroke-width:1.2}path.seg:hover{filter:brightness(.85)}path.w{fill:transparent}path.w.on{fill:rgba(42,34,51,.06)}
+@media(max-width:900px){.wrap{grid-template-columns:1fr}}
+</style></head><body><div class="wrap"><svg id="c" viewBox="-450 -450 900 900"></svg><div><h1>Two years, clockwise</h1><p>Each spoke is a month. The inner ring is the ABS change in employment: teal out for gains, red in for losses. The outer petals are jobs in announced cuts, coloured by industry.</p><p id="stamp"></p><div class="lg" id="lg"></div></div></div>
+<script src="core.js"></script><script>
+JD.load().then(D=>{const M=D.months(24),S=D.svg,f=D.fmt,c=document.getElementById('c'),N=M.length,step=Math.PI*2/N,gap=.02;document.getElementById('stamp').textContent=D.stamp+'.';
+ document.getElementById('lg').innerHTML=D.KEYS.map(k=>`<div><span class="jd-dot" style="background:${D.COL[k]}"></span>${D.IND[k]}</div>`).join('');
+ const P=(r,a)=>[r*Math.sin(a),-r*Math.cos(a)],arc=(r0,r1,a0,a1)=>{const A=P(r1,a0),B=P(r1,a1),C=P(r0,a1),E=P(r0,a0);return `M${A}A${r1},${r1} 0 0 1 ${B}L${C}A${r0},${r0} 0 0 0 ${E}Z`;};
+ const R0=150,ER=48,OUT0=215,OUTM=215,ext=Math.max(...M.map(m=>Math.abs((D.emp(m)||{change:0}).change))),mx=Math.max(...M.map(m=>D.jobs(D.ev(m))));
+ c.appendChild(S('circle',{r:R0,fill:'none',stroke:'#2a2233','stroke-width':1}));c.appendChild(S('circle',{r:OUT0,fill:'none',stroke:'#d8cbb8'}));
+ const t1=S('text',{class:'ctr1','text-anchor':'middle',y:-34}),t2=S('text',{class:'ctr2','text-anchor':'middle',y:14}),t3=S('text',{class:'ctr3','text-anchor':'middle',y:38}),t4=S('text',{class:'ctr3','text-anchor':'middle',y:58});[t1,t2,t3,t4].forEach(t=>c.appendChild(t));
+ const wedges=[];function pick(m){const s=D.emp(m),ev=D.ev(m);t1.textContent=D.ml(m,true);t2.textContent=f(D.jobs(ev));t3.textContent='jobs in '+ev.length+' announcements';t4.textContent=s?'Employment '+D.signed(s.change)+'k':'ABS not yet released';wedges.forEach(w=>w.classList.toggle('on',w.dataset.m===m));}
+ M.forEach((m,i)=>{const a0=i*step+gap,a1=(i+1)*step-gap,am=(a0+a1)/2,s=D.emp(m),ev=D.ev(m);
+  const w=S('path',{class:'w',d:arc(R0-ER-6,OUT0+OUTM+12,a0-gap,a1+gap),'data-m':m});w.addEventListener('mouseenter',()=>pick(m));if(ev.length)D.bind(w,null,()=>D.showGroup('All announcements, '+D.ml(m,true),ev));wedges.push(w);c.appendChild(w);
+  if(s){const h=Math.abs(s.change)/ext*ER;c.appendChild(S('path',{d:s.change>=0?arc(R0,R0+h,a0,a1):arc(R0-h,R0,a0,a1),fill:s.change>=0?'#11998e':'#d64545','pointer-events':'none'}));}
+  let r=OUT0;D.byInd(ev).filter(g=>g.jobs).forEach(g=>{const h=g.jobs/mx*OUTM;const p=S('path',{class:'seg',d:arc(r,r+h,a0,a1),fill:D.COL[g.k]});p.addEventListener('mouseenter',()=>pick(m));D.bindGroup(p,D.IND[g.k]+', '+D.ml(m,true),g.members);c.appendChild(p);r+=h;});
+  const L=P(OUT0-11,am);c.appendChild(S('text',{x:L[0],y:L[1]+4,'text-anchor':'middle','pointer-events':'none'},m.endsWith('-01')?D.ml(m):D.mon(m)));});
+ pick(D.latest.month);});</script></body></html>

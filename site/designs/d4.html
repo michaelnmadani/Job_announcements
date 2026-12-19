@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bubble field · Jobs</title>
+<style>
+:root{--jd-bg:#111a33;--jd-fg:#e8edff;--jd-line:#2c3a66;--jd-accent:#8fb4ff;--jd-font:system-ui,sans-serif}
+body{margin:0;background:radial-gradient(1200px 700px at 70% 0,#1b2a5a,#0a1022 70%);color:#e8edff;font:15px/1.5 system-ui,-apple-system,'Segoe UI',sans-serif;min-height:100vh}
+.wrap{max-width:1280px;margin:0 auto;padding:34px 28px 90px}h1{font-size:30px;font-weight:300;letter-spacing:.01em;margin:0}h1 b{font-weight:700}
+p.s{color:#9aa8d6;margin:4px 0 14px}.lg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;color:#c6d0f5;margin-bottom:6px}
+svg text{font:11px system-ui,sans-serif;fill:#9aa8d6}svg .big{fill:#fff;font-weight:600;pointer-events:none}
+circle.b{stroke:#0a1022;stroke-width:1.5;transition:r .15s}circle.b:hover{stroke:#fff;stroke-width:2}
+</style></head><body><div class="wrap"><h1><b>Every announcement is a bubble.</b> Bigger means more jobs.</h1><p class="s">The line is the ABS monthly change in employment. Hollow bubbles had no job figure. <span id="stamp"></span></p><div class="lg" id="lg"></div><svg id="c" width="100%"></svg></div>
+<script src="core.js"></script><script>
+JD.load().then(D=>{const M=D.months(18),S=D.svg,f=D.fmt,c=document.getElementById('c'),W=1220,x0=46,cw=(W-x0-10)/M.length,top=170,base=590;
+ document.getElementById('stamp').textContent=D.stamp+'.';c.setAttribute('viewBox',`0 0 ${W} ${base+40}`);
+ document.getElementById('lg').innerHTML=D.KEYS.map(k=>`<span><span class="jd-dot" style="background:${D.COL[k]};border-radius:50%"></span>${D.SHORT[k]}</span>`).join('');
+ const ext=Math.max(...M.map(m=>Math.abs((D.emp(m)||{change:0}).change))),y=v=>90-v/ext*70,cx=i=>x0+cw*i+cw/2;
+ c.appendChild(S('line',{x1:x0,x2:W,y1:90,y2:90,stroke:'#2c3a66'}));c.appendChild(S('text',{x:0,y:94},'0'));c.appendChild(S('text',{x:0,y:24},'+'+Math.round(ext)+'k'));c.appendChild(S('text',{x:0,y:164},'−'+Math.round(ext)+'k'));
+ const pts=M.map((m,i)=>D.emp(m)?[cx(i),y(D.emp(m).change),D.emp(m)]:null).filter(Boolean);
+ c.appendChild(S('path',{d:'M'+pts.map(p=>p[0]+','+p[1]).join('L'),fill:'none',stroke:'#8fb4ff','stroke-width':2}));
+ pts.forEach(p=>{c.appendChild(S('circle',{cx:p[0],cy:p[1],r:5,fill:p[2].change>=0?'#5ee6a0':'#ff7a7a',stroke:'#0a1022','stroke-width':2}));c.appendChild(S('text',{x:p[0],y:p[1]+(p[2].change>=0?-10:18),'text-anchor':'middle',fill:'#e8edff'},D.signed(p[2].change)));});
+ const mxj=Math.max(...D.events.map(e=>e.jobs||0)),R=j=>j?Math.max(7,Math.sqrt(j/mxj)*cw*.5):5;
+ M.forEach((m,i)=>{c.appendChild(S('text',{x:cx(i),y:base+22,'text-anchor':'middle'},D.ml(m)));c.appendChild(S('line',{x1:cx(i),x2:cx(i),y1:top,y2:base,stroke:'#1c2850','stroke-dasharray':'2 6'}));
+  let yy=base,side=1;D.big(D.ev(m)).forEach(e=>{const r=R(e.jobs),small=r<9;if(small){side=-side;}const x=cx(i)+(small?side*Math.min(cw*.22,9):0);if(!small||side>0)yy-=r;if(yy<top+r)return;
+   const b=S('circle',{class:'b',cx:x,cy:yy,r,fill:e.jobs?D.COL[e.industry]:'none'});if(!e.jobs){b.setAttribute('stroke',D.COL[e.industry]);b.setAttribute('fill','#0a1022');}
+   D.bindEvent(b,e);c.appendChild(b);if(r>cw*.3)c.appendChild(S('text',{class:'big',x,y:yy+4,'text-anchor':'middle'},e.company.length>11?e.company.slice(0,10)+'…':e.company));
+   if(!small||side>0)yy-=r+2;});
+  const t=D.jobs(D.ev(m));if(t)c.appendChild(S('text',{x:cx(i),y:base+36,'text-anchor':'middle',fill:'#e8edff'},f(t)));});});</script></body></html>

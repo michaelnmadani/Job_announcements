@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ledger · Jobs</title>
+<style>
+:root{--jd-bg:#fdfdf8;--jd-fg:#1d2b1f;--jd-line:#b9cdb9;--jd-accent:#1b6b3a;--jd-font:'Courier New',Courier,monospace}
+body{margin:0;background:#e9efe6;color:#1d2b1f;font:14px/1.4 'Courier New',Courier,monospace}
+.sheet{max-width:1150px;margin:26px auto 100px;background:#fdfdf8;border:1px solid #9db39d;box-shadow:0 2px 0 #9db39d,6px 8px 0 rgba(0,0,0,.08)}
+.hd{padding:18px 22px;border-bottom:3px double #1d2b1f;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:end}.hd h1{font-size:22px;margin:0;letter-spacing:.04em}.hd input{font:inherit;padding:5px 8px;border:1px solid #1d2b1f;background:#fff;width:230px}
+table{width:100%;border-collapse:collapse}th,td{padding:5px 10px;text-align:left;border-bottom:1px solid #d5e2d2;vertical-align:middle}th{font-size:12px;text-transform:uppercase;border-bottom:2px solid #1d2b1f;position:sticky;top:0;background:#fdfdf8}
+.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}tr.m{background:#dcebd8;font-weight:700;cursor:pointer}tr.m:hover{background:#cbe0c6}tr.i{cursor:pointer}tr.i td:first-child{padding-left:34px}tr.c td:first-child{padding-left:62px}tr.c{cursor:pointer;color:#33443a}tr.i:hover,tr.c:hover{background:#f1f6ee}
+.neg{color:#b3261e}.pos{color:#1b6b3a}.sp{display:inline-block;height:9px;vertical-align:middle}.tw{display:inline-block;width:14px}
+</style></head><body><div class="sheet"><div class="hd"><div><h1>LEDGER OF JOBS</h1><div id="stamp"></div></div><div>Find employer <input id="q" placeholder="e.g. Westpac" aria-label="Find employer"></div></div>
+<table><thead><tr><th>Month / industry / employer</th><th class="n">Employment chg (k)</th><th></th><th class="n">Announced cuts</th><th></th><th class="n">Notices</th><th>Reasons given</th></tr></thead><tbody id="tb"></tbody>
+<tfoot><tr><td><b>24-month total</b></td><td class="n" id="t1"></td><td></td><td class="n" id="t2"></td><td></td><td class="n" id="t3"></td><td></td></tr></tfoot></table></div>
+<script src="core.js"></script><script>
+JD.load().then(D=>{const M=D.months(24).reverse(),f=D.fmt,tb=document.getElementById('tb'),open=new Set([D.latest.month]),openI=new Set();let q='';document.getElementById('stamp').textContent=D.stamp;
+ const ext=Math.max(...M.map(m=>Math.abs((D.emp(m)||{change:0}).change))),mx=Math.max(...M.map(m=>D.jobs(D.ev(m))));
+ function draw(){tb.innerHTML='';let tj=0,tn=0;M.forEach(m=>{const s=D.emp(m),ev=D.ev(m).filter(e=>!q||e.company.toLowerCase().includes(q));if(q&&!ev.length)return;const j=D.jobs(ev);tj+=j;tn+=ev.length;const isO=open.has(m)||q;
+  const r=D.el(`<tr class="m"><td><span class="tw">${isO?'▾':'▸'}</span>${D.ml(m,true)}</td><td class="n ${s?(s.change<0?'neg':'pos'):''}">${s?D.signed(s.change):'n/a'}</td><td>${s?`<span class="sp" style="width:${Math.abs(s.change)/ext*90}px;background:${s.change<0?'#b3261e':'#1b6b3a'}"></span>`:''}</td><td class="n">${f(j)}</td><td><span class="sp" style="width:${j/mx*120}px;background:#1d2b1f"></span></td><td class="n">${ev.length}</td><td>${D.esc(D.themes(ev).slice(0,2).map(t=>t[0]).join('; '))}</td></tr>`);
+  r.onclick=()=>{open.has(m)?open.delete(m):open.add(m);draw();};tb.appendChild(r);if(!isO)return;
+  D.byInd(ev).forEach(g=>{const key=m+g.k,io=openI.has(key)||q;const ir=D.el(`<tr class="i"><td><span class="tw">${io?'▾':'▸'}</span><span class="jd-dot" style="background:${D.COL[g.k]}"></span>${D.SHORT[g.k]}</td><td></td><td></td><td class="n">${f(g.jobs)}</td><td><span class="sp" style="width:${g.jobs/mx*120}px;background:${D.COL[g.k]}"></span></td><td class="n">${g.n}</td><td></td></tr>`);ir.onclick=()=>{openI.has(key)?openI.delete(key):openI.add(key);draw();};tb.appendChild(ir);if(!io)return;
+   D.big(g.members).forEach(e=>{const cr=D.el(`<tr class="c"><td>${D.esc(e.company)}</td><td></td><td></td><td class="n">${e.jobs?f(e.jobs):'—'}</td><td></td><td class="n">${e.sources.length} src</td><td>${D.esc(e.themes.slice(0,3).join('; '))}</td></tr>`);D.bindEvent(cr,e);tb.appendChild(cr);});});});
+  document.getElementById('t1').textContent=D.signed(M.reduce((a,m)=>a+((D.emp(m)||{}).change||0),0));document.getElementById('t2').textContent=f(tj);document.getElementById('t3').textContent=tn;}
+ document.getElementById('q').oninput=e=>{q=e.target.value.trim().toLowerCase();draw();};draw();});</script></body></html>

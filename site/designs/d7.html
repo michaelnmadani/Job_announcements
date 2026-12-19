@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Poster · Jobs</title>
+<style>
+:root{--jd-bg:#ffe600;--jd-fg:#000;--jd-line:#000;--jd-accent:#000;--jd-font:'Arial Black',Arial,sans-serif}
+body{margin:0;background:#ffe600;color:#000;font:700 16px/1.2 Arial,Helvetica,sans-serif}
+.wrap{max-width:1300px;margin:0 auto;padding:18px 22px 100px}.bar{display:flex;justify-content:space-between;align-items:center;border:6px solid #000;padding:8px 14px;text-transform:uppercase}
+.bar button{font:900 28px 'Arial Black',Arial,sans-serif;background:#000;color:#ffe600;border:0;padding:4px 20px;cursor:pointer}.bar button:disabled{opacity:.25}
+.mo{font:900 34px 'Arial Black',Arial,sans-serif}
+.hero{display:grid;grid-template-columns:1fr 1fr;border:6px solid #000;border-top:0}.hero>div{padding:14px 18px}.hero>div+div{border-left:6px solid #000;background:#000;color:#ffe600}
+.hero .n{font:900 clamp(64px,13vw,190px)/.86 'Arial Black',Impact,sans-serif;letter-spacing:-.06em}.hero .l{text-transform:uppercase;font-size:18px;margin-top:8px}
+.strip{display:flex;height:120px;border:6px solid #000;border-top:0}.strip div{border-right:4px solid #000;display:flex;align-items:flex-end;padding:6px;overflow:hidden;font:900 15px 'Arial Black',Arial,sans-serif;text-transform:uppercase;line-height:1}.strip div:last-child{border-right:0}.strip div:hover{background:#000!important;color:#ffe600}
+.rows div{display:flex;justify-content:space-between;gap:20px;border:6px solid #000;border-top:0;padding:10px 16px;font:900 clamp(20px,3vw,40px)/1 'Arial Black',Arial,sans-serif;text-transform:uppercase}.rows div:hover{background:#000;color:#ffe600}.rows small{font:700 13px Arial;display:block;text-transform:none;margin-top:4px}
+.mini{display:flex;gap:3px;margin-top:16px;align-items:flex-end;height:60px}.mini i{flex:1;background:#000;cursor:pointer;opacity:.3}.mini i.on{opacity:1}
+</style></head><body><div class="wrap"><div class="bar"><button id="pv" aria-label="Earlier month">←</button><div class="mo" id="mo"></div><button id="nx" aria-label="Later month">→</button></div>
+<div class="hero"><div><div class="n" id="a"></div><div class="l" id="al"></div></div><div><div class="n" id="b"></div><div class="l" id="bl"></div></div></div>
+<div class="strip" id="strip"></div><div class="rows" id="rows"></div><div class="mini" id="mini" title="Jobs in announced cuts by month. Click to jump."></div></div>
+<script src="core.js"></script><script>
+JD.load().then(D=>{const M=D.months(24),f=D.fmt;let i=M.indexOf(D.latest.month);const mx=Math.max(...M.map(m=>D.jobs(D.ev(m))));
+ const SH={finance:'#fff',resources:'#ffe600',tech:'#fff',manufacturing:'#ffe600',retail:'#fff',public:'#ffe600',health:'#fff',transport:'#ffe600',other:'#fff'};
+ function draw(){const m=M[i],s=D.emp(m),ev=D.big(D.ev(m)),j=D.jobs(ev);document.getElementById('mo').textContent=D.ml(m,true);
+  document.getElementById('a').textContent=s?D.signed(s.change,0)+'K':'TBC';document.getElementById('al').textContent=s?(s.change<0?'Jobs lost':'Jobs gained')+' · ABS · unemployment '+s.unemployment_rate.toFixed(1)+'%':'ABS figure not out yet';
+  document.getElementById('b').textContent=f(j);document.getElementById('bl').textContent='Jobs in announced cuts · '+ev.length+' employers';
+  const st=document.getElementById('strip');st.innerHTML='';D.byInd(ev).filter(g=>g.jobs).forEach((g,n)=>{const d=D.el(`<div style="flex:${g.jobs};background:${n%2?'#fff':'#ffe600'}">${D.SHORT[g.k]}<br>${f(g.jobs)}</div>`);D.bindGroup(d,D.IND[g.k]+', '+D.ml(m,true),g.members);st.appendChild(d);});st.style.display=j?'flex':'none';
+  const r=document.getElementById('rows');r.innerHTML='';ev.slice(0,8).forEach(e=>{const d=D.el(`<div><span>${D.esc(e.company)}<small>${D.esc(D.IND[e.industry])}${e.themes.length?' · '+D.esc(e.themes.slice(0,3).join(' · ')):''}</small></span><span>${e.jobs?f(e.jobs):'?'}</span></div>`);D.bindEvent(d,e);r.appendChild(d);});
+  if(ev.length>8){const d=D.el(`<div><span>+ ${ev.length-8} more</span><span>→</span></div>`);D.bind(d,null,()=>D.showGroup('All announcements, '+D.ml(m,true),ev));r.appendChild(d);}
+  document.getElementById('mini').innerHTML=M.map((x,n)=>`<i class="${n===i?'on':''}" data-n="${n}" style="height:${Math.max(4,D.jobs(D.ev(x))/mx*100)}%"></i>`).join('');document.querySelectorAll('#mini i').forEach(b=>b.onclick=()=>{i=+b.dataset.n;draw();});
+  document.getElementById('pv').disabled=i===0;document.getElementById('nx').disabled=i===M.length-1;}
+ document.getElementById('pv').onclick=()=>{i--;draw();};document.getElementById('nx').onclick=()=>{i++;draw();};addEventListener('keydown',e=>{if(e.key==='ArrowLeft'&&i>0){i--;draw();}if(e.key==='ArrowRight'&&i<M.length-1){i++;draw();}});draw();});</script></body></html>

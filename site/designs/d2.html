@@ -1,0 +1,32 @@
+<!DOCTYPE html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Terminal · Jobs</title>
+<style>
+:root{--jd-bg:#0b0f0b;--jd-fg:#c8f7c5;--jd-line:#245c2a;--jd-accent:#ffb000;--jd-font:ui-monospace,'SF Mono',Menlo,Consolas,monospace}
+body{margin:0;background:#050805;color:#9be89a;font:13.5px/1.45 ui-monospace,'SF Mono',Menlo,Consolas,monospace}
+.top{background:#ffb000;color:#000;padding:3px 10px;font-weight:700;display:flex;justify-content:space-between}
+.tick{white-space:nowrap;overflow:hidden;border-bottom:1px solid #245c2a;padding:4px 0;color:#ffb000}.tick span{display:inline-block;padding-left:100%;animation:t 90s linear infinite}@keyframes t{to{transform:translateX(-100%)}}
+.grid{display:grid;grid-template-columns:minmax(520px,1.1fr) 1fr;height:calc(100vh - 96px);min-height:520px}
+.pane{overflow:auto;border-right:1px solid #245c2a;padding:8px 10px}.pane h2{font:inherit;color:#000;background:#9be89a;display:inline-block;padding:0 6px;margin:0 0 8px}
+table{border-collapse:collapse;width:100%}td,th{padding:1px 8px 1px 0;white-space:nowrap;text-align:left}th{color:#5fa35e;font-weight:400;border-bottom:1px dashed #245c2a}
+td.n{text-align:right}tr.row{cursor:pointer}tr.row:hover,tr.sel{background:#12301a}tr.sel td:first-child::before{content:'>';color:#ffb000;margin-left:-9px;position:absolute}
+.up{color:#4dff6a}.dn{color:#ff5a4d}.am{color:#ffb000}.dim{color:#5fa35e}
+.keys{padding:4px 10px;border-top:1px solid #245c2a;color:#5fa35e}
+@media(max-width:900px){.grid{grid-template-columns:1fr;height:auto}}
+</style></head><body>
+<div class="top"><span>AU LABOUR &lt;GO&gt; · EMPLOYMENT vs ANNOUNCED CUTS</span><span id="stamp"></span></div><div class="tick"><span id="tick"></span></div>
+<div class="grid"><div class="pane"><h2>MONTHS</h2><table id="mt"></table></div><div class="pane"><h2 id="rh">ANNOUNCEMENTS</h2><div id="sumline" class="dim"></div><table id="at"></table></div></div>
+<div class="keys">↑/↓ select month · click a row for sources · ESC closes</div>
+<script src="core.js"></script><script>
+JD.load().then(D=>{const M=D.months(24).reverse(),f=D.fmt,bar=(v,mx,n=18)=>'█'.repeat(Math.round(Math.abs(v)/mx*n))||'·';
+ document.getElementById('stamp').textContent=D.stamp.toUpperCase();
+ document.getElementById('tick').textContent=D.events.slice(-25).reverse().map(e=>`${e.company.toUpperCase()} ${e.jobs?'-'+f(e.jobs):'n/a'} · ${e.sources[0].title}`).join('   ///   ');
+ const ext=Math.max(...M.map(m=>Math.abs((D.emp(m)||{change:0}).change))),mx=Math.max(...M.map(m=>D.jobs(D.ev(m))));let sel=M.find(m=>D.emp(m))||M[0];
+ const CODE={finance:'FIN',resources:'RES',tech:'TMT',manufacturing:'MFG',retail:'RTL',public:'GOV',health:'HLT',transport:'TRN',other:'OTH'};
+ function months(){document.getElementById('mt').innerHTML='<tr><th>MONTH</th><th>EMP CHG k</th><th></th><th>UNEMP</th><th>CUTS</th><th></th><th>N</th></tr>'+M.map(m=>{const s=D.emp(m),ev=D.ev(m),j=D.jobs(ev);
+  return `<tr class="row${m===sel?' sel':''}" data-m="${m}"><td>${D.ml(m,true).toUpperCase()}</td><td class="n ${s?(s.change>=0?'up':'dn'):'dim'}">${s?D.signed(s.change):'pending'}</td><td class="${s&&s.change<0?'dn':'up'}">${s?bar(s.change,ext,14):''}</td><td class="n">${s?s.unemployment_rate.toFixed(1)+'%':''}</td><td class="n am">${f(j)}</td><td class="am">${bar(j,mx,16)}</td><td class="n dim">${ev.length}</td></tr>`}).join('');
+  document.querySelectorAll('#mt tr.row').forEach(r=>r.onclick=()=>{sel=r.dataset.m;months();list();});}
+ function list(){const ev=D.big(D.ev(sel));document.getElementById('rh').textContent='ANNOUNCEMENTS '+D.ml(sel,true).toUpperCase();
+  document.getElementById('sumline').textContent=D.byInd(ev).map(g=>CODE[g.k]+' '+f(g.jobs)).join('  |  ')||'NO ANNOUNCEMENTS';
+  document.getElementById('at').innerHTML='<tr><th>EMPLOYER</th><th>SEC</th><th>JOBS</th><th>SRC</th><th>THEMES</th></tr>'+ev.map((e,i)=>`<tr class="row" data-i="${i}"><td>${D.esc(e.company.toUpperCase().slice(0,26))}</td><td style="color:${D.COL[e.industry]}">${CODE[e.industry]}</td><td class="n am">${e.jobs?f(e.jobs):'n/a'}</td><td class="n dim">${e.sources.length}</td><td class="dim">${D.esc(e.themes.slice(0,2).join(', ').toUpperCase())}</td></tr>`).join('');
+  document.querySelectorAll('#at tr.row').forEach(r=>{const e=ev[+r.dataset.i];r.onclick=()=>D.show(e);r.onmousemove=x=>D.tip(D.tipEvent(e),x);r.onmouseleave=D.hide;});}
+ addEventListener('keydown',e=>{const i=M.indexOf(sel);if(e.key==='ArrowDown'&&i<M.length-1){sel=M[i+1];months();list();e.preventDefault();}if(e.key==='ArrowUp'&&i>0){sel=M[i-1];months();list();e.preventDefault();}});
+ months();list();});</script></body></html>

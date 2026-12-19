@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mirror · Jobs</title>
+<style>
+:root{--jd-bg:#fff;--jd-fg:#000;--jd-line:#000;--jd-accent:#e30613;--jd-font:Helvetica,Arial,sans-serif}
+body{margin:0;background:#fff;color:#000;font:15px/1.4 'Helvetica Neue',Helvetica,Arial,sans-serif}
+.wrap{display:grid;grid-template-columns:340px 1fr;min-height:100vh}
+.side{padding:34px 28px 90px;border-right:1px solid #000}.side h1{font-size:15px;font-weight:700;margin:0 0 60px;line-height:1.25}
+.lab{font-size:11px;text-transform:uppercase;letter-spacing:.1em;margin-top:26px}.num{font-size:74px;font-weight:700;letter-spacing:-.05em;line-height:.95}.red{color:#e30613}
+.list{margin-top:18px;border-top:1px solid #000}.list div{display:flex;justify-content:space-between;border-bottom:1px solid #000;padding:6px 0;font-size:14px}.list div:hover{background:#000;color:#fff}
+.main{padding:34px 34px 90px}svg{width:100%;display:block}svg text{font:11px Helvetica,Arial,sans-serif;fill:#000}.hit{fill:transparent}.hit.on{fill:#f2f2f2}
+.note{font-size:12px;max-width:60ch;margin-top:14px}
+@media(max-width:900px){.wrap{grid-template-columns:1fr}.side{border-right:0;border-bottom:1px solid #000}.side h1{margin-bottom:10px}}
+</style></head><body><div class="wrap"><div class="side"><h1>Employment, measured.<br>Job cuts, announced.<br><span class="red">Australia.</span></h1>
+<div class="lab" id="ml"></div><div class="lab">Employment change</div><div class="num" id="n1"></div><div class="lab">Jobs in announced cuts</div><div class="num red" id="n2"></div><div class="list" id="list"></div></div>
+<div class="main"><svg id="c" viewBox="0 0 900 640"></svg><div class="note">Above the axis: ABS monthly change in employed people, thousands. Below: jobs in announced cuts, split by industry. Move across the months; select a company on the left for its sources. <span id="stamp"></span></div></div></div>
+<script src="core.js"></script><script>
+JD.load().then(D=>{const M=D.months(18),S=D.svg,f=D.fmt,c=document.getElementById('c'),W=900,cw=W/M.length,ax=250;document.getElementById('stamp').textContent=D.stamp+'.';
+ const ext=Math.max(...M.map(m=>Math.abs((D.emp(m)||{change:0}).change))),mx=Math.max(...M.map(m=>D.jobs(D.ev(m))));let hits=[];
+ function pick(m){hits.forEach(h=>h.classList.toggle('on',h.dataset.m===m));const s=D.emp(m),ev=D.big(D.ev(m));document.getElementById('ml').textContent=D.ml(m,true);
+  document.getElementById('n1').textContent=s?D.signed(s.change)+'k':'—';document.getElementById('n1').className='num'+(s&&s.change<0?' red':'');document.getElementById('n2').textContent=f(D.jobs(ev));
+  const l=document.getElementById('list');l.innerHTML='';ev.slice(0,9).forEach(e=>{const d=D.el(`<div><span>${D.esc(e.company)}</span><span>${e.jobs?f(e.jobs):'—'}</span></div>`);D.bind(d,null,()=>D.show(e));l.appendChild(d);});
+  if(ev.length>9){const d=D.el(`<div><span>All ${ev.length} announcements</span><span>→</span></div>`);D.bind(d,null,()=>D.showGroup('All announcements, '+D.ml(m,true),ev));l.appendChild(d);}}
+ M.forEach((m,i)=>{const x=i*cw,h=S('rect',{class:'hit',x,y:0,width:cw,height:640,'data-m':m});h.addEventListener('mouseenter',()=>pick(m));h.addEventListener('click',()=>pick(m));hits.push(h);c.appendChild(h);});
+ M.forEach((m,i)=>{const x=i*cw+5,w=cw-10,s=D.emp(m);
+  if(s){const hh=Math.abs(s.change)/ext*105;c.appendChild(S('rect',{x,y:s.change>=0?ax-125-hh:ax-125,width:w,height:Math.max(hh,1),fill:s.change>=0?'#000':'#e30613','pointer-events':'none'}));}
+  let y=ax+14;D.byInd(D.ev(m)).filter(g=>g.jobs).forEach(g=>{const hh=g.jobs/mx*340;const r=S('rect',{x,y,width:w,height:Math.max(hh-1.5,1),fill:D.COL[g.k]});r.addEventListener('mouseenter',()=>pick(m));D.bindGroup(r,D.IND[g.k]+', '+D.ml(m,true),g.members);c.appendChild(r);y+=hh;});
+  c.appendChild(S('text',{x:x+w/2,y:ax+4,'text-anchor':'middle','font-weight':700,'pointer-events':'none'},D.mon(m).toUpperCase()));});
+ c.appendChild(S('line',{x1:0,x2:W,y1:ax-125,y2:ax-125,stroke:'#000','stroke-width':.5}));c.appendChild(S('line',{x1:0,x2:W,y1:ax-12,y2:ax-12,stroke:'#000','stroke-width':2}));c.appendChild(S('line',{x1:0,x2:W,y1:ax+10,y2:ax+10,stroke:'#000','stroke-width':2}));
+ pick(D.latest.month);});</script></body></html>

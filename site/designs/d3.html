@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Timeline · Jobs</title>
+<style>
+:root{--jd-bg:#fff;--jd-fg:#1c2330;--jd-line:#e3e6ec;--jd-accent:#3457d5;--jd-font:'Inter',system-ui,sans-serif}
+body{margin:0;background:#eef1f6;color:#1c2330;font:15px/1.5 Inter,system-ui,-apple-system,'Segoe UI',sans-serif}
+header{max-width:1000px;margin:0 auto;padding:46px 24px 10px;text-align:center}h1{font-size:34px;letter-spacing:-.02em;margin:0 0 6px}header p{color:#5b6577;margin:0}
+.tl{max-width:1000px;margin:30px auto 120px;padding:0 24px;position:relative}.tl::before{content:'';position:absolute;left:50%;top:0;bottom:0;width:2px;background:#cfd5e0}
+.mo{display:grid;grid-template-columns:1fr 70px 1fr;align-items:start;margin-bottom:34px;position:relative}
+.node{grid-column:2;justify-self:center;background:#1c2330;color:#fff;border-radius:99px;padding:5px 0;width:70px;text-align:center;font-weight:700;font-size:12.5px;z-index:1;position:sticky;top:10px}
+.emp{text-align:right;padding-right:22px}.emp .v{font-size:40px;font-weight:800;letter-spacing:-.03em;line-height:1}.emp .l{color:#5b6577;font-size:13px}
+.emp .bar{height:10px;border-radius:5px;margin:8px 0 0 auto}
+.gain{color:#1f8a4c}.loss{color:#d63b3b}
+.ann{padding-left:22px}.ann .tot{font-weight:700;margin-bottom:8px}.ann .tot small{font-weight:400;color:#5b6577}
+.card{background:#fff;border-radius:12px;padding:10px 13px;margin-bottom:8px;box-shadow:0 1px 2px rgba(20,30,60,.08);border-left:5px solid;display:flex;justify-content:space-between;gap:10px}
+.card:hover{box-shadow:0 6px 18px rgba(20,30,60,.16)}.card b{display:block}.card small{color:#5b6577}.card .j{font-weight:800;white-space:nowrap}
+.more{border:0;background:none;color:#3457d5;font:inherit;cursor:pointer;padding:2px 0}
+@media(max-width:760px){.tl::before{left:35px}.mo{grid-template-columns:70px 1fr}.node{grid-column:1;grid-row:1}.emp{grid-column:2;text-align:left;padding:0 0 10px 14px}.emp .bar{margin-left:0}.ann{grid-column:2;padding-left:14px}}
+</style></head><body><header><h1>Two years of jobs, month by month</h1><p>Left: what the ABS measured. Right: what employers announced. Newest first. <span id="stamp"></span></p></header>
+<div class="tl" id="tl"></div><script src="core.js"></script><script>
+JD.load().then(D=>{const M=D.months(24).reverse(),f=D.fmt,tl=document.getElementById('tl'),ext=Math.max(...M.map(m=>Math.abs((D.emp(m)||{change:0}).change)));
+ document.getElementById('stamp').textContent=D.stamp+'.';
+ M.forEach(m=>{const s=D.emp(m),ev=D.big(D.ev(m)),j=D.jobs(ev);
+  const sec=D.el(`<section class="mo"><div class="emp">${s?`<div class="v ${s.change>=0?'gain':'loss'}">${D.signed(s.change)}k</div><div class="l">people employed · unemployment ${s.unemployment_rate.toFixed(1)}%</div><div class="bar" style="width:${Math.abs(s.change)/ext*100}%;background:${s.change>=0?'#1f8a4c':'#d63b3b'}"></div>`:'<div class="l">ABS figure not yet released</div>'}</div><div class="node">${D.ml(m)}</div><div class="ann"><div class="tot">${f(j)} jobs in announced cuts <small>· ${ev.length} announcement${ev.length===1?'':'s'}</small></div></div></section>`);
+  const a=sec.querySelector('.ann');ev.slice(0,4).forEach(e=>{const c=D.el(`<div class="card" style="border-color:${D.COL[e.industry]}"><div><b>${D.esc(e.company)}</b><small>${D.SHORT[e.industry]}${e.themes.length?' · '+D.esc(e.themes.slice(0,2).join(', ')):''}</small></div><div class="j">${e.jobs?f(e.jobs):'–'}</div></div>`);D.bindEvent(c,e);a.appendChild(c);});
+  if(ev.length>4){const b=D.el(`<button class="more" type="button">+ ${ev.length-4} more in ${D.ml(m,true)}</button>`);b.onclick=()=>D.showGroup('All announcements, '+D.ml(m,true),ev);a.appendChild(b);}
+  tl.appendChild(sec);});});</script></body></html>
