@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:25:53+00:00",
+ "updated": "2026-12-20T22:22:14+00:00",
  "industries": {
   "finance": "Finance, insurance & professional services",
   "resources": "Mining, energy & resources",
@@ -11,8 +11,8 @@
   "transport": "Transport, construction & logistics",
   "other": "Other / unclassified"
  },
- "article_count": 5279,
- "relevant_article_count": 899,
+ "article_count": 5297,
+ "relevant_article_count": 901,
  "events": [
   {
    "id": "6b0c1192d2",
@@ -10478,18 +10478,20 @@
   },
   {
    "id": "7a397ab04a",
-   "signature": "2f871f7c1a99",
+   "signature": "2c1e57504294",
    "company": "Canva",
    "tracked": true,
    "industry": "tech",
    "date": "2026-12-08",
    "month": "2026-12",
-   "last_reported": "2026-12-08",
+   "last_reported": "2026-12-19",
    "jobs": null,
    "jobs_note": "not reported",
    "states": [],
-   "themes": [],
-   "summary": "1 report from The Sydney Morning Herald; no job figure in headlines. Key headlines: ‘I was devastated’: Melanie Perkins opens up on Canva’s job cuts",
+   "themes": [
+    "AI & automation"
+   ],
+   "summary": "2 reports from The Sydney Morning Herald, The Canberra Times; no job figure in headlines. Key headlines: ‘I was devastated’: Melanie Perkins opens up on Canva’s job cuts | Canva rules out AI replacement amid sweeping job cuts",
    "summary_method": "headline digest",
    "links": {
     "website": "https://www.canva.com",
@@ -10502,6 +10504,13 @@
      "publisher": "The Sydney Morning Herald",
      "type": "news",
      "date": "2026-12-08"
+    },
+    {
+     "title": "Canva rules out AI replacement amid sweeping job cuts",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeEhEdWVGZE1Fdy1rREFCRzJzYzhlSXlmckFVOW90OTdUSVJVWlVkWkZsdHo5OWRsN1BUSUNZQXlzMVVXT2x3N084LVRGN1pfQmIwNk8xUk5nV0hpVHRhVDdxOHd6N1o1OFdBQU1ZUkdVSEJYV2ludjh0TDVqTWhXQWJhdlFHVDBfUEN5Uk5GYW5TR0I3VVQzOHVkNS04Ui1xeGlF?oc=5",
+     "publisher": "The Canberra Times",
+     "type": "news",
+     "date": "2026-12-19"
     }
    ]
   },
@@ -10618,6 +10627,35 @@
     {
      "title": "Acenda Life redundancies affect about 100 roles, with tech work offshored to DXC, says a person",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOU5BX1VraDZyQnNEeHQ1MVEyUUZvNUhveC1jUksxaUdwdlVyS2xWOE93LTVVajdZaW1KQ185R2k1X1pnbGt4TGhRSlpSMFVmTk1LRnl0VDNFdElLbG1aMExJbl9zLWlBbWgzUTQ2QXpsdklfLUo4Z1VERkdaOE1MZm1zZkZOZDlCYl9fTTdLeFdvUFhzWjBtNm80X2dlcE81amh5TFV5bw?oc=5",
+     "publisher": "The Aussie Corporate",
+     "type": "trade",
+     "date": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2e1e3a39a5",
+   "signature": "ab06f43610c4",
+   "company": "Bunnings",
+   "tracked": true,
+   "industry": "retail",
+   "date": "2026-12-15",
+   "month": "2026-12",
+   "last_reported": "2026-12-15",
+   "jobs": 230,
+   "jobs_note": "figure from headlines",
+   "states": [],
+   "themes": [],
+   "summary": "1 report from The Aussie Corporate; about 230 jobs reported. Key headlines: Bunnings tech job cuts, with about 230 roles going and the handover to TCS starting 2 December",
+   "summary_method": "headline digest",
+   "links": {
+    "website": "https://www.bunnings.com.au",
+    "asx": "https://www.asx.com.au/markets/company/WES"
+   },
+   "sources": [
+    {
+     "title": "Bunnings tech job cuts, with about 230 roles going and the handover to TCS starting 2 December",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaS1CM1Y1RnR2OVM3LU1HOC03b0R0Qm8yVkFjSm11MFNEcUdmZ1dkcnBNYk9maDNMNzQteXVkM2RVcXlLMkxScjM1QXdJOU1zeG5lek9hQ2pFTkttUG1wek5MQm5jVERjaVBacXJYQVhfa2ZOWUhfUllVVjhvS25fcWRB?oc=5",
      "publisher": "The Aussie Corporate",
      "type": "trade",
      "date": "2026-12-15"
