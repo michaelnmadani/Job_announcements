@@ -5,6 +5,7 @@ from pathlib import Path
 
 import build_events
 import fetch_abs
+import fetch_industry
 from common import DATA, save_json
 
 HERE = Path(__file__).resolve().parent
@@ -17,6 +18,11 @@ def main():
         print("ABS employment refreshed")
     except Exception as exc:  # keep yesterday's file and carry on
         failures.append(f"ABS: {exc}")
+    try:
+        save_json(DATA / "industry.json", fetch_industry.fetch())
+        print("ABS industry indicators refreshed")
+    except Exception as exc:
+        failures.append(f"ABS industry: {exc}")
     news = subprocess.run([sys.executable, str(HERE / "fetch_news.py"), *sys.argv[1:]])
     if news.returncode:
         failures.append("news collection failed")

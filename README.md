@@ -83,3 +83,11 @@ Only the Python standard library is needed unless you use the Claude step (`pip 
 * Add or fix employers, aliases and links in `config/companies.json`.
 * Add trusted publishers in `config/sources.json`.
 * Adjust industries, theme keywords and place names in `config/taxonomy.json`.
+
+## Hiring and pay by industry
+
+`pipeline/fetch_industry.py` adds three official quarterly series by ANZSIC industry division, written to `site/data/industry.json` and shown in the "Where hiring and pay are moving" panel:
+
+- [ABS Labour Account](https://www.abs.gov.au/statistics/labour/labour-accounts/labour-account-australia/latest-release): filled jobs, seasonally adjusted (dataflow `LABOUR_ACCT_Q`, measure M12).
+- [ABS Job Vacancies](https://www.abs.gov.au/statistics/labour/jobs/job-vacancies-australia/latest-release): vacancies, original (dataflow `JV`).
+- [ABS Wage Price Index](https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/wage-price-index-australia/latest-release): annual change in hourly rates of pay excluding bonuses, original (dataflow `WPI`).
