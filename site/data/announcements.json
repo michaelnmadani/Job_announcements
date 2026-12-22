@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:24:06+00:00",
+ "updated": "2026-12-22T23:50:19+00:00",
  "industries": {
   "finance": "Finance, insurance & professional services",
   "resources": "Mining, energy & resources",
@@ -11,8 +11,8 @@
   "transport": "Transport, construction & logistics",
   "other": "Other / unclassified"
  },
- "article_count": 5328,
- "relevant_article_count": 904,
+ "article_count": 5348,
+ "relevant_article_count": 907,
  "events": [
   {
    "id": "6b0c1192d2",
@@ -10786,6 +10786,74 @@
      "publisher": "The Canberra Times",
      "type": "news",
      "date": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "e1e4a78737",
+   "signature": "8da67835b638",
+   "company": "NAB",
+   "tracked": true,
+   "industry": "finance",
+   "date": "2026-12-21",
+   "month": "2026-12",
+   "last_reported": "2026-12-21",
+   "jobs": null,
+   "jobs_note": "not reported",
+   "states": [],
+   "themes": [
+    "Restructure",
+    "Union response"
+   ],
+   "summary": "1 report from Finance Sector Union; no job figure in headlines. Key headlines: FSU member looks to ‘next chapter’ after NAB’s ‘horrendous’ restructure",
+   "summary_method": "headline digest",
+   "links": {
+    "website": "https://www.nab.com.au",
+    "asx": "https://www.asx.com.au/markets/company/NAB",
+    "linkedin": "https://www.linkedin.com/company/national-australia-bank"
+   },
+   "sources": [
+    {
+     "title": "FSU member looks to ‘next chapter’ after NAB’s ‘horrendous’ restructure",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWldMUkRXYXF3bU80M0Q4eVc5QVFidGhaY0VxaHlJYTN0UVFmWEZoQ1ZxWHZ1eXBjNXlRQmlUU1l3NlVDaVJJaWdtb1hidXRqa1hCNElrUGFnNXlxNzFjMGZtSHZCUTkxcFVRaVN1RXA4TG1LZW54bmx1S2xlQi1lXy1wNUszMFJPcFYyNDJHNnRsemN0RVVmRGp3?oc=5",
+     "publisher": "Finance Sector Union",
+     "type": "union",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "id": "c8089cd075",
+   "signature": "a01cde489ca2",
+   "company": "Cue",
+   "tracked": false,
+   "industry": "retail",
+   "date": "2026-12-22",
+   "month": "2026-12",
+   "last_reported": "2026-12-22",
+   "jobs": 350,
+   "jobs_note": "figure from headlines",
+   "states": [],
+   "themes": [
+    "Closure"
+   ],
+   "summary": "2 reports from The Sydney Morning Herald, Brisbane Times; about 350 jobs reported. Key headlines: Fashion chain Cue to shut down next month; 350 jobs to go",
+   "summary_method": "headline digest",
+   "links": {},
+   "sources": [
+    {
+     "title": "Fashion chain Cue to shut down next month; 350 jobs to go",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd2h3YkdxZlZDUmRqck00MDVfSVZudFFMN25zb240eUpVQUFwNTJfMk1STlFuMlgzdnRKN2pJQi1SS29kNXFGT0pFR2h5REluNG01ejN1V0FGNWtsYkRnZEEyamRCSC1haWdycWVOdkI5Y1VEbUplMENOdU5zY2dRM0k5bE14ODlFVjdJbnh0dWZmeVVQRVBQMG43Zi1HaVRIeUl6U1NmcjFuN0tRS0Q3cElDM0w2Sm0zNkRz?oc=5",
+     "publisher": "The Sydney Morning Herald",
+     "type": "news",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Fashion chain Cue to shut down next month; 350 jobs to go",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdVdobUxHdnZILVhUWHA5U1JMUGVoQzdxZE5LdEluRGVqTmNBWnowWkwyOFVTRnpFNVAybHd5ejJpdHp5WXgtYVE1TnEweGVBRlpBWmU5ZWdldkE1UHpmbGZ6VFJJSnhOejl3WTlQYUt1V3NiMVhlNUFZQWlPWnd1TkFTVnJuQzNrVk43N0VJaTdBemtnejFST3RYd3JSZHRUY2JzSnpUWkNvQTRiMjN5WXlqelR3ZEJtSkNLT3E5ZXVCRGJoeEh3ZQ?oc=5",
+     "publisher": "Brisbane Times",
+     "type": "news",
+     "date": "2026-12-22"
     }
    ]
   }
