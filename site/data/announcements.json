@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:22:14+00:00",
+ "updated": "2026-12-22T01:24:06+00:00",
  "industries": {
   "finance": "Finance, insurance & professional services",
   "resources": "Mining, energy & resources",
@@ -11,8 +11,8 @@
   "transport": "Transport, construction & logistics",
   "other": "Other / unclassified"
  },
- "article_count": 5297,
- "relevant_article_count": 901,
+ "article_count": 5328,
+ "relevant_article_count": 904,
  "events": [
   {
    "id": "6b0c1192d2",
@@ -10607,7 +10607,7 @@
   },
   {
    "id": "4179ba5f43",
-   "signature": "80f5fa3d8469",
+   "signature": "d9f4244e58ea",
    "company": "Acenda Life",
    "tracked": false,
    "industry": "tech",
@@ -10618,12 +10618,20 @@
    "jobs_note": "figure from headlines",
    "states": [],
    "themes": [
-    "Offshoring & outsourcing"
+    "Offshoring & outsourcing",
+    "Merger & acquisition"
    ],
-   "summary": "1 report from The Aussie Corporate; about 100 jobs reported. Key headlines: Acenda Life redundancies affect about 100 roles, with tech work offshored to DXC, says a person",
+   "summary": "2 reports from The Aussie Corporate; about 100 jobs reported. Key headlines: Acenda Life redundancies affect about 100 roles as its merger with Resolution Life wraps up, with tech offshored to DXC",
    "summary_method": "headline digest",
    "links": {},
    "sources": [
+    {
+     "title": "Acenda Life redundancies affect about 100 roles as its merger with Resolution Life wraps up, with tech offshored to DXC",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QcTRpQnpYT09JSGNxa3RhdEc2OWIyWjBINHNNdkRic09GSGpwQi1zckt3clFxeXBEdmpsT2FibnhnN1hPdThjUUhtZ0hTQkFPSzdQZ01lSVhjbnNkWm0tSmhXMXZWV0NmS0JwXzItZlotUTJlYWc?oc=5",
+     "publisher": "The Aussie Corporate",
+     "type": "trade",
+     "date": "2026-12-15"
+    },
     {
      "title": "Acenda Life redundancies affect about 100 roles, with tech work offshored to DXC, says a person",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOU5BX1VraDZyQnNEeHQ1MVEyUUZvNUhveC1jUksxaUdwdlVyS2xWOE93LTVVajdZaW1KQ185R2k1X1pnbGt4TGhRSlpSMFVmTk1LRnl0VDNFdElLbG1aMExJbl9zLWlBbWgzUTQ2QXpsdklfLUo4Z1VERkdaOE1MZm1zZkZOZDlCYl9fTTdLeFdvUFhzWjBtNm80X2dlcE81amh5TFV5bw?oc=5",
@@ -10747,6 +10755,36 @@
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMjIxclkyTVdWdVlkOWpZTHY3T0lNeTNiS3hwREZXUUNobmFUYVZGSDU4TW5Ua1RJSmdveU1MMVZvUk5jeVgtWmp3TDhnYzNXVEVHQ2wzUlpzWTBCTU9VWnJ5Ynp3R2dTM3NDeGdldm9qdF9PMXlrYlZaNUFwQmJUenVnLUV3VW11enpWUDllY0hmV0U4NGg1dmd3?oc=5",
      "publisher": "The Aussie Corporate",
      "type": "trade",
+     "date": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "8bf0b24c8c",
+   "signature": "3a776152fb11",
+   "company": "Qantas",
+   "tracked": true,
+   "industry": "transport",
+   "date": "2026-12-18",
+   "month": "2026-12",
+   "last_reported": "2026-12-18",
+   "jobs": null,
+   "jobs_note": "not reported",
+   "states": [],
+   "themes": [],
+   "summary": "1 report from The Canberra Times; no job figure in headlines. Key headlines: Illegally sacked Qantas workers get Xmas compo presents",
+   "summary_method": "headline digest",
+   "links": {
+    "website": "https://www.qantas.com",
+    "asx": "https://www.asx.com.au/markets/company/QAN",
+    "linkedin": "https://www.linkedin.com/company/qantas"
+   },
+   "sources": [
+    {
+     "title": "Illegally sacked Qantas workers get Xmas compo presents",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbmJkRkFzTGxJVzNDNk1LcWJkalFDRklfMGR0cS1wOHpFdHd2T2xHZmdWN2pyWmJTaUtUUTJtNzZEak90b016cjVPc1htcWhLSGEtQThnZ0NBa29zUnRTSnRmWk9aMzVlRDhvdDdNQWJfZGlmYk90UmY5ZDFsaEotTlYtM19faTdXbFlDS3RRWThqVlJmTVEtTTJoMklHVktGU2lBWWRn?oc=5",
+     "publisher": "The Canberra Times",
+     "type": "news",
      "date": "2026-12-18"
     }
    ]
