@@ -1,4 +1,4 @@
-{"_comment": "Tracked employers. aliases are matched in headlines; industry is one of the keys in config/taxonomy.json; links are the company's own verified channels shown in the dashboard. Add or correct entries freely. watch: true adds a dedicated daily search for that employer. global: true means only job figures a headline ties to Australia are used. watch_terms: extra division or program names searched alongside the employer.","companies": [
+{"_comment": "Tracked employers. aliases are matched in headlines; industry is one of the keys in config/taxonomy.json; links are the company's own verified channels shown in the dashboard. Add or correct entries freely. watch: true adds a dedicated daily search for that employer. global: true means only job figures a headline ties to Australia are used. watch_terms: extra division or program names searched alongside the employer. merged_into: from that date, headlines about this employer are filed under the merged company, so one cut is not counted twice.","companies": [
   {"name": "Commonwealth Bank","aliases": ["CBA","CommBank"],"industry": "finance","links": {"website": "https://www.commbank.com.au","asx": "https://www.asx.com.au/markets/company/CBA","linkedin": "https://www.linkedin.com/company/commonwealthbank"},"watch": true},
   {"name": "Westpac","aliases": ["St George Bank","BankSA"],"industry": "finance","links": {"website": "https://www.westpac.com.au","asx": "https://www.asx.com.au/markets/company/WBC","linkedin": "https://www.linkedin.com/company/westpac"},"watch": true,"watch_terms": ["DDAI","Data, Digital and AI","UNITE","Catalyst","BT wealth"
  ]},
@@ -68,12 +68,12 @@
   {"name": "IBM","aliases": ["IBM Australia"],"industry": "tech","links": {"website": "https://www.ibm.com"},"global": true},
   {"name": "Infosys","aliases": [],"industry": "tech","links": {"website": "https://www.infosys.com"},"global": true},
   {"name": "Nine","aliases": ["Nine Entertainment","Nine Network","Channel 9","Channel Nine"],"industry": "tech","links": {"website": "https://www.nineforbrands.com.au","asx": "https://www.asx.com.au/markets/company/NEC"}},
-  {"name": "Seven West Media","aliases": ["Seven Network","Channel Seven","Seven"],"industry": "tech","links": {"website": "https://www.sevenwestmedia.com.au","asx": "https://www.asx.com.au/markets/company/SWM"}},
+  {"name": "Seven West Media","aliases": ["Seven Network","Channel Seven","Seven"],"merged_into": {"name": "Southern Cross Media (Seven)","from": "2026-01-01"},"industry": "tech","links": {"website": "https://www.sevenwestmedia.com.au","asx": "https://www.asx.com.au/markets/company/SWM"}},
   {"name": "News Corp","aliases": ["News Corp Australia"],"industry": "tech","links": {"website": "https://www.newscorpaustralia.com","asx": "https://www.asx.com.au/markets/company/NWS"}},
   {"name": "Network Ten","aliases": ["Paramount Australia","Channel Ten","Channel 10","Network 10","Ten Network"],"industry": "tech","links": {"website": "https://www.paramountanz.com.au"}},
   {"name": "ABC","aliases": ["Australian Broadcasting Corporation"],"industry": "tech","links": {"website": "https://www.abc.net.au"}},
   {"name": "SBS","aliases": [],"industry": "tech","links": {"website": "https://www.sbs.com.au"}},
-  {"name": "Southern Cross Austereo","aliases": ["SCA","Southern Cross Media"],"industry": "tech","links": {"website": "https://www.sca.com.au","asx": "https://www.asx.com.au/markets/company/SXL"}},
+  {"name": "Southern Cross Media (Seven)","aliases": ["Southern Cross Media","Southern Cross Austereo","Southern Cross","SCA"],"industry": "tech","links": {"website": "https://www.sca.com.au","asx": "https://www.asx.com.au/markets/company/SXL"}},
   {"name": "Foxtel","aliases": [],"industry": "tech","links": {"website": "https://www.foxtelgroup.com.au"}},
   {"name": "Australian Community Media","aliases": ["ACM"],"industry": "tech","links": {"website": "https://www.acm.media"}},
   {"name": "BlueScope","aliases": ["BlueScope Steel"],"industry": "manufacturing","links": {"website": "https://www.bluescope.com","asx": "https://www.asx.com.au/markets/company/BSL"}},

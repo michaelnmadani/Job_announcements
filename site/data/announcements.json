@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:27:56+00:00",
+ "updated": "2026-12-23T23:00:37+00:00",
  "industries": {
   "finance": "Finance, insurance & professional services",
   "resources": "Mining, energy & resources",
@@ -12,7 +12,7 @@
   "other": "Other / unclassified"
  },
  "article_count": 5370,
- "relevant_article_count": 908,
+ "relevant_article_count": 907,
  "events": [
   {
    "id": "6b0c1192d2",
@@ -2976,6 +2976,51 @@
    ]
   },
   {
+   "id": "6d4ff14fc2",
+   "signature": "manual",
+   "company": "Nike store franchisee",
+   "tracked": false,
+   "industry": "retail",
+   "date": "2025-09-30",
+   "month": "2025-09",
+   "last_reported": "2025-09-30",
+   "jobs": 100,
+   "jobs_note": "figure from headlines",
+   "states": [
+    "NSW"
+   ],
+   "themes": [
+    "Closure",
+    "Insolvency"
+   ],
+   "summary": "Seven Nike-branded stores in Sydney closed after the franchisee that ran them collapsed. More than 100 staff lost their jobs.",
+   "summary_method": "written manually",
+   "links": {},
+   "sources": [
+    {
+     "title": "More than 100 jobs terminated as several Nike stores close in Sydney",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQam1wNmcwU05WYS1UanRsM1hGU2swVHpwSW5XazNFc2h6WkhHTERId3Jncm92S1FUMzJEYTZCTm0taHE4dkZ3QWpRUVo0eGIxV3NPR1BCdGpXMGl4RUVCQ0NTSklxSkc4Um1oZExTRTZOLUJqMEFDaU5xZmdJS1pMb240eEJ4VjBVZ2tfNVBTamZHT1JJRFpMZWI3MkltR0l3cW9sVk16ekNpQdIBrwFBVV95cUxNMWktRHR5SFhFNmFNZ3FHcjRmTUNnNlZFMFV6QndkUmEtWjNCMFpWYkFGNjRDenN2MWs5THh2YWVxUU45NlVWOHVwYm5DS3NfTWxOZnhzbnJHMFQ2bTNGZG5PZFdoTUtKMmg5eUItOVNOd0ctZDh3cmN6VHFzcVRCS05mS1YyX19ZT1V2eE9qU0V3Wk5RNW1XQWlOQXBOaDEwQXBXVGdUUXI4bXpGVUtB?oc=5",
+     "publisher": "7NEWS",
+     "type": "news",
+     "date": "2025-09-30"
+    },
+    {
+     "title": "String of Nike stores across Sydney close, more than 100 staff lose jobs",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVE1CR2FxNmpGaTczMzdhQUZlRS1BMThZSVhoOWFISTFlOE91djdIMkM4Q25SREpfekJ4Q2s4UjcwOWZqcUlhbUtBNmlhZFhLWjZ5M0toYTRQNFlsV05qdGZrNS1KZU9CVkNtRWowZW1mMmlJdWI4NC1kQm45Vl9sRFBkUWlYLVFBQUNud1ljcUs4cFd4YUwtek80bWFUREs2d2c?oc=5",
+     "publisher": "Nine",
+     "type": "news",
+     "date": "2025-10-01"
+    },
+    {
+     "title": "Seven Nike-branded stores close, more than 100 workers without a job after franchisee collapse",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcFBRWTQtd0ptSmNmNUU2Nk96REVSb1B3NGNmVVp1UThLdVNaaldoYmtJeVRIY2pQcUNvOWhaempBVlh0TmJuc2lDQnJmZ0cwUDRROS1yQmhOTXNKNHZsVW9mSG80cE9rZ0pJTW1PaDhqbHhvVEI5WXIzMDZtd05MYjhmZEUyVFRkeGVNazR4dVV4bnhheGRWTw?oc=5",
+     "publisher": "SmartCompany",
+     "type": "trade",
+     "date": "2025-10-02"
+    }
+   ]
+  },
+  {
    "id": "8579b0f49d",
    "signature": "be701ed87e78",
    "company": "Commonwealth Bank",
@@ -3042,38 +3087,6 @@
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vMmtmUllabzR3Q2dvNG84ZDhxa0NPSG5HeUVGcWRSTE9FSUQteFRwdElUcGVnc21adXpZTGduUjI1VS0zWGVzRVlzbElud29Bd0dPdVNYcjFDWnFzRGowVTBPY0MzSzlkMXdCd3paZzFFV2pYa1NPYndFb0s?oc=5",
      "publisher": "Crikey",
      "type": "news",
-     "date": "2025-10-02"
-    }
-   ]
-  },
-  {
-   "id": "9c153591de",
-   "signature": "bbe502924b39",
-   "company": "Seven West Media",
-   "tracked": true,
-   "industry": "tech",
-   "date": "2025-10-02",
-   "month": "2025-10",
-   "last_reported": "2025-10-02",
-   "jobs": 100,
-   "jobs_note": "figure from headlines",
-   "states": [],
-   "themes": [
-    "Closure",
-    "Insolvency"
-   ],
-   "summary": "1 report from SmartCompany; about 100 jobs reported. Key headlines: Seven Nike-branded stores close, more than 100 workers without a job after franchisee collapse",
-   "summary_method": "headline digest",
-   "links": {
-    "website": "https://www.sevenwestmedia.com.au",
-    "asx": "https://www.asx.com.au/markets/company/SWM"
-   },
-   "sources": [
-    {
-     "title": "Seven Nike-branded stores close, more than 100 workers without a job after franchisee collapse",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcFBRWTQtd0ptSmNmNUU2Nk96REVSb1B3NGNmVVp1UThLdVNaaldoYmtJeVRIY2pQcUNvOWhaempBVlh0TmJuc2lDQnJmZ0cwUDRROS1yQmhOTXNKNHZsVW9mSG80cE9rZ0pJTW1PaDhqbHhvVEI5WXIzMDZtd05MYjhmZEUyVFRkeGVNazR4dVV4bnhheGRWTw?oc=5",
-     "publisher": "SmartCompany",
-     "type": "trade",
      "date": "2025-10-02"
     }
    ]
@@ -6622,9 +6635,9 @@
    ]
   },
   {
-   "id": "0cc1c20dbf",
-   "signature": "9dcb48cdee27",
-   "company": "Seven West Media",
+   "id": "2d8e884549",
+   "signature": "c0b62e3d188c",
+   "company": "Southern Cross Media (Seven)",
    "tracked": true,
    "industry": "tech",
    "date": "2026-06-10",
@@ -6634,13 +6647,15 @@
    "jobs_note": "figure from headlines",
    "states": [],
    "themes": [
-    "AI & automation"
+    "AI & automation",
+    "Merger & acquisition",
+    "Weak demand & market conditions"
    ],
-   "summary": "8 reports from The Sydney Morning Herald, WAtoday, Nine, news.com.au and others; about 300 jobs reported. Key headlines: Seven Network’s parent company to axe up to 300 jobs | Up to 200 staff to go as Seven’s owner swings the axe | Hundreds of jobs to be axed at Seven",
+   "summary": "12 reports from The Sydney Morning Herald, WAtoday, Nine, news.com.au and others; about 300 jobs reported. Key headlines: Seven Network’s parent company to axe up to 300 jobs | 'Bloodbath': SCA cuts up to 300 jobs amid TV ad slump | Up to 200 staff to go as Seven’s owner swings the axe",
    "summary_method": "headline digest",
    "links": {
-    "website": "https://www.sevenwestmedia.com.au",
-    "asx": "https://www.asx.com.au/markets/company/SWM"
+    "website": "https://www.sca.com.au",
+    "asx": "https://www.asx.com.au/markets/company/SXL"
    },
    "sources": [
     {
@@ -6672,9 +6687,37 @@
      "date": "2026-06-10"
     },
     {
+     "title": "'Bloodbath': SCA cuts up to 300 jobs amid TV ad slump",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWHZkbVNmWVB3Wl94UFo0em5IOFRNWjRsSzBCVzRJcUNsWnVkZ3JwdU1Zb21hR3daQ2lMb3U5LTF2X3VyQzdZZExldmlnak9zVkVxcXZvRnJBd05CalBIMkN3bm9OZmhnOE1lQWtfMWczdjlhOS1GNmVlVVJxNV9hRGpn?oc=5",
+     "publisher": "Mediaweek",
+     "type": "trade",
+     "date": "2026-06-11"
+    },
+    {
+     "title": "Southern Cross axes top TV stars in mass job cuts",
+     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOUDI5eDJFWGNyZVhkNkJvOF9Bd1NVeGFBak9WbFVoaDRoSXhwZkFheE5yanNzWUxaVV9SUUZqXzM2bXdfYzdRYldMcTBac3BiVkROQjJBeUt3anI0RVlQWXhmaVppNTR2YWhYcmwzN3JxeE9FdWFjdUVGUnlCb2l4eUtmc3h0bG1IQmV6alVLNTM3NDhkSkJFZThOdWgtR3RQME5TUUdLdThCUjlXVUZ4N0VLVFRxSkNuVXB6bzRROVpINGlWU1BNd2E3T0c3RW4wYnhxV1hzS1VJUVhOdkNPTWVHQTc1ZlQ4eHhDdWFCX3Yxdi1TTVA4RUlTXzd4OWFYVjE1YkZ5SHN4SmdMOWtn?oc=5",
+     "publisher": "The Daily Telegraph",
+     "type": "news",
+     "date": "2026-06-11"
+    },
+    {
      "title": "Seven’s owner announces massive job cuts as TV earnings drop",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSURIbWVjeXVLcDFzMXdnMVpnYnJWRlFyT0p4clZKTkdjdEM4ZDE0TmZCVy1NQUh2S2VJRUlKX2l5eHFzUWFSV3dCT19DVExZVEhZaEhYMkVKVWxBZWxoUnpraldreWtLeUM5LUhIQnU2b0wzd09IbUNDVG9Tc2RlYWxIcWJFQ2xYYmF2NFhFNktCWTJ2QlFKVEl6Tzl5bFRTdFM1LWFMWDhFMGw0REZ6ekotcTZmNVFYX0pXTFV1VXI?oc=5",
      "publisher": "The Sydney Morning Herald",
+     "type": "news",
+     "date": "2026-06-11"
+    },
+    {
+     "title": "Southern Cross Media to cut up to 300 jobs after Seven West merger",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQ2VlTzgtOTlYa3QzUVhJX3lKTG1mbmxxNjdWZnpoampzMFA4ekZ0R3hSNzNxZ3NpbTRaSXU5eExZLWdWVVNfY3ZwRlpBUU1SRElPcXZ6UldUSVVWUk1Yams2UmRqWmp3blViV1p6a24xSDdZYmItUmQtdzVxQU51ek9oVXRuSUdUYmh3SzZJSy1ueVJIaEFHQVZQZEVJQ0pVUUc4aUNUYW9MdUI4cmY2TUdzRWRFd3p5OGYxQVpMQ1JXdFdiODFyVVFRNkY5dFgwMjRhNkRPUWo2aHYzMVZ1cXRjMEtFamhhMHlCOFRlRQ?oc=5",
+     "publisher": "The Australian",
+     "type": "news",
+     "date": "2026-06-11"
+    },
+    {
+     "title": "Southern Cross axes up to 300 jobs amid downgrade",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbHNZbHdHWHNhTENvdFhpa0pPeFY1RGU1dmY1My1ReWhfbWZpbTdZbzBtd1N0dnZoejFKM3lHUm5qVHhsUVlZTEVyZ2VOczhicFRiSXJIME9MWndKZjMtZjdTMGNOUGhJRU53U3RRM1Y3U3cyNU11UjVHT3d1NG96Z2ZJVW1hbmV6V0ZZUnpJWGs1a3pxSExzSFBwVldSNEVIelk1Vm5LX2s5MEx3Ql9MQUNZVWV5Zw?oc=5",
+     "publisher": "Australian Financial Review",
      "type": "news",
      "date": "2026-06-11"
     },
@@ -6742,78 +6785,6 @@
      "publisher": "Mediaweek",
      "type": "trade",
      "date": "2026-06-17"
-    }
-   ]
-  },
-  {
-   "id": "8d3cb532e1",
-   "signature": "2a8d8eb3b299",
-   "company": "Southern Cross",
-   "tracked": false,
-   "industry": "tech",
-   "date": "2026-06-11",
-   "month": "2026-06",
-   "last_reported": "2026-06-11",
-   "jobs": 300,
-   "jobs_note": "figure from headlines",
-   "states": [],
-   "themes": [],
-   "summary": "2 reports from The Daily Telegraph, Australian Financial Review; about 300 jobs reported. Key headlines: Southern Cross axes up to 300 jobs amid downgrade | Southern Cross axes top TV stars in mass job cuts",
-   "summary_method": "headline digest",
-   "links": {},
-   "sources": [
-    {
-     "title": "Southern Cross axes top TV stars in mass job cuts",
-     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOUDI5eDJFWGNyZVhkNkJvOF9Bd1NVeGFBak9WbFVoaDRoSXhwZkFheE5yanNzWUxaVV9SUUZqXzM2bXdfYzdRYldMcTBac3BiVkROQjJBeUt3anI0RVlQWXhmaVppNTR2YWhYcmwzN3JxeE9FdWFjdUVGUnlCb2l4eUtmc3h0bG1IQmV6alVLNTM3NDhkSkJFZThOdWgtR3RQME5TUUdLdThCUjlXVUZ4N0VLVFRxSkNuVXB6bzRROVpINGlWU1BNd2E3T0c3RW4wYnhxV1hzS1VJUVhOdkNPTWVHQTc1ZlQ4eHhDdWFCX3Yxdi1TTVA4RUlTXzd4OWFYVjE1YkZ5SHN4SmdMOWtn?oc=5",
-     "publisher": "The Daily Telegraph",
-     "type": "news",
-     "date": "2026-06-11"
-    },
-    {
-     "title": "Southern Cross axes up to 300 jobs amid downgrade",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbHNZbHdHWHNhTENvdFhpa0pPeFY1RGU1dmY1My1ReWhfbWZpbTdZbzBtd1N0dnZoejFKM3lHUm5qVHhsUVlZTEVyZ2VOczhicFRiSXJIME9MWndKZjMtZjdTMGNOUGhJRU53U3RRM1Y3U3cyNU11UjVHT3d1NG96Z2ZJVW1hbmV6V0ZZUnpJWGs1a3pxSExzSFBwVldSNEVIelk1Vm5LX2s5MEx3Ql9MQUNZVWV5Zw?oc=5",
-     "publisher": "Australian Financial Review",
-     "type": "news",
-     "date": "2026-06-11"
-    }
-   ]
-  },
-  {
-   "id": "a85711d4bb",
-   "signature": "e7338d2110aa",
-   "company": "Southern Cross Austereo",
-   "tracked": true,
-   "industry": "tech",
-   "date": "2026-06-11",
-   "month": "2026-06",
-   "last_reported": "2026-06-11",
-   "jobs": 300,
-   "jobs_note": "figure from headlines",
-   "states": [],
-   "themes": [
-    "Merger & acquisition",
-    "Weak demand & market conditions"
-   ],
-   "summary": "2 reports from Mediaweek, The Australian; about 300 jobs reported. Key headlines: 'Bloodbath': SCA cuts up to 300 jobs amid TV ad slump | Southern Cross Media to cut up to 300 jobs after Seven West merger",
-   "summary_method": "headline digest",
-   "links": {
-    "website": "https://www.sca.com.au",
-    "asx": "https://www.asx.com.au/markets/company/SXL"
-   },
-   "sources": [
-    {
-     "title": "'Bloodbath': SCA cuts up to 300 jobs amid TV ad slump",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWHZkbVNmWVB3Wl94UFo0em5IOFRNWjRsSzBCVzRJcUNsWnVkZ3JwdU1Zb21hR3daQ2lMb3U5LTF2X3VyQzdZZExldmlnak9zVkVxcXZvRnJBd05CalBIMkN3bm9OZmhnOE1lQWtfMWczdjlhOS1GNmVlVVJxNV9hRGpn?oc=5",
-     "publisher": "Mediaweek",
-     "type": "trade",
-     "date": "2026-06-11"
-    },
-    {
-     "title": "Southern Cross Media to cut up to 300 jobs after Seven West merger",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQ2VlTzgtOTlYa3QzUVhJX3lKTG1mbmxxNjdWZnpoampzMFA4ekZ0R3hSNzNxZ3NpbTRaSXU5eExZLWdWVVNfY3ZwRlpBUU1SRElPcXZ6UldUSVVWUk1Yams2UmRqWmp3blViV1p6a24xSDdZYmItUmQtdzVxQU51ek9oVXRuSUdUYmh3SzZJSy1ueVJIaEFHQVZQZEVJQ0pVUUc4aUNUYW9MdUI4cmY2TUdzRWRFd3p5OGYxQVpMQ1JXdFdiODFyVVFRNkY5dFgwMjRhNkRPUWo2aHYzMVZ1cXRjMEtFamhhMHlCOFRlRQ?oc=5",
-     "publisher": "The Australian",
-     "type": "news",
-     "date": "2026-06-11"
     }
    ]
   },

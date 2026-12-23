@@ -1,4 +1,43 @@
 {
- "_comment": "Announcements you add by hand, e.g. from a company statement, LinkedIn post or ASX release the feeds missed. Each needs at least one source URL. Fields: company, industry (key from taxonomy.json), date (YYYY-MM-DD), jobs (number or null), states (list of codes), summary, themes (list), sources: [{title, url, publisher, type, date}].",
- "events": []
+  "_comment": "Announcements you add by hand, e.g. from a company statement, LinkedIn post or ASX release the feeds missed. Each needs at least one source URL. Fields: company, industry (key from taxonomy.json), date (YYYY-MM-DD), jobs (number or null), states (list of codes), summary, themes (list), sources: [{title, url, publisher, type, date}].",
+  "events": [
+    {
+      "company": "Nike store franchisee",
+      "industry": "retail",
+      "date": "2025-09-30",
+      "jobs": 100,
+      "jobs_note": "figure from headlines",
+      "states": [
+        "NSW"
+      ],
+      "themes": [
+        "Closure",
+        "Insolvency"
+      ],
+      "summary": "Seven Nike-branded stores in Sydney closed after the franchisee that ran them collapsed. More than 100 staff lost their jobs.",
+      "sources": [
+        {
+          "title": "More than 100 jobs terminated as several Nike stores close in Sydney",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQam1wNmcwU05WYS1UanRsM1hGU2swVHpwSW5XazNFc2h6WkhHTERId3Jncm92S1FUMzJEYTZCTm0taHE4dkZ3QWpRUVo0eGIxV3NPR1BCdGpXMGl4RUVCQ0NTSklxSkc4Um1oZExTRTZOLUJqMEFDaU5xZmdJS1pMb240eEJ4VjBVZ2tfNVBTamZHT1JJRFpMZWI3MkltR0l3cW9sVk16ekNpQdIBrwFBVV95cUxNMWktRHR5SFhFNmFNZ3FHcjRmTUNnNlZFMFV6QndkUmEtWjNCMFpWYkFGNjRDenN2MWs5THh2YWVxUU45NlVWOHVwYm5DS3NfTWxOZnhzbnJHMFQ2bTNGZG5PZFdoTUtKMmg5eUItOVNOd0ctZDh3cmN6VHFzcVRCS05mS1YyX19ZT1V2eE9qU0V3Wk5RNW1XQWlOQXBOaDEwQXBXVGdUUXI4bXpGVUtB?oc=5",
+          "publisher": "7NEWS",
+          "type": "news",
+          "date": "2025-09-30"
+        },
+        {
+          "title": "String of Nike stores across Sydney close, more than 100 staff lose jobs",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVE1CR2FxNmpGaTczMzdhQUZlRS1BMThZSVhoOWFISTFlOE91djdIMkM4Q25SREpfekJ4Q2s4UjcwOWZqcUlhbUtBNmlhZFhLWjZ5M0toYTRQNFlsV05qdGZrNS1KZU9CVkNtRWowZW1mMmlJdWI4NC1kQm45Vl9sRFBkUWlYLVFBQUNud1ljcUs4cFd4YUwtek80bWFUREs2d2c?oc=5",
+          "publisher": "Nine",
+          "type": "news",
+          "date": "2025-10-01"
+        },
+        {
+          "title": "Seven Nike-branded stores close, more than 100 workers without a job after franchisee collapse",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcFBRWTQtd0ptSmNmNUU2Nk96REVSb1B3NGNmVVp1UThLdVNaaldoYmtJeVRIY2pQcUNvOWhaempBVlh0TmJuc2lDQnJmZ0cwUDRROS1yQmhOTXNKNHZsVW9mSG80cE9rZ0pJTW1PaDhqbHhvVEI5WXIzMDZtd05MYjhmZEUyVFRkeGVNazR4dVV4bnhheGRWTw?oc=5",
+          "publisher": "SmartCompany",
+          "type": "trade",
+          "date": "2025-10-02"
+        }
+      ]
+    }
+  ]
 }

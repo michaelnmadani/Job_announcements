@@ -72,6 +72,17 @@ GLOBAL_PUBLISHERS |= {"itnews.com.au", "crn.com.au", "arnnet.com.au", "ia.acs.or
                       "mediaweek.com.au", "hrmonline.com.au", "hrleader.com.au", "capitalbrief.com"}
 
 
+# What may (or may not) follow a name that is also part of other names.
+TAIL = {
+    "Macquarie": r"(?! (?:Uni\b|University|Park|Street|Harbour|Island|Fields))",
+    "Southern Cross": r"(?! (?:Uni\b|University|Care|Station|School|Cables?|Drive|Travel|Health))",
+    "ASX": r"(?=(?:['’]s)? (?:to |cuts|axes|slashes|staff|job|restructur|redundan|lays|sheds|confirms))",
+}
+# "Seven Nike-branded stores close" is a count of shops, not the network.
+COUNTED = re.compile(r"\s+(?:[\w'’-]+\s+){0,2}(?:stores|shops|outlets|restaurants|cafes|pubs|venues|branches|"
+                     r"factories|mines|schools|hospitals)\b", re.I)
+
+
 PLACES = load_json(CONFIG / "taxonomy.json")["states"]
 
 
@@ -81,10 +92,7 @@ def load_registry():
     matchers = []
     for c in comps:
         for name in [c["name"], *c.get("aliases", [])]:
-            tail = (r"(?! (?:Uni\b|University|Park|Street|Harbour|Island|Fields))" if name == "Macquarie"
-                    else r"(?=(?:['’]s)? (?:to |cuts|axes|slashes|staff|job|restructur|redundan|lays|sheds|confirms))"
-                    if name == "ASX" else "")
-            matchers.append((re.compile(rf"(?<![\w-]){re.escape(name)}(?![\w-]){tail}"), c, name))
+            matchers.append((re.compile(rf"(?<![\w-]){re.escape(name)}(?![\w-]){TAIL.get(name, '')}"), c, name))
     matchers.sort(key=lambda m: -len(m[2]))
     return tax, {c["name"]: c for c in comps}, matchers
 
@@ -98,6 +106,8 @@ def find_company(title, matchers):
         if AMBIGUOUS.match(name):
             after = title[m.end():m.end() + 12].lower()
             if re.match(r"\s+(jobs|staff|workers|people|years|months|days|per|in ten|of)\b", after):
+                continue
+            if name in ("Seven", "Nine") and COUNTED.match(title, m.end()):
                 continue
         if best is None or m.start() < best[0]:
             best = (m.start(), comp["name"])
@@ -153,6 +163,9 @@ def build():
             continue
         if not known and a["domain"] in GLOBAL_PUBLISHERS and not AU_HINT.search(t):
             continue
+        merged = registry[company].get("merged_into") if known else None
+        if merged and a["published"] >= merged["from"]:
+            company = merged["name"]
         relevant += 1
         by_company.setdefault(company, []).append(a)
 
