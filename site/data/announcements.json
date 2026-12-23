@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:50:19+00:00",
+ "updated": "2026-12-23T22:27:56+00:00",
  "industries": {
   "finance": "Finance, insurance & professional services",
   "resources": "Mining, energy & resources",
@@ -11,8 +11,8 @@
   "transport": "Transport, construction & logistics",
   "other": "Other / unclassified"
  },
- "article_count": 5348,
- "relevant_article_count": 907,
+ "article_count": 5370,
+ "relevant_article_count": 908,
  "events": [
   {
    "id": "6b0c1192d2",
@@ -10854,6 +10854,34 @@
      "publisher": "Brisbane Times",
      "type": "news",
      "date": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "id": "c74e022999",
+   "signature": "90e8cb0ceec7",
+   "company": "Australian Public Service",
+   "tracked": true,
+   "industry": "public",
+   "date": "2026-12-23",
+   "month": "2026-12",
+   "last_reported": "2026-12-23",
+   "jobs": null,
+   "jobs_note": "not reported",
+   "states": [],
+   "themes": [],
+   "summary": "1 report from The Canberra Times; no job figure in headlines. Key headlines: Revealed: the fresh wave of APS redundancies hitting three departments",
+   "summary_method": "headline digest",
+   "links": {
+    "website": "https://www.apsc.gov.au"
+   },
+   "sources": [
+    {
+     "title": "Revealed: the fresh wave of APS redundancies hitting three departments",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYjUwdm1lT2lpRXZ5NXJ0Vmk2OVNlLVJOWW5Xdnlsa1FLcHNiS2llek5FS0paRTEzcE5VbTZldlNnclRYTXRlbjJlRnlkd3lxUEd0Y2pMT3dpR3FlVlphMG1uOUJGNXY2X1FjYXdoVzFlaDdxNFFzenU4TUx3RUd4QnZwemZGRU80S0NiMG4zdm5TSWRnRVpUWGpZTWU1anBKOHFzckg2VDJvM2htbmtXZWcwN3Zib3NDOFE?oc=5",
+     "publisher": "The Canberra Times",
+     "type": "news",
+     "date": "2026-12-23"
     }
    ]
   }
