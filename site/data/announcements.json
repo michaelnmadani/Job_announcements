@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:02:44+00:00",
+ "updated": "2026-12-23T23:27:16+00:00",
  "industries": {
   "finance": "Finance, insurance & professional services",
   "resources": "Mining, energy & resources",
@@ -10621,11 +10621,11 @@
    "date": "2026-12-15",
    "month": "2026-12",
    "last_reported": "2026-12-15",
-   "jobs": 230,
-   "jobs_note": "figure from headlines",
+   "jobs": null,
+   "jobs_note": "continuing coverage of an earlier announcement",
    "states": [],
    "themes": [],
-   "summary": "1 report from The Aussie Corporate; about 230 jobs reported. Key headlines: Bunnings tech job cuts, with about 230 roles going and the handover to TCS starting 2 December",
+   "summary": "1 report from The Aussie Corporate; follow-up coverage of an earlier announcement. Key headlines: Bunnings tech job cuts, with about 230 roles going and the handover to TCS starting 2 December",
    "summary_method": "headline digest",
    "links": {
     "website": "https://www.bunnings.com.au",

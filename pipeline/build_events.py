@@ -206,10 +206,11 @@ def build():
                                            or all(a["domain"] in GLOBAL_PUBLISHERS for a in cl)):
                 continue  # unknown employer, nothing tying it to Australia
             prev = last_fig.get(company)
-            repeat = bool(jobs and prev and prev[0] == jobs
+            # outlets can report one cut with different figures, so compare with all of them
+            repeat = bool(jobs and prev and jobs in prev[0]
                           and (date.fromisoformat(cl[0]["published"]) - prev[1]).days < 540)
             if jobs and not repeat:
-                last_fig[company] = (jobs, date.fromisoformat(cl[0]["published"]))
+                last_fig[company] = (set(figs), date.fromisoformat(cl[0]["published"]))
             if repeat:
                 jobs = None
             # evidence threshold: a known employer, a figure, or corroboration by 2+ outlets
