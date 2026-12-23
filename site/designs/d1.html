@@ -1,54 +1,107 @@
-<!DOCTYPE html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Broadsheet · Jobs</title>
+<!DOCTYPE html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Broadsheet · Australian jobs</title>
 <style>
 :root{--jd-bg:#fbf8f1;--jd-fg:#1a1a1a;--jd-line:#cfc8b8;--jd-accent:#8a1c1c;--jd-font:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}
 body{margin:0;background:#f4efe4;color:#1a1a1a;font:17px/1.55 Georgia,'Times New Roman',serif}
 .page{max-width:1180px;margin:0 auto;padding:26px 28px 90px}
 .mast{text-align:center;border-bottom:4px double #1a1a1a;padding-bottom:10px}
 .mast h1{font:900 64px/1 'Playfair Display',Didot,'Bodoni MT',Georgia,serif;letter-spacing:-.02em;margin:0}
-.rule{display:flex;justify-content:space-between;font:12px/1 Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.12em;border-bottom:1px solid #1a1a1a;padding:8px 0}
-.lead{display:grid;grid-template-columns:1.15fr 1fr;gap:34px;padding:26px 0;border-bottom:1px solid #1a1a1a}
-.lead h2{font:700 44px/1.08 Georgia,serif;margin:0 0 14px;letter-spacing:-.01em}
-.lead p{margin:0 0 12px}.lead p:first-of-type::first-letter{float:left;font:700 62px/.82 Georgia,serif;padding:6px 8px 0 0}
+.rule{display:flex;justify-content:space-between;gap:20px;font:12px/1.4 Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.1em;border-bottom:1px solid #1a1a1a;padding:8px 0}
+.lead{display:grid;grid-template-columns:1fr 1.05fr;gap:40px;padding:26px 0 28px}
+.lead h2,.mk h2{font:700 44px/1.08 Georgia,serif;margin:0 0 14px;letter-spacing:-.01em;text-wrap:balance}
+.lead p{margin:0 0 12px}#story p:first-of-type::first-letter{float:left;font:700 62px/.82 Georgia,serif;padding:6px 8px 0 0}
 .kick{font:700 12px Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#8a1c1c;margin-bottom:8px}
-.cap{font:italic 13px Georgia,serif;color:#555;margin-top:6px}
-h3.sec{font:700 13px Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;border-top:3px solid #1a1a1a;padding-top:8px;margin:26px 0 12px}
-.multi{display:grid;grid-template-columns:repeat(4,1fr);gap:22px 26px}
-.multi h4{margin:0;font:700 16px Georgia,serif}.multi .t{font:13px Helvetica,Arial,sans-serif;color:#555}
-.notices{columns:3;column-gap:30px;column-rule:1px solid #cfc8b8;font-size:14.5px;line-height:1.4}
-.notices div{break-inside:avoid;padding:0 0 10px;margin-bottom:10px;border-bottom:1px dotted #9a9282}
+.fig{font:700 13px/1.4 Helvetica,Arial,sans-serif;margin:0 0 2px}.fig small{font-weight:400;color:#555;font-size:12.5px}.fig+div{margin-bottom:16px}
+.key{display:flex;flex-wrap:wrap;gap:3px 14px;font:12.5px Helvetica,Arial,sans-serif;color:#333;margin:0 0 6px}
+h3.sec{font:700 13px Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;border-top:3px solid #1a1a1a;padding-top:8px;margin:30px 0 4px}
+.sub{font:italic 14px Georgia,serif;color:#555;margin:0 0 14px}
+.multi{display:grid;grid-template-columns:repeat(4,1fr);gap:22px 30px}
+.multi h4{margin:0;font:700 16px Georgia,serif}.multi .t{font:13px Helvetica,Arial,sans-serif;color:#555;margin-bottom:4px}
+.mk{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0 34px}.mk h2{font-size:32px;line-height:1.12}.mk p{font-size:16px;margin:0 0 10px}
+.mk table{width:100%;table-layout:fixed;border-collapse:collapse;font:13.5px/1.3 Helvetica,Arial,sans-serif;font-variant-numeric:tabular-nums}
+.mk th{font-size:11px;font-weight:700;text-align:right;border-bottom:1px solid #1a1a1a;padding:0 0 5px;vertical-align:bottom}.mk th:first-child,.mk td:first-child{text-align:left}.mk th:nth-child(2){width:15%}.mk th:nth-child(3){width:24%}.mk th:nth-child(4){width:13%}
+.mk td{padding:6px 0;text-align:right;border-bottom:1px dotted #9a9282;white-space:nowrap}.mk td:first-child{font:700 14.5px Georgia,serif;white-space:normal;padding-right:6px}.mk tbody tr:hover{background:#e9e1cf}
+.mk .dn{color:#8a1c1c}.mk .dn::before{content:'▼ ';font-size:9px}.mk .up::before{content:'▲ ';font-size:9px}.mk tr.all td{border-bottom:1px solid #1a1a1a}
+.jd-note{font-family:Helvetica,Arial,sans-serif;margin:14px 0 0}
+.notices{columns:3;column-gap:30px;column-rule:1px solid #cfc8b8;font-size:14.5px;line-height:1.4;margin-top:12px}
+.notices>div{break-inside:avoid;padding:0 0 10px;margin-bottom:10px;border-bottom:1px dotted #9a9282}.notices>div:hover b{text-decoration:underline}
 .notices b{font:700 15px Georgia,serif}.notices i{color:#8a1c1c;font-style:normal;font-weight:700}
-svg text{font:11px Helvetica,Arial,sans-serif;fill:#444}
-@media(max-width:800px){.lead{grid-template-columns:1fr}.multi{grid-template-columns:repeat(2,1fr)}.notices{columns:1}.mast h1{font-size:40px}}
+svg{display:block}svg text{font:12px Helvetica,Arial,sans-serif;fill:#333}svg .q{fill:#666}
+@media(max-width:900px){.lead{grid-template-columns:1fr}.multi{grid-template-columns:repeat(2,1fr)}.mk{grid-template-columns:1fr}.mk table+table,.mk>div+div{margin-top:0}.mk .t2 thead{visibility:collapse}.notices{columns:2}}
+@media(max-width:560px){.page{padding:18px 18px 90px}.mast h1{font-size:38px}.lead h2{font-size:34px}.rule span+span{display:none}.notices{columns:1}.multi{gap:18px}}
 </style></head><body><div class="page">
 <div class="mast"><h1>The Labour Ledger</h1></div><div class="rule"><span id="stamp"></span><span>Australia · employment and announced job cuts</span></div>
-<div class="lead"><div><div class="kick" id="kick"></div><h2 id="head"></h2><div id="story"></div></div><div><svg id="chart" width="100%" viewBox="0 0 520 430"></svg><div class="cap">Above the line: monthly change in employed Australians (thousands, ABS). Below: jobs in announced cuts, shaded by industry.</div></div></div>
-<h3 class="sec">Industry by industry · jobs in announced cuts, past 12 months</h3><div class="multi" id="multi"></div>
+<div class="lead"><div><div class="kick" id="kick"></div><h2 id="head"></h2><div id="story"></div></div>
+<div><p class="fig">Change in people employed <small>each month, thousands (ABS)</small></p><div id="c1"></div><p class="fig">Jobs in announced cuts <small>each month, by industry</small></p><div class="key" id="key"></div><div id="c2"></div></div></div>
+<h3 class="sec">Industry by industry</h3><p class="sub">Jobs in announced cuts over the past 12 months. Every panel is drawn to the same scale.</p><div class="multi" id="multi"></div>
+<section id="hire"><h3 class="sec">Labour market report</h3><p class="sub" id="hs"></p><div class="mk" id="mk"></div><p class="jd-note" id="hn"></p></section>
 <h3 class="sec">Notices · <span id="nm"></span></h3><div class="notices" id="notices"></div>
 </div><script src="core.js"></script><script>
-JD.load().then(D=>{const M=D.months(12),S=D.svg,f=D.fmt;
- document.getElementById('stamp').textContent=D.stamp;
- const lm=D.latest.month,L=D.latest,evs=D.ev(lm),top=D.big(evs).filter(e=>e.jobs).slice(0,3);
- document.getElementById('kick').textContent=D.ml(lm,true)+' in review';
- document.getElementById('head').textContent=`Employment ${L.change<0?'falls':'rises'} ${f(Math.abs(L.change)*1000)} as employers flag ${f(D.jobs(evs))} job cuts`;
- const th=D.themes(evs).slice(0,3).map(t=>t[0].toLowerCase());
- document.getElementById('story').innerHTML=`<p>The number of Australians in work ${L.change<0?'fell':'rose'} by ${f(Math.abs(L.change)*1000)} in ${D.ml(lm,true)}, the Bureau of Statistics reports, leaving ${(L.employed/1000).toFixed(2)} million employed and unemployment at ${L.unemployment_rate.toFixed(1)} per cent.</p>
- <p>In the same month ${evs.length} employers were reported to be cutting or restructuring. ${top.map(e=>`${D.esc(e.company)} (${f(e.jobs)})`).join(', ')} led the count.</p>
- <p>${th.length?`The reasons most often given in the coverage: ${th.join(', ')}.`:''} Announced cuts are a small slice of monthly job flows and often land months later.</p>`;
- // lead chart
- const c=document.getElementById('chart'),W=520,x0=40,cw=(W-x0-6)/M.length,mid=100,ext=Math.max(...M.map(m=>Math.abs((D.emp(m)||{change:0}).change)),10),mx=Math.max(...M.map(m=>D.jobs(D.ev(m))),100);
- c.appendChild(S('line',{x1:x0,x2:W,y1:mid,y2:mid,stroke:'#1a1a1a'}));
- M.forEach((m,i)=>{const x=x0+i*cw+3,s=D.emp(m),w=cw-6;
-  if(s){const h=Math.abs(s.change)/ext*88;c.appendChild(S('rect',{x,y:s.change>=0?mid-h:mid,width:w,height:Math.max(h,1),fill:s.change>=0?'#1a1a1a':'#8a1c1c'}));c.appendChild(S('text',{x:x+w/2,y:s.change>=0?mid-h-4:mid+h+11,'text-anchor':'middle'},D.signed(s.change,0)));}
-  let y=226;D.byInd(D.ev(m)).filter(g=>g.jobs).forEach(g=>{const h=g.jobs/mx*175;const r=S('rect',{x,y,width:w,height:Math.max(h-1,1),fill:D.COL[g.k]});D.bindGroup(r,D.IND[g.k]+', '+D.ml(m,true),g.members);c.appendChild(r);y+=h;});
-  c.appendChild(S('text',{x:x+w/2,y:218,'text-anchor':'middle','font-weight':700},D.mon(m)));
-  const t=D.jobs(D.ev(m));if(t)c.appendChild(S('text',{x:x+w/2,y:y+12,'text-anchor':'middle'},f(t)));});
- c.appendChild(S('text',{x:0,y:mid+4},'0'));
- // small multiples
- const mu=document.getElementById('multi');D.KEYS.filter(k=>k!=='other').forEach(k=>{const tot=D.jobs(D.events.filter(e=>e.industry===k&&M.includes(e.month)));
-  const box=D.el(`<div><h4><span class="jd-dot" style="background:${D.COL[k]}"></span>${D.SHORT[k]}</h4><div class="t">${f(tot)} jobs</div><svg width="100%" viewBox="0 0 240 70"></svg></div>`),sv=box.querySelector('svg');
-  const mxk=Math.max(...M.map(m=>D.jobs(D.ev(m).filter(e=>e.industry===k))),1);
-  M.forEach((m,i)=>{const es=D.ev(m).filter(e=>e.industry===k),j=D.jobs(es),h=j/mxk*56;const r=S('rect',{x:i*20,y:58-h,width:17,height:Math.max(h,es.length?2:.5),fill:es.length?D.COL[k]:'#bbb'});if(es.length)D.bindGroup(r,D.IND[k]+', '+D.ml(m,true),es);sv.appendChild(r);if(i%3===0)sv.appendChild(S('text',{x:i*20,y:69},D.mon(m)));});
-  mu.appendChild(box);});
- const nm=M.slice().reverse().find(m=>D.ev(m).length>4)||lm;document.getElementById('nm').textContent=D.ml(nm,true);
- const no=document.getElementById('notices');D.big(D.ev(nm)).forEach(e=>{const d=D.el(`<div><b>${D.esc(e.company)}</b> — <i>${D.jobsText(e)}</i><br>${D.esc(e.sources[0].title)} <span class="jd-m">(${D.esc(e.sources[0].publisher)}${e.sources.length>1?' and '+(e.sources.length-1)+' more':''})</span></div>`);D.bind(d,null,()=>D.show(e));no.appendChild(d);});
-});</script></body></html>
+JD.load().then(D => {
+  const M = D.months(12), S = D.svg, f = D.fmt, $ = id => document.getElementById(id);
+  $('stamp').textContent = D.stamp;
+  const lm = D.latest.month, L = D.latest, evs = D.ev(lm), top = D.big(evs).filter(e => e.jobs).slice(0, 3);
+  $('kick').textContent = D.ml(lm, true) + ' in review';
+  $('head').textContent = `Employment ${L.change < 0 ? 'falls' : 'rises'} ${f(Math.abs(L.change) * 1000)} as employers flag ${f(D.jobs(evs))} job cuts`;
+  const th = D.themes(evs).slice(0, 3).map(t => D.lower(t[0])), list = a => a.length > 1 ? a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1] : a.join('');
+  $('story').innerHTML = `<p>The number of Australians in work ${L.change < 0 ? 'fell' : 'rose'} by ${f(Math.abs(L.change) * 1000)} in ${D.ml(lm, true)}, the Bureau of Statistics reports, leaving ${(L.employed / 1000).toFixed(2)} million employed and unemployment at ${L.unemployment_rate.toFixed(1)} per cent.</p>
+    <p>In the same month ${evs.length} employers were reported to be cutting or restructuring. ${list(top.map(e => `${D.esc(e.company)} (${f(e.jobs)})`))} led the count.</p>
+    <p>${th.length ? `The reasons most often given in the coverage were ${D.esc(list(th))}. ` : ''}Announced cuts are a small slice of monthly job flows and often land months later.</p><p id="more"></p>`;
+  $('key').innerHTML = D.KEYS.map(k => `<span><span class="jd-dot" style="background:${D.COL[k]}"></span>${D.SHORT[k]}</span>`).join('');
+
+  const X = (W, i) => { const x0 = 40, band = (W - x0) / M.length, w = Math.min(30, band - 6); return { x: x0 + i * band + (band - w) / 2, w, c: x0 + i * band + band / 2 }; };
+  D.responsive($('c1'), W => {
+    const H = 170, vs = M.map(m => (D.emp(m) || { change: 0 }).change), ext = Math.max(...vs.map(Math.abs), 10), hi = Math.max(...vs, 5) * 1.22, lo = Math.min(...vs, -5) * 1.3, k = (H - 6) / (hi - lo), y = v => 3 + (hi - v) * k, c = S('svg', { width: W, height: H }), st = D.ticks(ext, 2)[1];
+    [2, 1, 0, -1, -2].map(n => n * st).filter(v => v <= hi && v >= lo).forEach(v => { c.appendChild(S('line', { x1: 40, x2: W, y1: y(v), y2: y(v), stroke: v ? '#d8d0bd' : '#1a1a1a' })); c.appendChild(S('text', { class: 'q', x: 34, y: y(v) + 4, 'text-anchor': 'end' }, D.signed(v, 0))); });
+    M.forEach((m, i) => {
+      const p = X(W, i), s = D.emp(m); if (!s) { c.appendChild(S('text', { class: 'q', x: p.c, y: y(0) - 6, 'text-anchor': 'middle' }, 'n/a')); return; }
+      const up = s.change >= 0, h = Math.max(Math.abs(s.change) * k, 1), r = S('path', { d: D.col(p.x, y(0), p.w, h, up ? 1 : -1), fill: up ? '#1a1a1a' : '#8a1c1c' });
+      r.addEventListener('pointermove', e => D.tip(`<b>${D.ml(m, true)}</b><div>${D.signed(s.change)}k employed</div><div class="jd-m">Unemployment ${s.unemployment_rate.toFixed(1)}%</div>`, e)); r.addEventListener('pointerleave', D.hide); c.appendChild(r);
+      if (m === lm || Math.abs(s.change) === ext) c.appendChild(S('text', { x: p.c, y: up ? y(0) - h - 5 : y(0) + h + 14, 'text-anchor': 'middle', 'font-weight': 700 }, D.signed(s.change, 0)));
+    });
+    $('c1').replaceChildren(c);
+  });
+  D.responsive($('c2'), W => {
+    const H = 236, mx = Math.max(...M.map(m => D.jobs(D.ev(m))), 100), tk = D.ticks(mx, 3), top = tk[tk.length - 1], y = v => 206 - v / top * 188, c = S('svg', { width: W, height: H });
+    tk.forEach(v => { c.appendChild(S('line', { x1: 40, x2: W, y1: y(v), y2: y(v), stroke: v ? '#d8d0bd' : '#1a1a1a' })); c.appendChild(S('text', { class: 'q', x: 34, y: y(v) + 4, 'text-anchor': 'end' }, f(v))); });
+    M.forEach((m, i) => {
+      const p = X(W, i); let y0 = y(0);
+      D.byInd(D.ev(m)).filter(g => g.jobs).forEach(g => { const h = g.jobs / top * 188, r = S('rect', { x: p.x, y: y0 - h, width: p.w, height: Math.max(h - 2, 1), fill: D.COL[g.k] }); D.bindGroup(r, D.IND[g.k] + ', ' + D.ml(m, true), g.members); c.appendChild(r); y0 -= h; });
+      const t = D.jobs(D.ev(m)); if (t === mx || m === lm) c.appendChild(S('text', { x: p.c, y: y0 - 6, 'text-anchor': 'middle', 'font-weight': 700 }, f(t)));
+      c.appendChild(S('text', { x: p.c, y: H - 10, 'text-anchor': 'middle', 'font-weight': m === lm ? 700 : 400 }, W < 420 ? D.mon(m)[0] : D.mon(m)));
+    });
+    $('c2').replaceChildren(c);
+  });
+
+  // small multiples, one shared scale
+  const ks = D.KEYS.filter(k => k !== 'other'), cell = (k, m) => D.ev(m).filter(e => e.industry === k), mxAll = Math.max(...ks.flatMap(k => M.map(m => D.jobs(cell(k, m)))), 1);
+  ks.map(k => ({ k, evs: D.events.filter(e => e.industry === k && M.includes(e.month)) })).sort((a, b) => D.jobs(b.evs) - D.jobs(a.evs)).forEach(({ k, evs }) => {
+    const tot = D.jobs(evs), box = D.el(`<div><h4><span class="jd-dot" style="background:${D.COL[k]}"></span>${D.SHORT[k]}</h4><div class="t">${tot ? f(tot) + ' jobs' : evs.length ? evs.length + (evs.length === 1 ? ' report' : ' reports') + ', no job figure' : 'No announcements'}</div><div></div></div>`), host = box.lastElementChild;
+    $('multi').appendChild(box);
+    D.responsive(host, W => {
+      const c = S('svg', { width: W, height: 84 }), band = W / 12, w = band - 3;
+      c.appendChild(S('line', { x1: 0, x2: W, y1: 64, y2: 64, stroke: '#1a1a1a', 'stroke-opacity': .5 }));
+      M.forEach((m, i) => { const es = cell(k, m), h = D.jobs(es) / mxAll * 60; if (es.length) { const r = S('path', { d: D.col(i * band + 1, 64, w, Math.max(h, 2), 1, 2), fill: D.COL[k] }); c.appendChild(r); const hit = S('rect', { x: i * band, y: 0, width: band, height: 66, fill: 'transparent' }); D.bindGroup(hit, D.IND[k] + ', ' + D.ml(m, true), es); c.appendChild(hit); }
+        if (i % 3 === 0) c.appendChild(S('text', { class: 'q', x: i * band, y: 79 }, D.mon(m))); });
+      host.replaceChildren(c);
+    });
+  });
+
+  const nm = M.slice().reverse().find(m => D.ev(m).length > 4) || lm; $('nm').textContent = D.ml(nm, true);
+  D.big(D.ev(nm)).forEach(e => { const n = D.el(`<div><b>${D.esc(e.company)}</b>, <i>${D.jobsText(e)}</i><br>${D.esc(D.headline(e.sources[0].title))} <span class="jd-m">(${D.esc(e.sources[0].publisher)}${e.sources.length > 1 ? ' and ' + (e.sources.length - 1) + ' more' : ''})</span></div>`); D.bind(n, null, () => D.show(e)); $('notices').appendChild(n); });
+
+  D.loadHire().then(H => {
+    const rows = H.by('jobs'), addMost = H.rows.slice().sort((a, b) => b.jobsN - a.jobsN)[0], pay = H.by('wage'), vac = H.by('vac'), low = d => D.lower(d.name), up = H.all.jobs >= 0;
+    $('more').innerHTML = `${up ? 'Hiring has not stopped. ' : ''}Filled jobs ${up ? 'rose' : 'fell'} ${Math.abs(H.all.jobs)} per cent over the year to the ${H.when.replace('qtr', 'quarter')}, with ${D.esc(low(addMost))} adding the most. <a href="#hire" style="color:#8a1c1c">See the labour market report</a>.`;
+    $('hs').textContent = `Filled jobs, vacancies and pay by industry, ${H.when.replace('qtr', 'quarter')}. Changes are on a year ago.`;
+    const same = addMost.code === pay[0].code, sg = v => v == null ? '<td>n/a</td>' : `<td class="${v < 0 ? 'dn' : 'up'}">${Math.abs(v).toFixed(1)}</td>`;
+    const tr = r => { const n = D.el(`<table><tbody><tr class="${r.code === 'TOT' ? 'all' : ''}"><td>${D.esc(r.short)}</td>${sg(r.jobs)}${sg(r.vac)}<td>${r.wage == null ? 'n/a' : r.wage.toFixed(1)}</td></tr></tbody></table>`).querySelector('tr'); return D.bindHire(n, r); };
+    const tbl = (rs, c) => { const t = D.el(`<table class="${c}"><thead><tr><th>Industry</th><th>Jobs %</th><th>Vacancies %</th><th>Pay %</th></tr></thead><tbody></tbody></table>`); rs.forEach(r => t.tBodies[0].appendChild(tr(r))); return t; };
+    const st = D.el(`<div><h2>${D.esc(addMost.short)} ${same ? 'leads on both jobs and pay' : 'leads on jobs, ' + D.esc(low({ name: pay[0].short })) + ' on pay'}</h2>
+      <p>${D.esc(addMost.name)} added ${f(addMost.jobsN * 1000)} filled jobs over the year, more than any other industry.${same ? ` Its hourly pay rose ${pay[0].wage.toFixed(1)} per cent, also the most.` : ''}</p>
+      <p>The fastest growth was in ${D.esc(low(rows[0]))}, up ${rows[0].jobs.toFixed(1)} per cent. ${rows[rows.length - 1].jobs < 0 ? `${D.esc(rows[rows.length - 1].name)} shrank the most, down ${Math.abs(rows[rows.length - 1].jobs).toFixed(1)} per cent.` : ''}</p>
+      <p>Vacancies rose the most in ${D.esc(low(vac[0]))}, by ${vac[0].vac.toFixed(1)} per cent. Pay across all industries rose ${H.all.wage.toFixed(1)} per cent.</p></div>`);
+    $('mk').append(st, tbl([H.all, ...rows.slice(0, 9)], 't1'), tbl(rows.slice(9), 't2')); $('hn').innerHTML = H.note; D.arrive();
+  }).catch(() => { $('hire').hidden = true; });
+});
+</script></body></html>

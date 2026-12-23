@@ -1,25 +1,93 @@
-<!DOCTYPE html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bubble field · Jobs</title>
+<!DOCTYPE html><html lang="en-AU" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bubble field · Australian jobs</title>
 <style>
 :root{--jd-bg:#111a33;--jd-fg:#e8edff;--jd-line:#2c3a66;--jd-accent:#8fb4ff;--jd-font:system-ui,sans-serif}
-body{margin:0;background:radial-gradient(1200px 700px at 70% 0,#1b2a5a,#0a1022 70%);color:#e8edff;font:15px/1.5 system-ui,-apple-system,'Segoe UI',sans-serif;min-height:100vh}
-.wrap{max-width:1280px;margin:0 auto;padding:34px 28px 90px}h1{font-size:30px;font-weight:300;letter-spacing:.01em;margin:0}h1 b{font-weight:700}
-p.s{color:#9aa8d6;margin:4px 0 14px}.lg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;color:#c6d0f5;margin-bottom:6px}
-svg text{font:11px system-ui,sans-serif;fill:#9aa8d6}svg .big{fill:#fff;font-weight:600;pointer-events:none}
-circle.b{stroke:#0a1022;stroke-width:1.5;transition:r .15s}circle.b:hover{stroke:#fff;stroke-width:2}
-</style></head><body><div class="wrap"><h1><b>Every announcement is a bubble.</b> Bigger means more jobs.</h1><p class="s">The line is the ABS monthly change in employment. Hollow bubbles had no job figure. <span id="stamp"></span></p><div class="lg" id="lg"></div><svg id="c" width="100%"></svg></div>
+*{box-sizing:border-box}
+body{margin:0;background:#0a1022 radial-gradient(1200px 700px at 70% 0,#1b2a5a,#0a1022 70%) no-repeat;color:#e8edff;font:15px/1.5 system-ui,-apple-system,'Segoe UI',sans-serif;min-height:100vh}
+.wrap{max-width:1280px;margin:0 auto;padding:34px 28px 100px}h1,h2{font-size:30px;font-weight:300;letter-spacing:.005em;margin:0;line-height:1.2;text-wrap:balance}h1 b,h2 b{font-weight:700}
+p.s{color:#a9b6e0;margin:6px 0 14px;max-width:80ch}.lg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:#c6d0f5;margin-bottom:14px}.lg i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.ct{font-size:13px;color:#c6d0f5;font-weight:600;margin:0 0 2px}
+#hire{margin-top:60px;scroll-margin-top:20px}
+svg{display:block}svg text{font:12px system-ui,sans-serif;fill:#a9b6e0}svg .in{font-weight:600;pointer-events:none}svg .lb{fill:#e8edff;pointer-events:none}
+.b{transition:stroke .1s}.b:hover,.b:focus{stroke:#fff;stroke-width:2.5}
+.btn{font:inherit;font-size:14px;font-weight:600;background:none;color:#e8edff;border:1px solid #4a5b93;border-radius:99px;padding:6px 16px;cursor:pointer}.btn:hover{background:#1c2850}
+.jd-note{color:#a9b6e0;opacity:1;max-width:110ch}
+@media(max-width:600px){.wrap{padding:24px 16px 90px}h1,h2{font-size:25px}}
+</style></head><body><div class="wrap"><h1><b>Every announcement is a bubble.</b> Bigger means more jobs.</h1><p class="s">Bubbles are coloured by industry; hollow ones came with no job figure. <span id="stamp"></span></p><div class="lg" id="lg"></div>
+<p class="ct">Change in people employed each month, thousands (ABS)</p><div id="c1"></div><p class="ct" style="margin-top:18px">Announced cuts and restructures</p><div id="c2"></div>
+<section id="hire"><h2><b>Where hiring and pay are moving.</b> Further right, more jobs. Higher, faster pay rises.</h2><p class="s" id="hs"></p><div class="lg"><span><i style="background:#338ced"></i>Vacancies up on a year ago</span><span><i style="background:#eb6263"></i>Vacancies down on a year ago</span><span><i style="border:1.5px dashed #a9b6e0"></i>Bubble size: number of filled jobs</span></div><div id="c3"></div><p style="margin:14px 0"><button class="btn" type="button" id="all">See all 19 industries as a table</button></p><p class="jd-note" id="hn"></p></section></div>
 <script src="core.js"></script><script>
-JD.load().then(D=>{const M=D.months(18),S=D.svg,f=D.fmt,c=document.getElementById('c'),W=1220,x0=46,cw=(W-x0-10)/M.length,top=170,base=590;
- document.getElementById('stamp').textContent=D.stamp+'.';c.setAttribute('viewBox',`0 0 ${W} ${base+40}`);
- document.getElementById('lg').innerHTML=D.KEYS.map(k=>`<span><span class="jd-dot" style="background:${D.COL[k]};border-radius:50%"></span>${D.SHORT[k]}</span>`).join('');
- const ext=Math.max(...M.map(m=>Math.abs((D.emp(m)||{change:0}).change))),y=v=>90-v/ext*70,cx=i=>x0+cw*i+cw/2;
- c.appendChild(S('line',{x1:x0,x2:W,y1:90,y2:90,stroke:'#2c3a66'}));c.appendChild(S('text',{x:0,y:94},'0'));c.appendChild(S('text',{x:0,y:24},'+'+Math.round(ext)+'k'));c.appendChild(S('text',{x:0,y:164},'−'+Math.round(ext)+'k'));
- const pts=M.map((m,i)=>D.emp(m)?[cx(i),y(D.emp(m).change),D.emp(m)]:null).filter(Boolean);
- c.appendChild(S('path',{d:'M'+pts.map(p=>p[0]+','+p[1]).join('L'),fill:'none',stroke:'#8fb4ff','stroke-width':2}));
- pts.forEach(p=>{c.appendChild(S('circle',{cx:p[0],cy:p[1],r:5,fill:p[2].change>=0?'#5ee6a0':'#ff7a7a',stroke:'#0a1022','stroke-width':2}));c.appendChild(S('text',{x:p[0],y:p[1]+(p[2].change>=0?-10:18),'text-anchor':'middle',fill:'#e8edff'},D.signed(p[2].change)));});
- const mxj=Math.max(...D.events.map(e=>e.jobs||0)),R=j=>j?Math.max(7,Math.sqrt(j/mxj)*cw*.5):5;
- M.forEach((m,i)=>{c.appendChild(S('text',{x:cx(i),y:base+22,'text-anchor':'middle'},D.ml(m)));c.appendChild(S('line',{x1:cx(i),x2:cx(i),y1:top,y2:base,stroke:'#1c2850','stroke-dasharray':'2 6'}));
-  let yy=base,side=1;D.big(D.ev(m)).forEach(e=>{const r=R(e.jobs),small=r<9;if(small){side=-side;}const x=cx(i)+(small?side*Math.min(cw*.22,9):0);if(!small||side>0)yy-=r;if(yy<top+r)return;
-   const b=S('circle',{class:'b',cx:x,cy:yy,r,fill:e.jobs?D.COL[e.industry]:'none'});if(!e.jobs){b.setAttribute('stroke',D.COL[e.industry]);b.setAttribute('fill','#0a1022');}
-   D.bindEvent(b,e);c.appendChild(b);if(r>cw*.3)c.appendChild(S('text',{class:'big',x,y:yy+4,'text-anchor':'middle'},e.company.length>11?e.company.slice(0,10)+'…':e.company));
-   if(!small||side>0)yy-=r+2;});
-  const t=D.jobs(D.ev(m));if(t)c.appendChild(S('text',{x:cx(i),y:base+36,'text-anchor':'middle',fill:'#e8edff'},f(t)));});});</script></body></html>
+JD.load().then(D => {
+  const S = D.svg, f = D.fmt, $ = id => document.getElementById(id), INK = '#0a1022';
+  $('stamp').textContent = D.stamp + '.';
+  $('lg').innerHTML = D.KEYS.map(k => `<span><i style="background:${D.COL[k]}"></i>${D.SHORT[k]}</span>`).join('');
+  const span = W => D.months(W < 560 ? 6 : W < 900 ? 9 : 12), X0 = 38;
+
+  D.responsive($('c1'), W => {
+    const M = span(W), H = 160, cw = (W - X0) / M.length, vs = M.map(m => D.emp(m)).filter(Boolean).map(s => s.change), hi = Math.max(...vs, 5), lo = Math.min(...vs, -5), y = v => 24 + (hi - v) / (hi - lo) * (H - 50), cx = i => X0 + cw * i + cw / 2, c = S('svg', { width: W, height: H });
+    const st = D.ticks(Math.max(...vs.map(Math.abs)), 2)[1]; [2, 1, 0, -1, -2].map(n => n * st).filter(v => y(v) > 5 && y(v) < H - 4).forEach(v => { c.appendChild(S('line', { x1: X0, x2: W, y1: y(v), y2: y(v), stroke: v ? '#1d2a52' : '#46558a' })); c.appendChild(S('text', { x: X0 - 6, y: y(v) + 4, 'text-anchor': 'end' }, D.signed(v, 0))); });
+    const pts = M.map((m, i) => D.emp(m) ? { m, x: cx(i), y: y(D.emp(m).change), s: D.emp(m) } : null).filter(Boolean), mx = Math.max(...vs), mn = Math.min(...vs);
+    c.appendChild(S('path', { d: 'M' + pts.map(p => p.x + ',' + p.y).join('L'), fill: 'none', stroke: '#8fb4ff', 'stroke-width': 2, 'stroke-linejoin': 'round' }));
+    pts.forEach((p, i) => {
+      c.appendChild(S('circle', { cx: p.x, cy: p.y, r: 5, fill: p.s.change >= 0 ? '#8fb4ff' : '#eb6263', stroke: INK, 'stroke-width': 2 }));
+      if (i === pts.length - 1 || p.s.change === mx || p.s.change === mn) c.appendChild(S('text', { class: 'lb', x: p.x, y: p.y + (p.s.change >= 0 ? -11 : 20), 'text-anchor': 'middle', 'font-weight': 600 }, D.signed(p.s.change)));
+      const h = S('rect', { x: p.x - cw / 2, y: 0, width: cw, height: H, fill: 'transparent' }); h.addEventListener('pointermove', e => D.tip(`<b>${D.ml(p.m, true)}</b><div>${D.signed(p.s.change)}k employed</div><div class="jd-m">Unemployment ${p.s.unemployment_rate.toFixed(1)}%</div>`, e)); h.addEventListener('pointerleave', D.hide); c.appendChild(h);
+    });
+    $('c1').replaceChildren(c);
+  });
+
+  // Each month is a column of packed circles: every bubble drops to the lowest free spot.
+  D.responsive($('c2'), W => {
+    const M = span(W), cw = (W - X0) / M.length, big = Math.max(...M.flatMap(m => D.ev(m).map(e => e.jobs || 0)), 1), RM = cw / 2 - 3, R = e => e.jobs ? Math.max(5.5, Math.sqrt(e.jobs / big) * RM) : 5.5, gap = 2;
+    const packed = M.map(m => {
+      const put = [];
+      D.big(D.ev(m)).forEach(e => {
+        const r = R(e), lim = Math.max(0, cw / 2 - r - 2); let best = null;
+        for (let k = 0; k <= 24; k++) { const x = (k % 2 ? 1 : -1) * Math.ceil(k / 2) / 12 * lim; let h = r; put.forEach(p => { const dx = Math.abs(p.x - x), s = p.r + r + gap; if (dx < s) h = Math.max(h, p.h + Math.sqrt(s * s - dx * dx)); }); if (!best || h < best.h - .5) best = { x, h }; }
+        put.push({ e, r, ...best });
+      });
+      return put;
+    });
+    const top = Math.max(...packed.flat().map(p => p.h + p.r)), base = top + 12, H = base + 46, c = S('svg', { width: W, height: H });
+    c.appendChild(S('line', { x1: X0, x2: W, y1: base + 4, y2: base + 4, stroke: '#46558a' }));
+    M.forEach((m, i) => {
+      const cx = X0 + cw * i + cw / 2, t = D.jobs(D.ev(m));
+      packed[i].forEach(p => {
+        const col = D.COL[p.e.industry], b = S('circle', { class: 'b', cx: cx + p.x, cy: base - p.h, r: p.e.jobs ? p.r : p.r - 1, fill: p.e.jobs ? col : INK, stroke: p.e.jobs ? 'none' : col, 'stroke-width': 2 });
+        D.bindEvent(b, p.e); c.appendChild(b);
+        if (p.r > 15) { const ink = D.ink(col), words = p.e.company.length > 9 && p.e.company.includes(' ') ? [p.e.company.slice(0, p.e.company.indexOf(' ', 3) + 1 || undefined).trim(), p.e.company.slice(p.e.company.indexOf(' ', 3) + 1)] : [p.e.company]; if (words.every(w => D.textW(w, '600 12px system-ui') < p.r * (words.length > 1 ? 1.6 : 1.8))) words.forEach((w, n) => c.appendChild(S('text', { class: 'in', x: cx + p.x, y: base - p.h + 4 + (n - (words.length - 1) / 2) * 13, 'text-anchor': 'middle', style: `fill:${ink}` }, w))); }
+      });
+      c.appendChild(S('text', { x: cx, y: base + 22, 'text-anchor': 'middle' }, D.ml(m))); c.appendChild(S('text', { class: 'lb', x: cx, y: base + 39, 'text-anchor': 'middle', 'font-weight': 600 }, t ? f(t) : '–'));
+    });
+    $('c2').replaceChildren(c);
+  });
+
+  D.loadHire().then(H => {
+    const rows = H.rows.filter(r => r.wage != null && r.jobs != null), A = H.all;
+    $('hs').textContent = `Each bubble is an industry in the ${H.when.replace('qtr', 'quarter')}. The dashed lines mark the average across all industries. Agriculture is left out because the ABS does not publish its wage growth.`;
+    $('hn').innerHTML = H.note; $('all').onclick = () => D.showHireAll();
+    D.responsive($('c3'), W => {
+      const small = W < 600, HH = small ? 600 : 560, L = 44, B = 44, xs = rows.map(r => r.jobs), ys = rows.map(r => r.wage), x0 = Math.min(...xs, 0) - .7, x1 = Math.max(...xs) + (small ? 1 : .8), y0 = Math.floor(Math.min(...ys) * 2) / 2 - .25, y1 = Math.ceil(Math.max(...ys) * 2) / 2 + .25;
+      const x = v => L + (v - x0) / (x1 - x0) * (W - L - 8), y = v => 10 + (y1 - v) / (y1 - y0) * (HH - B - 10), mxj = Math.max(...rows.map(r => r.jobsV)), R = r => Math.max(6, Math.sqrt(r.jobsV / mxj) * (small ? 24 : 44)), c = S('svg', { width: W, height: HH });
+      for (let v = Math.ceil(x0); v <= x1; v += small ? 2 : 1) { c.appendChild(S('line', { x1: x(v), x2: x(v), y1: 10, y2: HH - B, stroke: v ? '#18234a' : '#46558a' })); c.appendChild(S('text', { x: x(v), y: HH - B + 18, 'text-anchor': 'middle' }, (v ? D.signed(v, 0) : '0') + '%')); }
+      for (let v = Math.ceil(y0 * 2) / 2; v <= y1; v += .5) { c.appendChild(S('line', { x1: L, x2: W, y1: y(v), y2: y(v), stroke: '#18234a' })); c.appendChild(S('text', { x: L - 7, y: y(v) + 4, 'text-anchor': 'end' }, v.toFixed(1) + '%')); }
+      c.appendChild(S('text', { x: W, y: HH - 6, 'text-anchor': 'end' }, 'Filled jobs, change on a year ago →')); c.appendChild(S('text', { x: L + 6, y: 22 }, '↑ Annual wage growth')); c.lastChild.style.cssText = 'paint-order:stroke;stroke:#0a1022;stroke-width:4px';
+      c.appendChild(S('line', { x1: x(A.jobs), x2: x(A.jobs), y1: 10, y2: HH - B, stroke: '#a9b6e0', 'stroke-width': 1.5, 'stroke-dasharray': '6 4' })); c.appendChild(S('line', { x1: L, x2: W, y1: y(A.wage), y2: y(A.wage), stroke: '#a9b6e0', 'stroke-width': 1.5, 'stroke-dasharray': '6 4' }));
+      const pos = rows.slice().sort((a, b) => b.jobsV - a.jobsV).map(r => ({ r, x: x(r.jobs), y: y(r.wage), R: R(r) })), taken = [];
+      const hit = (a, b) => a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
+      const avgs = [[`Average ${D.pct(A.jobs)}`, x(A.jobs) + 6, HH - B - 8, 'start'], [`Average ${D.pct(A.wage, 'wage')}`, W - 2, y(A.wage) - 6, 'end']]; avgs.forEach(([t, tx, ty, an]) => { const w = D.textW(t, '12px system-ui') + 6; taken.push({ x: an === 'end' ? tx - w : tx - 2, y: ty - 12, w, h: 16 }); c.appendChild(S('text', { x: tx, y: ty, 'text-anchor': an }, t)); });
+      pos.forEach(p => { const b = S('circle', { class: 'b', cx: p.x, cy: p.y, r: p.R, fill: p.r.vac >= 0 ? '#338ced' : '#eb6263', 'fill-opacity': .88, stroke: INK, 'stroke-width': 2 }); D.bindHire(b, p.r); c.appendChild(b); });
+      pos.forEach(p => {
+        const t = small ? p.r.tiny : p.r.short, w = D.textW(t, `600 ${small ? 11.5 : 12.5}px system-ui`) + 4, inside = w < p.R * 1.85 && !pos.some(q => q !== p && Math.hypot(q.x - p.x, q.y - p.y) < q.R + w / 2 && q.R < p.R);
+        const opts = inside ? [[p.x, p.y + 4, 'middle']] : [[p.x + p.R + 5, p.y + 4, 'start'], [p.x - p.R - 5, p.y + 4, 'end'], [p.x, p.y - p.R - 6, 'middle'], [p.x, p.y + p.R + 14, 'middle'], [p.x, p.y - p.R - 6, 'start'], [p.x, p.y - p.R - 6, 'end'], [p.x, p.y + p.R + 14, 'start'], [p.x, p.y + p.R + 14, 'end'], [p.x + p.R * .75 + 5, p.y - p.R * .75 - 3, 'start'], [p.x + p.R * .75 + 5, p.y + p.R * .75 + 12, 'start'], [p.x - p.R * .75 - 5, p.y - p.R * .75 - 3, 'end'], [p.x - p.R * .75 - 5, p.y + p.R * .75 + 12, 'end']];
+        for (const [tx, ty, an] of opts) {
+          const box = { x: an === 'start' ? tx : an === 'end' ? tx - w : tx - w / 2, y: ty - 11, w, h: 15 };
+          if (box.x < L || box.x + w > W || taken.some(o => hit(o, box)) || (!inside && pos.some(q => q !== p && Math.hypot(Math.max(box.x - q.x, 0, q.x - box.x - w), Math.max(box.y - q.y, 0, q.y - box.y - 15)) < q.R + 1))) continue;
+          taken.push(box); c.appendChild(S('text', { class: 'lb', x: tx, y: ty, 'text-anchor': an, style: `font-size:${small ? 11.5 : 12.5}px;font-weight:600;${inside ? 'fill:' + D.ink(p.r.vac >= 0 ? '#338ced' : '#eb6263') : 'paint-order:stroke;stroke:#0a1022;stroke-width:4px;stroke-linejoin:round'}` }, t)); break;
+        }
+      });
+      $('c3').replaceChildren(c);
+    });
+    D.arrive();
+  }).catch(() => { $('hire').hidden = true; });
+});
+</script></body></html>

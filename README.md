@@ -86,8 +86,12 @@ Only the Python standard library is needed unless you use the Claude step (`pip 
 
 ## Hiring and pay by industry
 
-`pipeline/fetch_industry.py` adds three official quarterly series by ANZSIC industry division, written to `site/data/industry.json` and shown in the "Where hiring and pay are moving" panel:
+`pipeline/fetch_industry.py` adds three official quarterly series by ANZSIC industry division, written to `site/data/industry.json` and shown in the hiring and pay section (`#hire`) of the main page and all ten layouts:
 
 - [ABS Labour Account](https://www.abs.gov.au/statistics/labour/labour-accounts/labour-account-australia/latest-release): filled jobs, seasonally adjusted (dataflow `LABOUR_ACCT_Q`, measure M12).
 - [ABS Job Vacancies](https://www.abs.gov.au/statistics/labour/jobs/job-vacancies-australia/latest-release): vacancies, original (dataflow `JV`).
 - [ABS Wage Price Index](https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/wage-price-index-australia/latest-release): annual change in hourly rates of pay excluding bonuses, original (dataflow `WPI`).
+
+## Layouts
+
+`site/index.html` is the Control room layout. The other nine are `site/designs/d1.html` to `d10.html` (`d8.html` redirects to the main page), listed in `site/designs/index.html`. They all load `site/designs/core.js`, which holds the data loading, colours, tooltips, detail drawer and the hiring and pay helpers (`JD.loadHire`, `JD.showHire`). Dark pages set `<html data-theme="dark">` to get the dark palette.

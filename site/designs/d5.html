@@ -1,26 +1,67 @@
-<!DOCTYPE html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Heat grid · Jobs</title>
+<!DOCTYPE html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Heat grid · Australian jobs</title>
 <style>
-:root{--jd-bg:#fff;--jd-fg:#16202a;--jd-line:#dfe5ea;--jd-accent:#0b5cad}
+:root{--jd-bg:#fff;--jd-fg:#16202a;--jd-line:#dfe5ea;--jd-accent:#1757ac}
+*{box-sizing:border-box}
 body{margin:0;background:#fff;color:#16202a;font:14px/1.45 'IBM Plex Sans','Segoe UI',system-ui,sans-serif}
-.wrap{max-width:1360px;margin:0 auto;padding:30px 26px 90px}h1{font-size:24px;margin:0 0 4px}p{color:#5a6772;margin:0 0 18px}
-.g{display:grid;gap:3px;align-items:stretch;overflow-x:auto}.g>div{min-height:44px;display:flex;align-items:center;justify-content:center;font-size:11.5px;font-variant-numeric:tabular-nums;border-radius:3px}
-.g .rl{justify-content:flex-start;font-size:13px;font-weight:600;padding-right:10px;white-space:nowrap;position:sticky;left:0;background:#fff;z-index:1}.g .ch{min-height:22px;color:#5a6772;font-size:11px}
-.g .cell:hover{outline:2px solid #16202a;outline-offset:-1px}.g .tot{justify-content:flex-start;gap:6px;padding-left:8px;font-weight:600}
-.g .tot i{display:block;height:12px;background:#0b5cad;border-radius:2px}.g .sep{grid-column:1/-1;min-height:8px}
-.scale{display:flex;align-items:center;gap:8px;font-size:12px;color:#5a6772;margin-top:14px}.scale i{display:block;width:180px;height:10px;border-radius:2px;background:linear-gradient(90deg,#e8f1fb,#0e3d7e)}
-</style></head><body><div class="wrap"><h1>Where the cuts landed: industry by month</h1><p>Darker cells mean more jobs in announced cuts. A dot marks announcements with no job figure. Top row: ABS change in employment (thousands). Click any cell for the companies. <span id="stamp"></span></p>
-<div class="g" id="g"></div><div class="scale">Fewer jobs <i></i> More jobs</div></div><script src="core.js"></script><script>
-JD.load().then(D=>{const M=D.months(24),f=D.fmt,g=document.getElementById('g');document.getElementById('stamp').textContent=D.stamp+'.';
- g.style.gridTemplateColumns=`170px repeat(${M.length},minmax(32px,1fr)) 118px`;const add=(h)=>{const n=D.el(h);g.appendChild(n);return n;};
- add('<div class="rl ch"></div>');M.forEach(m=>add(`<div class="ch">${D.mon(m)}<br>${m.slice(2,4)}</div>`));add('<div class="ch">Total</div>');
- const ext=Math.max(...M.map(m=>Math.abs((D.emp(m)||{change:0}).change)));add('<div class="rl">Employment change</div>');
- M.forEach(m=>{const s=D.emp(m);if(!s)return add('<div class="ch" title="Not yet released">·</div>');const a=Math.min(1,Math.abs(s.change)/ext),col=s.change>=0?`rgba(37,125,224,${.15+a*.85})`:`rgba(236,70,71,${.15+a*.85})`;add(`<div style="background:${col};color:${a>.5?'#fff':'#16202a'}" title="${D.ml(m,true)}: ${D.signed(s.change)}k employed">${D.signed(s.change,0)}</div>`);});
- add(`<div class="tot">${D.signed(M.reduce((a,m)=>a+((D.emp(m)||{}).change||0),0),0)}k</div>`);add('<div class="sep"></div>');
- const cell=(k,m)=>D.ev(m).filter(e=>e.industry===k),mx=Math.max(...D.KEYS.flatMap(k=>M.map(m=>D.jobs(cell(k,m)))));
- const ramp=t=>{const a=[232,241,251],b=[14,61,126];return `rgb(${a.map((v,i)=>Math.round(v+(b[i]-v)*t)).join(',')})`;};
- const rowTot=D.KEYS.map(k=>D.jobs(D.events.filter(e=>e.industry===k&&M.includes(e.month)))),mxr=Math.max(...rowTot);
- D.KEYS.forEach((k,ki)=>{const all=D.events.filter(e=>e.industry===k&&M.includes(e.month));const rl=add(`<div class="rl"><span class="jd-dot" style="background:${D.COL[k]}"></span>${D.SHORT[k]}</div>`);if(all.length)D.bindGroup(rl,D.IND[k]+', 24 months',all);
-  M.forEach(m=>{const es=cell(k,m),j=D.jobs(es);if(!es.length)return add('<div style="background:#f6f8fa"></div>');const t=j?Math.sqrt(j/mx):0;const n=add(`<div class="cell" style="background:${j?ramp(t):'#f6f8fa'};color:${t>.5?'#fff':'#16202a'}">${j?(j>=1000?(j/1000).toFixed(1)+'k':j):'•'}</div>`);D.bindGroup(n,D.IND[k]+', '+D.ml(m,true),es);});
-  add(`<div class="tot"><i style="width:${rowTot[ki]/mxr*46}px"></i>${f(rowTot[ki])}</div>`);});
- add('<div class="sep"></div>');add('<div class="rl">All industries</div>');M.forEach(m=>{const es=D.ev(m),j=D.jobs(es);const n=add(`<div class="cell" style="font-weight:700">${j>=1000?(j/1000).toFixed(1)+'k':j||'–'}</div>`);if(es.length)D.bindGroup(n,'All industries, '+D.ml(m,true),es);});
- add(`<div class="tot">${f(D.jobs(D.events.filter(e=>M.includes(e.month))))}</div>`);});</script></body></html>
+.wrap{max-width:1360px;margin:0 auto;padding:30px 26px 100px}h1,h2{font-size:24px;margin:0 0 4px;line-height:1.2;text-wrap:balance}p{color:#53606b;margin:0 0 18px;max-width:95ch}
+.sc{overflow-x:auto;padding:2px 0}.g{display:grid;gap:3px;min-width:max-content}.g>div{min-height:42px;display:flex;align-items:center;justify-content:center;font-size:12px;font-variant-numeric:tabular-nums;border-radius:4px}
+.g .rl{justify-content:flex-start;font-size:13.5px;font-weight:600;padding-right:10px;white-space:nowrap;position:sticky;left:0;background:#fff;z-index:1;border-radius:0}.g .ch{min-height:22px;color:#53606b;font-size:12px;text-align:center;line-height:1.25}.g .ch b{color:#16202a}
+.g .cell:hover{outline:2px solid #16202a;outline-offset:-1px}.g .tot{justify-content:flex-start;gap:8px;padding-left:10px;font-weight:600}
+.g .tot i{display:block;height:12px;background:#b4501a;border-radius:0 4px 4px 0}.g .sep{grid-column:1/-1;min-height:8px}.none{background:#f5f7f9}
+.scale{display:flex;flex-wrap:wrap;align-items:center;gap:6px 26px;font-size:12.5px;color:#53606b;margin-top:14px}.scale span{display:flex;align-items:center;gap:8px}.scale i{display:block;width:150px;height:10px;border-radius:3px}
+#hire{margin-top:56px;scroll-margin-top:16px}#hire .g>div{min-height:32px}#hire .g>.sep{min-height:6px}
+.seg{display:inline-flex;border:1px solid #c5ced6;border-radius:8px;overflow:hidden;margin:0 0 14px}.seg button{font:inherit;font-weight:600;border:0;background:#fff;color:#16202a;padding:7px 16px;cursor:pointer}.seg button+button{border-left:1px solid #c5ced6}.seg button[aria-pressed=true]{background:#16202a;color:#fff}
+.jd-note{margin-top:14px;max-width:120ch}
+@media(max-width:700px){.wrap{padding:22px 14px 90px}.g .rl{font-size:12.5px;padding-right:6px;max-width:124px;white-space:normal;line-height:1.2}.g .rl .jd-dot{flex:none}.g .tot{padding-left:6px;font-size:12px}.g .tot i{display:none}.seg{display:flex}.seg button{flex:1;padding:7px 6px;font-size:13px}}
+</style></head><body><div class="wrap"><h1>Where the cuts landed: industry by month</h1><p>Rust means jobs going, blue means jobs growing. Darker cells are bigger numbers, and a dot marks announcements that gave no job figure. Select any cell for the companies. <span id="stamp"></span></p>
+<div class="sc" id="s1"><div class="g" id="g"></div></div><div class="scale"><span>Announced cuts: fewer <i style="background:linear-gradient(90deg,#fdeee3,#e08a4f,#8a3206)"></i> more</span><span>Employment: falling <i style="background:linear-gradient(90deg,#b4501a,#f1f1f1,#1757ac)"></i> rising</span></div>
+<section id="hire"><h2>Where hiring and pay are moving: industry by quarter</h2><p id="hs"></p><div class="seg" id="seg" role="group" aria-label="Measure"></div><div class="sc" id="s2"><div class="g" id="h"></div></div><div class="scale" id="hk"></div><p class="jd-note" id="hn"></p></section></div>
+<script src="core.js"></script><script>
+JD.load().then(D => {
+  const M = D.months(24), f = D.fmt, $ = id => document.getElementById(id), phone = innerWidth < 700, LW = phone ? '124px' : '178px'; $('stamp').textContent = D.stamp + '.';
+  const mix = (a, b, t) => '#' + [1, 3, 5].map(i => Math.round(parseInt(a.slice(i, i + 2), 16) * (1 - t) + parseInt(b.slice(i, i + 2), 16) * t).toString(16).padStart(2, '0')).join('');
+  const cuts = t => t < .5 ? mix('#fdeee3', '#e08a4f', t * 2) : mix('#e08a4f', '#8a3206', t * 2 - 1), div = t => mix('#f1f1f1', t < 0 ? '#b4501a' : '#1757ac', Math.min(1, Math.abs(t)));
+  const paint = c => `background:${c};color:${D.ink(c)}`, k1 = j => j >= 1000 ? (j / 1000).toFixed(1) + 'k' : f(j);
+  {
+    const g = $('g'), add = h => { const n = D.el(h); g.appendChild(n); return n; };
+    g.style.gridTemplateColumns = `${LW} repeat(${M.length},minmax(38px,1fr)) ${phone ? '62px' : '124px'}`;
+    add('<div class="rl ch"></div>'); M.forEach((m, i) => add(`<div class="ch"><span>${D.mon(m)}${!i || m.endsWith('-01') ? `<br><b>${m.slice(0, 4)}</b>` : '<br>&nbsp;'}</span></div>`)); add('<div class="ch tot">24 months</div>');
+    const ext = Math.max(...M.map(m => Math.abs((D.emp(m) || { change: 0 }).change))); add('<div class="rl">People employed (k)</div>');
+    M.forEach(m => { const s = D.emp(m); if (!s) return add('<div class="ch" title="Not yet released">n/a</div>'); const n = add(`<div style="${paint(div(s.change / ext * .95 + Math.sign(s.change) * .05))}">${D.signed(s.change, 0)}</div>`); n.addEventListener('pointermove', e => D.tip(`<b>${D.ml(m, true)}</b><div>${D.signed(s.change)}k employed</div><div class="jd-m">Unemployment ${s.unemployment_rate.toFixed(1)}%</div>`, e)); n.addEventListener('pointerleave', D.hide); });
+    add(`<div class="tot">${D.signed(M.reduce((a, m) => a + ((D.emp(m) || {}).change || 0), 0), 0)}k</div>`); add('<div class="sep"></div>');
+    const cell = (k, m) => D.ev(m).filter(e => e.industry === k), mx = Math.max(...D.KEYS.flatMap(k => M.map(m => D.jobs(cell(k, m)))));
+    const tot = k => D.events.filter(e => e.industry === k && M.includes(e.month)), mxr = Math.max(...D.KEYS.map(k => D.jobs(tot(k))));
+    D.KEYS.forEach(k => {
+      const all = tot(k), rl = add(`<div class="rl"><span class="jd-dot" style="background:${D.COL[k]}"></span>${D.SHORT[k]}</div>`); if (all.length) D.bindGroup(rl, D.IND[k] + ', 24 months', all);
+      M.forEach(m => { const es = cell(k, m), j = D.jobs(es); if (!es.length) return add('<div class="none"></div>'); D.bindGroup(add(`<div class="cell${j ? '' : ' none'}" style="${j ? paint(cuts(Math.sqrt(j / mx))) : ''}">${j ? k1(j) : '•'}</div>`), D.IND[k] + ', ' + D.ml(m, true), es); });
+      add(`<div class="tot"><i style="width:${D.jobs(all) / mxr * 52}px"></i>${f(D.jobs(all))}</div>`);
+    });
+    add('<div class="sep"></div>'); add('<div class="rl">All industries</div>');
+    M.forEach(m => { const es = D.ev(m), j = D.jobs(es), n = add(`<div class="cell" style="font-weight:700">${j ? k1(j) : '–'}</div>`); if (es.length) D.bindGroup(n, 'All industries, ' + D.ml(m, true), es); });
+    add(`<div class="tot">${f(D.jobs(D.events.filter(e => M.includes(e.month))))}</div>`);
+    $('s1').scrollLeft = 1e5; // newest months first on narrow screens
+  }
+  D.loadHire().then(H => {
+    const Q = H.all.hist.jobs.map(h => h[0]).slice(-11); let key = 'jobs';
+    $('seg').innerHTML = Object.entries(D.MEAS).map(([k, m]) => `<button type="button" data-k="${k}">${m.name}</button>`).join('');
+    $('seg').onclick = e => { const b = e.target.closest('button'); if (b) { key = b.dataset.k; draw(); } };
+    function draw() {
+      const g = $('h'), w = key === 'wage'; g.replaceChildren(); const add = h => { const n = D.el(h); g.appendChild(n); return n; }, at = (r, q) => (r.hist[key].find(h => h[0] === q) || [])[1];
+      document.querySelectorAll('#seg button').forEach(b => b.setAttribute('aria-pressed', b.dataset.k === key));
+      $('hs').textContent = w ? 'Annual growth in hourly pay each quarter. Darker blue means faster pay rises. Rows are ordered by the latest quarter.' : `${D.MEAS[key].name}, change on a year ago. Blue is growth, rust is a fall. Rows are ordered by the latest quarter.`;
+      const all = H.rows.flatMap(r => Q.map(q => at(r, q))).filter(v => v != null), abs = all.map(Math.abs).sort((a, b) => a - b), cap = abs[Math.floor(abs.length * .95)], lo = Math.min(...all), hi = Math.max(...all);
+      const col = v => w ? mix('#e6f0fc', '#0f4a96', (v - lo) / (hi - lo)) : div(Math.sign(v) * Math.min(1, Math.abs(v) / cap));
+      g.style.gridTemplateColumns = `${phone ? '124px' : '200px'} repeat(${Q.length},minmax(54px,1fr))`;
+      add('<div class="rl ch"></div>'); Q.forEach((q, i) => add(`<div class="ch"><span>${D.qs(q).slice(0, 3)}${!i || q.endsWith('Q1') ? `<br><b>${q.slice(0, 4)}</b>` : '<br>&nbsp;'}</span></div>`));
+      [H.all, ...H.by(key)].forEach(r => {
+        const tot = r.code === 'TOT', rl = add(`<div class="rl">${tot ? '' : `<span class="jd-dot" style="background:${r.col}"></span>`}${D.esc(r.short)}</div>`); D.bindHire(rl, r);
+        Q.forEach(q => { const v = at(r, q); if (v == null) return add('<div class="none" title="Not published"></div>'); const n = add(`<div class="cell" style="${paint(col(v))}${tot ? ';font-weight:700' : ''}">${w ? v.toFixed(1) : D.signed(v)}</div>`); D.bind(n, `<b>${D.esc(r.name)}</b><div class="jd-m">${key === 'vac' ? D.qv(q) : D.qq(q)}</div>${D.MEAS[key].name} ${D.pct(v, key)}`, () => D.showHire(r)); n.setAttribute('tabindex', -1); });
+        if (tot) add('<div class="sep"></div>');
+      });
+      $('hk').innerHTML = w ? `<span>${lo.toFixed(1)}% <i style="background:linear-gradient(90deg,#e6f0fc,#0f4a96)"></i> ${hi.toFixed(1)}%</span>` : `<span>−${cap.toFixed(0)}% or lower <i style="background:linear-gradient(90deg,#b4501a,#f1f1f1,#1757ac)"></i> +${cap.toFixed(0)}% or higher</span>`;
+      $('s2').scrollLeft = 1e5;
+    }
+    draw(); $('hn').innerHTML = H.note; D.arrive();
+  }).catch(() => { $('hire').hidden = true; });
+});
+</script></body></html>

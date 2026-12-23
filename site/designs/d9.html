@@ -1,22 +1,65 @@
-<!DOCTYPE html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ledger · Jobs</title>
+<!DOCTYPE html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ledger · Australian jobs</title>
 <style>
 :root{--jd-bg:#fdfdf8;--jd-fg:#1d2b1f;--jd-line:#b9cdb9;--jd-accent:#1b6b3a;--jd-font:'Courier New',Courier,monospace}
-body{margin:0;background:#e9efe6;color:#1d2b1f;font:14px/1.4 'Courier New',Courier,monospace}
-.sheet{max-width:1150px;margin:26px auto 100px;background:#fdfdf8;border:1px solid #9db39d;box-shadow:0 2px 0 #9db39d,6px 8px 0 rgba(0,0,0,.08)}
-.hd{padding:18px 22px;border-bottom:3px double #1d2b1f;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:end}.hd h1{font-size:22px;margin:0;letter-spacing:.04em}.hd input{font:inherit;padding:5px 8px;border:1px solid #1d2b1f;background:#fff;width:230px}
-table{width:100%;border-collapse:collapse}th,td{padding:5px 10px;text-align:left;border-bottom:1px solid #d5e2d2;vertical-align:middle}th{font-size:12px;text-transform:uppercase;border-bottom:2px solid #1d2b1f;position:sticky;top:0;background:#fdfdf8}
-.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}tr.m{background:#dcebd8;font-weight:700;cursor:pointer}tr.m:hover{background:#cbe0c6}tr.i{cursor:pointer}tr.i td:first-child{padding-left:34px}tr.c td:first-child{padding-left:62px}tr.c{cursor:pointer;color:#33443a}tr.i:hover,tr.c:hover{background:#f1f6ee}
-.neg{color:#b3261e}.pos{color:#1b6b3a}.sp{display:inline-block;height:9px;vertical-align:middle}.tw{display:inline-block;width:14px}
-</style></head><body><div class="sheet"><div class="hd"><div><h1>LEDGER OF JOBS</h1><div id="stamp"></div></div><div>Find employer <input id="q" placeholder="e.g. Westpac" aria-label="Find employer"></div></div>
-<table><thead><tr><th>Month / industry / employer</th><th class="n">Employment chg (k)</th><th></th><th class="n">Announced cuts</th><th></th><th class="n">Notices</th><th>Reasons given</th></tr></thead><tbody id="tb"></tbody>
-<tfoot><tr><td><b>24-month total</b></td><td class="n" id="t1"></td><td></td><td class="n" id="t2"></td><td></td><td class="n" id="t3"></td><td></td></tr></tfoot></table></div>
+*{box-sizing:border-box}
+body{margin:0;background:#e9efe6;color:#1d2b1f;font:14px/1.4 'Courier New',Courier,monospace;padding:26px 16px 90px}
+.sheet{max-width:1180px;margin:0 auto 34px;background:#fdfdf8;border:1px solid #9db39d;box-shadow:0 2px 0 #9db39d,6px 8px 0 rgba(0,0,0,.08);scroll-margin-top:14px}
+.hd{padding:18px 22px;border-bottom:3px double #1d2b1f;display:flex;justify-content:space-between;gap:14px 20px;flex-wrap:wrap;align-items:end}.hd h1,.hd h2{font-size:22px;margin:0;letter-spacing:.04em;line-height:1.2}.hd label{display:flex;align-items:center;gap:8px}.hd input{font:inherit;padding:5px 8px;border:1px solid #1d2b1f;background:#fff;color:inherit;width:220px}
+table{width:100%;border-collapse:collapse}th,td{padding:5px 10px;text-align:left;border-bottom:1px solid #d5e2d2;vertical-align:middle}th{font-size:12px;text-transform:uppercase;border-bottom:2px solid #1d2b1f;position:sticky;top:0;background:#fdfdf8;z-index:1;vertical-align:bottom}
+.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.m{background:#dcebd8;font-weight:700;cursor:pointer}tr.m:hover{background:#cbe0c6}tr.i,tr.c{cursor:pointer}tr.i td:first-child{padding-left:34px}tr.c td:first-child{padding-left:62px}tr.c{color:#33443a}tr.i:hover,tr.c:hover{background:#f1f6ee}
+.neg{color:#b3261e}.pos{color:#1b6b3a}.tw{display:inline-block;width:14px}.why{font-weight:400;font-size:13px}
+.sp{display:block;height:10px;background:#1d2b1f}.z{display:block;position:relative;width:110px;height:12px}.z::before{content:'';position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:#1d2b1f;opacity:.45}.z i{position:absolute;top:1px;height:10px;background:#1b6b3a}.z i.ng{background:#b3261e}
+tfoot td{border-top:3px double #1d2b1f;border-bottom:0;font-weight:700;padding:9px 10px}
+.srt{cursor:pointer;text-decoration:underline;text-underline-offset:3px}.srt.on::after{content:' ▾'}
+tr.tot td{border-bottom:2px solid #1d2b1f}.jd-note{margin:0;padding:14px 22px 18px;opacity:1}
+.s{display:none}@media(max-width:860px){.b{display:none}.s{display:inline}}
+tr.h{cursor:pointer}tr.h:hover{background:#f1f6ee}tr.h td:first-child{font-weight:700}
+@media(max-width:560px){body{padding:12px 8px 90px;font-size:13px}.hd{padding:14px 12px}.hd h1,.hd h2{font-size:19px}.hd label{width:100%}.hd input{flex:1;width:auto;font-size:16px}th,td,tfoot td{padding:5px 5px}th{font-size:11px}tr.i td:first-child{padding-left:18px}tr.c td:first-child{padding-left:32px}.jd-note{padding:12px}}
+</style></head><body><div class="sheet"><div class="hd"><div><h1>LEDGER OF JOBS</h1><div id="stamp"></div></div><label>Find employer <input id="q" placeholder="e.g. Westpac"></label></div>
+<table><thead><tr><th>Month, industry, employer</th><th class="n">Employed (k)</th><th class="b"></th><th class="n">Job cuts</th><th class="b"></th><th class="n b">Notices</th><th class="b">Reasons given</th></tr></thead><tbody id="tb"></tbody>
+<tfoot><tr><td>24-month total</td><td class="n" id="t1"></td><td class="b"></td><td class="n" id="t2"></td><td class="b"></td><td class="n b" id="t3"></td><td class="b"></td></tr></tfoot></table></div>
+<section class="sheet" id="hire"><div class="hd"><div><h2>SCHEDULE B: HIRING AND PAY</h2><div id="hs"></div></div></div>
+<table><thead><tr id="hh"></tr></thead><tbody id="hb"></tbody></table><p class="jd-note" id="hn"></p></section>
 <script src="core.js"></script><script>
-JD.load().then(D=>{const M=D.months(24).reverse(),f=D.fmt,tb=document.getElementById('tb'),open=new Set([D.latest.month]),openI=new Set();let q='';document.getElementById('stamp').textContent=D.stamp;
- const ext=Math.max(...M.map(m=>Math.abs((D.emp(m)||{change:0}).change))),mx=Math.max(...M.map(m=>D.jobs(D.ev(m))));
- function draw(){tb.innerHTML='';let tj=0,tn=0;M.forEach(m=>{const s=D.emp(m),ev=D.ev(m).filter(e=>!q||e.company.toLowerCase().includes(q));if(q&&!ev.length)return;const j=D.jobs(ev);tj+=j;tn+=ev.length;const isO=open.has(m)||q;
-  const r=D.el(`<tr class="m"><td><span class="tw">${isO?'▾':'▸'}</span>${D.ml(m,true)}</td><td class="n ${s?(s.change<0?'neg':'pos'):''}">${s?D.signed(s.change):'n/a'}</td><td>${s?`<span class="sp" style="width:${Math.abs(s.change)/ext*90}px;background:${s.change<0?'#b3261e':'#1b6b3a'}"></span>`:''}</td><td class="n">${f(j)}</td><td><span class="sp" style="width:${j/mx*120}px;background:#1d2b1f"></span></td><td class="n">${ev.length}</td><td>${D.esc(D.themes(ev).slice(0,2).map(t=>t[0]).join('; '))}</td></tr>`);
-  r.onclick=()=>{open.has(m)?open.delete(m):open.add(m);draw();};tb.appendChild(r);if(!isO)return;
-  D.byInd(ev).forEach(g=>{const key=m+g.k,io=openI.has(key)||q;const ir=D.el(`<tr class="i"><td><span class="tw">${io?'▾':'▸'}</span><span class="jd-dot" style="background:${D.COL[g.k]}"></span>${D.SHORT[g.k]}</td><td></td><td></td><td class="n">${f(g.jobs)}</td><td><span class="sp" style="width:${g.jobs/mx*120}px;background:${D.COL[g.k]}"></span></td><td class="n">${g.n}</td><td></td></tr>`);ir.onclick=()=>{openI.has(key)?openI.delete(key):openI.add(key);draw();};tb.appendChild(ir);if(!io)return;
-   D.big(g.members).forEach(e=>{const cr=D.el(`<tr class="c"><td>${D.esc(e.company)}</td><td></td><td></td><td class="n">${e.jobs?f(e.jobs):'—'}</td><td></td><td class="n">${e.sources.length} src</td><td>${D.esc(e.themes.slice(0,3).join('; '))}</td></tr>`);D.bindEvent(cr,e);tb.appendChild(cr);});});});
-  document.getElementById('t1').textContent=D.signed(M.reduce((a,m)=>a+((D.emp(m)||{}).change||0),0));document.getElementById('t2').textContent=f(tj);document.getElementById('t3').textContent=tn;}
- document.getElementById('q').oninput=e=>{q=e.target.value.trim().toLowerCase();draw();};draw();});</script></body></html>
+JD.load().then(D => {
+  const M = D.months(24).reverse(), f = D.fmt, $ = id => document.getElementById(id), tb = $('tb'), open = new Set([D.latest.month]), openI = new Set(); let q = ''; $('stamp').textContent = D.stamp;
+  const ext = Math.max(...M.map(m => Math.abs((D.emp(m) || { change: 0 }).change))), mx = Math.max(...M.map(m => D.jobs(D.ev(m))));
+  const row = h => D.el(`<table><tbody>${h}</tbody></table>`).querySelector('tr'), zero = (v, m) => v == null ? '' : `<span class="z"><i class="${v < 0 ? 'ng' : ''}" style="${v < 0 ? 'right' : 'left'}:50%;width:${Math.abs(v) / m * 50}%"></i></span>`, cls = v => v == null ? '' : v < 0 ? 'neg' : 'pos';
+  // Redrawing replaces the rows, so put keyboard focus back on the one that was toggled.
+  const toggle = (node, set, key, id, redraw, isOpen) => { node.dataset.id = id; node.setAttribute('aria-expanded', !!isOpen); D.bind(node, null, () => { set.has(key) ? set.delete(key) : set.add(key); redraw(); const n = document.querySelector(`[data-id="${id}"]`); if (n) n.focus({ preventScroll: true }); }); };
+  function draw() {
+    tb.innerHTML = ''; let tj = 0, tn = 0;
+    M.forEach(m => {
+      const s = D.emp(m), ev = D.ev(m).filter(e => !q || e.company.toLowerCase().includes(q)); if (q && !ev.length) return; const j = D.jobs(ev), isO = open.has(m) || q; tj += j; tn += ev.length;
+      const r = row(`<tr class="m"><td><span class="tw">${isO ? '▾' : '▸'}</span>${D.ml(m, true)}</td><td class="n ${s ? cls(s.change) : ''}">${s ? D.signed(s.change) : 'n/a'}</td><td class="b">${s ? zero(s.change, ext) : ''}</td><td class="n">${f(j)}</td><td class="b"><span class="sp" style="width:${j / mx * 120}px"></span></td><td class="n b">${ev.length}</td><td class="b why">${D.esc(D.themes(ev).slice(0, 2).map(t => t[0]).join('; '))}</td></tr>`);
+      toggle(r, open, m, 'm' + m, draw, isO); tb.appendChild(r); if (!isO) return;
+      D.byInd(ev).forEach(g => {
+        const key = m + g.k, io = openI.has(key) || q, ir = row(`<tr class="i"><td><span class="tw">${io ? '▾' : '▸'}</span><span class="jd-dot" style="background:${D.COL[g.k]}"></span>${D.SHORT[g.k]}</td><td></td><td class="b"></td><td class="n">${g.jobs ? f(g.jobs) : '—'}</td><td class="b"><span class="sp" style="width:${g.jobs / mx * 120}px;background:${D.COL[g.k]}"></span></td><td class="n b">${g.n}</td><td class="b"></td></tr>`);
+        toggle(ir, openI, key, 'i' + key, draw, io); tb.appendChild(ir); if (!io) return;
+        D.big(g.members).forEach(e => { const cr = row(`<tr class="c"><td>${D.esc(e.company)}</td><td></td><td class="b"></td><td class="n">${e.jobs ? f(e.jobs) : '—'}</td><td class="b"></td><td class="n b">${e.sources.length} src</td><td class="b why">${D.esc(e.themes.slice(0, 3).join('; '))}</td></tr>`); D.bindEvent(cr, e); tb.appendChild(cr); });
+      });
+    });
+    if (!tb.children.length) tb.innerHTML = '<tr><td colspan="7">No employer by that name in the past 24 months.</td></tr>';
+    $('t1').textContent = q ? '' : D.signed(M.reduce((a, m) => a + ((D.emp(m) || {}).change || 0), 0)); $('t2').textContent = f(tj); $('t3').textContent = tn;
+  }
+  $('q').oninput = e => { q = e.target.value.trim().toLowerCase(); draw(); }; draw();
+
+  D.loadHire().then(H => {
+    let key = 'jobs'; const openH = new Set(), mj = H.max('jobs'), mv = H.max('vac'), mw = H.max('wage'); $('hs').textContent = `By industry, ${H.when}. Changes on a year ago.`; $('hn').innerHTML = 'Select a heading to sort, or an industry to open its past quarters. ' + H.note;
+    const p = (v, k) => v == null ? 'n/a' : D.pct(v, k);
+    function paint() {
+      $('hh').innerHTML = `<th>Industry</th><th class="n b">Filled jobs</th><th class="n"><span class="srt" data-k="jobs"><span class="b">Change</span><span class="s">Jobs</span></span></th><th class="b"></th><th class="n b">Vacancies</th><th class="n"><span class="srt" data-k="vac"><span class="b">Change</span><span class="s">Vacancies</span></span></th><th class="b"></th><th class="n"><span class="srt" data-k="wage">Pay<span class="b"> growth</span></span></th><th class="b"></th>`;
+      document.querySelectorAll('.srt').forEach(h => { h.classList.toggle('on', h.dataset.k === key); D.bind(h, null, () => { key = h.dataset.k; paint(); document.querySelector(`.srt[data-k=${key}]`).focus({ preventScroll: true }); }); });
+      const b = $('hb'); b.replaceChildren();
+      [H.all, ...H.by(key)].forEach(r => {
+        const io = openH.has(r.code), tr = row(`<tr class="${r.code === 'TOT' ? 'm tot' : 'h'}"><td><span class="tw">${io ? '▾' : '▸'}</span>${D.esc(r.short)}</td><td class="n b">${D.kn(r.jobsV)}</td><td class="n ${cls(r.jobs)}">${p(r.jobs)}</td><td class="b">${zero(r.jobs, mj)}</td><td class="n b">${r.vacV == null ? 'n/a' : D.kn(r.vacV)}</td><td class="n ${cls(r.vac)}">${p(r.vac)}</td><td class="b">${zero(r.vac, mv)}</td><td class="n">${p(r.wage, 'wage')}</td><td class="b">${r.wage == null ? '' : `<span class="sp" style="width:${r.wage / mw * 80}px"></span>`}</td></tr>`);
+        toggle(tr, openH, r.code, 'h' + r.code, paint, io); b.appendChild(tr); if (!io) return;
+        r.hist.jobs.slice(-6).reverse().forEach(([k, v]) => { const g = m => (r.hist[m].find(x => x[0] === k) || [])[1], l = m => (r.level[m].find(x => x[0] === k) || [])[1]; b.appendChild(row(`<tr><td style="padding-left:34px">${D.qq(k)}</td><td class="n b">${D.kn(l('jobs'))}</td><td class="n ${cls(v)}">${p(v)}</td><td class="b">${zero(v, Math.max(mj, 10))}</td><td class="n b">${l('vac') == null ? 'n/a' : D.kn(l('vac'))}</td><td class="n ${cls(g('vac'))}">${p(g('vac'))}</td><td class="b"></td><td class="n">${p(g('wage'), 'wage')}</td><td class="b">${g('wage') == null ? '' : `<span class="sp" style="width:${g('wage') / mw * 80}px"></span>`}</td></tr>`)); });
+        const mo = row(`<tr class="i"><td colspan="9">Charts and announced cuts for ${D.esc(r.short === 'All industries' ? 'all industries' : r.short)} →</td></tr>`); D.bindHire(mo, r); b.appendChild(mo);
+      });
+    }
+    paint(); D.arrive();
+  }).catch(() => { $('hire').hidden = true; });
+});
+</script></body></html>

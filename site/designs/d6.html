@@ -1,28 +1,66 @@
-<!DOCTYPE html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mirror · Jobs</title>
+<!DOCTYPE html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mirror · Australian jobs</title>
 <style>
-:root{--jd-bg:#fff;--jd-fg:#000;--jd-line:#000;--jd-accent:#e30613;--jd-font:Helvetica,Arial,sans-serif}
+:root{--jd-bg:#fff;--jd-fg:#000;--jd-line:#bbb;--jd-accent:#d00412;--jd-font:Helvetica,Arial,sans-serif}
+*{box-sizing:border-box}
 body{margin:0;background:#fff;color:#000;font:15px/1.4 'Helvetica Neue',Helvetica,Arial,sans-serif}
-.wrap{display:grid;grid-template-columns:340px 1fr;min-height:100vh}
-.side{padding:34px 28px 90px;border-right:1px solid #000}.side h1{font-size:15px;font-weight:700;margin:0 0 60px;line-height:1.25}
-.lab{font-size:11px;text-transform:uppercase;letter-spacing:.1em;margin-top:26px}.num{font-size:74px;font-weight:700;letter-spacing:-.05em;line-height:.95}.red{color:#e30613}
-.list{margin-top:18px;border-top:1px solid #000}.list div{display:flex;justify-content:space-between;border-bottom:1px solid #000;padding:6px 0;font-size:14px}.list div:hover{background:#000;color:#fff}
-.main{padding:34px 34px 90px}svg{width:100%;display:block}svg text{font:11px Helvetica,Arial,sans-serif;fill:#000}.hit{fill:transparent}.hit.on{fill:#f2f2f2}
-.note{font-size:12px;max-width:60ch;margin-top:14px}
-@media(max-width:900px){.wrap{grid-template-columns:1fr}.side{border-right:0;border-bottom:1px solid #000}.side h1{margin-bottom:10px}}
-</style></head><body><div class="wrap"><div class="side"><h1>Employment, measured.<br>Job cuts, announced.<br><span class="red">Australia.</span></h1>
-<div class="lab" id="ml"></div><div class="lab">Employment change</div><div class="num" id="n1"></div><div class="lab">Jobs in announced cuts</div><div class="num red" id="n2"></div><div class="list" id="list"></div></div>
-<div class="main"><svg id="c" viewBox="0 0 900 640"></svg><div class="note">Above the axis: ABS monthly change in employed people, thousands. Below: jobs in announced cuts, split by industry. Move across the months; select a company on the left for its sources. <span id="stamp"></span></div></div></div>
+.wrap{display:grid;grid-template-columns:340px 1fr}.wrap+.wrap{border-top:2px solid #000;scroll-margin-top:0}
+.side{padding:34px 28px 60px;border-right:1px solid #000}.side>div.in{position:sticky;top:34px}.side h1,.side h2{font-size:15px;font-weight:700;margin:0 0 40px;line-height:1.25}
+.lab{font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;margin-top:22px}.num{font-size:70px;font-weight:700;letter-spacing:-.05em;line-height:.98}.num.s{font-size:44px}.red{color:#d00412}
+.list{margin-top:18px;border-top:1px solid #000}.list div{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid #000;padding:6px 0;font-size:14px}.list div:hover{background:#000;color:#fff}
+.main{padding:34px 34px 60px;min-width:0}svg{display:block}svg text{font:12px Helvetica,Arial,sans-serif;fill:#000;pointer-events:none}svg .q{fill:#6a6a6a}.hit{fill:transparent}.hit.on{fill:#f0f0f0}
+.ct{font-size:12.5px;font-weight:700;margin:0 0 4px}.key{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:12.5px;margin:4px 0 0}
+.note,.jd-note{font-size:12px;max-width:75ch;margin-top:14px;opacity:1}
+@media(max-width:900px){.wrap{grid-template-columns:1fr}.side{border-right:0;border-bottom:1px solid #000;padding:24px 18px}.side>div.in{position:static}.side h1,.side h2{margin-bottom:6px}.main{padding:22px 18px 40px}.num{font-size:58px}}
+.last{padding-bottom:70px}
+</style></head><body><div class="wrap"><div class="side"><div class="in"><h1>Employment, measured.<br>Job cuts, announced.<br><span class="red">Australia.</span></h1>
+<div class="lab" id="ml"></div><div class="lab">Employment change</div><div class="num" id="n1"></div><div class="lab">Jobs in announced cuts</div><div class="num red" id="n2"></div><div class="list" id="list"></div></div></div>
+<div class="main"><p class="ct">People employed, monthly change in thousands (ABS)</p><div id="c"></div><p class="ct" style="margin-top:12px">Jobs in announced cuts, by industry (below the months)</p><div class="key" id="key"></div><div class="note">Move across the chart to change the figures at the side; select a block or a company for its sources. <span id="stamp"></span></div></div></div>
+<section class="wrap last" id="hire"><div class="side"><div class="in"><h2>Hiring, measured.<br>Pay, measured.<br><span class="red">By industry.</span></h2><div class="lab" id="hl"></div><div class="lab">Filled jobs, year on year</div><div class="num" id="h1"></div><div class="lab">Wage growth, annual</div><div class="num" id="h2"></div><div class="lab">Vacancies, year on year</div><div class="num s" id="h3"></div></div></div>
+<div class="main"><div id="hc"></div><p class="jd-note" id="hn"></p></div></section>
 <script src="core.js"></script><script>
-JD.load().then(D=>{const M=D.months(18),S=D.svg,f=D.fmt,c=document.getElementById('c'),W=900,cw=W/M.length,ax=250;document.getElementById('stamp').textContent=D.stamp+'.';
- const ext=Math.max(...M.map(m=>Math.abs((D.emp(m)||{change:0}).change))),mx=Math.max(...M.map(m=>D.jobs(D.ev(m))));let hits=[];
- function pick(m){hits.forEach(h=>h.classList.toggle('on',h.dataset.m===m));const s=D.emp(m),ev=D.big(D.ev(m));document.getElementById('ml').textContent=D.ml(m,true);
-  document.getElementById('n1').textContent=s?D.signed(s.change)+'k':'—';document.getElementById('n1').className='num'+(s&&s.change<0?' red':'');document.getElementById('n2').textContent=f(D.jobs(ev));
-  const l=document.getElementById('list');l.innerHTML='';ev.slice(0,9).forEach(e=>{const d=D.el(`<div><span>${D.esc(e.company)}</span><span>${e.jobs?f(e.jobs):'—'}</span></div>`);D.bind(d,null,()=>D.show(e));l.appendChild(d);});
-  if(ev.length>9){const d=D.el(`<div><span>All ${ev.length} announcements</span><span>→</span></div>`);D.bind(d,null,()=>D.showGroup('All announcements, '+D.ml(m,true),ev));l.appendChild(d);}}
- M.forEach((m,i)=>{const x=i*cw,h=S('rect',{class:'hit',x,y:0,width:cw,height:640,'data-m':m});h.addEventListener('mouseenter',()=>pick(m));h.addEventListener('click',()=>pick(m));hits.push(h);c.appendChild(h);});
- M.forEach((m,i)=>{const x=i*cw+5,w=cw-10,s=D.emp(m);
-  if(s){const hh=Math.abs(s.change)/ext*105;c.appendChild(S('rect',{x,y:s.change>=0?ax-125-hh:ax-125,width:w,height:Math.max(hh,1),fill:s.change>=0?'#000':'#e30613','pointer-events':'none'}));}
-  let y=ax+14;D.byInd(D.ev(m)).filter(g=>g.jobs).forEach(g=>{const hh=g.jobs/mx*340;const r=S('rect',{x,y,width:w,height:Math.max(hh-1.5,1),fill:D.COL[g.k]});r.addEventListener('mouseenter',()=>pick(m));D.bindGroup(r,D.IND[g.k]+', '+D.ml(m,true),g.members);c.appendChild(r);y+=hh;});
-  c.appendChild(S('text',{x:x+w/2,y:ax+4,'text-anchor':'middle','font-weight':700,'pointer-events':'none'},D.mon(m).toUpperCase()));});
- c.appendChild(S('line',{x1:0,x2:W,y1:ax-125,y2:ax-125,stroke:'#000','stroke-width':.5}));c.appendChild(S('line',{x1:0,x2:W,y1:ax-12,y2:ax-12,stroke:'#000','stroke-width':2}));c.appendChild(S('line',{x1:0,x2:W,y1:ax+10,y2:ax+10,stroke:'#000','stroke-width':2}));
- pick(D.latest.month);});</script></body></html>
+JD.load().then(D => {
+  const S = D.svg, f = D.fmt, $ = id => document.getElementById(id), RED = '#d00412'; $('stamp').textContent = D.stamp + '.';
+  $('key').innerHTML = D.KEYS.map(k => `<span><span class="jd-dot" style="background:${D.COL[k]}"></span>${D.SHORT[k]}</span>`).join('');
+  let hits = [], cur = D.latest.month;
+  function pick(m) {
+    cur = m; hits.forEach(h => h.classList.toggle('on', h.dataset.m === m)); const s = D.emp(m), ev = D.big(D.ev(m)); $('ml').textContent = D.ml(m, true);
+    $('n1').textContent = s ? D.signed(s.change) + 'k' : 'n/a'; $('n1').className = 'num' + (s && s.change < 0 ? ' red' : ''); $('n2').textContent = f(D.jobs(ev));
+    const l = $('list'); l.innerHTML = ''; ev.slice(0, 8).forEach(e => { const d = D.el(`<div><span>${D.esc(e.company)}</span><span>${e.jobs ? f(e.jobs) : 'n/a'}</span></div>`); D.bind(d, null, () => D.show(e)); l.appendChild(d); });
+    if (ev.length > 8) { const d = D.el(`<div><span>All ${ev.length} announcements</span><span>→</span></div>`); D.bind(d, null, () => D.showGroup('All announcements, ' + D.ml(m, true), ev)); l.appendChild(d); }
+  }
+  D.responsive($('c'), W => {
+    const M = D.months(W < 480 ? 9 : W < 700 ? 12 : 18), L = 42, cw = (W - L) / M.length, bw = Math.min(28, cw - 8), vs = M.map(m => (D.emp(m) || { change: 0 }).change), hi = Math.max(...vs) * 1.12, lo = Math.min(...vs) * 1.2, UP = 200, y = v => 4 + (hi - v) / (hi - lo) * UP, ax = UP + 26, mx = Math.max(...M.map(m => D.jobs(D.ev(m)))), tk = D.ticks(mx, 4).filter(v => v <= mx * 1.02), dn = v => ax + 26 + v / mx * 320, H = ax + 26 + 336, c = S('svg', { width: W, height: H }); hits = [];
+    M.forEach((m, i) => { const h = S('rect', { class: 'hit', x: L + i * cw, y: 0, width: cw, height: H, 'data-m': m }); h.addEventListener('pointerenter', () => pick(m)); h.addEventListener('click', () => pick(m)); hits.push(h); c.appendChild(h); });
+    const st = D.ticks(Math.max(...vs.map(Math.abs)), 2)[1], line = (yy, col, w = 1) => c.appendChild(S('line', { x1: L, x2: W, y1: yy, y2: yy, stroke: col, 'stroke-width': w, 'pointer-events': 'none' })), num = (yy, t) => c.appendChild(S('text', { class: 'q', x: L - 7, y: yy + 4, 'text-anchor': 'end' }, t));
+    [2, 1, 0, -1, -2].map(n => n * st).filter(v => v <= hi && v >= lo).forEach(v => { line(y(v), v ? '#ddd' : '#000'); num(y(v), D.signed(v, 0) || '0'); }); tk.slice(1).forEach(v => { line(dn(v), '#ddd'); num(dn(v), f(v)); });
+    M.forEach((m, i) => {
+      const x = L + i * cw + (cw - bw) / 2, s = D.emp(m); if (s) c.appendChild(S('path', { d: D.col(x, y(0), bw, Math.max(Math.abs(s.change) / (hi - lo) * UP, 1), s.change >= 0 ? 1 : -1, 0), fill: s.change >= 0 ? '#000' : RED, 'pointer-events': 'none' }));
+      let yy = dn(0) + 3; D.byInd(D.ev(m)).filter(g => g.jobs).forEach(g => { const h = g.jobs / mx * 320, r = S('rect', { x, y: yy, width: bw, height: Math.max(h - 2, 1), fill: D.COL[g.k] }); r.addEventListener('pointerenter', () => pick(m)); D.bindGroup(r, D.IND[g.k] + ', ' + D.ml(m, true), g.members); c.appendChild(r); yy += h; });
+      c.appendChild(S('text', { x: x + bw / 2, y: ax + 13, 'text-anchor': 'middle', style: 'font-weight:700' }, (W < 600 ? D.mon(m).slice(0, 1) : D.mon(m)).toUpperCase())); if (!i || m.endsWith('-01')) c.appendChild(S('text', { class: 'q', x: x + bw / 2, y: ax - 5 - 4, 'text-anchor': 'middle' }, m.slice(0, 4)));
+    });
+    line(ax - 3, '#000', 2); line(ax + 22, '#000', 2); $('c').replaceChildren(c); pick(M.includes(cur) ? cur : D.latest.month);
+  });
+
+  D.loadHire().then(H => {
+    let bands = [], sel = 'TOT'; const all = [H.all, ...H.by('jobs')];
+    function show(r) { sel = r.code; bands.forEach(b => b.classList.toggle('on', b.dataset.c === r.code)); $('hl').textContent = `${r.name}, ${H.when}`; const set = (id, v, k, c) => { $(id).textContent = D.pct(v, k); $(id).className = c + (v < 0 ? ' red' : ''); }; set('h1', r.jobs, 'jobs', 'num'); set('h2', r.wage, 'wage', 'num'); set('h3', r.vac, 'vac', 'num s'); }
+    D.responsive($('hc'), W => {
+      // Industry names run down the spine: jobs to the left, pay to the right.
+      const small = W < 560, RH = small ? 34 : 30, TOP = 44, mid = small ? 88 : 178, half = (W - mid) / 2, pad = small ? 33 : 48, HH = TOP + all.length * RH + 12, c = S('svg', { width: W, height: HH }); bands = [];
+      const jmx = Math.max(...all.map(r => r.jobs)), jmn = Math.min(...all.map(r => r.jobs), 0), wmx = H.max('wage'), room = half - pad * 2, u = room / (jmx - jmn), z = half - pad + jmn * u + 0, jx = v => z - v * u, wx = v => half + mid + v / wmx * (half - pad);
+      const t = (x, y, s, a, o = {}) => c.appendChild(S('text', { x, y, 'text-anchor': a, ...o }, s));
+      t(z, 16, small ? '← Jobs' : '← Filled jobs, change on a year ago', 'end', { style: 'font-weight:700' }); t(half + mid, 16, small ? 'Pay →' : 'Annual wage growth →', 'start', { style: 'font-weight:700' });
+      all.forEach((r, i) => {
+        const y = TOP + i * RH + (i ? 8 : 0), b = S('rect', { class: 'hit', x: 0, y, width: W, height: RH, 'data-c': r.code }); b.addEventListener('pointerenter', () => show(r)); b.addEventListener('focus', () => show(r)); D.bind(b, null, () => D.showHire(r)); b.setAttribute('aria-label', `${r.name}: filled jobs ${D.pct(r.jobs)}, wage growth ${D.pct(r.wage, 'wage')}, vacancies ${D.pct(r.vac)}`); bands.push(b); c.appendChild(b);
+        const by = y + RH / 2 - 8, w = Math.max(1, Math.abs(r.jobs) * u), o = { 'pointer-events': 'none' };
+        c.appendChild(S('rect', { x: r.jobs >= 0 ? z - w : z, y: by, width: w, height: 16, fill: r.jobs >= 0 ? '#000' : RED, ...o })); t(r.jobs >= 0 ? z - w - 6 : z + w + 6, by + 12.5, D.signed(r.jobs), r.jobs >= 0 ? 'end' : 'start');
+        t(half + mid / 2, by + 12.5, small ? r.tiny : r.short, 'middle', { style: `font-size:${small ? 12 : 13.5}px;font-weight:${i ? 400 : 700}` });
+        if (r.wage != null) { c.appendChild(S('rect', { x: half + mid, y: by, width: wx(r.wage) - half - mid, height: 16, fill: '#000', ...o })); t(wx(r.wage) + 6, by + 12.5, r.wage.toFixed(1), 'start'); } else t(half + mid + 2, by + 12.5, 'not published', 'start', { class: 'q' });
+      });
+      c.appendChild(S('line', { x1: z, x2: z, y1: 26, y2: HH, stroke: '#000' })); c.appendChild(S('line', { x1: half + mid, x2: half + mid, y1: 26, y2: HH, stroke: '#000' })); c.appendChild(S('line', { x1: 0, x2: W, y1: TOP + RH + 4, y2: TOP + RH + 4, stroke: '#000', 'stroke-width': 2 }));
+      $('hc').replaceChildren(c); show(all.find(r => r.code === sel));
+    });
+    $('hn').innerHTML = 'Figures are per cent. Black bars are growth, red bars are falls. Move over a row to change the figures at the side; select it for the history. ' + H.note; D.arrive();
+  }).catch(() => { $('hire').style.display = 'none'; });
+});
+</script></body></html>
