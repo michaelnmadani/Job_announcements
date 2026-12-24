@@ -1,4 +1,12 @@
 {
+ "0b5d9daacd53d6": {
+  "q": "Which bank has cut the most jobs?",
+  "raw": "ANZ has cut the most jobs with 3,500 positions announced between January 2025 and December 2026 [1]. Other major cuts include NAB with 3,070 jobs, Westpac with 1,974, and Commonwealth Bank with 1,178 [1].",
+  "in": 1152,
+  "out": 72,
+  "ms": 61114,
+  "tries": 1
+ },
  "21338daef245e2": {
   "q": "What is happening at Westpac?",
   "raw": "Westpac has announced a total of 1,974 job cuts across multiple announcements from January 2025 to December 2026 [1]. Specific rounds include about 1,500 jobs in May 2025, about 200 jobs in September 2025, and about 140 jobs in October 2026 [1]. No specific job figure was reported for the March 2026 announcement, though union concerns were raised [2].",
@@ -39,6 +47,14 @@
   "ms": 112066,
   "tries": 1
  },
+ "c301a319450386": {
+  "q": "Which industries are hiring?",
+  "raw": "Transport, postal and warehousing is hiring the most with a +6.4% increase in filled jobs, followed by construction at +3.5% and health care at +3.4% [1]. Mining also added jobs with a +3.1% rise, while retail trade saw a decrease of -1.2% [1].",
+  "in": 1116,
+  "out": 72,
+  "ms": 59930,
+  "tries": 1
+ },
  "b03f89b136f0ab": {
   "q": "What was announced in June 2026?",
   "raw": "Nine job cut announcements were made in June 2026, with reported figures totaling 1,312 jobs [1]. The largest single announcement was Barbeques Galore cutting 500 positions, followed by Southern Cross Media (Seven) with 300 and Acenda with 280 [1]. Some companies, including Australian National University, Woolworths, and ANZ, were also reported to have made cuts, though no specific job figures were provided for them [1][2][3].",
@@ -77,6 +93,30 @@
   "in": 1287,
   "out": 91,
   "ms": 93381,
+  "tries": 1
+ },
+ "dec84f160e496b": {
+  "q": "What was the biggest single announcement?",
+  "raw": "The biggest single announcement was ANZ cutting 3,500 jobs in August 2025 [1]. Other major cuts included NAB with 2,500 jobs in October 2026 and MA Services Group with 1,700 jobs in December 2025 [1].",
+  "in": 946,
+  "out": 69,
+  "ms": 51801,
+  "tries": 1
+ },
+ "a937ac2324ea4f": {
+  "q": "Total job cuts announced so far",
+  "raw": "Total job cuts announced across Australia from January 2025 to December 2026 amount to 32,312 jobs based on 86 announcements that provided figures, though the true total is higher as many announcements gave no number [1]. The largest single announcements include ANZ with 3,500 cuts in August 2025 and NAB with 2,500 in October 2026 [1].",
+  "in": 1028,
+  "out": 98,
+  "ms": 43244,
+  "tries": 1
+ },
+ "ed8d28481bbd3b": {
+  "q": "Rank employers by jobs cut",
+  "raw": "The top employers by total job cuts from January 2025 to December 2026 are ANZ with 3,500, NAB with 3,070, and Westpac with 1,974 [1]. Other significant cutters include MA Services Group with 1,700, Tomago Aluminium with 1,500, and David Jones with 1,500 [1].",
+  "in": 1342,
+  "out": 96,
+  "ms": 73846,
   "tries": 1
  },
  "0b672afe9de904": {
@@ -141,6 +181,14 @@
   "in": 1290,
   "out": 65,
   "ms": 62119,
+  "tries": 1
+ },
+ "82e999ec00d389": {
+  "q": "What did unions say about bank restructures?",
+  "raw": "Unions described Commonwealth Bank's cuts as \"totally unacceptable\" and called for a stronger agreement to support displaced workers [4]. They also characterized NAB's restructuring as \"horrendous\" and expressed support for the affected staff [1][3].",
+  "in": 1203,
+  "out": 52,
+  "ms": 59398,
   "tries": 1
  },
  "6c1125d3d37ce5": {

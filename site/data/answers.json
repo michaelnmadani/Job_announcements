@@ -1,8 +1,37 @@
 {
  "model": "Qwen 3.5 9B",
- "sentences": 187,
+ "sentences": 199,
  "refused": 12,
  "answers": [
+  {
+   "q": "Which bank has cut the most jobs?",
+   "show": true,
+   "say": [
+    {
+     "text": "ANZ has cut the most jobs with 3,500 positions announced between January 2025 and December 2026 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Other major cuts include NAB with 3,070 jobs, Westpac with 1,974, and Commonwealth Bank with 1,178 [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "i:finance",
+    "a:9875e61ea1",
+    "a:4413e511b3",
+    "a:e584304f7f",
+    "a:70b40992e8"
+   ],
+   "in": 1152,
+   "out": 72,
+   "ms": 61114
+  },
   {
    "q": "What is happening at Westpac?",
    "show": true,
@@ -158,6 +187,35 @@
    "ms": 112066
   },
   {
+   "q": "Which industries are hiring?",
+   "show": true,
+   "say": [
+    {
+     "text": "Transport, postal and warehousing is hiring the most with a +6.4% increase in filled jobs, followed by construction at +3.5% and health care at +3.4% [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Mining also added jobs with a +3.1% rise, while retail trade saw a decrease of -1.2% [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "s:filled_jobs",
+    "s:all",
+    "s:vacancies",
+    "s:wages",
+    "s:B"
+   ],
+   "in": 1116,
+   "out": 72,
+   "ms": 59930
+  },
+  {
    "q": "What was announced in June 2026?",
    "show": true,
    "say": [
@@ -299,6 +357,93 @@
    "in": 1287,
    "out": 91,
    "ms": 93381
+  },
+  {
+   "q": "What was the biggest single announcement?",
+   "show": false,
+   "say": [
+    {
+     "text": "The biggest single announcement was ANZ cutting 3,500 jobs in August 2025 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Other major cuts included NAB with 2,500 jobs in October 2026 and MA Services Group with 1,700 jobs in December 2025 [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "o:all",
+    "o:companies",
+    "c:Salesforce",
+    "c:Network Ten",
+    "c:Bega"
+   ],
+   "in": 946,
+   "out": 69,
+   "ms": 51801
+  },
+  {
+   "q": "Total job cuts announced so far",
+   "show": false,
+   "say": [
+    {
+     "text": "Total job cuts announced across Australia from January 2025 to December 2026 amount to 32,312 jobs based on 86 announcements that provided figures, though the true total is higher as many announcements gave no number [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "The largest single announcements include ANZ with 3,500 cuts in August 2025 and NAB with 2,500 in October 2026 [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "o:all",
+    "o:companies",
+    "m:2025-04",
+    "m:2025-02",
+    "i:other"
+   ],
+   "in": 1028,
+   "out": 98,
+   "ms": 43244
+  },
+  {
+   "q": "Rank employers by jobs cut",
+   "show": false,
+   "say": [
+    {
+     "text": "The top employers by total job cuts from January 2025 to December 2026 are ANZ with 3,500, NAB with 3,070, and Westpac with 1,974 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Other significant cutters include MA Services Group with 1,700, Tomago Aluminium with 1,500, and David Jones with 1,500 [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "o:companies",
+    "o:all",
+    "y:2026",
+    "i:other",
+    "m:2025-02"
+   ],
+   "in": 1342,
+   "out": 96,
+   "ms": 73846
   },
   {
    "q": "What did ANZ announce in August 2025?",
@@ -535,6 +680,36 @@
    "in": 1290,
    "out": 65,
    "ms": 62119
+  },
+  {
+   "q": "What did unions say about bank restructures?",
+   "show": false,
+   "say": [
+    {
+     "text": "Unions described Commonwealth Bank's cuts as \"totally unacceptable\" and called for a stronger agreement to support displaced workers [4].",
+     "cites": [
+      4
+     ]
+    },
+    {
+     "text": "They also characterized NAB's restructuring as \"horrendous\" and expressed support for the affected staff [1][3].",
+     "cites": [
+      1,
+      3
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "a:67455fe822",
+    "a:6b29b57da7",
+    "a:e1e4a78737",
+    "a:2e911f407b",
+    "a:c96066c70c"
+   ],
+   "in": 1203,
+   "out": 52,
+   "ms": 59398
   },
   {
    "q": "How much is pay going up in health care?",
