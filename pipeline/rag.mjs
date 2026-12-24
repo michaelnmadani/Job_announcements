@@ -88,8 +88,13 @@ if (want('answers') || steps.includes('pending')) {
   let n = 0;
   try {
     const line = todo.slice(), worker = async () => { for (let j; Date.now() < end && (j = line.shift());) {
-      let a, v, tries = 0;
-      for (const temp of [0.1, 0.5]) { a = await ask(j.p, temp); v = verify(a.text, j.r.hits, index.names, j.q); tries++; if (v.every(x => x.ok)) break; }
+      let a, v, tries = 0;      // a second try if a sentence fails; the try with the fewest failures is kept
+      for (const temp of [0.1, 0.5]) {
+        if (tries && Date.now() > end) break;
+        const b = await ask(j.p, temp), w = verify(b.text, j.r.hits, index.names, j.q), bad = x => x.filter(y => !y.ok).length / x.length; tries++;
+        if (!a || bad(w) < bad(v)) { a = b; v = w; }
+        if (!bad(v)) break;
+      }
       store[j.key] = { q: j.q, raw: a.text, in: a.in, out: a.out, ms: a.ms, tries };
       console.log(`${String(++n).padStart(3)} ${(a.ms / 1000).toFixed(0)}s ${j.q}\n      ${v.map(x => (x.ok ? '' : `[REFUSED: ${x.why}] `) + x.text).join('\n      ')}`);
       if (n % 5 === 0) save(STORE, store);

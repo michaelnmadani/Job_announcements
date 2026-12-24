@@ -67,7 +67,8 @@ def server():
     box = subprocess.run(
         ["docker", "run", "-d", "--rm", "-p", f"127.0.0.1:{PORT}:{PORT}", "-v", f"{gguf.parent}:/models:ro",
          "-w", "/app", "--entrypoint", "/app/llama-server", IMAGE, "-m", f"/models/{gguf.name}", "--host", "0.0.0.0",
-         "--port", str(PORT), "-c", str(4096 * SLOTS), "-np", str(SLOTS), "-t", str(os.cpu_count() or 4), "--jinja", "-ngl", "0"],
+         "--port", str(PORT), "-c", str(4096 * SLOTS), "-np", str(SLOTS), "-t", str(os.cpu_count() or 4), "--jinja", "-ngl", "0",
+         "--cache-ram", "256", "--ctx-checkpoints", "2"],      # the defaults grow past 8 GB, too much for a 16 GB runner
         check=True, capture_output=True, text=True).stdout.strip()
     try:
         for _ in range(180):

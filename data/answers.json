@@ -134,5 +134,133 @@
   "out": 100,
   "ms": 230440,
   "tries": 1
+ },
+ "3637272ac16a66": {
+  "q": "Is the fashion chain Cue closing?",
+  "raw": "Yes, the fashion chain Cue is closing, with reports stating that 350 jobs are to go [1]. This closure is part of a broader trend of store closures linked to job cuts reported between January 2025 and December 2026 [2].",
+  "in": 589,
+  "out": 58,
+  "ms": 57440,
+  "tries": 1
+ },
+ "8a446484991854": {
+  "q": "What happened to the Nike shops in Sydney?",
+  "raw": "Seven Nike-branded stores in Sydney closed after the franchisee that ran them collapsed, resulting in more than 100 staff losing their jobs [2]. This event occurred in September 2025 and involved the termination of over 100 positions [2].",
+  "in": 1023,
+  "out": 57,
+  "ms": 64094,
+  "tries": 1
+ },
+ "a3968518984a9f": {
+  "q": "Has the CSIRO been losing scientists?",
+  "raw": "Yes, the CSIRO has been losing scientists, with announcements totaling 450 jobs across the period from January 2025 to December 2026 [1]. Specific cuts included about 350 jobs in November 2025 and about 100 jobs in May 2026, driven by themes of cost cutting and rising science costs [3][2]. No specific job figure was reported for January 2026 or March 2026 [4][5].",
+  "in": 1018,
+  "out": 110,
+  "ms": 116225,
+  "tries": 1
+ },
+ "d29a9929ba7dcf": {
+  "q": "Which miners have shed workers?",
+  "raw": "According to the report covering January 2025 to December 2026, Tomago Aluminium, BHP, Rio Tinto, Woodside, Santos, Origin Energy, AGL, EnergyAustralia, McGrathNicol, and Fortescue have all announced job cuts [1]. Specific instances include BHP cutting about 300 jobs in Western Australia in October 2026 [4], while McGrathNicol reported axes on 238 workers in March 2026 [3].",
+  "in": 976,
+  "out": 110,
+  "ms": 90749,
+  "tries": 2
+ },
+ "e781c72fa12c07": {
+  "q": "Tomago smelter future",
+  "raw": "Tomago Aluminium faces a potential closure that could put about 1,500 jobs on the line [1]. This warning was reported in the Newcastle Herald on 27 October 2025 regarding the facility in NSW [1].",
+  "in": 307,
+  "out": 51,
+  "ms": 49169,
+  "tries": 1
+ },
+ "7dcd03716239ca": {
+  "q": "Which retailers collapsed into administration?",
+  "raw": "David Jones entered administration in November 2026, and the Nike store franchisee collapsed in September 2025 [5][3]. Other employers linked to insolvency in the records include Mosaic Brands, Jeanswest, Barbeques Galore, General Pants Co, and Dashdot [2].",
+  "in": 1290,
+  "out": 65,
+  "ms": 62119,
+  "tries": 1
+ },
+ "9d847b20e67799": {
+  "q": "Is the fashion chain Cue closing?",
+  "raw": "Yes, the fashion chain Cue is closing with approximately 350 jobs to go [1]. This closure is part of a broader trend of store closures linked to business shutdowns reported between January 2025 and December 2026 [2].",
+  "in": 592,
+  "out": 55,
+  "ms": 72534,
+  "tries": 1
+ },
+ "6a239fb2ab2985": {
+  "q": "What happened to the Nike shops in Sydney?",
+  "raw": "Seven Nike-branded stores in Sydney closed after the franchisee that ran them collapsed, resulting in more than 100 staff losing their jobs [2]. This event occurred in September 2025 and involved the termination of about 100 jobs [2].",
+  "in": 1026,
+  "out": 57,
+  "ms": 81446,
+  "tries": 1
+ },
+ "6c1125d3d37ce5": {
+  "q": "How much is pay going up in health care?",
+  "raw": "Pay in health care rose 4.9% over the year to the September quarter 2026 [1].",
+  "in": 865,
+  "out": 26,
+  "ms": 35301,
+  "tries": 1
+ },
+ "4f791603ea539c": {
+  "q": "Job vacancies in construction",
+  "raw": "There were 20,000 job vacancies in the construction industry in the September quarter 2026, which was up 2.6% over the year [1]. Additionally, construction saw a change in vacancies of +2.6% over the year compared to other sectors [3].",
+  "in": 936,
+  "out": 64,
+  "ms": 64199,
+  "tries": 1
+ },
+ "335c77a545e6c4": {
+  "q": "What did unions say about bank restructures?",
+  "raw": "The unions described bank restructures as \"horrendous\" and \"totally unacceptable\" while calling for better support for displaced workers [2][4]. They also criticized the plans as a \"race to the bottom\" regarding AI job losses and disputed the pay deals associated with the cuts [5][3].",
+  "in": 1203,
+  "out": 63,
+  "ms": 59307,
+  "tries": 2
+ },
+ "ae5e3f4686a957": {
+  "q": "Is mining employment growing?",
+  "raw": "Yes, mining employment is growing, with filled jobs in the sector up 3.1% over the year to the September quarter 2026 [1]. While there were 5,808 total jobs cut across the mining, energy, and resources industry between January 2025 and December 2026, the overall sector still added jobs [5].",
+  "in": 1027,
+  "out": 80,
+  "ms": 85753,
+  "tries": 1
+ },
+ "c84a0236acb5af": {
+  "q": "What were the largest cuts in 2025?",
+  "raw": "The largest single job cut announcement in 2025 was ANZ with 3,500 positions in August 2025 [1]. Other major cuts included MA Services Group with 1,700 in December 2025 and Westpac with 1,500 in May 2025 [1].",
+  "in": 1139,
+  "out": 75,
+  "ms": 96959,
+  "tries": 1
+ },
+ "7bc1c02e89cbc0": {
+  "q": "Which month this year was worst for job cuts?",
+  "raw": "November 2026 was the worst month for job cuts with 6,239 positions lost [1]. This figure was higher than the next worst month, October 2026, which saw 3,190 cuts [1].",
+  "in": 1202,
+  "out": 55,
+  "ms": 65946,
+  "tries": 1
+ },
+ "92fb3c4d8314c5": {
+  "q": "Barbeques Galore",
+  "raw": "Barbeques Galore is set to close with up to 500 jobs to go after a rescue deal failed [1]. The company plans to shut 62 stores, affecting workers in the retail, hospitality, and gaming industries [1]. These reports were published in June 2026 following the collapse of the business [1].",
+  "in": 374,
+  "out": 72,
+  "ms": 70101,
+  "tries": 1
+ },
+ "29cf81f5f25712": {
+  "q": "Did Canva lay people off because of AI?",
+  "raw": "Canva laid off about 1,000 jobs in November 2026 amid themes of AI and automation [5]. The company also reported AI-related job cuts in April 2025 [2].",
+  "in": 932,
+  "out": 47,
+  "ms": 63507,
+  "tries": 1
  }
 }

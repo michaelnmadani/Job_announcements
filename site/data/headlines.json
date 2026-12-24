@@ -1,7 +1,7 @@
 {
  "model": "Qwen 3.5 9B",
- "written": 29,
- "outlet": 199,
+ "written": 37,
+ "outlet": 191,
  "items": {
   "6b0c1192d2": {
    "headline": "At least 300 jobs cut at SA mining operations linked to GFG Alliance",
@@ -1180,102 +1180,109 @@
    "waiting": true
   },
   "a445d0a6fc": {
-   "headline": "Struggling CIT to offer voluntary redundancies in new drive to cut costs",
+   "company": "CIT",
+   "month": "2026-08",
+   "headline": "CIT offers voluntary redundancies in drive to cut costs",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "Region",
-   "waiting": true
+   "by": "model"
   },
   "0feaf7e472": {
+   "company": "Valuer Herron Todd White",
+   "month": "2026-08",
    "headline": "Valuer Herron Todd White to cut 40 roles as it consolidates operations",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "Australian Financial Review",
-   "waiting": true
+   "outlet": "Australian Financial Review"
   },
   "ceb688da85": {
-   "headline": "Around 50 jobs to go as News Corp offshores customer service operation",
+   "company": "News Corp",
+   "month": "2026-08",
+   "headline": "News Corp to cut around 50 jobs as it offshores customer service",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "Mumbrella",
-   "waiting": true
+   "by": "model"
   },
   "f7f64375f6": {
+   "company": "Rio Tinto",
+   "month": "2026-08",
    "headline": "Rio Tinto making 900 people redundant by the end of the year",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "The Aussie Corporate",
-   "waiting": true
+   "outlet": "The Aussie Corporate"
   },
   "67455fe822": {
-   "headline": "NAB sheds senior bankers as corporate, insto bank restructure lands",
+   "company": "NAB",
+   "month": "2026-08",
+   "headline": "NAB restructures and cuts jobs as corporate bank reshapes",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "Australian Financial Review",
-   "waiting": true
+   "by": "model"
   },
   "6b87369075": {
-   "headline": "‘Can never say we’re done’: WiseTech signals more AI job losses are coming",
+   "company": "WiseTech Global",
+   "month": "2026-08",
+   "headline": "WiseTech Global chief stands by pricing shift and AI job losses",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "The Sydney Morning Herald",
-   "waiting": true
+   "by": "model"
   },
   "7255c731c2": {
+   "company": "BHP",
+   "month": "2026-08",
    "headline": "BHP to sack WA iron ore workers amid tech expansion",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "The West Australian",
-   "waiting": true
+   "outlet": "The West Australian"
   },
   "0381577161": {
+   "company": "Qantas",
+   "month": "2026-08",
    "headline": "Unemployed and unpaid: What the fate of sacked Qantas workers tells us",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "The Sydney Morning Herald",
-   "waiting": true
+   "outlet": "The Sydney Morning Herald"
   },
   "20733ed419": {
-   "headline": "Australian staff caught up in Uber’s global cull of 3300 jobs",
+   "company": "Uber",
+   "month": "2026-09",
+   "headline": "Uber Australia staff caught up in global job cuts",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "The Sydney Morning Herald",
-   "waiting": true
+   "by": "model"
   },
   "5d12601dda": {
+   "company": "ANZ",
+   "month": "2026-09",
    "headline": "After axing 3500 jobs, ANZ chief’s grand plan has a long way to go",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "The Age",
-   "waiting": true
+   "outlet": "The Age"
   },
   "493c051014": {
-   "headline": "ABC slashes 46 production roles across its screen division",
+   "company": "ABC",
+   "month": "2026-09",
+   "headline": "ABC cuts 46 screen production roles across its division",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "Mumbrella",
-   "waiting": true
+   "by": "model"
   },
   "6b29b57da7": {
-   "headline": "CBA faces union fury for cutting over 230 more jobs",
+   "company": "Commonwealth Bank",
+   "month": "2026-09",
+   "headline": "Commonwealth Bank faces union fury over fresh job cuts",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "HR Leader",
-   "waiting": true
+   "by": "model"
   },
   "4413e511b3": {
+   "company": "Bendigo Bank",
+   "month": "2026-09",
    "headline": "Bendigo Bank to slash up to 140 jobs as outsourcing ramps up",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "Australian Financial Review",
-   "waiting": true
+   "outlet": "Australian Financial Review"
   },
   "2e4dbcef4a": {
+   "company": "La Trobe University",
+   "month": "2026-09",
    "headline": "La Trobe University announces voluntary redundancies",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "The Aussie Corporate",
-   "waiting": true
+   "outlet": "The Aussie Corporate"
   },
   "4c6396d831": {
    "company": "Kmart",
@@ -1286,11 +1293,11 @@
    "outlet": "news.com.au"
   },
   "c25324af33": {
-   "headline": "Westpac Axes 140 More Roles as Australia Bank Job Cuts Intensify",
-   "standfirst": null,
-   "by": "outlet",
-   "outlet": "Bloomberg",
-   "waiting": true
+   "company": "Westpac",
+   "month": "2026-10",
+   "headline": "Westpac cuts around 140 roles as Catalyst programme triggers restructure",
+   "standfirst": "The cuts are part of a rolling restructuring, with a spokesperson saying the latest moves are not AI-driven.",
+   "by": "model"
   },
   "36f770c346": {
    "company": "BHP",

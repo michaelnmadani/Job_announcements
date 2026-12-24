@@ -87,7 +87,7 @@ def refuse(h, e, names):
     return why
 
 
-def write(url, e, names):
+def write(url, e, names, end=float("inf")):
     reps = distinct(e)
     titles, extra = context(e)
     long = len(reps) >= MIN_REPORTS
@@ -101,6 +101,8 @@ def write(url, e, names):
           "Reports:\n" + "\n".join(f"- {s['title']} ({s['publisher']}, {s['date']})" for s in show)
     tries, note, head, stand = [], "", None, None
     for n in range(3):
+        if n and head is None and time.time() > end:
+            return None         # out of time between tries; it waits for the next run
         out, _ = local_llm.chat(url, SYSTEM.format(also=ALSO if long else "", rule=RULE if long else ""), ask + note, schema,
                                 temperature=(0.2, 0.5, 0.8)[n], seed=n + 1)
         h = out["headline"].strip().rstrip(".")
@@ -154,7 +156,7 @@ def run(limit=None, minutes=25):
             end = time.time() + minutes * 60
             pool = ThreadPoolExecutor(local_llm.SLOTS)
             with local_llm.server() as url:
-                work = {pool.submit(lambda e: write(url, e, names(e)) if time.time() < end else None, e): e for e in todo}
+                work = {pool.submit(lambda e: write(url, e, names(e), end) if time.time() < end else None, e): e for e in todo}
                 for n, job in enumerate(as_completed(work), 1):
                     e, r = work[job], job.result()
                     if not r:       # out of time; it waits for the next run

@@ -180,19 +180,6 @@
    }
   ]
  },
- "52d726be0575": {
-  "company": "ANZ",
-  "month": "2026-12",
-  "headline": "ANZ office days rise to three or four from April 2027",
-  "standfirst": null,
-  "by": "model",
-  "tries": [
-   {
-    "headline": "ANZ office days rise to three or four from April 2027",
-    "refused": []
-   }
-  ]
- },
  "b70b3fa0365d": {
   "company": "AMP",
   "month": "2026-12",
@@ -813,19 +800,6 @@
    }
   ]
  },
- "13dec0fa21aa": {
-  "company": "South32",
-  "month": "2026-10",
-  "headline": "South32 faces flooding impacts and high costs",
-  "standfirst": null,
-  "by": "model",
-  "tries": [
-   {
-    "headline": "South32 faces flooding impacts and high costs",
-    "refused": []
-   }
-  ]
- },
  "cd3bc4df03aa": {
   "company": "Charles Sturt University",
   "month": "2026-10",
@@ -1319,6 +1293,290 @@
     "refused": [
      "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
     ]
+   }
+  ]
+ },
+ "13dec0fa21aa": {
+  "company": "South32",
+  "month": "2026-10",
+  "headline": "South32 faces GEMCO redundancies due to flooding and high costs",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "South32 faces flooding impacts and high costs",
+    "refused": [
+     "say what is happening to jobs"
+    ]
+   },
+   {
+    "headline": "South32 faces GEMCO redundancies due to flooding and high costs",
+    "refused": []
+   }
+  ]
+ },
+ "52d726be0575": {
+  "company": "ANZ",
+  "month": "2026-12",
+  "headline": "ANZ office days rise to three or four full days a week from April 2027, after job cuts and restructures",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "The Aussie Corporate",
+  "tries": [
+   {
+    "headline": "ANZ office days rise to three or four from April 2027",
+    "refused": [
+     "say what is happening to jobs"
+    ]
+   },
+   {
+    "headline": "ANZ office days rise to three or four full days a week",
+    "refused": [
+     "say what is happening to jobs"
+    ]
+   }
+  ]
+ },
+ "af1c2d73a063": {
+  "company": "Qantas",
+  "month": "2026-07",
+  "headline": "Unlawfully sacked Qantas workers to wait almost six years for compensation",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "The Sydney Morning Herald",
+  "tries": [
+   {
+    "headline": "Qantas denies offshoring and job cuts under Accenture AI deal",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Qantas denies offshoring and job cuts under Accenture AI deal",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   }
+  ]
+ },
+ "d792740600b2": {
+  "company": "Xero",
+  "month": "2026-07",
+  "headline": "Xero Australia offers redundancy package to underperforming staff",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "HRD Australia",
+  "tries": [
+   {
+    "headline": "Xero Australia offers redundancy package to underperforming staff",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Xero Australia offers redundancy package to underperforming staff",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   }
+  ]
+ },
+ "9b5cf44fbe24": {
+  "company": "Nine",
+  "month": "2026-07",
+  "headline": "Nine to axe 30 jobs at the Age and SMH",
+  "standfirst": "The cuts affect metro mastheads as part of a restructure to drive a digital push.",
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Nine to axe 30 jobs at Age and SMH due to extreme AI disruption",
+    "refused": [
+     "the reports only use 'extreme' in quote marks, as someone's claim; keep the quote marks or leave it out",
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "The cuts affect metro mastheads as part of a restructure to drive a digital push.",
+    "standfirst_refused": []
+   },
+   {
+    "headline": "Nine to axe 30 jobs at the Age and SMH",
+    "refused": [],
+    "standfirst": "The cuts are part of a restructure to drive a digital push.",
+    "standfirst_refused": []
+   }
+  ]
+ },
+ "b30c4012bc9c": {
+  "company": "KPMG",
+  "month": "2026-07",
+  "headline": "KPMG Australia cuts 500 staff following audit scandal fallout",
+  "standfirst": "Reports also indicate plans to reduce partner pay and sack dozens of partners.",
+  "by": "model",
+  "tries": [
+   {
+    "headline": "KPMG Australia cuts 500 staff following audit scandal fallout",
+    "refused": [],
+    "standfirst": "Reports also indicate plans to reduce partner pay and sack dozens of partners.",
+    "standfirst_refused": []
+   }
+  ]
+ },
+ "a93613e4cb72": {
+  "company": "Microsoft",
+  "month": "2026-07",
+  "headline": "Microsoft cuts 4,800 jobs as it revamps Xbox",
+  "standfirst": "The layoffs affect Australian offices amid a shift to AI.",
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Microsoft cuts 4,800 jobs as it revamps Xbox",
+    "refused": [],
+    "standfirst": "The layoffs affect Australian offices amid a shift to AI.",
+    "standfirst_refused": []
+   }
+  ]
+ },
+ "594eeec88753": {
+  "company": "ANZ",
+  "month": "2026-06",
+  "headline": "ANZ sued by tech manager who claims redundancy was payback",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "The Australian",
+  "tries": [
+   {
+    "headline": "ANZ sued by tech manager who claims redundancy was payback",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Tech manager sues ANZ over redundancy payback claim",
+    "refused": [
+     "the reports do not support the word \"sues\""
+    ]
+   }
+  ]
+ },
+ "a824882ba269": {
+  "company": "Culture Amp",
+  "month": "2026-07",
+  "headline": "Culture Amp announces further job cuts of 70 positions",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Culture Amp cuts again, shedding 70 jobs",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Culture Amp announces further job cuts of 70 positions",
+    "refused": []
+   }
+  ]
+ },
+ "a32e8b913f32": {
+  "company": "Commonwealth Bank",
+  "month": "2026-06",
+  "headline": "Commonwealth Bank cuts 176 technology and engineering roles",
+  "standfirst": "The bank also scrapped LMI for big tech workers and readvertised local roles in India.",
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Commonwealth Bank cuts 176 technology and engineering roles",
+    "refused": [],
+    "standfirst": "The bank also scrapped LMI for big tech workers and readvertised local roles in India.",
+    "standfirst_refused": []
+   }
+  ]
+ },
+ "316c6696635b": {
+  "company": "Acenda",
+  "month": "2026-06",
+  "headline": "Acenda staff asked to accept pay cut and lose entitlements",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Acenda staff entitlements stripped after 280 job cuts",
+    "refused": [
+     "the reports only use 'stripped' in quote marks, as someone's claim; keep the quote marks or leave it out",
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Acenda staff asked to accept pay cut and lose entitlements",
+    "refused": []
+   }
+  ]
+ },
+ "b4857a82ba5d": {
+  "company": "Southern Cross Media (Seven)",
+  "month": "2026-06",
+  "headline": "Southern Cross Media to axe up to 300 jobs amid TV ad slump",
+  "standfirst": "Reports indicate female talent is taking the brunt of the cuts while the company plans to use AI to write news articles.",
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Southern Cross Media to axe up to 300 jobs amid TV ad slump",
+    "refused": [],
+    "standfirst": "Reports indicate female talent is taking the brunt of the cuts while the company plans to use AI to write news articles.",
+    "standfirst_refused": []
+   }
+  ]
+ },
+ "52c79630008f": {
+  "company": "NBN Co",
+  "month": "2026-06",
+  "headline": "Win set to axe 16 jobs from NBN News",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "AdNews",
+  "tries": [
+   {
+    "headline": "NBN Co to axe 16 jobs from NBN News",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "The redundancies are part of a confirmed restructure with cuts taking effect from 29 June.",
+    "standfirst_refused": [
+     "the reports do not support the words \"taking\", \"effect\""
+    ]
+   },
+   {
+    "headline": "NBN Co to axe 16 jobs from NBN News",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "The redundancies are part of a confirmed restructure affecting the NBN News team.",
+    "standfirst_refused": []
+   }
+  ]
+ },
+ "53d64f756a30": {
+  "company": "Woolworths",
+  "month": "2026-06",
+  "headline": "Woolworths moves corporate jobs offshore to cut costs",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Woolworths moves corporate jobs offshore to cut costs",
+    "refused": []
+   }
+  ]
+ },
+ "84b8ce2a8566": {
+  "company": "Australian National University",
+  "month": "2026-06",
+  "headline": "ANU faces ruthless cost-cutting and furious staff",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "ANU faces ruthless cost-cutting and furious staff",
+    "refused": []
    }
   ]
  }
