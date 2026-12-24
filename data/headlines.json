@@ -142,19 +142,6 @@
    }
   ]
  },
- "5900d4b89aef": {
-  "company": "Bunnings",
-  "month": "2026-12",
-  "headline": "Bunnings to cut about 230 tech roles and handover to TCS",
-  "standfirst": null,
-  "by": "model",
-  "tries": [
-   {
-    "headline": "Bunnings to cut about 230 tech roles and handover to TCS",
-    "refused": []
-   }
-  ]
- },
  "bff9ea635eb6": {
   "company": "Foxtel",
   "month": "2026-12",
@@ -259,25 +246,6 @@
     "refused": [
      "it copies a report almost word for word; change the order and say it more simply"
     ]
-   }
-  ]
- },
- "b5fd87442baf": {
-  "company": "Services Australia",
-  "month": "2026-11",
-  "headline": "Services Australia move affects David Jones staff not Bunnings workers",
-  "standfirst": null,
-  "by": "model",
-  "tries": [
-   {
-    "headline": "Services Australia move for axed David Jones staff while Bunnings, NAB, Qantas workers ignored",
-    "refused": [
-     "it copies a report almost word for word; change the order and say it more simply"
-    ]
-   },
-   {
-    "headline": "Services Australia move affects David Jones staff not Bunnings workers",
-    "refused": []
    }
   ]
  },
@@ -890,6 +858,137 @@
    {
     "headline": "Charles Sturt University slashes 100 jobs amid $35m shortfall",
     "refused": []
+   }
+  ]
+ },
+ "5900d4b89aef": {
+  "company": "Bunnings",
+  "month": "2026-12",
+  "headline": "Bunnings to cut about 230 tech jobs",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Bunnings to cut about 230 tech jobs",
+    "refused": []
+   }
+  ]
+ },
+ "b5fd87442baf": {
+  "company": "Services Australia",
+  "month": "2026-11",
+  "headline": "Services Australia move for axed David Jones staff",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Services Australia move for axed David Jones staff",
+    "refused": []
+   }
+  ]
+ },
+ "87cd596b7c98": {
+  "company": "Kmart",
+  "month": "2026-09",
+  "headline": "Kmart celebrates AI, axes staff",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "news.com.au",
+  "tries": [
+   {
+    "headline": "Kmart celebrates AI while axing staff",
+    "refused": [
+     "the reports do not support the word \"axing\""
+    ]
+   },
+   {
+    "headline": "Kmart celebrates AI and cuts staff",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   }
+  ]
+ },
+ "91ec8c2a9f2b": {
+  "company": "NAB",
+  "month": "2026-10",
+  "headline": "NAB will cut up to 2,500 jobs in corporate overhaul",
+  "standfirst": "The bank says the moves are not about artificial intelligence and will use fewer consultants.",
+  "by": "model",
+  "tries": [
+   {
+    "headline": "NAB to cut up to 2,500 jobs in corporate overhaul",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "The bank states the reductions are part of a cost overhaul and simplification of operations.",
+    "standfirst_refused": [
+     "the reports do not support the words \"states\", \"reductions\", \"simplification\""
+    ]
+   },
+   {
+    "headline": "NAB will cut up to 2,500 jobs in corporate overhaul",
+    "refused": [],
+    "standfirst": "The bank says the moves are not about artificial intelligence and will use fewer consultants.",
+    "standfirst_refused": []
+   }
+  ]
+ },
+ "d59c712da0c7": {
+  "company": "Westpac",
+  "month": "2026-10",
+  "headline": "Westpac cuts hundreds of jobs as Catalyst programme triggers restructure",
+  "standfirst": "The cuts are part of the Catalyst programme and affect Risk, Institutional Banking and Finance.",
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Westpac cuts hundreds of jobs as Catalyst programme triggers restructure",
+    "refused": [],
+    "standfirst": "Reports indicate cuts of over 100 roles in one phase and around 140 in another, with some noting the changes are not AI-driven.",
+    "standfirst_refused": [
+     "the reports do not support the word \"changes\""
+    ]
+   },
+   {
+    "headline": "Westpac cuts hundreds of jobs in latest restructuring phase",
+    "refused": [],
+    "standfirst": "The cuts are part of the Catalyst programme and affect Risk, Institutional Banking and Finance.",
+    "standfirst_refused": []
+   }
+  ]
+ },
+ "14f321820fa1": {
+  "company": "BHP",
+  "month": "2026-10",
+  "headline": "BHP cuts 300 Pilbara jobs amid surging costs",
+  "standfirst": "Reports note the cuts could reach 30% in some white collar teams.",
+  "by": "model",
+  "tries": [
+   {
+    "headline": "BHP cuts 300 Pilbara jobs as costs surge",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "White collar job cuts could reach 30% in some teams while unions criticise the timing.",
+    "standfirst_refused": [
+     "the reports do not support the word \"timing\""
+    ]
+   },
+   {
+    "headline": "BHP cuts 300 jobs in Pilbara iron ore mines",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "Reports note the cuts could reach 30% in some white collar teams.",
+    "standfirst_refused": []
+   },
+   {
+    "headline": "BHP cuts 300 Pilbara jobs amid surging costs",
+    "refused": [],
+    "standfirst": "Reports indicate white collar reductions in some teams could reach 30% as the company wields the axe on WA iron ore roles.",
+    "standfirst_refused": [
+     "the reports do not support the word \"reductions\""
+    ]
    }
   ]
  }
