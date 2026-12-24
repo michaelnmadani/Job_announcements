@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:05:42+00:00",
+ "updated": "2026-12-24T11:40:23+00:00",
  "industries": {
   "finance": "Finance, insurance & professional services",
   "resources": "Mining, energy & resources",
@@ -12,7 +12,7 @@
   "other": "Other / unclassified"
  },
  "article_count": 5389,
- "relevant_article_count": 908,
+ "relevant_article_count": 907,
  "events": [
   {
    "id": "309905abaa",
@@ -4465,37 +4465,6 @@
    ]
   },
   {
-   "id": "04ab6cf439",
-   "signature": "c1a63340fedd",
-   "company": "Origin Energy",
-   "tracked": true,
-   "industry": "resources",
-   "date": "2026-02-01",
-   "month": "2026-02",
-   "last_reported": "2026-02-01",
-   "jobs": 300,
-   "jobs_note": "figure from headlines",
-   "states": [],
-   "themes": [
-    "Energy & input costs"
-   ],
-   "summary": "1 report from The Daily Telegraph; about 300 jobs reported. Key headlines: 300 mine jobs at risk in standoff with Origin Energy",
-   "summary_method": "headline digest",
-   "links": {
-    "website": "https://www.originenergy.com.au",
-    "asx": "https://www.asx.com.au/markets/company/ORG"
-   },
-   "sources": [
-    {
-     "title": "300 mine jobs at risk in standoff with Origin Energy",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcEYyMVpVV2dtekR5WXRqODFwNGZMTktYSDBwdVFzZnFDYWxQcVQtOXU3SV9hSHphRjBoekVLUmdNcmZMVGNQNDFjaW8zUGZsOXhQZGZpbm94Z0lSX1VzdVhNYXprQ1ZldnhKTXI3VWNJTUdMbWl1WFFIRHl6OUJIVXNMcUlaYUViRjVpbWZxNWZwczRrZW9QLU9nUC03LUJFc2F2c0VzTVJGVjU0dlgydkVWek94ZnNSaHB4MU1CRnIzM1RJQjlrT2JGTGNPVHZRMFJsTmV3MGx3S3R1eVdwSmVGSmhPQ2ZxbHc?oc=5",
-     "publisher": "The Daily Telegraph",
-     "type": "news",
-     "date": "2026-02-01"
-    }
-   ]
-  },
-  {
    "id": "d58550dd5e",
    "signature": "0c62884bdc1c",
    "company": "Telstra",
@@ -5075,6 +5044,48 @@
    ]
   },
   {
+   "id": "a24e2787fc",
+   "signature": "fee3b8bab863",
+   "company": "Tahmoor Coal",
+   "tracked": true,
+   "industry": "resources",
+   "date": "2026-03-06",
+   "month": "2026-03",
+   "last_reported": "2026-03-13",
+   "jobs": 238,
+   "jobs_note": "figure from headlines",
+   "states": [],
+   "themes": [
+    "Insolvency"
+   ],
+   "summary": "3 reports from ABC News, Australian Financial Review; about 238 jobs reported. Key headlines: McGrathNicol axes 238 workers at Gupta’s failed Tahmoor Coal | Hundreds of jobs at risk as Tahmoor mine ordered into liquidation | 'Gutted' workers at Tahmoor Colliery confront mass redundancies",
+   "summary_method": "headline digest",
+   "links": {},
+   "sources": [
+    {
+     "title": "Hundreds of jobs at risk as Tahmoor mine ordered into liquidation",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYVo3bHBBUm9TeGh2NXlhMU9NUmZ5ME5hdDFlb1E3NWQ0dDd0dXJ4UmJraXM0Y0FQRFppUm1ka1ZkYmJsZVBDVkJzR2NTb0dkUnI3UVZycTEyTUN5YldpT0JBX2EtLWRqZ2dLUVI3X2RDVUVHVndKdVhIWVR4dVQ2d29tRXZjbWR2S3FsYWp4RVotWVFibmRzLWN6ME5OS3F6MVpFOG5tTQ?oc=5",
+     "publisher": "ABC News",
+     "type": "news",
+     "date": "2026-03-06"
+    },
+    {
+     "title": "McGrathNicol axes 238 workers at Gupta’s failed Tahmoor Coal",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaXJhV2x3dkhOY2xEOFZMdVVQX0R5b1I1SkE0bldxWlZ1RWNYbGtIUXdFNjJ5RlFMNko3OW1VTkFadmxmamMzRHVRaERfZ2l5aGZsU2pXT2pPdlpqUXplVUJFdmhxQzEyV3F4VGVDZjRrczBQUTdlLW1hTjQyNWxNV1V1SDJ4dmQ4QlhyenpJTW5kVjZDS0Y4V091QWRLbG5rUzc1ek00QVBlQzZoTXd5cTR4VlE?oc=5",
+     "publisher": "Australian Financial Review",
+     "type": "news",
+     "date": "2026-03-12"
+    },
+    {
+     "title": "'Gutted' workers at Tahmoor Colliery confront mass redundancies",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSDEwNDJORlAwVDJPQ0taT3Nka19SRnpiRXVVVFhNVEdqSVNaVHNhM1h0T0RWOU80dFlLQW8ySVpWTVZPTjJ1SVdNZjRMbDJpTWIweGlDRlk2anBpM3ZoSlJ2S3pLbU9UUldUajZUYkp0VXh5M05nSjVlOG9JNmJ1RkpkaWRndUtFY1NzUjdYal9QNWQwRzBrcG9FZTVndkZaWXU1Qw?oc=5",
+     "publisher": "ABC News",
+     "type": "news",
+     "date": "2026-03-13"
+    }
+   ]
+  },
+  {
    "id": "a055ac6e80",
    "signature": "1a582f8a1e9a",
    "company": "CSIRO",
@@ -5223,32 +5234,6 @@
      "publisher": "The Guardian",
      "type": "news",
      "date": "2026-03-20"
-    }
-   ]
-  },
-  {
-   "id": "01744ae14b",
-   "signature": "fa40331082e1",
-   "company": "McGrathNicol",
-   "tracked": false,
-   "industry": "resources",
-   "date": "2026-03-12",
-   "month": "2026-03",
-   "last_reported": "2026-03-12",
-   "jobs": 238,
-   "jobs_note": "figure from headlines",
-   "states": [],
-   "themes": [],
-   "summary": "1 report from Australian Financial Review; about 238 jobs reported. Key headlines: McGrathNicol axes 238 workers at Gupta’s failed Tahmoor Coal",
-   "summary_method": "headline digest",
-   "links": {},
-   "sources": [
-    {
-     "title": "McGrathNicol axes 238 workers at Gupta’s failed Tahmoor Coal",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaXJhV2x3dkhOY2xEOFZMdVVQX0R5b1I1SkE0bldxWlZ1RWNYbGtIUXdFNjJ5RlFMNko3OW1VTkFadmxmamMzRHVRaERfZ2l5aGZsU2pXT2pPdlpqUXplVUJFdmhxQzEyV3F4VGVDZjRrczBQUTdlLW1hTjQyNWxNV1V1SDJ4dmQ4QlhyenpJTW5kVjZDS0Y4V091QWRLbG5rUzc1ek00QVBlQzZoTXd5cTR4VlE?oc=5",
-     "publisher": "Australian Financial Review",
-     "type": "news",
-     "date": "2026-03-12"
     }
    ]
   },
@@ -9852,36 +9837,6 @@
      "title": "Mirvac is cutting over 100 people in Development in a wave of redundancies before Christmas",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DV2U5aWJxSm56LVRCcFlMWmIwekhxM3A2bnFPMjJFcllPWVJnbkZIbGxCRzU0clY4Q3VXNEFlVG9TUUkwMzlRa3JDWWJzazB3bk45T3R5TzVvcFlHZVRibnc5ajI5VlpyU01VT3RJb01vbWs?oc=5",
      "publisher": "The Aussie Corporate",
-     "type": "trade",
-     "date": "2026-11-11"
-    }
-   ]
-  },
-  {
-   "id": "92f135e85c",
-   "signature": "35563fb5cb3e",
-   "company": "Rio Tinto",
-   "tracked": true,
-   "industry": "resources",
-   "date": "2026-11-11",
-   "month": "2026-11",
-   "last_reported": "2026-11-11",
-   "jobs": null,
-   "jobs_note": "not reported",
-   "states": [],
-   "themes": [],
-   "summary": "1 report from Mining.com.au; no job figure in headlines. Key headlines: Rio Tinto cuts jobs at Québec lithium project",
-   "summary_method": "headline digest",
-   "links": {
-    "website": "https://www.riotinto.com",
-    "asx": "https://www.asx.com.au/markets/company/RIO",
-    "linkedin": "https://www.linkedin.com/company/rio-tinto"
-   },
-   "sources": [
-    {
-     "title": "Rio Tinto cuts jobs at Québec lithium project",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wa2lJZnlsQ2JxUlpwTXdwTXNtclJpREQxQ3hvMUUyS0M5NTdxRlRDX0FVcXNiUkh5RTU3bWo3MjVzWEEzSjZQY194ZXRaZDFBRUx6eGRkZ2xWejJNalhLQ2JPVm93TzdIQkZkNUZVM0JwZzh3SHdn?oc=5",
-     "publisher": "Mining.com.au",
      "type": "trade",
      "date": "2026-11-11"
     }

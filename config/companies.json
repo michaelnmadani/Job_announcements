@@ -28,6 +28,7 @@
   {"name": "Santos","aliases": [],"industry": "resources","links": {"website": "https://www.santos.com","asx": "https://www.asx.com.au/markets/company/STO","linkedin": "https://www.linkedin.com/company/santos-ltd"}},
   {"name": "South32","aliases": [],"industry": "resources","links": {"website": "https://www.south32.net","asx": "https://www.asx.com.au/markets/company/S32"}},
   {"name": "Glencore","aliases": [],"industry": "resources","links": {"website": "https://www.glencore.com.au"}},
+  {"name": "Tahmoor Coal","aliases": ["Tahmoor Colliery","Tahmoor mine"],"industry": "resources","links": {}},
   {"name": "Anglo American","aliases": [],"industry": "resources","links": {"website": "https://www.angloamerican.com"},"global": true},
   {"name": "Whitehaven Coal","aliases": ["Whitehaven"],"industry": "resources","links": {"website": "https://www.whitehavencoal.com.au","asx": "https://www.asx.com.au/markets/company/WHC"}},
   {"name": "Mineral Resources","aliases": ["MinRes"],"industry": "resources","links": {"website": "https://www.mineralresources.com.au","asx": "https://www.asx.com.au/markets/company/MIN"}},

@@ -155,14 +155,15 @@ const NAME = /(?<![.!?]\s|^)\b[A-Z][\w&'’-]+(?:\s+[A-Z][\w&'’-]+)*/g;
 export const figured = chunks => { const m = new Map(); for (const c of chunks) if (c.kind === 'announcement' && (c.jobs || c.quoted)) m.set(c.company, [...(m.get(c.company) || []), { month: c.month, jobs: c.jobs }]); return m; };     // employer → months with a number in the reports
 const DENIES = /\b(?:no|without|lacks?|lacking)\b(?:\s+[\w-]+){0,4}\s+(?:figures?|numbers?|totals?|counts?)\b|\b(?:figures?|numbers?|totals?|counts?)\b[^.;]{0,30}\b(?:not|never|unknown|undisclosed)\b|\b(?:not|never|n't)\b(?:\s+[\w-]+){0,4}\s+(?:figures?|numbers?|totals?|counts?)\b/i;
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'], MONTH = new RegExp(`\\b(${MONTHS.join('|')})\\b(?: (20\\d\\d))?`, 'g');
+const SILENT = /^(?:However, )?(?:The|None of the|No) (?:provided |numbered |available )?(?:records?|sources?|reports?)\b[^.]{0,20}\b(?:do|does|did) not (?:provide|list|give|mention|name|specify|answer|say|contain|include)\b/i;
 export function verify(answer, hits, names, question = '') {
   const parts = answer.replace(/\[(\d+(?:\s*,\s*\d+)+)\]/g, (_, l) => l.split(/\s*,\s*/).map(n => `[${n}]`).join('')).replace(/\s+/g, ' ').trim()
     .match(/[^.!?]+(?:[.!?](?=[a-z\d])[^.!?]+)*[.!?]*(?:\s*\[\d+\])*[.]?\s*/g) || [];
-  return parts.map(p => p.trim()).filter(p => /\w/.test(p)).map(text => {
+  const out = parts.map(p => p.trim()).filter(p => /\w/.test(p)).map(text => {
     if (text.startsWith(NOTHING.slice(0, -1))) return { text, ok: true, cites: [], none: true };
     const cites = [...new Set([...text.matchAll(/\[(\d+)\]/g)].map(m => +m[1]))].filter(n => hits[n - 1]), why = [], bare = text.replace(/\s*\[\d+\]/g, '');
     if (!cites.length) return { text, ok: false, why: 'no source given', cites };
-    const src = cites.map(n => hits[n - 1].chunk), page = src.map(c => c.title + '. ' + c.text).join(' '), has = figures(page), low = flat(page + ' ' + question);
+    const src = cites.map(n => hits[n - 1].chunk), page = src.map(c => c.title + '. ' + c.text).join(' '), has = figures(page), low = flat(page + ' ' + question + (/\bSA\b/.test(page) ? ' south australia south australian' : ''));
     const bad = [...figures(bare)].filter(n => !has.has(n));
     if (bad.length) why.push(`${bad.map(n => n.toLocaleString('en-AU')).join(' and ')} is not in the source`);
     const who = []; let rest = bare;
@@ -185,7 +186,8 @@ export function verify(answer, hits, names, question = '') {
     const wide = cuts.find(n => src.some(c => c.world && who.some(w => w[1] === c.company) && figures(c.text).has(n)) && !src.some(c => !c.world && figures(c.text).has(n)));
     if (wide && !/\b(?:global|world)/i.test(who.reduce((t, w) => t.replaceAll(w[0], ''), bare))) why.push(`${wide.toLocaleString('en-AU')} is not known to be Australian`);
     // "No figure was reported" has to hold for everything on file about that employer, unless the sentence is about one month.
-    if (DENIES.test(bare)) {
+    // "… along with two additional reports that gave no number" is about those reports, not the employers named before it.
+    if (DENIES.test(bare.replace(/,? (?:along with|as well as|plus|while|and) \w+ (?:additional|other|further|more) (?:reports?|announcements?)\b.*$/i, ''))) {
       const when = [...(bare + ' ' + question).matchAll(MONTH)].map(m => [String(MONTHS.indexOf(m[1]) + 1).padStart(2, '0'), m[2]]);
       const known = who.filter(([, c]) => { const all = names.counted?.get(c) || [], said = figures(bare); return !all.some(x => said.has(x.jobs)) && !cuts.some(n => src.some(s => s.company === c && figures(s.text).has(n))) && all.some(({ month: m }) => !when.length || when.some(([mm, y]) => m.slice(5) === mm && (!y || m.slice(0, 4) === y))); });
       if (known.length) why.push(`the records do hold a job figure for ${known.map(w => w[0]).join(' and ')}`);
@@ -193,4 +195,7 @@ export function verify(answer, hits, names, question = '') {
     if (/\b(most|largest|biggest|highest|fastest|worst|top)\b/i.test(bare) && src.every(c => c.kind === 'announcement')) why.push('one announcement cannot show a ranking');
     return { text, ok: !why.length, why: why.join('; '), cites };
   });
+  // "The records do not list …" next to a sentence that answers is noise, and usually wrong.
+  if (out.some(x => x.ok && !x.none && !SILENT.test(x.text))) for (const x of out) if (x.ok && !x.none && SILENT.test(x.text)) { x.ok = false; x.why = 'says the sources are silent, but another sentence answers'; }
+  return out;
 }

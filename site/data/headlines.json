@@ -1,7 +1,7 @@
 {
  "model": "Qwen 3.5 9B",
  "written": 134,
- "outlet": 93,
+ "outlet": 92,
  "items": {
   "309905abaa": {
    "company": "GFG Alliance",
@@ -797,14 +797,6 @@
    "by": "outlet",
    "outlet": "The Australian"
   },
-  "04ab6cf439": {
-   "company": "Origin Energy",
-   "month": "2026-02",
-   "headline": "300 mine jobs at risk in standoff with Origin Energy",
-   "standfirst": null,
-   "by": "outlet",
-   "outlet": "The Daily Telegraph"
-  },
   "d58550dd5e": {
    "company": "Telstra",
    "month": "2026-02",
@@ -884,6 +876,14 @@
    "standfirst": null,
    "by": "model"
   },
+  "a24e2787fc": {
+   "company": "Tahmoor Coal",
+   "month": "2026-03",
+   "headline": "McGrathNicol axes 238 workers at Gupta’s failed Tahmoor Coal",
+   "standfirst": null,
+   "by": "outlet",
+   "outlet": "Australian Financial Review"
+  },
   "a055ac6e80": {
    "company": "CSIRO",
    "month": "2026-03",
@@ -899,14 +899,6 @@
    "standfirst": null,
    "by": "outlet",
    "outlet": "The Guardian"
-  },
-  "01744ae14b": {
-   "company": "McGrathNicol",
-   "month": "2026-03",
-   "headline": "McGrathNicol axes 238 workers at Gupta’s failed Tahmoor Coal",
-   "standfirst": null,
-   "by": "outlet",
-   "outlet": "Australian Financial Review"
   },
   "80bbff7a7b": {
    "company": "Westpac",

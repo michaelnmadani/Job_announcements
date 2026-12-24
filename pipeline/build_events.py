@@ -27,7 +27,7 @@ NOISE = re.compile(
     r"^(will|why|how|what|who|is|are|can|could|should|opinion|analysis|explainer|letters?)\b|\?\s*$|"
     r"markets? (today|live|wrap)|asx (slumps|rises|falls|live)|\bcoach\b|premier league|\bnrl\b|\bafl\b|"
     r"\b(trump|doge|musk|white house|federal workers|\buk\b|britain|british|\bbbc\b|\bnhs\b|"
-    r"new zealand|\bnz\b|kiwi|canada|india's|china's|germany|german|europe|wall street|\bus\b jobs)\b", re.I)
+    r"new zealand|\bnz\b|kiwi|canada|qu[eé]bec|mongolia|simandou|chile|madagascar|iceland|utah|serbia|india's|china's|germany|german|europe|wall street|\bus\b jobs)\b", re.I)
 AU_HINT = re.compile(r"\b(australia|australian|aussie|aussies|local|anz region)\b", re.I)
 GLOBAL_PUBLISHERS = {"theguardian.com", "reuters.com", "bloomberg.com", "timeshighereducation.com",
                      "miningweekly.com", "theconversation.com", "hcamag.com", "businessinsider.com.au"}
@@ -99,12 +99,15 @@ def load_registry():
 
 CAMPUS = re.compile(r"\b(academics?|lecturers?|humanities|campus|universit\w+|students?)\b", re.I)      # "Macquarie" in these is the university, not the bank
 
+# "300 mine jobs at risk in standoff with Origin Energy": the jobs are someone else's.
+OTHER_SIDE = re.compile(r"\b(?:standoff|stand-off|stalemate|dispute|impasse|row) with (?:the )?$", re.I)
+
 
 def find_company(title, matchers):
     best = None
     for rx, comp, name in matchers:
         m = rx.search(title)
-        if not m:
+        if not m or OTHER_SIDE.search(title[:m.start()]):
             continue
         if AMBIGUOUS.match(name):
             after = title[m.end():m.end() + 12].lower()

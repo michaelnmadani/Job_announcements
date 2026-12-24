@@ -57,6 +57,10 @@ def world(e):
     return worldwide(e, [s["title"] for s in e["sources"]], ALIAS.get(e["company"], [e["company"]]))
 
 
+def sector(e):
+    return "" if e["industry"] == "other" else f"Industry: {PLAIN[e['industry']]}. "
+
+
 def jobs_line(e):
     if e["jobs"]:
         return f"About {e['jobs']:,} jobs, going by the headlines."
@@ -98,7 +102,7 @@ def build():
 
     for e in events:
         # Only what was reported goes in, never the local model's own headline: it must not end up citing itself.
-        head = f"{e['company']}, {month(e['month'])}. Industry: {PLAIN[e['industry']]}. {jobs_line(e)} "
+        head = f"{e['company']}, {month(e['month'])}. {sector(e)}{jobs_line(e)} "
         if e["themes"]:
             head += f"Themes: {', '.join(e['themes'])}. "
         if e["states"]:
@@ -137,7 +141,7 @@ def build():
         if kind == "c" and len(evs) > 1:
             hist = "; ".join(f"{month(e['month'])}: " + (f"about {e['jobs']:,} jobs" if e["jobs"] else e["jobs_note"] if e["jobs_note"] in ("hundreds", "thousands", "dozens")
                              else "follow-up coverage" if e["jobs_note"].startswith("cont") else "no figure") for e in evs)
-            put(f"c:{k}", "round-up", f"{k}: every announcement", f"{k}, all announcements from {span}: {total(evs)}. By month: {hist}. Industry: {PLAIN[evs[0]['industry']]}.",
+            put(f"c:{k}", "round-up", f"{k}: every announcement", f"{k}, all announcements from {span}: {total(evs)}. By month: {hist}. {sector(evs[0])}".rstrip(),
                 company=k, industry=evs[0]["industry"])
         elif kind == "i":
             by = Counter()

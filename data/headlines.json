@@ -2050,19 +2050,6 @@
    }
   ]
  },
- "68c1a93b61d0": {
-  "company": "Whyalla Steelworks",
-  "month": "2026-04",
-  "headline": "Whyalla Steelworks workers told to take leave without pay or be sacked",
-  "standfirst": null,
-  "by": "model",
-  "tries": [
-   {
-    "headline": "Whyalla Steelworks workers told to take leave without pay or be sacked",
-    "refused": []
-   }
-  ]
- },
  "9b25c7daed72": {
   "company": "Optus",
   "month": "2026-04",
@@ -2242,28 +2229,6 @@
     ],
     "standfirst": "Staff say positions are at risk and the cuts have sparked union fears over bank jobs.",
     "standfirst_refused": []
-   }
-  ]
- },
- "b1cd474f12e5": {
-  "company": "McGrathNicol",
-  "month": "2026-03",
-  "headline": "McGrathNicol axes 238 workers at Gupta’s failed Tahmoor Coal",
-  "standfirst": null,
-  "by": "outlet",
-  "outlet": "Australian Financial Review",
-  "tries": [
-   {
-    "headline": "McGrathNicol axes 238 workers at Gupta's failed Tahmoor Coal",
-    "refused": [
-     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
-    ]
-   },
-   {
-    "headline": "McGrathNicol to axe 238 workers at Gupta's failed Tahmoor Coal",
-    "refused": [
-     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
-    ]
    }
   ]
  },
@@ -2610,29 +2575,6 @@
    {
     "headline": "University of Technology Sydney to cull more than 100 jobs",
     "refused": []
-   }
-  ]
- },
- "6cccff3bef69": {
-  "company": "Origin Energy",
-  "month": "2026-02",
-  "headline": "300 mine jobs at risk in standoff with Origin Energy",
-  "standfirst": null,
-  "by": "outlet",
-  "outlet": "The Daily Telegraph",
-  "tries": [
-   {
-    "headline": "300 mine jobs at risk in standoff with Origin Energy",
-    "refused": [
-     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
-    ]
-   },
-   {
-    "headline": "300 mine jobs at risk in dispute with Origin Energy",
-    "refused": [
-     "the reports do not support the word \"dispute\"",
-     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
-    ]
    }
   ]
  },
@@ -4929,6 +4871,44 @@
    {
     "headline": "GFG Alliance cuts at least 300 jobs at SA mining operations",
     "refused": []
+   }
+  ]
+ },
+ "c4ba0f3352a3": {
+  "company": "Tahmoor Coal",
+  "month": "2026-03",
+  "headline": "McGrathNicol axes 238 workers at Gupta’s failed Tahmoor Coal",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "Australian Financial Review",
+  "tries": [
+   {
+    "headline": "McGrathNicol axes 238 workers at Gupta's failed Tahmoor Coal",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "Hundreds of jobs are at risk as the mine is ordered into liquidation.",
+    "standfirst_refused": []
+   },
+   {
+    "headline": "McGrathNicol to axe 238 workers at Gupta's failed Tahmoor Coal",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "The mine has been ordered into liquidation and hundreds of jobs are now at risk.",
+    "standfirst_refused": [
+     "the reports do not support the word \"now\""
+    ]
+   },
+   {
+    "headline": "Tahmoor Coal faces 238 job cuts as mine enters liquidation",
+    "refused": [
+     "the reports do not support the word \"enters\""
+    ],
+    "standfirst": "Hundreds of roles are at risk after Gupta's failed operation is ordered into liquidation.",
+    "standfirst_refused": [
+     "the reports do not support the word \"operation\""
+    ]
    }
   ]
  }

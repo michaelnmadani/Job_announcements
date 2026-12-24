@@ -1,9 +1,9 @@
 {
- "built": "2026-12-24T11:05:42+00:00",
+ "built": "2026-12-24T11:40:23+00:00",
  "reports": 771,
  "collected": 5389,
- "relevant": 908,
- "announcements": 227,
+ "relevant": 907,
+ "announcements": 225,
  "first": "2025-01",
  "last": "2026-12",
  "employers": {
@@ -299,11 +299,13 @@
   "Envato": [
    "Envato"
   ],
+  "Tahmoor Coal": [
+   "Tahmoor Coal",
+   "Tahmoor Colliery",
+   "Tahmoor mine"
+  ],
   "Atlassian": [
    "Atlassian"
-  ],
-  "McGrathNicol": [
-   "McGrathNicol"
   ],
   "Meta": [
    "Meta",
@@ -1326,7 +1328,7 @@
    "id": "a:4ccda7eea5",
    "kind": "announcement",
    "title": "Art Gallery, October 2025",
-   "text": "Art Gallery, October 2025. Industry: other employers. About 45 jobs, going by the headlines. Places named: NSW. Reports: \"Curators among 45 jobs to be axed at Art Gallery of NSW\" (ABC News, 15 October 2025).",
+   "text": "Art Gallery, October 2025. About 45 jobs, going by the headlines. Places named: NSW. Reports: \"Curators among 45 jobs to be axed at Art Gallery of NSW\" (ABC News, 15 October 2025).",
    "event": "4ccda7eea5",
    "company": "Art Gallery",
    "industry": "other",
@@ -1549,7 +1551,7 @@
    "id": "a:946b4a2920",
    "kind": "announcement",
    "title": "Culture Amp, November 2025",
-   "text": "Culture Amp, November 2025. Industry: other employers. About 60 jobs, going by the headlines. Themes: AI & automation. Reports: \"Culture Amp cuts 60 jobs as AI focus grows\" (Startup Daily, 20 November 2025).",
+   "text": "Culture Amp, November 2025. About 60 jobs, going by the headlines. Themes: AI & automation. Reports: \"Culture Amp cuts 60 jobs as AI focus grows\" (Startup Daily, 20 November 2025).",
    "event": "946b4a2920",
    "company": "Culture Amp",
    "industry": "other",
@@ -1648,7 +1650,7 @@
    "id": "a:b318ae5044",
    "kind": "announcement",
    "title": "MA Services Group, December 2025",
-   "text": "MA Services Group, December 2025. Industry: other employers. About 1,700 jobs, going by the headlines. Themes: Insolvency. Reports: \"Security giant MA Services Group collapses, threatening 1700 jobs\" (Australian Financial Review, 23 December 2025).",
+   "text": "MA Services Group, December 2025. About 1,700 jobs, going by the headlines. Themes: Insolvency. Reports: \"Security giant MA Services Group collapses, threatening 1700 jobs\" (Australian Financial Review, 23 December 2025).",
    "event": "b318ae5044",
    "company": "MA Services Group",
    "industry": "other",
@@ -1681,7 +1683,7 @@
    "id": "a:d77a02fb50",
    "kind": "announcement",
    "title": "Lactalis, January 2026",
-   "text": "Lactalis, January 2026. Industry: other employers. About 200 jobs, going by the headlines. Themes: Cost cutting, Closure. Places named: QLD. Reports: \"Lactalis to shut South Brisbane facility, costing up to 200 jobs\" (Inside FMCG, 20 January 2026).",
+   "text": "Lactalis, January 2026. About 200 jobs, going by the headlines. Themes: Cost cutting, Closure. Places named: QLD. Reports: \"Lactalis to shut South Brisbane facility, costing up to 200 jobs\" (Inside FMCG, 20 January 2026).",
    "event": "d77a02fb50",
    "company": "Lactalis",
    "industry": "other",
@@ -1742,17 +1744,6 @@
    "industry": "public",
    "month": "2026-01",
    "jobs": null
-  },
-  {
-   "id": "a:04ab6cf439",
-   "kind": "announcement",
-   "title": "Origin Energy, February 2026",
-   "text": "Origin Energy, February 2026. Industry: mining, energy and resources. About 300 jobs, going by the headlines. Themes: Energy & input costs. Reports: \"300 mine jobs at risk in standoff with Origin Energy\" (The Daily Telegraph, 1 February 2026).",
-   "event": "04ab6cf439",
-   "company": "Origin Energy",
-   "industry": "resources",
-   "month": "2026-02",
-   "jobs": 300
   },
   {
    "id": "a:d58550dd5e",
@@ -1903,12 +1894,23 @@
    "id": "a:2688527892",
    "kind": "announcement",
    "title": "Envato, March 2026",
-   "text": "Envato, March 2026. Industry: other employers. About 200 jobs, going by the headlines. Themes: AI & automation, Closure. Reports: \"Shutterstock-owned Envato to lay off 200 employees due to AI\" (SmartCompany, 4 March 2026).",
+   "text": "Envato, March 2026. About 200 jobs, going by the headlines. Themes: AI & automation, Closure. Reports: \"Shutterstock-owned Envato to lay off 200 employees due to AI\" (SmartCompany, 4 March 2026).",
    "event": "2688527892",
    "company": "Envato",
    "industry": "other",
    "month": "2026-03",
    "jobs": 200
+  },
+  {
+   "id": "a:a24e2787fc",
+   "kind": "announcement",
+   "title": "Tahmoor Coal, March 2026",
+   "text": "Tahmoor Coal, March 2026. Industry: mining, energy and resources. About 238 jobs, going by the headlines. Themes: Insolvency. Reports: \"McGrathNicol axes 238 workers at Gupta’s failed Tahmoor Coal\" (Australian Financial Review, 12 March 2026). \"Hundreds of jobs at risk as Tahmoor mine ordered into liquidation\" (ABC News, 6 March 2026). \"'Gutted' workers at Tahmoor Colliery confront mass redundancies\" (ABC News, 13 March 2026).",
+   "event": "a24e2787fc",
+   "company": "Tahmoor Coal",
+   "industry": "resources",
+   "month": "2026-03",
+   "jobs": 238
   },
   {
    "id": "a:a055ac6e80",
@@ -1959,17 +1961,6 @@
    "jobs": null,
    "world": true,
    "quoted": true
-  },
-  {
-   "id": "a:01744ae14b",
-   "kind": "announcement",
-   "title": "McGrathNicol, March 2026",
-   "text": "McGrathNicol, March 2026. Industry: mining, energy and resources. About 238 jobs, going by the headlines. Reports: \"McGrathNicol axes 238 workers at Gupta’s failed Tahmoor Coal\" (Australian Financial Review, 12 March 2026).",
-   "event": "01744ae14b",
-   "company": "McGrathNicol",
-   "industry": "resources",
-   "month": "2026-03",
-   "jobs": 238
   },
   {
    "id": "a:80bbff7a7b",
@@ -2131,7 +2122,7 @@
    "id": "a:caf33bed57",
    "kind": "announcement",
    "title": "Finder, April 2026",
-   "text": "Finder, April 2026. Industry: other employers. The number in the headlines is not added to the totals. Reports: \"Finder cuts 54 jobs in latest global redundancy round\" (SmartCompany, 22 April 2026). \"Finder sheds 54 more jobs in another global headcount cull\" (Startup Daily, 23 April 2026).",
+   "text": "Finder, April 2026. The number in the headlines is not added to the totals. Reports: \"Finder cuts 54 jobs in latest global redundancy round\" (SmartCompany, 22 April 2026). \"Finder sheds 54 more jobs in another global headcount cull\" (Startup Daily, 23 April 2026).",
    "event": "caf33bed57",
    "company": "Finder",
    "industry": "other",
@@ -2253,7 +2244,7 @@
    "id": "a:2130083c8f",
    "kind": "announcement",
    "title": "LinkedIn, May 2026",
-   "text": "LinkedIn, May 2026. Industry: other employers. The number in the headlines is not added to the totals. Reports: \"LinkedIn job cuts hit Australia as global cull claims 875 roles\" (Mediaweek, 15 May 2026). \"LinkedIn cuts hit Australia as global cull claims 875 jobs\" (The Sydney Morning Herald, 15 May 2026).",
+   "text": "LinkedIn, May 2026. The number in the headlines is not added to the totals. Reports: \"LinkedIn job cuts hit Australia as global cull claims 875 roles\" (Mediaweek, 15 May 2026). \"LinkedIn cuts hit Australia as global cull claims 875 jobs\" (The Sydney Morning Herald, 15 May 2026).",
    "event": "2130083c8f",
    "company": "LinkedIn",
    "industry": "other",
@@ -2320,7 +2311,7 @@
    "id": "a:6c01e6d1a8",
    "kind": "announcement",
    "title": "Dashdot, June 2026",
-   "text": "Dashdot, June 2026. Industry: other employers. About 40 jobs, going by the headlines. Themes: Insolvency. Reports: \"Dashdot collapses and cuts 40 jobs, claims tax changes have spooked property investors\" (SmartCompany, 1 June 2026).",
+   "text": "Dashdot, June 2026. About 40 jobs, going by the headlines. Themes: Insolvency. Reports: \"Dashdot collapses and cuts 40 jobs, claims tax changes have spooked property investors\" (SmartCompany, 1 June 2026).",
    "event": "6c01e6d1a8",
    "company": "Dashdot",
    "industry": "other",
@@ -2397,7 +2388,7 @@
    "id": "a:d11349bd6a",
    "kind": "announcement",
    "title": "Acenda, June 2026",
-   "text": "Acenda, June 2026. Industry: other employers. About 280 jobs, going by the headlines. Themes: Union response. Reports: \"Acenda staff entitlements ‘stripped’ after 280 job cuts: FSU\" (ifa, 19 June 2026). \"Acenda staff asked to accept pay cut, no RDOs or WFH guarantees in new agreement\" (Finance Sector Union, 18 June 2026).",
+   "text": "Acenda, June 2026. About 280 jobs, going by the headlines. Themes: Union response. Reports: \"Acenda staff entitlements ‘stripped’ after 280 job cuts: FSU\" (ifa, 19 June 2026). \"Acenda staff asked to accept pay cut, no RDOs or WFH guarantees in new agreement\" (Finance Sector Union, 18 June 2026).",
    "event": "d11349bd6a",
    "company": "Acenda",
    "industry": "other",
@@ -2441,7 +2432,7 @@
    "id": "a:a4e5516903",
    "kind": "announcement",
    "title": "Culture Amp, July 2026",
-   "text": "Culture Amp, July 2026. Industry: other employers. About 70 jobs, going by the headlines. Reports: \"Culture Amp cuts again, shedding 70 jobs\" (Startup Daily, 6 July 2026).",
+   "text": "Culture Amp, July 2026. About 70 jobs, going by the headlines. Reports: \"Culture Amp cuts again, shedding 70 jobs\" (Startup Daily, 6 July 2026).",
    "event": "a4e5516903",
    "company": "Culture Amp",
    "industry": "other",
@@ -2546,7 +2537,7 @@
    "id": "a:a445d0a6fc",
    "kind": "announcement",
    "title": "CIT, August 2026",
-   "text": "CIT, August 2026. Industry: other employers. The headlines give no job figure. Themes: Cost cutting, Union response. Reports: \"Union 'deeply disturbed' by job cuts at CIT\" (The Canberra Times, 2 August 2026). \"Struggling CIT to offer voluntary redundancies in new drive to cut costs\" (Region, 4 August 2026).",
+   "text": "CIT, August 2026. The headlines give no job figure. Themes: Cost cutting, Union response. Reports: \"Union 'deeply disturbed' by job cuts at CIT\" (The Canberra Times, 2 August 2026). \"Struggling CIT to offer voluntary redundancies in new drive to cut costs\" (Region, 4 August 2026).",
    "event": "a445d0a6fc",
    "company": "CIT",
    "industry": "other",
@@ -2557,7 +2548,7 @@
    "id": "a:0feaf7e472",
    "kind": "announcement",
    "title": "Valuer Herron Todd White, August 2026",
-   "text": "Valuer Herron Todd White, August 2026. Industry: other employers. About 40 jobs, going by the headlines. Reports: \"Valuer Herron Todd White to cut 40 roles as it consolidates operations\" (Australian Financial Review, 4 August 2026).",
+   "text": "Valuer Herron Todd White, August 2026. About 40 jobs, going by the headlines. Reports: \"Valuer Herron Todd White to cut 40 roles as it consolidates operations\" (Australian Financial Review, 4 August 2026).",
    "event": "0feaf7e472",
    "company": "Valuer Herron Todd White",
    "industry": "other",
@@ -3047,23 +3038,12 @@
    "id": "a:3fb55847b2",
    "kind": "announcement",
    "title": "Mirvac, November 2026",
-   "text": "Mirvac, November 2026. Industry: other employers. About 100 jobs, going by the headlines. Reports: \"Mirvac is cutting over 100 people in Development in a wave of redundancies before Christmas\" (The Aussie Corporate, 11 November 2026).",
+   "text": "Mirvac, November 2026. About 100 jobs, going by the headlines. Reports: \"Mirvac is cutting over 100 people in Development in a wave of redundancies before Christmas\" (The Aussie Corporate, 11 November 2026).",
    "event": "3fb55847b2",
    "company": "Mirvac",
    "industry": "other",
    "month": "2026-11",
    "jobs": 100
-  },
-  {
-   "id": "a:92f135e85c",
-   "kind": "announcement",
-   "title": "Rio Tinto, November 2026",
-   "text": "Rio Tinto, November 2026. Industry: mining, energy and resources. The headlines give no job figure. Reports: \"Rio Tinto cuts jobs at Québec lithium project\" (Mining.com.au, 11 November 2026).",
-   "event": "92f135e85c",
-   "company": "Rio Tinto",
-   "industry": "resources",
-   "month": "2026-11",
-   "jobs": null
   },
   {
    "id": "a:082eb73ae4",
@@ -3146,7 +3126,7 @@
    "id": "a:8f00020a74",
    "kind": "announcement",
    "title": "Tarac, November 2026",
-   "text": "Tarac, November 2026. Industry: other employers. About 30 jobs, going by the headlines. Themes: Closure. Reports: \"Tarac to close, with first redundancies from 30 November and every role going, staff told\" (The Aussie Corporate, 18 November 2026). \"Tarac to close, with first redundancies from 30 November after no buyer was found\" (The Aussie Corporate, 18 November 2026).",
+   "text": "Tarac, November 2026. About 30 jobs, going by the headlines. Themes: Closure. Reports: \"Tarac to close, with first redundancies from 30 November and every role going, staff told\" (The Aussie Corporate, 18 November 2026). \"Tarac to close, with first redundancies from 30 November after no buyer was found\" (The Aussie Corporate, 18 November 2026).",
    "event": "8f00020a74",
    "company": "Tarac",
    "industry": "other",
@@ -3157,7 +3137,7 @@
    "id": "a:2ba9a0a2bf",
    "kind": "announcement",
    "title": "General Pants Co, November 2026",
-   "text": "General Pants Co, November 2026. Industry: other employers. About 500 jobs, going by the headlines. Themes: Insolvency. Reports: \"General Pants Co enters administration, putting 500 jobs at risk\" (SBS News, 19 November 2026).",
+   "text": "General Pants Co, November 2026. About 500 jobs, going by the headlines. Themes: Insolvency. Reports: \"General Pants Co enters administration, putting 500 jobs at risk\" (SBS News, 19 November 2026).",
    "event": "2ba9a0a2bf",
    "company": "General Pants Co",
    "industry": "other",
@@ -3440,7 +3420,7 @@
    "id": "t:Insolvency",
    "kind": "round-up",
    "title": "Theme: Insolvency",
-   "text": "Which job cuts are linked to insolvency, with the employer in administration or liquidation? Counting announcements whose coverage mentions it, January 2025 to December 2026: 8 announcements, 8 with a job figure, adding up to 5,840 jobs. Largest: MA Services Group 1,700 (December 2025); David Jones 1,500 (November 2026); Mosaic Brands 900 (January 2025); Jeanswest 600 (March 2025); Barbeques Galore 500 (June 2026); General Pants Co 500 (November 2026); Nike store franchisee 100 (September 2025); Dashdot 40 (June 2026). Employers: General Pants Co, David Jones, Barbeques Galore, Dashdot, MA Services Group, Nike store franchisee, Jeanswest, Mosaic Brands.",
+   "text": "Which job cuts are linked to insolvency, with the employer in administration or liquidation? Counting announcements whose coverage mentions it, January 2025 to December 2026: 9 announcements, 9 with a job figure, adding up to 6,078 jobs. Largest: MA Services Group 1,700 (December 2025); David Jones 1,500 (November 2026); Mosaic Brands 900 (January 2025); Jeanswest 600 (March 2025); Barbeques Galore 500 (June 2026); General Pants Co 500 (November 2026); Tahmoor Coal 238 (March 2026); Nike store franchisee 100 (September 2025). Employers: General Pants Co, David Jones, Barbeques Galore, Dashdot, Tahmoor Coal, MA Services Group, Nike store franchisee, Jeanswest, Mosaic Brands.",
    "theme": "Insolvency"
   },
   {
@@ -3513,7 +3493,7 @@
    "id": "c:Rio Tinto",
    "kind": "round-up",
    "title": "Rio Tinto: every announcement",
-   "text": "Rio Tinto, all announcements from January 2025 to December 2026: 7 announcements, 2 with a job figure, adding up to 1,080 jobs. By month: February 2025: no figure; September 2025: no figure; October 2025: no figure; November 2025: about 180 jobs; May 2026: no figure; August 2026: about 900 jobs; November 2026: no figure. Industry: mining, energy and resources.",
+   "text": "Rio Tinto, all announcements from January 2025 to December 2026: 6 announcements, 2 with a job figure, adding up to 1,080 jobs. By month: February 2025: no figure; September 2025: no figure; October 2025: no figure; November 2025: about 180 jobs; May 2026: no figure; August 2026: about 900 jobs. Industry: mining, energy and resources.",
    "company": "Rio Tinto",
    "industry": "resources"
   },
@@ -3521,7 +3501,7 @@
    "id": "i:resources",
    "kind": "round-up",
    "title": "Mining, energy & resources: totals",
-   "text": "Which employers in mining, energy and resources cut the most jobs? January 2025 to December 2026: 31 announcements, 14 with a job figure, adding up to 5,808 jobs. Employers by total jobs in announced cuts: Tomago Aluminium 1,500; BHP 1,150; Rio Tinto 1,080; Woodside 500; Santos 400; Origin Energy 300; AGL 300; EnergyAustralia 250; McGrathNicol 238; Fortescue 90. Most announcements: Rio Tinto 7; BHP 5; Santos 3; Fortescue 2.",
+   "text": "Which employers in mining, energy and resources cut the most jobs? January 2025 to December 2026: 29 announcements, 13 with a job figure, adding up to 5,508 jobs. Employers by total jobs in announced cuts: Tomago Aluminium 1,500; BHP 1,150; Rio Tinto 1,080; Woodside 500; Santos 400; AGL 300; EnergyAustralia 250; Tahmoor Coal 238; Fortescue 90. Most announcements: Rio Tinto 6; BHP 5; Santos 3; Fortescue 2.",
    "industry": "resources"
   },
   {
@@ -3626,7 +3606,7 @@
    "id": "t:Energy & input costs",
    "kind": "round-up",
    "title": "Theme: Energy & input costs",
-   "text": "Which job cuts are linked to energy & input costs? Counting announcements whose coverage mentions it, January 2025 to December 2026: 7 announcements, 6 with a job figure, adding up to 1,440 jobs. Largest: Woodside 500 (November 2026); AGL 300 (October 2025); Origin Energy 300 (February 2026); EnergyAustralia 150 (October 2026); EnergyAustralia 100 (November 2025); Fortescue 90 (May 2025). Employers: Woodside, EnergyAustralia, Origin Energy, AGL, Fortescue.",
+   "text": "Which job cuts are linked to energy & input costs? Counting announcements whose coverage mentions it, January 2025 to December 2026: 6 announcements, 5 with a job figure, adding up to 1,140 jobs. Largest: Woodside 500 (November 2026); AGL 300 (October 2025); EnergyAustralia 150 (October 2026); EnergyAustralia 100 (November 2025); Fortescue 90 (May 2025). Employers: Woodside, EnergyAustralia, AGL, Origin Energy, Fortescue.",
    "theme": "Energy & input costs"
   },
   {
@@ -3714,14 +3694,6 @@
    "text": "Network Ten, all announcements from January 2025 to December 2026: 2 announcements, none with a job figure. By month: June 2025: no figure; January 2026: no figure. Industry: technology, telecommunications and media.",
    "company": "Network Ten",
    "industry": "tech"
-  },
-  {
-   "id": "c:Origin Energy",
-   "kind": "round-up",
-   "title": "Origin Energy: every announcement",
-   "text": "Origin Energy, all announcements from January 2025 to December 2026: 2 announcements, 1 with a job figure, adding up to 300 jobs. By month: June 2025: no figure; February 2026: about 300 jobs. Industry: mining, energy and resources.",
-   "company": "Origin Energy",
-   "industry": "resources"
   },
   {
    "id": "m:2025-07",
@@ -3910,7 +3882,7 @@
    "id": "c:Culture Amp",
    "kind": "round-up",
    "title": "Culture Amp: every announcement",
-   "text": "Culture Amp, all announcements from January 2025 to December 2026: 2 announcements, 2 with a job figure, adding up to 130 jobs. By month: November 2025: about 60 jobs; July 2026: about 70 jobs. Industry: other employers.",
+   "text": "Culture Amp, all announcements from January 2025 to December 2026: 2 announcements, 2 with a job figure, adding up to 130 jobs. By month: November 2025: about 60 jobs; July 2026: about 70 jobs.",
    "company": "Culture Amp",
    "industry": "other"
   },
@@ -3948,14 +3920,14 @@
    "id": "y:2026",
    "kind": "round-up",
    "title": "2026 in review",
-   "text": "Job cuts announced in 2026: 128 announcements, 50 with a job figure, adding up to 15,799 jobs. Largest single announcements: NAB 2,500 (October 2026); David Jones 1,500 (November 2026); Canva 1,000 (November 2026); Suncorp 1,000 (November 2026); Rio Tinto 900 (August 2026); Qantas 850 (November 2026). Months ranked by jobs in announced cuts: November 2026 6,239; October 2026 3,190; February 2026 1,509; June 2026 1,312; August 2026 990; March 2026 808; December 2026 480; September 2026 416; May 2026 395; January 2026 240; April 2026 120; July 2026 100. By industry: Finance, insurance & professional services 5,181; Retail, hospitality & gaming 2,940; Mining, energy & resources 2,788; Technology, telecom & media 2,071; Other / unclassified 1,460; Transport, construction & logistics 880; Public sector & education 479.",
+   "text": "Job cuts announced in 2026: 126 announcements, 49 with a job figure, adding up to 15,499 jobs. Largest single announcements: NAB 2,500 (October 2026); David Jones 1,500 (November 2026); Canva 1,000 (November 2026); Suncorp 1,000 (November 2026); Rio Tinto 900 (August 2026); Qantas 850 (November 2026). Months ranked by jobs in announced cuts: November 2026 6,239; October 2026 3,190; June 2026 1,312; February 2026 1,209; August 2026 990; March 2026 808; December 2026 480; September 2026 416; May 2026 395; January 2026 240; April 2026 120; July 2026 100. By industry: Finance, insurance & professional services 5,181; Retail, hospitality & gaming 2,940; Mining, energy & resources 2,488; Technology, telecom & media 2,071; Other / unclassified 1,460; Transport, construction & logistics 880; Public sector & education 479.",
    "year": "2026"
   },
   {
    "id": "m:2026-02",
    "kind": "round-up",
    "title": "February 2026 in review",
-   "text": "Job cuts announced in February 2026: 10 announcements, 6 with a job figure, adding up to 1,509 jobs. Largest: Santos 400 (February 2026); Origin Energy 300 (February 2026); Commonwealth Bank 300 (February 2026); Telstra 209 (February 2026); Optus 200 (February 2026); University of Technology Sydney 100 (February 2026). By industry: Mining, energy & resources 700; Technology, telecom & media 409; Finance, insurance & professional services 300; Public sector & education 100. Also reported, without a figure: Crown Resorts, Qantas, WiseTech Global, Block.",
+   "text": "Job cuts announced in February 2026: 9 announcements, 5 with a job figure, adding up to 1,209 jobs. Largest: Santos 400 (February 2026); Commonwealth Bank 300 (February 2026); Telstra 209 (February 2026); Optus 200 (February 2026); University of Technology Sydney 100 (February 2026). By industry: Technology, telecom & media 409; Mining, energy & resources 400; Finance, insurance & professional services 300; Public sector & education 100. Also reported, without a figure: Crown Resorts, Qantas, WiseTech Global, Block.",
    "month": "2026-02"
   },
   {
@@ -3970,7 +3942,7 @@
    "id": "m:2026-03",
    "kind": "round-up",
    "title": "March 2026 in review",
-   "text": "Job cuts announced in March 2026: 9 announcements, 4 with a job figure, adding up to 808 jobs. Largest: McGrathNicol 238 (March 2026); Envato 200 (March 2026); Crown Resorts 200 (March 2026); NAB 170 (March 2026). By industry: Mining, energy & resources 238; Other / unclassified 200; Retail, hospitality & gaming 200; Finance, insurance & professional services 170. Also reported, without a figure: Canva, CSIRO, Atlassian, Westpac, Canva.",
+   "text": "Job cuts announced in March 2026: 9 announcements, 4 with a job figure, adding up to 808 jobs. Largest: Tahmoor Coal 238 (March 2026); Envato 200 (March 2026); Crown Resorts 200 (March 2026); NAB 170 (March 2026). By industry: Mining, energy & resources 238; Other / unclassified 200; Retail, hospitality & gaming 200; Finance, insurance & professional services 170. Also reported, without a figure: Canva, CSIRO, Atlassian, Westpac, Canva.",
    "month": "2026-03"
   },
   {
@@ -4042,7 +4014,7 @@
    "id": "m:2026-11",
    "kind": "round-up",
    "title": "November 2026 in review",
-   "text": "Job cuts announced in November 2026: 19 announcements, 11 with a job figure, adding up to 6,239 jobs. Largest: David Jones 1,500 (November 2026); Canva 1,000 (November 2026); Suncorp 1,000 (November 2026); Qantas 850 (November 2026); Woodside 500 (November 2026); General Pants Co 500 (November 2026). By industry: Retail, hospitality & gaming 1,850; Finance, insurance & professional services 1,230; Technology, telecom & media 1,000; Transport, construction & logistics 850; Other / unclassified 630. Also reported, without a figure: Rio Tinto, Bendigo Bank, Commonwealth Bank, Lendlease, Nine, Coles, Deloitte, Services Australia.",
+   "text": "Job cuts announced in November 2026: 18 announcements, 11 with a job figure, adding up to 6,239 jobs. Largest: David Jones 1,500 (November 2026); Canva 1,000 (November 2026); Suncorp 1,000 (November 2026); Qantas 850 (November 2026); Woodside 500 (November 2026); General Pants Co 500 (November 2026). By industry: Retail, hospitality & gaming 1,850; Finance, insurance & professional services 1,230; Technology, telecom & media 1,000; Transport, construction & logistics 850; Other / unclassified 630. Also reported, without a figure: Bendigo Bank, Commonwealth Bank, Lendlease, Nine, Coles, Deloitte, Services Australia.",
    "month": "2026-11"
   },
   {
@@ -4064,7 +4036,7 @@
    "id": "o:all",
    "kind": "round-up",
    "title": "All announced cuts: totals",
-   "text": "Total job cuts announced across Australia, January 2025 to December 2026: 227 announcements, 86 with a job figure, adding up to 32,312 jobs. Many announcements give no number, so the true total is higher. Industries ranked by jobs in announced cuts: Finance, insurance & professional services 11,792; Mining, energy & resources 5,808; Retail, hospitality & gaming 4,730; Other / unclassified 3,265; Technology, telecom & media 2,721; Public sector & education 1,966; Transport, construction & logistics 1,480; Manufacturing & food processing 550. Largest single announcements: ANZ 3,500 (August 2025); NAB 2,500 (October 2026); MA Services Group 1,700 (December 2025); Westpac 1,500 (May 2025); Tomago Aluminium 1,500 (October 2025); David Jones 1,500 (November 2026); Canva 1,000 (November 2026); Suncorp 1,000 (November 2026)."
+   "text": "Total job cuts announced across Australia, January 2025 to December 2026: 225 announcements, 85 with a job figure, adding up to 32,012 jobs. Many announcements give no number, so the true total is higher. Industries ranked by jobs in announced cuts: Finance, insurance & professional services 11,792; Mining, energy & resources 5,508; Retail, hospitality & gaming 4,730; Other / unclassified 3,265; Technology, telecom & media 2,721; Public sector & education 1,966; Transport, construction & logistics 1,480; Manufacturing & food processing 550. Largest single announcements: ANZ 3,500 (August 2025); NAB 2,500 (October 2026); MA Services Group 1,700 (December 2025); Westpac 1,500 (May 2025); Tomago Aluminium 1,500 (October 2025); David Jones 1,500 (November 2026); Canva 1,000 (November 2026); Suncorp 1,000 (November 2026)."
   },
   {
    "id": "o:companies",
