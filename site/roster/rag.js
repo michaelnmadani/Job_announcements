@@ -48,6 +48,7 @@ export class Index {
     this.len = this.tf.map(m => [...m.values()].reduce((a, b) => a + b, 0)); this.avg = this.len.reduce((a, b) => a + b, 0) / this.len.length;
     this.df = new Map(); this.tf.forEach(m => m.forEach((_, w) => this.df.set(w, (this.df.get(w) || 0) + 1)));
     this.names = Object.entries(corpus.employers).flatMap(([c, as]) => as.map(a => [a, c])).sort((a, b) => b[0].length - a[0].length);
+    this.names.counted = new Set(corpus.chunks.filter(c => c.kind === 'announcement' && c.jobs).map(c => c.company));     // employers with a job figure somewhere
   }
   bm25(q, i) {
     let s = 0; const N = this.chunks.length;
@@ -151,6 +152,8 @@ const NAME = /(?<![.!?]\s|^)\b[A-Z][\w&'’-]+(?:\s+[A-Z][\w&'’-]+)*/g;
    - each figure and each name in the sentence is in the source
    - a job figure sits next to the employer it is given to, not just somewhere on the page
    - "most", "largest" and the like come from a round-up, which code has ranked, not from one announcement */
+const DENIES = /\b(?:no|without|lacks?|lacking)\b(?:\s+[\w-]+){0,4}\s+(?:figures?|numbers?|totals?|counts?)\b|\b(?:figures?|numbers?|totals?|counts?)\b[^.;]{0,30}\b(?:not|never|unknown|undisclosed)\b|\b(?:not|never|n't)\b(?:\s+[\w-]+){0,4}\s+(?:figures?|numbers?|totals?|counts?)\b/i;
+const MONTH = /\b(?:January|February|March|April|May|June|July|August|September|October|November|December)\b/;
 export function verify(answer, hits, names, question = '') {
   const parts = answer.replace(/\[(\d+(?:\s*,\s*\d+)+)\]/g, (_, l) => l.split(/\s*,\s*/).map(n => `[${n}]`).join('')).replace(/\s+/g, ' ').trim()
     .match(/[^.!?]+(?:[.!?](?=\d)[^.!?]+)*[.!?]*(?:\s*\[\d+\])*[.]?\s*/g) || [];
@@ -163,7 +166,7 @@ export function verify(answer, hits, names, question = '') {
     if (bad.length) why.push(`${bad.map(n => n.toLocaleString('en-AU')).join(' and ')} is not in the source`);
     const who = []; let rest = bare;
     for (const [alias, name] of names) {
-      const rx = new RegExp(`(?<![\\w-])${alias.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\w-])${/^(Seven|Nine)$/.test(alias) ? '(?! [a-z]+s\\b)' : ''}`);
+      const rx = new RegExp(`(?<![\\w-])${alias.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\w-])${/^(Seven|Nine)$/.test(alias) ? '(?! (?:[a-z-]+ ){0,3}(?:announcements|employers|companies|organisations|industries|reports|retailers|banks|universities|months|others|times)\\b)' : ''}`);
       if (rx.test(rest)) { who.push([alias, name]); rest = rest.replace(rx, ' '); }
     }
     const aliases = c => names.filter(n => n[1] === c).map(n => flat(n[0]));
@@ -175,6 +178,11 @@ export function verify(answer, hits, names, question = '') {
       const near = src.some(c => (c.company && who.some(w => w[1] === c.company) && figures(c.text).has(n))
         || c.text.split(/[;.](?=\s|$)|", "/).some(cl => figures(cl).has(n) && who.some(w => aliases(w[1]).some(a => flat(cl).includes(a)))) || (figures(c.text.split(': ')[1] || '').has(n) && !c.company));
       if (!near) { why.push(`the source does not give ${n.toLocaleString('en-AU')} to ${who.map(w => w[0]).join(' or ')}`); break; }
+    }
+    // "No figure was reported" has to hold for everything on file about that employer, unless the sentence is about one month.
+    if (DENIES.test(bare)) {
+      const known = who.filter(([, c]) => names.counted?.has(c) && (!MONTH.test(bare + ' ' + question) || src.some(s => s.company === c && s.kind === 'announcement' && s.jobs)));
+      if (known.length) why.push(`the records do hold a job figure for ${known.map(w => w[0]).join(' and ')}`);
     }
     if (/\b(most|largest|biggest|highest|fastest|worst|top)\b/i.test(bare) && src.every(c => c.kind === 'announcement')) why.push('one announcement cannot show a ranking');
     return { text, ok: !why.length, why: why.join('; '), cites };

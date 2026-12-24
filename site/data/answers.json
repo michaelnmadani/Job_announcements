@@ -1,7 +1,7 @@
 {
  "model": "Qwen 3.5 9B",
- "sentences": 9,
- "refused": 0,
+ "sentences": 21,
+ "refused": 1,
  "answers": [
   {
    "q": "Which bank has cut the most jobs?",
@@ -120,6 +120,157 @@
    "in": 672,
    "out": 48,
    "ms": 23324
+  },
+  {
+   "q": "Which cuts have been blamed on artificial intelligence?",
+   "show": true,
+   "say": [
+    {
+     "text": "In total, 41 announcements linking job cuts to AI or automation were recorded between January 2025 and December 2026, involving 10,610 jobs [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Specific instances include ANZ cutting 3,500 jobs in August 2025 and NAB cutting 2,500 jobs in October 2026 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Other companies mentioned in these reports include Canva with 1,000 cuts, Qantas with 850 cuts, and Telstra with 550 cuts [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "t:AI & automation",
+    "a:0004d43fd8",
+    "a:650651e0d1:1",
+    "a:9be472496d",
+    "a:5ea06e81a5:1"
+   ],
+   "in": 1400,
+   "out": 124,
+   "ms": 69577
+  },
+  {
+   "q": "Where are wages rising fastest?",
+   "show": true,
+   "say": [
+    {
+     "text": "Wages are rising fastest in the health care and social assistance industry at 4.9% over the year to the September quarter 2026 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Mining follows at 4.2%, while accommodation and food services and transport, postal and warehousing both grew by 4.1% and 4.0% respectively [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "s:wages",
+    "s:vacancies",
+    "s:C",
+    "s:all",
+    "s:G"
+   ],
+   "in": 1022,
+   "out": 73,
+   "ms": 112066
+  },
+  {
+   "q": "Which industries are hiring?",
+   "show": true,
+   "say": [
+    {
+     "text": "Several industries are currently hiring, with Transport, postal and warehousing leading at +6.4% change in filled jobs over the year to the September quarter 2026 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Construction is also adding jobs at +3.5%, followed by Health care and social assistance at +3.4% [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Overall, there were 16,264,300 filled jobs in the September quarter 2026, which is up 1.5% over the year [3].",
+     "cites": [
+      3
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "s:filled_jobs",
+    "s:vacancies",
+    "s:all",
+    "s:wages",
+    "s:B"
+   ],
+   "in": 1116,
+   "out": 108,
+   "ms": 66814
+  },
+  {
+   "q": "Which universities are cutting staff?",
+   "show": true,
+   "say": [
+    {
+     "text": "The University of Melbourne is cutting about 179 jobs [4], while the University of Technology Sydney has made six announcements regarding cuts [1].",
+     "cites": [
+      4,
+      1
+     ]
+    }
+   ],
+   "refused": 1,
+   "hits": [
+    "i:public",
+    "a:fdac4e59d8",
+    "a:0759e1c3c9",
+    "a:082eb73ae4",
+    "a:7e9d59aa87"
+   ],
+   "in": 782,
+   "out": 66,
+   "ms": 46601
+  },
+  {
+   "q": "Compare job cuts at Qantas and Telstra",
+   "show": true,
+   "say": [
+    {
+     "text": "Telstra announced a total of 859 job cuts across four announcements from January 2025 to December 2026 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Qantas reported 1,350 job cuts in two announcements during the same period [2].",
+     "cites": [
+      2
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "c:Telstra",
+    "c:Qantas",
+    "a:09b0ebdde9",
+    "a:650651e0d1"
+   ],
+   "in": 975,
+   "out": 54,
+   "ms": 44672
   }
  ]
 }

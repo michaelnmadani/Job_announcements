@@ -79,7 +79,7 @@
 #jd-tip{position:fixed;z-index:60;max-width:340px;pointer-events:none;background:var(--jd-bg,#fff);color:var(--jd-fg,#191919);font:13px/1.45 var(--jd-font,system-ui,sans-serif);border:1px solid var(--jd-line,#ddd);border-radius:8px;padding:10px 12px;box-shadow:0 8px 26px rgba(0,0,0,.25)}
 :focus-visible{outline:2px solid var(--jd-accent,#257de0);outline-offset:2px}
 .jd-note{font-size:12px;opacity:.82;line-height:1.5}.jd-note a{color:var(--jd-accent,#257de0)}
-@media(max-width:560px){#jd-nav .jd-all{display:none}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(max-width:560px){#jd-nav .jd-all{display:none}#jd-nav{max-width:calc(100vw - 12px)}#jd-nav a{padding:4px 7px}#jd-nav select{flex:0 1 104px;min-width:60px;max-width:104px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 #jd-nav{white-space:nowrap;position:fixed;z-index:40;left:50%;bottom:14px;transform:translateX(-50%);display:flex;gap:2px;align-items:center;background:#111;color:#fff;border-radius:99px;padding:5px 8px;font:13px system-ui,sans-serif;box-shadow:0 6px 20px rgba(0,0,0,.35)}
 #jd-nav a{color:#fff;text-decoration:none;padding:4px 11px;border-radius:99px}#jd-nav a:hover{background:#333}#jd-nav select{font:600 13px system-ui,sans-serif;background:#111;color:#fff;border:1px solid #444;border-radius:99px;padding:4px 8px;cursor:pointer}`;
     document.head.appendChild(JD.el(`<style>${css}</style>`));

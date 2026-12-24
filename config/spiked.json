@@ -1,0 +1,8 @@
+{
+ "_comment": "Headlines by the local model that a person has turned down, for example because they read badly. The model tries again; if it has nothing else, the paper prints an outlet's own headline.",
+ "headlines": [
+  "Salesforce unconfirmed Sydney redundancies from 31 January",
+  "Bunnings to cut about 230 tech jobs and handover to TCS",
+  "Services Australia move affects David Jones staff not Bunnings workers"
+ ]
+}

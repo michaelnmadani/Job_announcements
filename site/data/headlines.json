@@ -1,7 +1,7 @@
 {
  "model": "Qwen 3.5 9B",
- "written": 17,
- "outlet": 211,
+ "written": 26,
+ "outlet": 202,
  "items": {
   "6b0c1192d2": {
    "headline": "At least 300 jobs cut at SA mining operations linked to GFG Alliance",
@@ -1299,18 +1299,18 @@
    "waiting": true
   },
   "4095c85c53": {
-   "headline": "Class dismissed: CSU slashes 100 jobs amid $35m shortfall",
+   "company": "Charles Sturt University",
+   "month": "2026-10",
+   "headline": "Charles Sturt University slashes 100 jobs amid $35m shortfall",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "The Daily Telegraph",
-   "waiting": true
+   "by": "model"
   },
   "a944709805": {
-   "headline": "GEMCO redundancies on the horizon as South32 faces flooding impacts and high costs",
+   "company": "South32",
+   "month": "2026-10",
+   "headline": "South32 faces flooding impacts and high costs",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "Mining.com.au",
-   "waiting": true
+   "by": "model"
   },
   "b55e2d0cc9": {
    "headline": "National Australia Bank to cut 2,500 jobs in cost overhaul as credit growth slows",
@@ -1320,74 +1320,78 @@
    "waiting": true
   },
   "907f53d637": {
+   "company": "Macquarie",
+   "month": "2026-10",
    "headline": "Macquarie Oil Traders Leave as Bank Restructures Commodity Units",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "Bloomberg",
-   "waiting": true
+   "outlet": "Bloomberg"
   },
   "3f34f11a41": {
+   "company": "AMP",
+   "month": "2026-10",
    "headline": "AMP takeover talks build as bank considers restructure",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "The Australian",
-   "waiting": true
+   "outlet": "The Australian"
   },
   "c11e92a31c": {
+   "company": "EnergyAustralia",
+   "month": "2026-10",
    "headline": "EnergyAustralia to cut 150 roles in cost-driven restructure",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "HRD Australia",
-   "waiting": true
+   "outlet": "HRD Australia"
   },
   "b080bbaffd": {
-   "headline": "ING Australia's wholesale bank having a major restructure, 400 roles to go globally",
-   "standfirst": null,
-   "by": "outlet",
-   "outlet": "The Aussie Corporate",
-   "waiting": true
+   "company": "ING Australia",
+   "month": "2026-10",
+   "headline": "ING Australia part of global wholesale bank restructure affecting 400 roles",
+   "standfirst": "The bank says speculation on staff impact is 'premature'.",
+   "by": "model"
   },
   "f4e19fb692": {
-   "headline": "PwC redundancies hit about 7 people in its Data and AI team, the firm confirms",
+   "company": "PwC",
+   "month": "2026-10",
+   "headline": "PwC confirms redundancies in Data and AI team and Scyne",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "The Aussie Corporate",
-   "waiting": true
+   "by": "model"
   },
   "aa9073bf85": {
-   "headline": "Scandal-hit KPMG Australia to slash another 230 jobs as government contract ban continues",
-   "standfirst": null,
-   "by": "outlet",
-   "outlet": "7NEWS",
-   "waiting": true
+   "company": "KPMG",
+   "month": "2026-11",
+   "headline": "KPMG cuts 230 Australia roles as government ban continues",
+   "standfirst": "The firm also plans to axe 20 partners while other reports suggest hundreds more roles could be lost.",
+   "by": "model"
   },
   "ea0d0e04f3": {
+   "company": "Canva",
+   "month": "2026-11",
    "headline": "Canva to cut more than 1000 jobs in ‘hardest moment’ of its history",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "The Age",
-   "waiting": true
+   "outlet": "The Age"
   },
   "0ccb4d06ac": {
-   "headline": "Troubled Australian retailer David Jones to cut 1,500 jobs, union says",
-   "standfirst": null,
-   "by": "outlet",
-   "outlet": "Reuters",
-   "waiting": true
+   "company": "David Jones",
+   "month": "2026-11",
+   "headline": "David Jones to cut 1,500 staff as store closures loom",
+   "standfirst": "The retailer plans to axe 60 additional head office roles while closing 19 stores.",
+   "by": "model"
   },
   "fb429f8338": {
-   "headline": "Woodside to cut more than 500 jobs, and we hear VP leadership is changing",
-   "standfirst": null,
-   "by": "outlet",
-   "outlet": "The Aussie Corporate",
-   "waiting": true
+   "company": "Woodside",
+   "month": "2026-11",
+   "headline": "Woodside cuts 500 jobs in global workforce as leadership changes",
+   "standfirst": "The company also announced a new dividend policy while the Treasurer defended the sector.",
+   "by": "model"
   },
   "650651e0d1": {
-   "headline": "Qantas to cut 850 Australian jobs and outsource work to India under AI-driven overhaul",
+   "company": "Qantas",
+   "month": "2026-11",
+   "headline": "Qantas to cut 850 Australian jobs and outsource work to India",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "The Guardian",
-   "waiting": true
+   "by": "model"
   },
   "3fb55847b2": {
    "company": "Mirvac",
@@ -1486,11 +1490,11 @@
    "by": "model"
   },
   "8ffaae123b": {
-   "company": "Services Australia",
-   "month": "2026-11",
-   "headline": "Services Australia move affects David Jones staff not Bunnings workers",
+   "headline": "Centrelink move for axed David Jones staff while Bunnings, NAB, Qantas workers ignored",
    "standfirst": null,
-   "by": "model"
+   "by": "outlet",
+   "outlet": "Yahoo Finance Australia",
+   "waiting": true
   },
   "a50f8c5fd5": {
    "company": "Fortescue",
@@ -1530,30 +1534,31 @@
    "by": "model"
   },
   "df3a20b467": {
+   "company": "Salesforce",
+   "month": "2026-12",
    "headline": "Salesforce redundancies in Sydney from 31 January are unconfirmed",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "The Aussie Corporate",
-   "waiting": true
+   "outlet": "The Aussie Corporate"
   },
   "cc23014b47": {
-   "headline": "Woolworths cyber attack shuts online shopping and its Norwest support office, as finance roles go to India",
+   "company": "Woolworths",
+   "month": "2026-12",
+   "headline": "Woolworths cyber attack shuts online shopping and Norwest support office",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "The Aussie Corporate",
-   "waiting": true
+   "by": "model"
   },
   "4179ba5f43": {
-   "headline": "Acenda Life redundancies affect about 100 roles, with tech work offshored to DXC, says a person",
+   "company": "Acenda Life",
+   "month": "2026-12",
+   "headline": "Acenda Life redundancies affect about 100 roles as merger wraps up",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "The Aussie Corporate",
-   "waiting": true
+   "by": "model"
   },
   "2e1e3a39a5": {
    "company": "Bunnings",
    "month": "2026-12",
-   "headline": "Bunnings to cut about 230 tech jobs and handover to TCS",
+   "headline": "Bunnings to cut about 230 tech roles and handover to TCS",
    "standfirst": null,
    "by": "model"
   },

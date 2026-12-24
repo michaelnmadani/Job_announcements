@@ -98,7 +98,7 @@ Only the Python standard library is needed unless you use the Claude step (`pip 
 
 1. `build_corpus.py` turns the announcements into short passages, plus round-ups (by employer, industry, month, year and theme) and ABS figures. Code adds up every total, so the model never has to.
 2. `rag.mjs index` embeds the passages with all-MiniLM-L6-v2 (Apache 2.0, reduced to 8 bits, in `site/roster/model/`). `rag.mjs score` runs the test questions in `config/questions.json` and writes `site/data/search-score.json`.
-3. `headlines.py` has a local model, Qwen 3.5 9B (Apache 2.0), write each headline from the outlets' headlines. `grounding.py` checks every number and word against them. After failed tries the paper prints an outlet's own headline, credited.
+3. `headlines.py` has a local model, Qwen 3.5 9B (Apache 2.0), write each headline from the outlets' headlines. `grounding.py` checks every number and word against them. After failed tries the paper prints an outlet's own headline, credited. To turn a headline down by hand, add it to `config/spiked.json`.
 4. `rag.mjs answers` records answers for about 125 likely questions. Each sentence must cite a passage that contains its figures and names, or it is dropped.
 
 `local_llm.py` runs the model with llama.cpp in Docker. The weights come from Docker Hub, pinned by digest. Set `LLM_URL` to use a server you already have. Only headlines and answers whose sources changed are written again, within `MODEL_MINUTES` (default 40); the rest wait for the next run.

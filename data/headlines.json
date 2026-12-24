@@ -142,19 +142,6 @@
    }
   ]
  },
- "5900d4b89aef": {
-  "company": "Bunnings",
-  "month": "2026-12",
-  "headline": "Bunnings to cut about 230 tech jobs and handover to TCS",
-  "standfirst": null,
-  "by": "model",
-  "tries": [
-   {
-    "headline": "Bunnings to cut about 230 tech jobs and handover to TCS",
-    "refused": []
-   }
-  ]
- },
  "bff9ea635eb6": {
   "company": "Foxtel",
   "month": "2026-12",
@@ -259,25 +246,6 @@
     "refused": [
      "it copies a report almost word for word; change the order and say it more simply"
     ]
-   }
-  ]
- },
- "b5fd87442baf": {
-  "company": "Services Australia",
-  "month": "2026-11",
-  "headline": "Services Australia move affects David Jones staff not Bunnings workers",
-  "standfirst": null,
-  "by": "model",
-  "tries": [
-   {
-    "headline": "Services Australia move for axed David Jones staff while Bunnings, NAB, Qantas workers ignored",
-    "refused": [
-     "it copies a report almost word for word; change the order and say it more simply"
-    ]
-   },
-   {
-    "headline": "Services Australia move affects David Jones staff not Bunnings workers",
-    "refused": []
    }
   ]
  },
@@ -574,6 +542,335 @@
    {
     "headline": "Mirvac cutting over 100 people in Development before Christmas",
     "refused": []
+   }
+  ]
+ },
+ "94c95b28d2d8": {
+  "company": "Acenda Life",
+  "month": "2026-12",
+  "headline": "Acenda Life redundancies affect about 100 roles as merger wraps up",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Acenda Life redundancies affect about 100 roles as merger wraps up",
+    "refused": []
+   }
+  ]
+ },
+ "e91fea6f4dc4": {
+  "company": "Woolworths",
+  "month": "2026-12",
+  "headline": "Woolworths cyber attack shuts online shopping and Norwest support office",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Woolworths cyber attack shuts online shopping and Norwest support office",
+    "refused": []
+   }
+  ]
+ },
+ "495321ac2024": {
+  "company": "Qantas",
+  "month": "2026-11",
+  "headline": "Qantas to cut 850 Australian jobs and outsource work to India",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Qantas to cut 850 Australian jobs and outsource work to India",
+    "refused": [],
+    "standfirst": "The airline says the changes are part of an AI-driven overhaul, while a union calls the move a Trojan horse for lay-offs.",
+    "standfirst_refused": [
+     "the reports do not support the words \"changes\", \"calls\"",
+     "the reports only use 'Trojan', 'horse' in quote marks, as someone's claim; keep the quote marks or leave it out"
+    ]
+   },
+   {
+    "headline": "Qantas to cut 850 Australian jobs and outsource work to India",
+    "refused": [],
+    "standfirst": "The airline says the cuts are part of an AI-driven overhaul, while a union claims the move uses AI as a Trojan horse.",
+    "standfirst_refused": [
+     "the reports do not support the word \"uses\"",
+     "the reports only use 'Trojan', 'horse' in quote marks, as someone's claim; keep the quote marks or leave it out"
+    ]
+   },
+   {
+    "headline": "Qantas to cut 850 Australian roles in AI overhaul",
+    "refused": [],
+    "standfirst": "The airline says the changes are part of an unprecedented push, though a union calls the move a Trojan horse.",
+    "standfirst_refused": [
+     "the reports do not support the words \"changes\", \"though\", \"calls\"",
+     "the reports only use 'unprecedented', 'Trojan', 'horse' in quote marks, as someone's claim; keep the quote marks or leave it out"
+    ]
+   }
+  ]
+ },
+ "536decf820b3": {
+  "company": "Woodside",
+  "month": "2026-11",
+  "headline": "Woodside cuts 500 jobs in global workforce as leadership changes",
+  "standfirst": "The company also announced a new dividend policy while the Treasurer defended the sector.",
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Woodside cuts 500 jobs in global workforce as leadership changes",
+    "refused": [],
+    "standfirst": "The company also announced a new dividend policy while the Treasurer defended the sector.",
+    "standfirst_refused": []
+   }
+  ]
+ },
+ "223cf51caa33": {
+  "company": "David Jones",
+  "month": "2026-11",
+  "headline": "David Jones to cut 1,500 staff as store closures loom",
+  "standfirst": "The retailer plans to axe 60 additional head office roles while closing 19 stores.",
+  "by": "model",
+  "tries": [
+   {
+    "headline": "David Jones to cut 1,500 staff as store closures loom",
+    "refused": [],
+    "standfirst": "The retailer plans to axe 60 additional head office roles while closing 19 stores.",
+    "standfirst_refused": []
+   }
+  ]
+ },
+ "cb3af5dc3608": {
+  "company": "Canva",
+  "month": "2026-11",
+  "headline": "Canva to cut more than 1000 jobs in ‘hardest moment’ of its history",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "The Age",
+  "tries": [
+   {
+    "headline": "Canva to cut or relocate more than 1,200 jobs in major restructure",
+    "refused": [
+     "the job figure should be 1,000",
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "The company describes the move as its hardest moment in history, affecting about 22 per cent of the workforce.",
+    "standfirst_refused": [
+     "the reports do not support the words \"describes\", \"cent\"",
+     "the reports only use 'moment' in quote marks, as someone's claim; keep the quote marks or leave it out"
+    ]
+   },
+   {
+    "headline": "Canva to cut or relocate more than 1,200 jobs in major restructure",
+    "refused": [
+     "the job figure should be 1,000",
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "The restructuring affects about 22% of the workforce as the company faces its hardest moment in history.",
+    "standfirst_refused": [
+     "the reports only use 'moment' in quote marks, as someone's claim; keep the quote marks or leave it out"
+    ]
+   }
+  ]
+ },
+ "df640d209d01": {
+  "company": "KPMG",
+  "month": "2026-11",
+  "headline": "KPMG cuts 230 Australia roles as government ban continues",
+  "standfirst": "The firm also plans to axe 20 partners while other reports suggest hundreds more roles could be lost.",
+  "by": "model",
+  "tries": [
+   {
+    "headline": "KPMG cuts 230 jobs as scandal fallout hits consulting",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "The firm also plans to axe 20 partners while other reports suggest hundreds more roles could be lost.",
+    "standfirst_refused": []
+   },
+   {
+    "headline": "KPMG cuts 230 Australia roles as government ban continues",
+    "refused": [],
+    "standfirst": "The firm also plans to axe up to 400 more positions following the whistleblower scandal.",
+    "standfirst_refused": []
+   }
+  ]
+ },
+ "f8e8a5477bab": {
+  "company": "PwC",
+  "month": "2026-10",
+  "headline": "PwC confirms redundancies in Data and AI team and Scyne",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "PwC confirms redundancies in Data and AI team and Scyne",
+    "refused": []
+   }
+  ]
+ },
+ "776511f36538": {
+  "company": "ING Australia",
+  "month": "2026-10",
+  "headline": "ING Australia part of global wholesale bank restructure affecting 400 roles",
+  "standfirst": "The bank says speculation on staff impact is 'premature'.",
+  "by": "model",
+  "tries": [
+   {
+    "headline": "ING Australia part of global wholesale bank restructure affecting 400 roles",
+    "refused": [],
+    "standfirst": "The bank confirmed the cuts follow a profit miss, though it says speculation on local staff impact is premature.",
+    "standfirst_refused": [
+     "the reports do not support the words \"though\", \"local\"",
+     "the reports only use 'premature' in quote marks, as someone's claim; keep the quote marks or leave it out",
+     "the reports do not use the word \"confirmed\""
+    ]
+   },
+   {
+    "headline": "ING Australia wholesale bank part of global 400 role cuts",
+    "refused": [],
+    "standfirst": "The bank says speculation on staff impact is 'premature'.",
+    "standfirst_refused": []
+   }
+  ]
+ },
+ "a392b39db3b1": {
+  "company": "AMP",
+  "month": "2026-10",
+  "headline": "AMP takeover talks build as bank considers restructure",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "The Australian",
+  "tries": [
+   {
+    "headline": "AMP takeover talks build as bank considers restructure",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "AMP takeover talks build as bank considers restructure",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   }
+  ]
+ },
+ "590450caad24": {
+  "company": "EnergyAustralia",
+  "month": "2026-10",
+  "headline": "EnergyAustralia to cut 150 roles in cost-driven restructure",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "HRD Australia",
+  "tries": [
+   {
+    "headline": "EnergyAustralia to cut 150 roles in cost-driven restructure",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "Reports indicate about 200 staff may leave in the proposed job cuts.",
+    "standfirst_refused": []
+   },
+   {
+    "headline": "EnergyAustralia to cut 150 roles in proposed restructure",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "Reports indicate about 200 staff may be told they face leaving in the cost-driven changes.",
+    "standfirst_refused": [
+     "the reports do not support the word \"changes\""
+    ]
+   },
+   {
+    "headline": "EnergyAustralia to cut 150 roles amid cost-driven restructure",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "Reports indicate that about 200 staff may leave as the company considers the job cuts.",
+    "standfirst_refused": [
+     "the reports do not support the word \"considers\""
+    ]
+   }
+  ]
+ },
+ "716ecd9f90cc": {
+  "company": "Macquarie",
+  "month": "2026-10",
+  "headline": "Macquarie Oil Traders Leave as Bank Restructures Commodity Units",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "Bloomberg",
+  "tries": [
+   {
+    "headline": "Macquarie Oil Traders leave as bank restructures commodity units",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Macquarie Oil Traders leave as bank restructures commodity units",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   }
+  ]
+ },
+ "13dec0fa21aa": {
+  "company": "South32",
+  "month": "2026-10",
+  "headline": "South32 faces flooding impacts and high costs",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "South32 faces flooding impacts and high costs",
+    "refused": []
+   }
+  ]
+ },
+ "cd3bc4df03aa": {
+  "company": "Charles Sturt University",
+  "month": "2026-10",
+  "headline": "Charles Sturt University slashes 100 jobs amid $35m shortfall",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Charles Sturt University slashes 100 jobs amid $35m shortfall",
+    "refused": []
+   }
+  ]
+ },
+ "5900d4b89aef": {
+  "company": "Bunnings",
+  "month": "2026-12",
+  "headline": "Bunnings to cut about 230 tech roles and handover to TCS",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Bunnings to cut about 230 tech roles and handover to TCS",
+    "refused": []
+   }
+  ]
+ },
+ "c11af931926f": {
+  "company": "Salesforce",
+  "month": "2026-12",
+  "headline": "Salesforce redundancies in Sydney from 31 January are unconfirmed",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "The Aussie Corporate",
+  "tries": [
+   {
+    "headline": "Salesforce redundancies in Sydney from 31 January are unconfirmed",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Salesforce Sydney redundancies from 31 January are unconfirmed",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
    }
   ]
  }

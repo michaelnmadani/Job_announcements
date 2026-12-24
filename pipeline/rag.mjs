@@ -87,14 +87,15 @@ if (want('answers') || steps.includes('pending')) {
   };
   let n = 0;
   try {
-    for (const j of todo) {
-      if (Date.now() > end) { console.log(`out of time; ${todo.length - n} left for the next run`); break; }
+    const line = todo.slice(), worker = async () => { for (let j; Date.now() < end && (j = line.shift());) {
       let a, v, tries = 0;
       for (const temp of [0.1, 0.5]) { a = await ask(j.p, temp); v = verify(a.text, j.r.hits, index.names, j.q); tries++; if (v.every(x => x.ok)) break; }
       store[j.key] = { q: j.q, raw: a.text, in: a.in, out: a.out, ms: a.ms, tries };
       console.log(`${String(++n).padStart(3)} ${(a.ms / 1000).toFixed(0)}s ${j.q}\n      ${v.map(x => (x.ok ? '' : `[REFUSED: ${x.why}] `) + x.text).join('\n      ')}`);
       if (n % 5 === 0) save(STORE, store);
-    }
+    } };
+    await Promise.all(Array.from({ length: +(process.env.MODEL_SLOTS || 4) }, worker));
+    if (line.length) console.log(`out of time; ${line.length} left for the next run`);
   } finally {
     save(STORE, Object.fromEntries(jobs.filter(j => store[j.key]).map(j => [j.key, store[j.key]])));
   }

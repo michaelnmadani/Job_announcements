@@ -8,6 +8,7 @@ import hashlib
 import sys
 import time
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor, as_completed
 
 import local_llm
 from build_events import job_figures
@@ -15,6 +16,7 @@ from common import CONFIG, DATA, RAW, load_json, save_json
 from grounding import check, copied, tokens
 
 STORE = RAW / "headlines.json"      # everything written so far, with its tries
+SPIKED = load_json(CONFIG / "spiked.json")["headlines"]
 VERSION = 1                         # raise this to have every headline written again
 MIN_REPORTS = 3                     # fewer different reports than this and there is nothing to add in a second sentence
 SYSTEM = """You are a careful sub-editor on an Australian newspaper that covers jobs. You are given press headlines that all report on one employer. Write one new headline{also}.
@@ -61,6 +63,12 @@ def context(e):
     return [s["title"] for s in reps], extra
 
 
+def alike(a, b):
+    """The same words but for one swap, in the order given or not."""
+    a, b = set(a.lower().split()), set(b.lower().split())
+    return len(a & b) / len(a | b) >= 0.75
+
+
 def refuse(h, e, names):
     titles, extra = context(e)
     why = check(h, titles, names, e["jobs"], extra)
@@ -68,6 +76,8 @@ def refuse(h, e, names):
         why.append("the headline must name the employer")
     if copied(h, titles):
         why.append("it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb")
+    if any(alike(h, s) for s in SPIKED):
+        why.append("an editor turned this wording down; write it another way")
     if len(h.split()) > 14:
         why.append("the headline is too long")
     return why
@@ -98,7 +108,7 @@ def write(url, e, names):
             head = h
         if s and not why2 and stand is None:
             stand = s
-        if head and (stand or not long):
+        if head and (stand or not long or n):     # one extra try for a standfirst, no more
             break
         if len(titles) == 1 and n == 1 or any(t["headline"] == h for t in tries[:-1]) and not head:
             break       # one report leaves little to say in other words, and a repeat will only repeat again
@@ -133,24 +143,29 @@ def run(limit=None, minutes=25):
             print(f"withdrawn: {old['headline']} ({'; '.join(why)})")
             del store[key(e)]
     todo = [e for e in reversed(events) if key(e) not in store][:limit]
+    pool = None
     print(f"headlines: {len(events) - len(todo)} up to date, {len(todo)} to write")
     try:
         if todo and minutes:
             end = time.time() + minutes * 60
+            pool = ThreadPoolExecutor(local_llm.SLOTS)
             with local_llm.server() as url:
-                for n, e in enumerate(todo, 1):
-                    if time.time() > end:
-                        print(f"out of time; {len(todo) - n + 1} left for the next run")
-                        break
-                    r = store[key(e)] = {"company": e["company"], "month": e["month"], **write(url, e, names(e))}
+                work = {pool.submit(lambda e: write(url, e, names(e)) if time.time() < end else None, e): e for e in todo}
+                for n, job in enumerate(as_completed(work), 1):
+                    e, r = work[job], job.result()
+                    if not r:       # out of time; it waits for the next run
+                        continue
+                    store[key(e)] = {"company": e["company"], "month": e["month"], **r}
                     print(f"{n:3} {e['month']} [{r['by']}, {len(r['tries'])}] {r['headline']}" + (f"\n      {r['standfirst']}" if r["standfirst"] else ""), flush=True)
-                    if n % 10 == 0:
+                    if n % 5 == 0:
                         save_json(STORE, store)
     finally:
+        if pool:
+            pool.shutdown(wait=False, cancel_futures=True)
         live = {key(e) for e in events}
         save_json(STORE, {k: v for k, v in store.items() if k in live})
         by = publish(events, store)
-        print(f"printed: {by['model']} by the model, {by['outlet']} from an outlet")
+        print(f"printed: {by['model']} by the model, {by['outlet']} from an outlet, {sum(key(e) not in store for e in events)} still to write")
 
 
 if __name__ == "__main__":

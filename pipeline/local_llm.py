@@ -20,6 +20,7 @@ REPO, DIGEST = "ai/qwen3.5", "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9
 IMAGE = "docker/model-runner@sha256:7414b4398da49a96ce431db3b6fb306b53e2906ef720cb2e29258c74fb4dca0f"
 CACHE = Path(os.environ.get("MODEL_DIR", Path.home() / ".cache" / "jobs-paper"))
 PORT = 8181
+SLOTS = int(os.environ.get("MODEL_SLOTS", "4"))   # requests answered together: writing is limited by memory speed, so four cost little more than one
 
 
 def fetch_blob(repo, digest, out):
@@ -66,7 +67,7 @@ def server():
     box = subprocess.run(
         ["docker", "run", "-d", "--rm", "-p", f"127.0.0.1:{PORT}:{PORT}", "-v", f"{gguf.parent}:/models:ro",
          "-w", "/app", "--entrypoint", "/app/llama-server", IMAGE, "-m", f"/models/{gguf.name}", "--host", "0.0.0.0",
-         "--port", str(PORT), "-c", "8192", "-np", "1", "-t", str(os.cpu_count() or 4), "--jinja", "-ngl", "0"],
+         "--port", str(PORT), "-c", str(4096 * SLOTS), "-np", str(SLOTS), "-t", str(os.cpu_count() or 4), "--jinja", "-ngl", "0"],
         check=True, capture_output=True, text=True).stdout.strip()
     try:
         for _ in range(180):

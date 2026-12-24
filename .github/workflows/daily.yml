@@ -31,9 +31,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - uses: actions/cache@v4       # the local model, 5.7 GB, downloaded from Docker Hub once
+      - uses: actions/cache/restore@v4       # the local model, 5.7 GB, downloaded from Docker Hub once
+        id: model
         with:
-          path: ~/.cache/jobs-paper
+          path: ~/.cache/jobs-paper/*.gguf
           key: qwen3.5-9b-q4-03b74727a860
       - name: Collect and process
         id: run
@@ -42,6 +43,12 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # optional: enables written summaries
           MODEL_MINUTES: ${{ github.event_name == 'push' && '10' || '40' }}   # a code change should go live quickly
         run: python pipeline/run.py
+      - uses: actions/cache/save@v4          # saved here, so that a source that is down does not cost another download
+        if: steps.model.outputs.cache-hit != 'true'
+        continue-on-error: true
+        with:
+          path: ~/.cache/jobs-paper/*.gguf
+          key: qwen3.5-9b-q4-03b74727a860
       - name: Commit updated data
         run: |
           git config user.name "github-actions[bot]"
