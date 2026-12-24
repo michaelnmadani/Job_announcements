@@ -114,10 +114,17 @@ async function written(q) {
 }
 const chips = u => [...u.employers.map(c => ['employer', c]), u.month && ['month', monthName(u.month)], u.year && ['year', u.year], u.industry && ['industry', DESK[u.industry]], ...u.themes.map(t => ['theme', t]), u.wantsTotal && ['wants', 'a total or ranking'], u.wantsStats && !u.employers.length && ['wants', 'hiring and pay figures']].filter(Boolean).map(([k, v]) => `${k} <b>${esc(v)}</b>`).join('  ');
 /* Evidence: with an answer, mark the figures and names it used; without one, mark the reader's own words. */
+const rxEsc = x => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const mark = (t, q, say) => {
-  const said = say.join(' ').replace(/\[\d+\]/g, ''), nums = new Set((said.match(/\d[\d,.]*\d%?|\d%?/g) || []).filter(n => !/^20\d\d$/.test(n))), names = (said.match(/\b[A-Z][\w&’'-]+/g) || []).filter(w => index.names.some(([a]) => a.split(' ').includes(w)));
-  const want = new Set(say.length ? [] : words(q).filter(w => !['cut', 'redund', 'work', 'staff'].includes(w))), keep = new Set(names);
-  return esc(t).split(/(&\w+;|[\p{L}\p{N}][\p{L}\p{N},.’'-]*%?)/u).map((w, i) => { const x = w.replace(/[.,]+$/, ''); return i % 2 && !w.startsWith('&') && (nums.has(x) || keep.has(x) || want.has(words(x)[0])) ? `<mark>${x}</mark>${w.slice(x.length)}` : w; }).join('');
+  if (!say.length) {
+    const want = new Set(words(q).filter(w => !['cut', 'redund', 'work', 'staff'].includes(w)));
+    return esc(t).split(/(&\w+;|[\p{L}\p{N}][\p{L}\p{N},.’'-]*%?)/u).map((w, i) => { const x = w.replace(/[.,]+$/, ''); return i % 2 && !w.startsWith('&') && want.has(words(x)[0]) ? `<mark>${x}</mark>${w.slice(x.length)}` : w; }).join('');
+  }
+  const said = say.join(' ').replace(/\[\d+\]/g, ''), nums = [...new Set((said.match(/\d[\d,.]*\d%?|\d%?/g) || []).filter(n => !/^20\d\d$/.test(n)))];
+  let rest = said; const who = new Set();      // whole names only, longest first, so "University" alone is never marked
+  for (const [a, c] of index.names) { const rx = new RegExp(`(?<![\\w-])${rxEsc(a)}(?![\\w-])${/^(Seven|Nine)$/.test(a) ? '(?! [a-z])' : ''}`, 'g'); if (rx.test(rest)) { who.add(c); rest = rest.replace(rx, ' '); } }
+  const names = index.names.filter(([, c]) => who.has(c)).map(([a]) => rxEsc(a)), any = [...names.map(a => `(?<![\\w-])${a}(?![\\w-])`), ...nums.map(n => `(?<![\\d.,])${rxEsc(n)}(?![\\d%]|[.,]\\d)`)];
+  return any.length ? t.split(new RegExp(`(${any.join('|')})`)).map((x, i) => i % 2 ? `<mark>${esc(x)}</mark>` : esc(x)).join('') : esc(t);
 };
 const card = (c, n, q, say, spare) => { const t = c.event ? `<a href="#/story/${c.event}">${esc(c.title)}</a>` : esc(c.title); return `<article class="card${spare ? ' spare' : ''}" id="s${n}"><h3><i>${n}</i><span>${t}</span></h3><p>${spare ? esc(c.text) : mark(c.text, q, say)}</p><div class="u">${spare ? 'Read by the model, not used in the answer. ' : ''}${c.event ? `<a href="#/story/${c.event}">Open the story</a>` : c.kind === 'round-up' ? 'Round-up: totals added by code, not by a language model.' : 'Official statistics, Australian Bureau of Statistics.'}</div></article>`; };
 const cited = say => say.map(s => `<p>${esc(s.text).replace(/\s*((?:\[\d+\]\s*)+)([.!?])?/g, (_, c, dot) => (dot || '') + c.replace(/\[(\d+)\]\s*/g, ' <button class="cite" type="button" data-n="$1" aria-label="Source $1">$1</button>'))}</p>`).join('');
@@ -185,7 +192,7 @@ function own(q, r) {
 /* ── how it is made ─────────────────────────────────────────────────────────────────────────── */
 function how() {
   const pc = x => Math.round(100 * x) + '%', c = corpus, last = score.rows.at(-1), wait = Object.values(H.items).filter(h => h.waiting).length;
-  page.innerHTML = `<div class="how"><h1>How this paper is made</h1><p>No journalist works here. Each morning a script collects reports about job cuts, groups them into announcements, and hands them to an open language model that runs inside the project’s own daily build. No text is sent to an AI company.</p>
+  page.innerHTML = `<div class="how"><h1>How this paper is made</h1><p>No journalist works here. Each morning a script collects reports about job cuts, groups them into announcements, and hands them to an open language model that runs inside the project’s own daily build. The headlines and answers are written without sending anything to an AI company.</p>
     <video controls playsinline preload="metadata" poster="how.jpg" src="how.mp4"></video>
     <h2>The headlines</h2><p>${esc(H.model)} has written ${fmt(H.written)} of the ${fmt(H.written + H.outlet)} headlines. It sees only the headlines other outlets ran, because full articles are not in the database. Before one is printed, code checks that every number and every word of substance comes from those reports, that “may” has not become “will”, and that it is not a copy. It gets three tries. If none passes, the paper prints an outlet’s own headline and says whose it is.${wait ? ` ${plural(wait, 'story')} still ${wait === 1 ? 'waits' : 'wait'} for the model.` : ''}</p>
     <h2>The search desk</h2><p>${fmt(c.collected)} collected articles led to ${fmt(c.relevant)} relevant reports and ${fmt(c.announcements)} announcements. Those become ${fmt(c.chunks.length)} short passages, including round-ups whose totals are added by code. Your question is compared with all of them twice, by meaning and by words, inside your browser. ${esc(answers.model)} wrote answers ahead of time for ${answers.answers.length} likely questions. For any other question you get the matching passages, and you can connect a model on your own computer to write the answer.</p>

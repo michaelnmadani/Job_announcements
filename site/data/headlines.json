@@ -1,7 +1,7 @@
 {
  "model": "Qwen 3.5 9B",
- "written": 27,
- "outlet": 201,
+ "written": 29,
+ "outlet": 199,
  "items": {
   "6b0c1192d2": {
    "headline": "At least 300 jobs cut at SA mining operations linked to GFG Alliance",
@@ -1278,11 +1278,12 @@
    "waiting": true
   },
   "4c6396d831": {
+   "company": "Kmart",
+   "month": "2026-09",
    "headline": "Kmart celebrates AI, axes staff",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "news.com.au",
-   "waiting": true
+   "outlet": "news.com.au"
   },
   "c25324af33": {
    "headline": "Westpac Axes 140 More Roles as Australia Bank Job Cuts Intensify",
@@ -1292,11 +1293,11 @@
    "waiting": true
   },
   "36f770c346": {
-   "headline": "BHP to cut about 300 jobs in Western Australia",
+   "company": "BHP",
+   "month": "2026-10",
+   "headline": "BHP to cut about 300 Pilbara iron ore jobs",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "HRD Australia",
-   "waiting": true
+   "by": "model"
   },
   "4095c85c53": {
    "company": "Charles Sturt University",
@@ -1313,11 +1314,11 @@
    "by": "model"
   },
   "b55e2d0cc9": {
-   "headline": "National Australia Bank to cut 2,500 jobs in cost overhaul as credit growth slows",
+   "company": "NAB",
+   "month": "2026-10",
+   "headline": "NAB to cut up to 2,500 jobs in cost overhaul",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "Reuters",
-   "waiting": true
+   "by": "model"
   },
   "907f53d637": {
    "company": "Macquarie",
@@ -1492,7 +1493,7 @@
   "8ffaae123b": {
    "company": "Services Australia",
    "month": "2026-11",
-   "headline": "Services Australia move affects David Jones staff not Bunnings workers",
+   "headline": "Services Australia move for axed David Jones staff while others ignored",
    "standfirst": null,
    "by": "model"
   },
@@ -1558,7 +1559,7 @@
   "2e1e3a39a5": {
    "company": "Bunnings",
    "month": "2026-12",
-   "headline": "Bunnings to cut about 230 tech roles and handover to TCS",
+   "headline": "Bunnings cuts about 230 tech jobs with handover to TCS",
    "standfirst": null,
    "by": "model"
   },

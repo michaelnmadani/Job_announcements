@@ -179,6 +179,8 @@ export function verify(answer, hits, names, question = '') {
         || c.text.split(/[;.](?=\s|$)|", "/).some(cl => figures(cl).has(n) && who.some(w => aliases(w[1]).some(a => flat(cl).includes(a)))) || (figures(c.text.split(': ')[1] || '').has(n) && !c.company));
       if (!near) { why.push(`the source does not give ${n.toLocaleString('en-AU')} to ${who.map(w => w[0]).join(' or ')}`); break; }
     }
+    const share = bare.match(/\b(?:primarily|mainly|mostly|largely|chiefly|predominantly|majority|nearly all|almost all|half)\b/i);
+    if (share && !low.includes(share[0].toLowerCase())) why.push(`"${share[0].toLowerCase()}" is not in the source`);
     // "No figure was reported" has to hold for everything on file about that employer, unless the sentence is about one month.
     if (DENIES.test(bare)) {
       const known = who.filter(([, c]) => names.counted?.has(c) && (!MONTH.test(bare + ' ' + question) || src.some(s => s.company === c && s.kind === 'announcement' && s.jobs)));

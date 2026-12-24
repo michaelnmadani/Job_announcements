@@ -110,5 +110,29 @@
   "out": 110,
   "ms": 123849,
   "tries": 1
+ },
+ "a92e9ac6c9ce3d": {
+  "q": "Rank employers by jobs cut",
+  "raw": "The top employers by total job cuts from January 2025 to December 2026 are ANZ with 3,500, NAB with 3,070, and Westpac with 1,974 [1]. Other significant cutters include MA Services Group with 1,700, Tomago Aluminium with 1,500, and David Jones with 1,500 [1].",
+  "in": 1342,
+  "out": 96,
+  "ms": 144308,
+  "tries": 1
+ },
+ "0b672afe9de904": {
+  "q": "What did ANZ announce in August 2025?",
+  "raw": "ANZ announced plans to cut about 3,500 jobs in August 2025 due to a restructure involving AI and automation [1][2][3][4]. The cuts were primarily located in VIC and SA, with reports also mentioning potential pay cuts and a demand for staff to return to the office [1].",
+  "in": 1018,
+  "out": 70,
+  "ms": 249463,
+  "tries": 1
+ },
+ "2cafa3880f9617": {
+  "q": "NAB redundancies October 2026",
+  "raw": "NAB announced plans to cut 2,500 jobs in October 2026 as part of a major restructuring [2]. This figure was reported by multiple outlets including the Australian Financial Review and The Australian on 20 October 2026 [2]. A later report noted that 1,500 staff were forced to fight over almost 400 redeployed roles in the redundancy wave by 7 December 2026 [1].",
+  "in": 1145,
+  "out": 100,
+  "ms": 230440,
+  "tries": 1
  }
 }

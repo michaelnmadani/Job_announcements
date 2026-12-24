@@ -5,6 +5,7 @@ Every headline must pass grounding.check() against the reports it came from. Aft
 tries the paper prints the best original headline instead, credited to its publisher.
 """
 import hashlib
+import re
 import sys
 import time
 from collections import Counter
@@ -16,6 +17,7 @@ from common import CONFIG, DATA, RAW, load_json, save_json
 from grounding import check, copied, tokens
 
 STORE = RAW / "headlines.json"      # everything written so far, with its tries
+JOBS = re.compile(r"\b(jobs?|roles?|positions?|staff|workers?|employees|people|pilots?|redundan\w+|lay-?offs?|laid|cut(s|ting)?|ax(e|es|ed|ing)|sack\w*|slash\w*|shed\w*|clos(e|es|ed|ing|ure|ures)|shut\w*|collaps\w+|administration|liquidat\w+|restructur\w+|offshor\w+|outsourc\w+|hir(e|es|ing)|workforce|headcount)\b", re.I)
 SPIKED = load_json(CONFIG / "spiked.json")["headlines"]
 VERSION = 1                         # raise this to have every headline written again
 MIN_REPORTS = 3                     # fewer different reports than this and there is nothing to add in a second sentence
@@ -76,6 +78,8 @@ def refuse(h, e, names):
         why.append("the headline must name the employer")
     if copied(h, titles):
         why.append("it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb")
+    if not JOBS.search(h) and all(JOBS.search(x["title"]) for x in e["sources"]):
+        why.append("say what is happening to jobs")
     if any(alike(h, s) for s in SPIKED):
         why.append("an editor turned this wording down; write it another way")
     if len(h.split()) > 14:
