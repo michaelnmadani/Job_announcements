@@ -180,6 +180,28 @@
    }
   ]
  },
+ "52d726be0575": {
+  "company": "ANZ",
+  "month": "2026-12",
+  "headline": "ANZ office days rise to three or four full days a week from April 2027, after job cuts and restructures",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "The Aussie Corporate",
+  "tries": [
+   {
+    "headline": "ANZ office days rise to three or four from April 2027",
+    "refused": [
+     "say what is happening to jobs"
+    ]
+   },
+   {
+    "headline": "ANZ office days rise to three or four full days a week",
+    "refused": [
+     "say what is happening to jobs"
+    ]
+   }
+  ]
+ },
  "b70b3fa0365d": {
   "company": "AMP",
   "month": "2026-12",
@@ -558,6 +580,28 @@
    }
   ]
  },
+ "c11af931926f": {
+  "company": "Salesforce",
+  "month": "2026-12",
+  "headline": "Salesforce redundancies in Sydney from 31 January are unconfirmed",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "The Aussie Corporate",
+  "tries": [
+   {
+    "headline": "Salesforce redundancies in Sydney from 31 January are unconfirmed",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Salesforce Sydney redundancies from 31 January are unconfirmed",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   }
+  ]
+ },
  "495321ac2024": {
   "company": "Qantas",
   "month": "2026-11",
@@ -800,6 +844,25 @@
    }
   ]
  },
+ "13dec0fa21aa": {
+  "company": "South32",
+  "month": "2026-10",
+  "headline": "South32 faces GEMCO redundancies due to flooding and high costs",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "South32 faces flooding impacts and high costs",
+    "refused": [
+     "say what is happening to jobs"
+    ]
+   },
+   {
+    "headline": "South32 faces GEMCO redundancies due to flooding and high costs",
+    "refused": []
+   }
+  ]
+ },
  "cd3bc4df03aa": {
   "company": "Charles Sturt University",
   "month": "2026-10",
@@ -810,28 +873,6 @@
    {
     "headline": "Charles Sturt University slashes 100 jobs amid $35m shortfall",
     "refused": []
-   }
-  ]
- },
- "c11af931926f": {
-  "company": "Salesforce",
-  "month": "2026-12",
-  "headline": "Salesforce redundancies in Sydney from 31 January are unconfirmed",
-  "standfirst": null,
-  "by": "outlet",
-  "outlet": "The Aussie Corporate",
-  "tries": [
-   {
-    "headline": "Salesforce redundancies in Sydney from 31 January are unconfirmed",
-    "refused": [
-     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
-    ]
-   },
-   {
-    "headline": "Salesforce Sydney redundancies from 31 January are unconfirmed",
-    "refused": [
-     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
-    ]
    }
   ]
  },
@@ -851,61 +892,6 @@
    {
     "headline": "Bunnings cuts about 230 tech jobs with handover to TCS",
     "refused": []
-   }
-  ]
- },
- "14f321820fa1": {
-  "company": "BHP",
-  "month": "2026-10",
-  "headline": "BHP to cut about 300 Pilbara iron ore jobs",
-  "standfirst": null,
-  "by": "model",
-  "tries": [
-   {
-    "headline": "BHP cuts 300 Pilbara jobs as costs surge",
-    "refused": [
-     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
-    ],
-    "standfirst": "White collar job cuts could reach 30% in some teams while unions criticise the timing.",
-    "standfirst_refused": [
-     "the reports do not support the word \"timing\""
-    ]
-   },
-   {
-    "headline": "BHP to cut about 300 Pilbara iron ore jobs",
-    "refused": [],
-    "standfirst": "The move involves white collar roles in some teams where reductions could reach 30%.",
-    "standfirst_refused": [
-     "the reports do not support the word \"reductions\""
-    ]
-   }
-  ]
- },
- "91ec8c2a9f2b": {
-  "company": "NAB",
-  "month": "2026-10",
-  "headline": "NAB to cut up to 2,500 jobs in cost overhaul",
-  "standfirst": null,
-  "by": "model",
-  "tries": [
-   {
-    "headline": "NAB to cut up to 2,500 jobs in corporate overhaul",
-    "refused": [
-     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
-    ],
-    "standfirst": "The bank states the moves are not about AI and will use fewer consultants and contractors.",
-    "standfirst_refused": [
-     "the reports do not support the word \"states\""
-    ]
-   },
-   {
-    "headline": "NAB to cut up to 2,500 jobs in cost overhaul",
-    "refused": [],
-    "standfirst": "The bank says the changes are not about artificial intelligence but involve using fewer consultants.",
-    "standfirst_refused": [
-     "the reports do not support the word \"using\"",
-     "the reports only use 'changes' in quote marks, as someone's claim; keep the quote marks or leave it out"
-    ]
    }
   ]
  },
@@ -950,24 +936,30 @@
    }
   ]
  },
- "360d2e6ca439": {
-  "company": "La Trobe University",
-  "month": "2026-09",
-  "headline": "La Trobe University announces voluntary redundancies",
+ "91ec8c2a9f2b": {
+  "company": "NAB",
+  "month": "2026-10",
+  "headline": "NAB to cut up to 2,500 jobs in cost overhaul",
   "standfirst": null,
-  "by": "outlet",
-  "outlet": "The Aussie Corporate",
+  "by": "model",
   "tries": [
    {
-    "headline": "La Trobe University announces voluntary redundancies",
+    "headline": "NAB to cut up to 2,500 jobs in corporate overhaul",
     "refused": [
      "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "The bank states the moves are not about AI and will use fewer consultants and contractors.",
+    "standfirst_refused": [
+     "the reports do not support the word \"states\""
     ]
    },
    {
-    "headline": "La Trobe University announces voluntary redundancies",
-    "refused": [
-     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    "headline": "NAB to cut up to 2,500 jobs in cost overhaul",
+    "refused": [],
+    "standfirst": "The bank says the changes are not about artificial intelligence but involve using fewer consultants.",
+    "standfirst_refused": [
+     "the reports do not support the word \"using\"",
+     "the reports only use 'changes' in quote marks, as someone's claim; keep the quote marks or leave it out"
     ]
    }
   ]
@@ -1002,6 +994,55 @@
     "refused": [],
     "standfirst": "The cuts affect Risk, Institutional Banking and Finance teams and are not AI-driven according to a spokesperson.",
     "standfirst_refused": []
+   }
+  ]
+ },
+ "14f321820fa1": {
+  "company": "BHP",
+  "month": "2026-10",
+  "headline": "BHP to cut about 300 Pilbara iron ore jobs",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "BHP cuts 300 Pilbara jobs as costs surge",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "White collar job cuts could reach 30% in some teams while unions criticise the timing.",
+    "standfirst_refused": [
+     "the reports do not support the word \"timing\""
+    ]
+   },
+   {
+    "headline": "BHP to cut about 300 Pilbara iron ore jobs",
+    "refused": [],
+    "standfirst": "The move involves white collar roles in some teams where reductions could reach 30%.",
+    "standfirst_refused": [
+     "the reports do not support the word \"reductions\""
+    ]
+   }
+  ]
+ },
+ "360d2e6ca439": {
+  "company": "La Trobe University",
+  "month": "2026-09",
+  "headline": "La Trobe University announces voluntary redundancies",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "The Aussie Corporate",
+  "tries": [
+   {
+    "headline": "La Trobe University announces voluntary redundancies",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "La Trobe University announces voluntary redundancies",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
    }
   ]
  },
@@ -1292,47 +1333,6 @@
     "headline": "Valuer Herron Todd White to cut 40 roles as it consolidates operations",
     "refused": [
      "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
-    ]
-   }
-  ]
- },
- "13dec0fa21aa": {
-  "company": "South32",
-  "month": "2026-10",
-  "headline": "South32 faces GEMCO redundancies due to flooding and high costs",
-  "standfirst": null,
-  "by": "model",
-  "tries": [
-   {
-    "headline": "South32 faces flooding impacts and high costs",
-    "refused": [
-     "say what is happening to jobs"
-    ]
-   },
-   {
-    "headline": "South32 faces GEMCO redundancies due to flooding and high costs",
-    "refused": []
-   }
-  ]
- },
- "52d726be0575": {
-  "company": "ANZ",
-  "month": "2026-12",
-  "headline": "ANZ office days rise to three or four full days a week from April 2027, after job cuts and restructures",
-  "standfirst": null,
-  "by": "outlet",
-  "outlet": "The Aussie Corporate",
-  "tries": [
-   {
-    "headline": "ANZ office days rise to three or four from April 2027",
-    "refused": [
-     "say what is happening to jobs"
-    ]
-   },
-   {
-    "headline": "ANZ office days rise to three or four full days a week",
-    "refused": [
-     "say what is happening to jobs"
     ]
    }
   ]

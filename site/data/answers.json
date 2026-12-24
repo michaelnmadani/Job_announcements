@@ -1,6 +1,6 @@
 {
  "model": "Qwen 3.5 9B",
- "sentences": 39,
+ "sentences": 68,
  "refused": 2,
  "answers": [
   {
@@ -516,6 +516,413 @@
    "in": 1145,
    "out": 100,
    "ms": 230440
+  },
+  {
+   "q": "Is the fashion chain Cue closing?",
+   "show": false,
+   "say": [
+    {
+     "text": "Yes, the fashion chain Cue is closing with approximately 350 jobs to go [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "This closure is part of a broader trend of store closures linked to business shutdowns reported between January 2025 and December 2026 [2].",
+     "cites": [
+      2
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "a:c8089cd075",
+    "t:Closure"
+   ],
+   "in": 592,
+   "out": 55,
+   "ms": 72534
+  },
+  {
+   "q": "What happened to the Nike shops in Sydney?",
+   "show": false,
+   "say": [
+    {
+     "text": "Seven Nike-branded stores in Sydney closed after the franchisee that ran them collapsed, resulting in more than 100 staff losing their jobs [2].",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "text": "This event occurred in September 2025 and involved the termination of about 100 jobs [2].",
+     "cites": [
+      2
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "i:retail",
+    "a:6d4ff14fc2",
+    "a:82da712877",
+    "a:1c9fe7e44b",
+    "a:c8089cd075"
+   ],
+   "in": 1026,
+   "out": 57,
+   "ms": 81446
+  },
+  {
+   "q": "Has the CSIRO been losing scientists?",
+   "show": false,
+   "say": [
+    {
+     "text": "Yes, the CSIRO has been losing scientists, with announcements totaling 450 jobs across the period from January 2025 to December 2026 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Specific cuts included about 350 jobs in November 2025 and about 100 jobs in May 2026, driven by themes of cost cutting and rising science costs [3][2].",
+     "cites": [
+      3,
+      2
+     ]
+    },
+    {
+     "text": "No specific job figure was reported for January 2026 or March 2026 [4][5].",
+     "cites": [
+      4,
+      5
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "c:CSIRO",
+    "a:d6f6737343",
+    "a:878e2c37aa",
+    "a:b359343cd8",
+    "a:a055ac6e80"
+   ],
+   "in": 1018,
+   "out": 110,
+   "ms": 116225
+  },
+  {
+   "q": "Which miners have shed workers?",
+   "show": false,
+   "say": [
+    {
+     "text": "According to the report covering January 2025 to December 2026, Tomago Aluminium, BHP, Rio Tinto, Woodside, Santos, Origin Energy, AGL, EnergyAustralia, McGrathNicol, and Fortescue have all announced job cuts [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Specific instances include BHP cutting about 300 jobs in Western Australia in October 2026 [4], while McGrathNicol reported axes on 238 workers in March 2026 [3].",
+     "cites": [
+      4,
+      3
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "i:resources",
+    "a:7255c731c2",
+    "a:01744ae14b",
+    "a:36f770c346",
+    "a:36f770c346:1"
+   ],
+   "in": 976,
+   "out": 110,
+   "ms": 90749
+  },
+  {
+   "q": "Tomago smelter future",
+   "show": false,
+   "say": [
+    {
+     "text": "Tomago Aluminium faces a potential closure that could put about 1,500 jobs on the line [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "This warning was reported in the Newcastle Herald on 27 October 2025 regarding the facility in NSW [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "a:a7d9048a5e"
+   ],
+   "in": 307,
+   "out": 51,
+   "ms": 49169
+  },
+  {
+   "q": "Which retailers collapsed into administration?",
+   "show": false,
+   "say": [
+    {
+     "text": "David Jones entered administration in November 2026, and the Nike store franchisee collapsed in September 2025 [5][3].",
+     "cites": [
+      5,
+      3
+     ]
+    },
+    {
+     "text": "Other employers linked to insolvency in the records include Mosaic Brands, Jeanswest, Barbeques Galore, General Pants Co, and Dashdot [2].",
+     "cites": [
+      2
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "i:retail",
+    "t:Insolvency",
+    "a:6d4ff14fc2",
+    "a:1c9fe7e44b",
+    "a:0ccb4d06ac:3"
+   ],
+   "in": 1290,
+   "out": 65,
+   "ms": 62119
+  },
+  {
+   "q": "What did unions say about bank restructures?",
+   "show": false,
+   "say": [
+    {
+     "text": "The unions described bank restructures as \"horrendous\" and \"totally unacceptable\" while calling for better support for displaced workers [2][4].",
+     "cites": [
+      2,
+      4
+     ]
+    },
+    {
+     "text": "They also criticized the plans as a \"race to the bottom\" regarding AI job losses and disputed the pay deals associated with the cuts [5][3].",
+     "cites": [
+      5,
+      3
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "a:67455fe822",
+    "a:e1e4a78737",
+    "a:6b29b57da7",
+    "a:2e911f407b",
+    "a:c96066c70c"
+   ],
+   "in": 1203,
+   "out": 63,
+   "ms": 59307
+  },
+  {
+   "q": "How much is pay going up in health care?",
+   "show": false,
+   "say": [
+    {
+     "text": "Pay in health care rose 4.9% over the year to the September quarter 2026 [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "s:Q",
+    "s:K",
+    "s:N",
+    "s:O",
+    "s:M"
+   ],
+   "in": 865,
+   "out": 26,
+   "ms": 35301
+  },
+  {
+   "q": "Job vacancies in construction",
+   "show": false,
+   "say": [
+    {
+     "text": "There were 20,000 job vacancies in the construction industry in the September quarter 2026, which was up 2.6% over the year [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Additionally, construction saw a change in vacancies of +2.6% over the year compared to other sectors [3].",
+     "cites": [
+      3
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "s:E",
+    "s:I",
+    "s:vacancies",
+    "i:transport",
+    "s:C"
+   ],
+   "in": 936,
+   "out": 64,
+   "ms": 64199
+  },
+  {
+   "q": "Is mining employment growing?",
+   "show": false,
+   "say": [
+    {
+     "text": "Yes, mining employment is growing, with filled jobs in the sector up 3.1% over the year to the September quarter 2026 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "While there were 5,808 total jobs cut across the mining, energy, and resources industry between January 2025 and December 2026, the overall sector still added jobs [5].",
+     "cites": [
+      5
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "s:B",
+    "s:filled_jobs",
+    "a:92f135e85c",
+    "s:wages",
+    "i:resources"
+   ],
+   "in": 1027,
+   "out": 80,
+   "ms": 85753
+  },
+  {
+   "q": "What were the largest cuts in 2025?",
+   "show": false,
+   "say": [
+    {
+     "text": "The largest single job cut announcement in 2025 was ANZ with 3,500 positions in August 2025 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Other major cuts included MA Services Group with 1,700 in December 2025 and Westpac with 1,500 in May 2025 [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "y:2025",
+    "m:2025-02",
+    "m:2025-04",
+    "m:2025-11",
+    "m:2025-05"
+   ],
+   "in": 1139,
+   "out": 75,
+   "ms": 96959
+  },
+  {
+   "q": "Which month this year was worst for job cuts?",
+   "show": false,
+   "say": [
+    {
+     "text": "November 2026 was the worst month for job cuts with 6,239 positions lost [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "This figure was higher than the next worst month, October 2026, which saw 3,190 cuts [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "y:2026",
+    "a:4db116388d",
+    "a:d58550dd5e:1",
+    "a:c8089cd075",
+    "a:951cde16fc:1"
+   ],
+   "in": 1202,
+   "out": 55,
+   "ms": 65946
+  },
+  {
+   "q": "Barbeques Galore",
+   "show": false,
+   "say": [
+    {
+     "text": "Barbeques Galore is set to close with up to 500 jobs to go after a rescue deal failed [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "The company plans to shut 62 stores, affecting workers in the retail, hospitality, and gaming industries [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "These reports were published in June 2026 following the collapse of the business [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "a:e398d438d7"
+   ],
+   "in": 374,
+   "out": 72,
+   "ms": 70101
+  },
+  {
+   "q": "Did Canva lay people off because of AI?",
+   "show": false,
+   "say": [
+    {
+     "text": "Canva laid off about 1,000 jobs in November 2026 amid themes of AI and automation [5].",
+     "cites": [
+      5
+     ]
+    },
+    {
+     "text": "The company also reported AI-related job cuts in April 2025 [2].",
+     "cites": [
+      2
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "c:Canva",
+    "a:d344720c8b",
+    "a:c9e30e60a5",
+    "a:7a397ab04a",
+    "a:ea0d0e04f3:2"
+   ],
+   "in": 932,
+   "out": 47,
+   "ms": 63507
   }
  ]
 }

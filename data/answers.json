@@ -135,20 +135,20 @@
   "ms": 230440,
   "tries": 1
  },
- "3637272ac16a66": {
+ "9d847b20e67799": {
   "q": "Is the fashion chain Cue closing?",
-  "raw": "Yes, the fashion chain Cue is closing, with reports stating that 350 jobs are to go [1]. This closure is part of a broader trend of store closures linked to job cuts reported between January 2025 and December 2026 [2].",
-  "in": 589,
-  "out": 58,
-  "ms": 57440,
+  "raw": "Yes, the fashion chain Cue is closing with approximately 350 jobs to go [1]. This closure is part of a broader trend of store closures linked to business shutdowns reported between January 2025 and December 2026 [2].",
+  "in": 592,
+  "out": 55,
+  "ms": 72534,
   "tries": 1
  },
- "8a446484991854": {
+ "6a239fb2ab2985": {
   "q": "What happened to the Nike shops in Sydney?",
-  "raw": "Seven Nike-branded stores in Sydney closed after the franchisee that ran them collapsed, resulting in more than 100 staff losing their jobs [2]. This event occurred in September 2025 and involved the termination of over 100 positions [2].",
-  "in": 1023,
+  "raw": "Seven Nike-branded stores in Sydney closed after the franchisee that ran them collapsed, resulting in more than 100 staff losing their jobs [2]. This event occurred in September 2025 and involved the termination of about 100 jobs [2].",
+  "in": 1026,
   "out": 57,
-  "ms": 64094,
+  "ms": 81446,
   "tries": 1
  },
  "a3968518984a9f": {
@@ -183,21 +183,13 @@
   "ms": 62119,
   "tries": 1
  },
- "9d847b20e67799": {
-  "q": "Is the fashion chain Cue closing?",
-  "raw": "Yes, the fashion chain Cue is closing with approximately 350 jobs to go [1]. This closure is part of a broader trend of store closures linked to business shutdowns reported between January 2025 and December 2026 [2].",
-  "in": 592,
-  "out": 55,
-  "ms": 72534,
-  "tries": 1
- },
- "6a239fb2ab2985": {
-  "q": "What happened to the Nike shops in Sydney?",
-  "raw": "Seven Nike-branded stores in Sydney closed after the franchisee that ran them collapsed, resulting in more than 100 staff losing their jobs [2]. This event occurred in September 2025 and involved the termination of about 100 jobs [2].",
-  "in": 1026,
-  "out": 57,
-  "ms": 81446,
-  "tries": 1
+ "335c77a545e6c4": {
+  "q": "What did unions say about bank restructures?",
+  "raw": "The unions described bank restructures as \"horrendous\" and \"totally unacceptable\" while calling for better support for displaced workers [2][4]. They also criticized the plans as a \"race to the bottom\" regarding AI job losses and disputed the pay deals associated with the cuts [5][3].",
+  "in": 1203,
+  "out": 63,
+  "ms": 59307,
+  "tries": 2
  },
  "6c1125d3d37ce5": {
   "q": "How much is pay going up in health care?",
@@ -214,14 +206,6 @@
   "out": 64,
   "ms": 64199,
   "tries": 1
- },
- "335c77a545e6c4": {
-  "q": "What did unions say about bank restructures?",
-  "raw": "The unions described bank restructures as \"horrendous\" and \"totally unacceptable\" while calling for better support for displaced workers [2][4]. They also criticized the plans as a \"race to the bottom\" regarding AI job losses and disputed the pay deals associated with the cuts [5][3].",
-  "in": 1203,
-  "out": 63,
-  "ms": 59307,
-  "tries": 2
  },
  "ae5e3f4686a957": {
   "q": "Is mining employment growing?",
