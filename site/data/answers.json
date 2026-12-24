@@ -1,6 +1,6 @@
 {
  "model": "Qwen 3.5 9B",
- "sentences": 9,
+ "sentences": 20,
  "refused": 0,
  "answers": [
   {
@@ -120,6 +120,145 @@
    "in": 672,
    "out": 48,
    "ms": 23324
+  },
+  {
+   "q": "Which cuts have been blamed on artificial intelligence?",
+   "show": true,
+   "say": [
+    {
+     "text": "Between January 2025 and December 2026, 41 announcements linked to AI and automation accounted for 10,610 jobs, with the largest being ANZ's 3,500 cuts in August 2025 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Specific examples include WiseTech Global cutting 2,000 jobs in February 2026, Qantas reducing 850 roles in November 2026, and Block eliminating 4,000 positions in February 2026 [2][3][4].",
+     "cites": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "text": "Other companies mentioned in the round-up include Canva, Commonwealth Bank, Bunnings, Telstra, and Atlassian, though some reports did not provide exact figures [1][5].",
+     "cites": [
+      1,
+      5
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "t:AI & automation",
+    "a:0004d43fd8",
+    "a:650651e0d1:1",
+    "a:9be472496d",
+    "a:5ea06e81a5:1"
+   ],
+   "in": 1400,
+   "out": 160,
+   "ms": 109155
+  },
+  {
+   "q": "Where are wages rising fastest?",
+   "show": true,
+   "say": [
+    {
+     "text": "Wages are rising fastest in the health care and social assistance industry at 4.9% [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "The mining sector follows with 4.2% growth, while accommodation and food services and transport, postal and warehousing both show 4.1% and 4.0% increases respectively [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "s:wages",
+    "s:vacancies",
+    "s:C",
+    "s:all",
+    "s:G"
+   ],
+   "in": 1022,
+   "out": 65,
+   "ms": 57997
+  },
+  {
+   "q": "Which industries are hiring?",
+   "show": true,
+   "say": [
+    {
+     "text": "Transport, postal and warehousing is hiring the most with a 6.4% increase in filled jobs, followed by construction at 3.5% and health care at 3.4% [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Mining also added 3.1% to its filled jobs while seeing a 27.9% rise in vacancies [5].",
+     "cites": [
+      5
+     ]
+    },
+    {
+     "text": "Overall, there were 16,264,300 filled jobs in the September quarter 2026, up 1.5% over the year [3].",
+     "cites": [
+      3
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "s:filled_jobs",
+    "s:vacancies",
+    "s:all",
+    "s:wages",
+    "s:B"
+   ],
+   "in": 1116,
+   "out": 110,
+   "ms": 73996
+  },
+  {
+   "q": "What was announced in June 2026?",
+   "show": true,
+   "say": [
+    {
+     "text": "In June 2026, nine job cut announcements were made, with six of them specifying a total of 1,312 jobs [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Specific cuts included 500 at Barbeques Galore, 300 at Southern Cross Media, 280 at Acenda, 176 at Commonwealth Bank, 40 at Dashdot, and 16 at NBN Co [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Additional reports noted job reductions at Australian National University, Woolworths, and ANZ, though no specific figures were provided for these companies [1][2][3].",
+     "cites": [
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "m:2026-06",
+    "a:102298830c",
+    "a:4864b332ca",
+    "a:2d8e884549:1",
+    "a:a656c20c2b"
+   ],
+   "in": 939,
+   "out": 125,
+   "ms": 68939
   }
  ]
 }

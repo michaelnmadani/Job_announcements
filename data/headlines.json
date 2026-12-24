@@ -576,5 +576,159 @@
     "refused": []
    }
   ]
+ },
+ "94c95b28d2d8": {
+  "company": "Acenda Life",
+  "month": "2026-12",
+  "headline": "Acenda Life redundancies affect about 100 roles as merger wraps up",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Acenda Life redundancies affect about 100 roles as merger wraps up",
+    "refused": []
+   }
+  ]
+ },
+ "e91fea6f4dc4": {
+  "company": "Woolworths",
+  "month": "2026-12",
+  "headline": "Woolworths cyber attack shuts online shopping and Norwest office",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Woolworths cyber attack shuts online shopping and Norwest office",
+    "refused": []
+   }
+  ]
+ },
+ "c11af931926f": {
+  "company": "Salesforce",
+  "month": "2026-12",
+  "headline": "Salesforce redundancies in Sydney from 31 January are unconfirmed",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "The Aussie Corporate",
+  "tries": [
+   {
+    "headline": "Salesforce redundancies in Sydney from 31 January are unconfirmed",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Salesforce Sydney redundancies from 31 January are unconfirmed",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   }
+  ]
+ },
+ "495321ac2024": {
+  "company": "Qantas",
+  "month": "2026-11",
+  "headline": "Qantas to cut 850 jobs in AI overhaul and outsource work",
+  "standfirst": "The airline plans to shift corporate roles overseas as part of a technology outsourcing deal with Accenture.",
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Qantas to cut 850 jobs in AI overhaul and outsource work",
+    "refused": [],
+    "standfirst": "The airline plans to shift corporate roles overseas as part of a technology outsourcing deal with Accenture.",
+    "standfirst_refused": []
+   }
+  ]
+ },
+ "536decf820b3": {
+  "company": "Woodside",
+  "month": "2026-11",
+  "headline": "Woodside cuts 500 jobs in cost-cutting drive and changes VP leadership",
+  "standfirst": "Reports also note changes to VP leadership and a new dividend policy.",
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Woodside cuts 500 jobs in cost-cutting drive and changes VP leadership",
+    "refused": [],
+    "standfirst": "The company also flags a new dividend policy while the Treasurer supports the sector.",
+    "standfirst_refused": [
+     "the reports do not support the word \"supports\""
+    ]
+   },
+   {
+    "headline": "Woodside cuts 500 jobs in cost-cutting drive and changes VP leadership",
+    "refused": [],
+    "standfirst": "Reports note the global workforce reductions and a new dividend policy alongside the leadership changes.",
+    "standfirst_refused": [
+     "the reports do not support the words \"reductions\", \"alongside\""
+    ]
+   },
+   {
+    "headline": "Woodside to cut more than 500 jobs in cost-cutting drive",
+    "refused": [],
+    "standfirst": "Reports also note changes to VP leadership and a new dividend policy.",
+    "standfirst_refused": []
+   }
+  ]
+ },
+ "223cf51caa33": {
+  "company": "David Jones",
+  "month": "2026-11",
+  "headline": "David Jones to cut 1500 staff before Christmas as store closures loom",
+  "standfirst": "The retailer also plans to close 19 stores and is set to cut 60 further head office roles.",
+  "by": "model",
+  "tries": [
+   {
+    "headline": "David Jones to cut 1500 staff before Christmas as store closures loom",
+    "refused": [],
+    "standfirst": "The retailer also plans to close 19 stores and is set to cut 60 further head office roles.",
+    "standfirst_refused": []
+   }
+  ]
+ },
+ "cb3af5dc3608": {
+  "company": "Canva",
+  "month": "2026-11",
+  "headline": "Canva to cut more than 1000 jobs in ‘hardest moment’ of its history",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "The Age",
+  "tries": [
+   {
+    "headline": "Canva to cut or relocate more than 1,200 jobs in major restructure",
+    "refused": [
+     "the job figure should be 1,000",
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "The company states this is the hardest moment in its history as it affects about 22 per cent of the workforce.",
+    "standfirst_refused": [
+     "the reports do not support the words \"states\", \"cent\"",
+     "the reports only use 'moment' in quote marks, as someone's claim; keep the quote marks or leave it out"
+    ]
+   },
+   {
+    "headline": "Canva plans to cut or relocate 1,000 jobs in major restructure",
+    "refused": [
+     "the reports qualify 1,000, for example with \"up to\", \"about\" or \"at risk\"; keep that"
+    ],
+    "standfirst": "The company states this is the hardest moment in its history as revenue growth stalls.",
+    "standfirst_refused": [
+     "the reports do not support the words \"states\", \"growth\", \"stalls\"",
+     "the reports only use 'moment' in quote marks, as someone's claim; keep the quote marks or leave it out"
+    ]
+   },
+   {
+    "headline": "Canva to cut or relocate more than 1,200 jobs in major restructure",
+    "refused": [
+     "the job figure should be 1,000",
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "The move affects about 22 per cent of the workforce in what the company calls the hardest moment of its history.",
+    "standfirst_refused": [
+     "the reports do not support the words \"cent\", \"what\", \"calls\"",
+     "the reports only use 'moment' in quote marks, as someone's claim; keep the quote marks or leave it out"
+    ]
+   }
+  ]
  }
 }

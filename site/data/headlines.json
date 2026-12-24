@@ -1,7 +1,7 @@
 {
  "model": "Qwen 3.5 9B",
- "written": 17,
- "outlet": 211,
+ "written": 22,
+ "outlet": 206,
  "items": {
   "6b0c1192d2": {
    "headline": "At least 300 jobs cut at SA mining operations linked to GFG Alliance",
@@ -1362,32 +1362,33 @@
    "waiting": true
   },
   "ea0d0e04f3": {
+   "company": "Canva",
+   "month": "2026-11",
    "headline": "Canva to cut more than 1000 jobs in ‘hardest moment’ of its history",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "The Age",
-   "waiting": true
+   "outlet": "The Age"
   },
   "0ccb4d06ac": {
-   "headline": "Troubled Australian retailer David Jones to cut 1,500 jobs, union says",
-   "standfirst": null,
-   "by": "outlet",
-   "outlet": "Reuters",
-   "waiting": true
+   "company": "David Jones",
+   "month": "2026-11",
+   "headline": "David Jones to cut 1500 staff before Christmas as store closures loom",
+   "standfirst": "The retailer also plans to close 19 stores and is set to cut 60 further head office roles.",
+   "by": "model"
   },
   "fb429f8338": {
-   "headline": "Woodside to cut more than 500 jobs, and we hear VP leadership is changing",
-   "standfirst": null,
-   "by": "outlet",
-   "outlet": "The Aussie Corporate",
-   "waiting": true
+   "company": "Woodside",
+   "month": "2026-11",
+   "headline": "Woodside cuts 500 jobs in cost-cutting drive and changes VP leadership",
+   "standfirst": "Reports also note changes to VP leadership and a new dividend policy.",
+   "by": "model"
   },
   "650651e0d1": {
-   "headline": "Qantas to cut 850 Australian jobs and outsource work to India under AI-driven overhaul",
-   "standfirst": null,
-   "by": "outlet",
-   "outlet": "The Guardian",
-   "waiting": true
+   "company": "Qantas",
+   "month": "2026-11",
+   "headline": "Qantas to cut 850 jobs in AI overhaul and outsource work",
+   "standfirst": "The airline plans to shift corporate roles overseas as part of a technology outsourcing deal with Accenture.",
+   "by": "model"
   },
   "3fb55847b2": {
    "company": "Mirvac",
@@ -1530,25 +1531,26 @@
    "by": "model"
   },
   "df3a20b467": {
+   "company": "Salesforce",
+   "month": "2026-12",
    "headline": "Salesforce redundancies in Sydney from 31 January are unconfirmed",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "The Aussie Corporate",
-   "waiting": true
+   "outlet": "The Aussie Corporate"
   },
   "cc23014b47": {
-   "headline": "Woolworths cyber attack shuts online shopping and its Norwest support office, as finance roles go to India",
+   "company": "Woolworths",
+   "month": "2026-12",
+   "headline": "Woolworths cyber attack shuts online shopping and Norwest office",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "The Aussie Corporate",
-   "waiting": true
+   "by": "model"
   },
   "4179ba5f43": {
-   "headline": "Acenda Life redundancies affect about 100 roles, with tech work offshored to DXC, says a person",
+   "company": "Acenda Life",
+   "month": "2026-12",
+   "headline": "Acenda Life redundancies affect about 100 roles as merger wraps up",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "The Aussie Corporate",
-   "waiting": true
+   "by": "model"
   },
   "2e1e3a39a5": {
    "company": "Bunnings",
