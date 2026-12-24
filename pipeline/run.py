@@ -1,4 +1,4 @@
-"""Daily entry point: refresh ABS data, collect new headlines, rebuild events."""
+"""Daily entry point: refresh ABS data, collect new headlines, rebuild events, set the newspaper."""
 import subprocess
 import sys
 from pathlib import Path
@@ -6,6 +6,7 @@ from pathlib import Path
 import build_events
 import fetch_abs
 import fetch_industry
+import paper
 from common import DATA, save_json
 
 HERE = Path(__file__).resolve().parent
@@ -27,6 +28,10 @@ def main():
     if news.returncode:
         failures.append("news collection failed")
     build_events.build()
+    try:
+        paper.build()
+    except Exception as exc:
+        failures.append(f"newspaper: {exc}")
     if failures:
         print("FAILURES:", *failures, sep="\n  ")
         sys.exit(1)

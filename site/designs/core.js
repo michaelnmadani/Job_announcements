@@ -89,7 +89,7 @@
     const n = +(location.pathname.match(/d(\d+)\.html/) || [])[1] || (location.href.replace(/[?#].*/, '').replace(/index\.html$/, '') === new URL('../', JD.BASE).href ? 8 : 0);
     const url = i => i === 8 ? new URL('../', JD.BASE).href : dir + 'd' + i + '.html';
     if (n) {
-      const nav = JD.el(`<nav id="jd-nav" aria-label="Layout"><a href="${url(n === 1 ? 10 : n - 1)}" aria-label="Previous layout">‹</a><select aria-label="Choose layout">${JD.NAMES.map((nm, i) => `<option value="${i + 1}"${i + 1 === n ? ' selected' : ''}>${i + 1} / 10 · ${nm}</option>`).join('')}</select><a href="${url(n === 10 ? 1 : n + 1)}" aria-label="Next layout">›</a><a href="#hire" class="jd-hire">Hiring &amp; pay</a><a class="jd-all" href="${dir}">All layouts</a></nav>`);
+      const nav = JD.el(`<nav id="jd-nav" aria-label="Layout"><a href="${url(n === 1 ? 10 : n - 1)}" aria-label="Previous layout">‹</a><select aria-label="Choose layout">${JD.NAMES.map((nm, i) => `<option value="${i + 1}"${i + 1 === n ? ' selected' : ''}>${i + 1} / 10 · ${nm}</option>`).join('')}</select><a href="${url(n === 10 ? 1 : n + 1)}" aria-label="Next layout">›</a><a href="#hire" class="jd-hire">Hiring &amp; pay</a><a href="${new URL('../roster/', JD.BASE).href}">Newspaper</a><a class="jd-all" href="${dir}">All layouts</a></nav>`);
       nav.querySelector('select').onchange = e => { location.href = url(+e.target.value); };
       document.body.appendChild(nav);
     }

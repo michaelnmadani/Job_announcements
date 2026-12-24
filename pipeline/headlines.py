@@ -1,0 +1,157 @@
+"""Write the newspaper's headlines with a local model, and check each one before it is printed.
+
+Only announcements whose reports have changed are written again, so a normal day is a handful.
+Every headline must pass grounding.check() against the reports it came from. After three failed
+tries the paper prints the best original headline instead, credited to its publisher.
+"""
+import hashlib
+import sys
+import time
+from collections import Counter
+
+import local_llm
+from build_events import job_figures
+from common import CONFIG, DATA, RAW, load_json, save_json
+from grounding import check, copied, tokens
+
+STORE = RAW / "headlines.json"      # everything written so far, with its tries
+VERSION = 1                         # raise this to have every headline written again
+MIN_REPORTS = 3                     # fewer different reports than this and there is nothing to add in a second sentence
+SYSTEM = """You are a careful sub-editor on an Australian newspaper that covers jobs. You are given press headlines that all report on one employer. Write one new headline{also}.
+Rules:
+- Use only facts stated in the reports. Never add a cause, place, date, number or description that is not there.
+- Write it fresh, normally starting with the employer's name. Do not copy a report word for word, and do not guess what happened behind the reports.
+- Words a report puts in quote marks are somebody's claim. Keep the quote marks or leave them out.
+- Keep hedges. "Up to", "about", "at risk", "could" and "plans to" must survive.
+- If the reports are not about new job cuts, say what they are about.
+- A report may be cut off at the end. Ignore the unfinished part.
+- Plain and factual, in sentence case, with Australian spelling. No puns, no emotive words, no exclamation marks.
+- headline: at most 12 words. It must name the employer.{rule}"""
+ALSO = " and one standfirst, the sentence printed under it"
+RULE = "\n- standfirst: one sentence of at most 28 words. It adds a fact from the reports that the headline leaves out, such as which teams, why, or how the reports differ."
+
+
+def distinct(e):
+    seen = {}
+    for s in e["sources"]:
+        seen.setdefault(s["title"].strip().lower(), s)
+    return list(seen.values())
+
+
+def key(e):
+    text = "|".join([str(VERSION), e["company"], str(e["jobs"]), *sorted(s["title"] for s in distinct(e))])
+    return hashlib.sha1(text.encode()).hexdigest()[:12]
+
+
+def fallback(e):
+    """The original headline that says most: one with this site's figure if there is one, then the longest."""
+    s = max(distinct(e), key=lambda s: (e["jobs"] in job_figures(s["title"]), len(s["title"]) < 110, len(s["title"])))
+    return {"headline": s["title"], "standfirst": None, "by": "outlet", "outlet": s["publisher"]}
+
+
+def names_employer(text, names):
+    have = {t.lower().replace("’", "'").removesuffix("'s") for t in tokens(text)}
+    return any(all(t.lower().replace("’", "'").removesuffix("'s") in have for t in tokens(n.split("(")[0])) for n in names)
+
+
+def context(e):
+    """What the model's words are checked against."""
+    reps = distinct(e)
+    extra = " ".join([e["company"], *(s["publisher"] + " " + s["date"] for s in reps), e["summary"] if e["signature"] == "manual" else ""])
+    return [s["title"] for s in reps], extra
+
+
+def refuse(h, e, names):
+    titles, extra = context(e)
+    why = check(h, titles, names, e["jobs"], extra)
+    if not names_employer(h, names):
+        why.append("the headline must name the employer")
+    if copied(h, titles):
+        why.append("it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb")
+    if len(h.split()) > 14:
+        why.append("the headline is too long")
+    return why
+
+
+def write(url, e, names):
+    reps = distinct(e)
+    titles, extra = context(e)
+    long = len(reps) >= MIN_REPORTS
+    props = {"headline": {"type": "string", "maxLength": 120}}
+    if long:
+        props["standfirst"] = {"type": "string", "maxLength": 230}
+    schema = {"type": "object", "properties": props, "required": list(props)}
+    # reports with a figure first, then the earliest; twelve is plenty
+    show = sorted(reps, key=lambda s: (-len(job_figures(s["title"])), s["date"]))[:12]
+    ask = f"Employer: {e['company']}\n" + (f"Job figure used on this site: {e['jobs']:,}\n" if e["jobs"] else "") + \
+          "Reports:\n" + "\n".join(f"- {s['title']} ({s['publisher']}, {s['date']})" for s in show)
+    tries, note, head, stand = [], "", None, None
+    for n in range(3):
+        out, _ = local_llm.chat(url, SYSTEM.format(also=ALSO if long else "", rule=RULE if long else ""), ask + note, schema,
+                                temperature=(0.2, 0.5, 0.8)[n], seed=n + 1)
+        h = out["headline"].strip().rstrip(".")
+        why = refuse(h, e, names)
+        s = (out.get("standfirst") or "").strip()
+        why2 = check(s, titles, names, None, extra) if s else []
+        tries.append({"headline": h, "refused": why, **({"standfirst": s, "standfirst_refused": why2} if s else {})})
+        if not why and head is None:
+            head = h
+        if s and not why2 and stand is None:
+            stand = s
+        if head and (stand or not long):
+            break
+        if len(titles) == 1 and n == 1 or any(t["headline"] == h for t in tries[:-1]) and not head:
+            break       # one report leaves little to say in other words, and a repeat will only repeat again
+        note = "\n\nYour last attempt was refused: " + "; ".join([*why, *why2]) + ". Try again."
+    if head:
+        return {"headline": head, "standfirst": stand, "by": "model", "tries": tries}
+    return {**fallback(e), "tries": tries}
+
+
+def publish(events, store):
+    out = {e["id"]: {k: v for k, v in (store[key(e)] if key(e) in store else {**fallback(e), "waiting": True}).items() if k != "tries"}
+           for e in events}
+    by = Counter(v["by"] for v in out.values())
+    save_json(DATA / "headlines.json", {"model": local_llm.NAME, "written": by["model"], "outlet": by["outlet"], "items": out})
+    return by
+
+
+def waiting():
+    store = load_json(STORE, {})
+    return sum(key(e) not in store for e in load_json(DATA / "announcements.json")["events"])
+
+
+def run(limit=None, minutes=25):
+    events = load_json(DATA / "announcements.json")["events"]
+    store = load_json(STORE, {})
+    alias = {c["name"]: [c["name"], *c.get("aliases", [])] for c in load_json(CONFIG / "companies.json")["companies"]}
+    # Rules get stricter over time, so what is already written is checked again.
+    names = lambda e: alias.get(e["company"], [e["company"]])
+    for e in events:
+        old = store.get(key(e))
+        if old and old["by"] == "model" and (why := refuse(old["headline"], e, names(e))):
+            print(f"withdrawn: {old['headline']} ({'; '.join(why)})")
+            del store[key(e)]
+    todo = [e for e in reversed(events) if key(e) not in store][:limit]
+    print(f"headlines: {len(events) - len(todo)} up to date, {len(todo)} to write")
+    try:
+        if todo and minutes:
+            end = time.time() + minutes * 60
+            with local_llm.server() as url:
+                for n, e in enumerate(todo, 1):
+                    if time.time() > end:
+                        print(f"out of time; {len(todo) - n + 1} left for the next run")
+                        break
+                    r = store[key(e)] = {"company": e["company"], "month": e["month"], **write(url, e, names(e))}
+                    print(f"{n:3} {e['month']} [{r['by']}, {len(r['tries'])}] {r['headline']}" + (f"\n      {r['standfirst']}" if r["standfirst"] else ""), flush=True)
+                    if n % 10 == 0:
+                        save_json(STORE, store)
+    finally:
+        live = {key(e) for e in events}
+        save_json(STORE, {k: v for k, v in store.items() if k in live})
+        by = publish(events, store)
+        print(f"printed: {by['model']} by the model, {by['outlet']} from an outlet")
+
+
+if __name__ == "__main__":
+    run(limit=int(sys.argv[1]) if len(sys.argv) > 1 else None, minutes=600 if len(sys.argv) > 1 else 25)

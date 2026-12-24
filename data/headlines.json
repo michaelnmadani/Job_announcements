@@ -1,0 +1,580 @@
+{
+ "53296fa5ac63": {
+  "company": "Australian Public Service",
+  "month": "2026-12",
+  "headline": "Australian Public Service faces fresh wave of redundancies",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Australian Public Service faces fresh wave of redundancies",
+    "refused": []
+   }
+  ]
+ },
+ "2f9c5bd23238": {
+  "company": "Cue",
+  "month": "2026-12",
+  "headline": "Cue to shut down next month with 350 jobs to go",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Cue to shut down next month with 350 jobs to go",
+    "refused": []
+   }
+  ]
+ },
+ "eddee159e62c": {
+  "company": "NAB",
+  "month": "2026-12",
+  "headline": "FSU member looks to ‘next chapter’ after NAB’s ‘horrendous’ restructure",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "Finance Sector Union",
+  "tries": [
+   {
+    "headline": "FSU member looks to 'next chapter' after NAB's 'horrendous' restructure",
+    "refused": [
+     "it copies a report almost word for word; change the order and say it more simply"
+    ]
+   },
+   {
+    "headline": "FSU member looks to next chapter after NAB restructure",
+    "refused": [
+     "the reports only use 'next', 'chapter' in quote marks, as someone's claim; keep the quote marks or leave it out",
+     "it copies a report almost word for word; change the order and say it more simply"
+    ]
+   },
+   {
+    "headline": "FSU member looks to 'next chapter' after NAB's 'horrendous' restructure",
+    "refused": [
+     "it copies a report almost word for word; change the order and say it more simply"
+    ]
+   }
+  ]
+ },
+ "0e73bb88c25c": {
+  "company": "Qantas",
+  "month": "2026-12",
+  "headline": "Qantas workers who were illegally sacked receive Christmas compensation",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Illegally sacked Qantas workers get Xmas compo presents",
+    "refused": [
+     "it copies a report almost word for word; change the order and say it more simply"
+    ]
+   },
+   {
+    "headline": "Qantas workers who were illegally sacked receive Christmas compensation",
+    "refused": []
+   }
+  ]
+ },
+ "7ccbf5510e28": {
+  "company": "DHL's Tasman Cargo Airlines",
+  "month": "2026-12",
+  "headline": "DHL's Tasman Cargo Airlines to cut 30 pilot jobs and its fleet from th",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "The Aussie Corporate",
+  "tries": [
+   {
+    "headline": "DHL's Tasman Cargo Airlines to cut 30 pilot jobs and its fleet",
+    "refused": [
+     "it copies a report almost word for word; change the order and say it more simply"
+    ]
+   },
+   {
+    "headline": "DHL's Tasman Cargo Airlines to cut 30 pilot jobs and its fleet",
+    "refused": [
+     "it copies a report almost word for word; change the order and say it more simply"
+    ]
+   },
+   {
+    "headline": "DHL's Tasman Cargo Airlines cuts 30 pilot jobs and its fleet",
+    "refused": [
+     "it copies a report almost word for word; change the order and say it more simply"
+    ]
+   }
+  ]
+ },
+ "94687c77c7a1": {
+  "company": "University of Wollongong",
+  "month": "2026-12",
+  "headline": "University of Wollongong to cut more jobs despite calls to halt process",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "University of Wollongong to cut more jobs despite calls to halt process",
+    "refused": []
+   }
+  ]
+ },
+ "5a54f1820016": {
+  "company": "Accenture",
+  "month": "2026-12",
+  "headline": "Accenture Australia plans another round of redundancies in February, a",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "The Aussie Corporate",
+  "tries": [
+   {
+    "headline": "Accenture Australia plans another round of redundancies in February",
+    "refused": [
+     "it copies a report almost word for word; change the order and say it more simply"
+    ]
+   },
+   {
+    "headline": "Accenture Australia plans another round of redundancies in February",
+    "refused": [
+     "it copies a report almost word for word; change the order and say it more simply"
+    ]
+   },
+   {
+    "headline": "Accenture Australia plans another round of redundancies in February",
+    "refused": [
+     "it copies a report almost word for word; change the order and say it more simply"
+    ]
+   }
+  ]
+ },
+ "5900d4b89aef": {
+  "company": "Bunnings",
+  "month": "2026-12",
+  "headline": "Bunnings to cut about 230 tech jobs and handover to TCS",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Bunnings to cut about 230 tech jobs and handover to TCS",
+    "refused": []
+   }
+  ]
+ },
+ "bff9ea635eb6": {
+  "company": "Foxtel",
+  "month": "2026-12",
+  "headline": "Foxtel moves to cut jobs",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Foxtel moves to cut jobs",
+    "refused": []
+   }
+  ]
+ },
+ "e39846880782": {
+  "company": "Canva",
+  "month": "2026-12",
+  "headline": "Canva rules out AI replacement as job cuts proceed",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Canva rules out AI replacement amid sweeping job cuts",
+    "refused": [
+     "it copies a report almost word for word; change the order and say it more simply"
+    ]
+   },
+   {
+    "headline": "Canva rules out AI replacement amid sweeping job cuts",
+    "refused": [
+     "it copies a report almost word for word; change the order and say it more simply"
+    ]
+   },
+   {
+    "headline": "Canva rules out AI replacement as job cuts proceed",
+    "refused": []
+   }
+  ]
+ },
+ "52d726be0575": {
+  "company": "ANZ",
+  "month": "2026-12",
+  "headline": "ANZ office days rise to three or four from April 2027",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "ANZ office days rise to three or four from April 2027",
+    "refused": []
+   }
+  ]
+ },
+ "b70b3fa0365d": {
+  "company": "AMP",
+  "month": "2026-12",
+  "headline": "AMP announces restructure – Urgent FSU info session today",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "Finance Sector Union",
+  "tries": [
+   {
+    "headline": "AMP announces restructure with urgent FSU info session",
+    "refused": [
+     "it copies a report almost word for word; change the order and say it more simply"
+    ]
+   },
+   {
+    "headline": "AMP announces restructure and holds urgent FSU info session",
+    "refused": [
+     "the reports do not support the word \"holds\""
+    ]
+   },
+   {
+    "headline": "AMP announces restructure with urgent FSU info session",
+    "refused": [
+     "it copies a report almost word for word; change the order and say it more simply"
+    ]
+   }
+  ]
+ },
+ "6eaa6f83c13a": {
+  "company": "Fortescue",
+  "month": "2026-12",
+  "headline": "Fortescue poised to slash Pilbara jobs",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "The West Australian",
+  "tries": [
+   {
+    "headline": "Fortescue poised to slash Pilbara jobs",
+    "refused": [
+     "it copies a report almost word for word; change the order and say it more simply"
+    ]
+   },
+   {
+    "headline": "Fortescue plans to slash Pilbara jobs",
+    "refused": [
+     "it copies a report almost word for word; change the order and say it more simply"
+    ]
+   },
+   {
+    "headline": "Fortescue plans to slash Pilbara jobs",
+    "refused": [
+     "it copies a report almost word for word; change the order and say it more simply"
+    ]
+   }
+  ]
+ },
+ "b5fd87442baf": {
+  "company": "Services Australia",
+  "month": "2026-11",
+  "headline": "Services Australia move affects David Jones staff not Bunnings workers",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Services Australia move for axed David Jones staff while Bunnings, NAB, Qantas workers ignored",
+    "refused": [
+     "it copies a report almost word for word; change the order and say it more simply"
+    ]
+   },
+   {
+    "headline": "Services Australia move affects David Jones staff not Bunnings workers",
+    "refused": []
+   }
+  ]
+ },
+ "8aee561cfc69": {
+  "company": "Suncorp",
+  "month": "2026-11",
+  "headline": "Suncorp redundancies reach close to 1,000 roles",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Suncorp redundancies reach close to 1,000 roles",
+    "refused": []
+   }
+  ]
+ },
+ "67d2cb9a221f": {
+  "company": "Deloitte",
+  "month": "2026-11",
+  "headline": "Deloitte Australia reaches 100 redundancies in Technology and Transformation",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Deloitte Australia redundancies reach 100 people in Technology and Transformation",
+    "refused": [
+     "it copies a report almost word for word; change the order and say it more simply"
+    ]
+   },
+   {
+    "headline": "Deloitte Australia reaches 100 redundancies in Technology and Transformation",
+    "refused": []
+   }
+  ]
+ },
+ "9e9df6ffe2cf": {
+  "company": "Coles",
+  "month": "2026-11",
+  "headline": "Coles targets $1 billion savings, rules out more job cuts",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "Inside Retail",
+  "tries": [
+   {
+    "headline": "Coles targets $1 billion savings, rules out more job cuts",
+    "refused": [
+     "it copies a report almost word for word; change the order and say it more simply"
+    ]
+   },
+   {
+    "headline": "Coles targets $1 billion savings and rules out more job cuts",
+    "refused": [
+     "it copies a report almost word for word; change the order and say it more simply"
+    ]
+   },
+   {
+    "headline": "Coles targets $1 billion savings, rules out more job cuts",
+    "refused": [
+     "it copies a report almost word for word; change the order and say it more simply"
+    ]
+   }
+  ]
+ },
+ "46158ae810f6": {
+  "company": "General Pants Co",
+  "month": "2026-11",
+  "headline": "General Pants Co enters administration, putting 500 jobs at risk",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "SBS News",
+  "tries": [
+   {
+    "headline": "General Pants Co enters administration putting 500 jobs at risk",
+    "refused": [
+     "it copies a report almost word for word; change the order and say it more simply"
+    ]
+   },
+   {
+    "headline": "General Pants Co enters administration putting 500 jobs at risk",
+    "refused": [
+     "it copies a report almost word for word; change the order and say it more simply"
+    ]
+   },
+   {
+    "headline": "General Pants Co enters administration putting 500 jobs at risk",
+    "refused": [
+     "it copies a report almost word for word; change the order and say it more simply"
+    ]
+   }
+  ]
+ },
+ "8d7b96dfef86": {
+  "company": "Tarac",
+  "month": "2026-11",
+  "headline": "Tarac to close with first redundancies from 30 November",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Tarac to close with first redundancies from 30 November",
+    "refused": []
+   }
+  ]
+ },
+ "8a84841ec90c": {
+  "company": "Nine",
+  "month": "2026-11",
+  "headline": "Nine job cuts, with all staff mandated back in the office four days a week in 2027",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "The Aussie Corporate",
+  "tries": [
+   {
+    "headline": "Nine flags Streaming and Broadcast job cuts with office return",
+    "refused": [
+     "the reports do not support the word \"return\""
+    ],
+    "standfirst": "The company prepares staff for further redundancies before Christmas while mandating four days in the office in 2027.",
+    "standfirst_refused": []
+   },
+   {
+    "headline": "Nine flags Streaming and Broadcast job cuts with office return mandates",
+    "refused": [
+     "the reports do not support the word \"return\""
+    ],
+    "standfirst": "The company prepares staff for further redundancies before Christmas while mandating four days in the office in 2027.",
+    "standfirst_refused": []
+   },
+   {
+    "headline": "Nine flags Streaming and Broadcast job cuts while news staff are spared",
+    "refused": [
+     "it copies a report almost word for word; change the order and say it more simply"
+    ],
+    "standfirst": "The company also plans for all staff to work in the office four days a week in 2027.",
+    "standfirst_refused": []
+   }
+  ]
+ },
+ "2a673078fa5c": {
+  "company": "Lendlease",
+  "month": "2026-11",
+  "headline": "Lendlease job cuts start as company tackles debt",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Lendlease job cuts start after other cost cutting",
+    "refused": [
+     "it copies a report almost word for word; change the order and say it more simply"
+    ]
+   },
+   {
+    "headline": "Lendlease job cuts start as company tackles debt",
+    "refused": []
+   }
+  ]
+ },
+ "6f3c445c0de7": {
+  "company": "Commonwealth Bank",
+  "month": "2026-11",
+  "headline": "CBA's Matt Comyn tells employers to provide AI training before layoffs",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "HRD Australia",
+  "tries": [
+   {
+    "headline": "Commonwealth Bank prepares workforce for AI job cuts",
+    "refused": [
+     "it copies a report almost word for word; change the order and say it more simply"
+    ]
+   },
+   {
+    "headline": "Commonwealth Bank prepares workforce for AI job cuts",
+    "refused": [
+     "it copies a report almost word for word; change the order and say it more simply"
+    ]
+   },
+   {
+    "headline": "Commonwealth Bank prepares workforce for AI job cuts",
+    "refused": [
+     "it copies a report almost word for word; change the order and say it more simply"
+    ]
+   }
+  ]
+ },
+ "e458748683bb": {
+  "company": "Bunnings",
+  "month": "2026-11",
+  "headline": "Bunnings cuts 350 tech jobs as it moves roles offshore",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Bunnings cuts 350 tech jobs as it moves roles offshore",
+    "refused": [],
+    "standfirst": "The retailer says the move to India and the Philippines is part of a significant change driven by AI.",
+    "standfirst_refused": [
+     "the reports only use 'significant', 'change' in quote marks, as someone's claim; keep the quote marks or leave it out"
+    ]
+   },
+   {
+    "headline": "Bunnings to cut 350 tech jobs as roles move offshore",
+    "refused": [],
+    "standfirst": "The retailer says this is part of a significant change as it moves technology roles to India and the Philippines.",
+    "standfirst_refused": [
+     "the reports only use 'significant', 'change' in quote marks, as someone's claim; keep the quote marks or leave it out"
+    ]
+   },
+   {
+    "headline": "Bunnings cuts 350 jobs as it moves technology roles offshore",
+    "refused": [],
+    "standfirst": "The retailer says the move involves teams in India and the Philippines taking on work previously done by office staff.",
+    "standfirst_refused": [
+     "the reports do not support the words \"previously\", \"done\""
+    ]
+   }
+  ]
+ },
+ "cb1fb4e635c1": {
+  "company": "Bendigo Bank",
+  "month": "2026-11",
+  "headline": "Bendigo Bank allegedly running 'spill and fill' job cuts",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Bendigo Bank allegedly running spill and fill job cuts on risk and compliance teams",
+    "refused": [
+     "the reports only use 'spill', 'fill' in quote marks, as someone's claim; keep the quote marks or leave it out",
+     "it copies a report almost word for word; change the order and say it more simply"
+    ]
+   },
+   {
+    "headline": "Bendigo Bank allegedly running spill and fill job cuts on risk and compliance teams",
+    "refused": [
+     "the reports only use 'spill', 'fill' in quote marks, as someone's claim; keep the quote marks or leave it out",
+     "it copies a report almost word for word; change the order and say it more simply"
+    ]
+   },
+   {
+    "headline": "Bendigo Bank allegedly running 'spill and fill' job cuts",
+    "refused": []
+   }
+  ]
+ },
+ "d94f9fb067ef": {
+  "company": "University of Melbourne",
+  "month": "2026-11",
+  "headline": "University of Melbourne cuts 179 staff as it bleeds cash",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "University of Melbourne cuts 179 staff as it bleeds cash",
+    "refused": []
+   }
+  ]
+ },
+ "55703904d51d": {
+  "company": "Rio Tinto",
+  "month": "2026-11",
+  "headline": "Rio Tinto cuts jobs at Québec lithium project",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "Mining.com.au",
+  "tries": [
+   {
+    "headline": "Rio Tinto cuts jobs at Québec lithium project",
+    "refused": [
+     "it copies a report almost word for word; change the order and say it more simply"
+    ]
+   },
+   {
+    "headline": "Rio Tinto cuts jobs at Québec lithium project",
+    "refused": [
+     "it copies a report almost word for word; change the order and say it more simply"
+    ]
+   },
+   {
+    "headline": "Rio Tinto cuts jobs at Québec lithium project",
+    "refused": [
+     "it copies a report almost word for word; change the order and say it more simply"
+    ]
+   }
+  ]
+ },
+ "3daa4f41b844": {
+  "company": "Mirvac",
+  "month": "2026-11",
+  "headline": "Mirvac cutting over 100 people in Development before Christmas",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Mirvac cutting over 100 people in Development before Christmas",
+    "refused": []
+   }
+  ]
+ }
+}

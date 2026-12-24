@@ -92,6 +92,21 @@ Only the Python standard library is needed unless you use the Claude step (`pip 
 - [ABS Job Vacancies](https://www.abs.gov.au/statistics/labour/jobs/job-vacancies-australia/latest-release): vacancies, original (dataflow `JV`).
 - [ABS Wage Price Index](https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/wage-price-index-australia/latest-release): annual change in hourly rates of pay excluding bonuses, original (dataflow `WPI`).
 
+## The newspaper: The Daily Roster
+
+`site/roster/` is a newspaper front page for each month, with a search desk that answers questions from the records. `pipeline/paper.py` sets it every day, after the data is in:
+
+1. `build_corpus.py` turns the announcements into short passages, plus round-ups (by employer, industry, month, year and theme) and ABS figures. Code adds up every total, so the model never has to.
+2. `rag.mjs index` embeds the passages with all-MiniLM-L6-v2 (Apache 2.0, reduced to 8 bits, in `site/roster/model/`). `rag.mjs score` runs the test questions in `config/questions.json` and writes `site/data/search-score.json`.
+3. `headlines.py` has a local model, Qwen 3.5 9B (Apache 2.0), write each headline from the outlets' headlines. `grounding.py` checks every number and word against them. After failed tries the paper prints an outlet's own headline, credited.
+4. `rag.mjs answers` records answers for about 125 likely questions. Each sentence must cite a passage that contains its figures and names, or it is dropped.
+
+`local_llm.py` runs the model with llama.cpp in Docker. The weights come from Docker Hub, pinned by digest. Set `LLM_URL` to use a server you already have. Only headlines and answers whose sources changed are written again, within `MODEL_MINUTES` (default 40); the rest wait for the next run.
+
+In the browser, `site/roster/rag.js` does the searching: the question is matched by meaning and by words, the rankings are merged, and the best five passages are shown. It is the same file the daily tests run. Readers can also connect a model on their own computer (Ollama, LM Studio, llama.cpp) to answer any other question.
+
+`site/roster/model/` also holds ONNX Runtime Web (MIT), so the page loads no code from other sites.
+
 ## Layouts
 
 `site/index.html` is the Control room layout. The other nine are `site/designs/d1.html` to `d10.html` (`d8.html` redirects to the main page), listed in `site/designs/index.html`. They all load `site/designs/core.js`, which holds the data loading, colours, tooltips, detail drawer and the hiring and pay helpers (`JD.loadHire`, `JD.showHire`). Dark pages set `<html data-theme="dark">` to get the dark palette.

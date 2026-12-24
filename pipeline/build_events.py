@@ -277,6 +277,11 @@ def build():
         print("LLM enrichment skipped:", exc)
 
     events.sort(key=lambda e: (e["date"], e["company"]))
+    seen = set()
+    for e in events:  # two announcements by one employer in one month
+        if e["id"] in seen:
+            e["id"] = hashlib.sha1(f"{e['company']}|{e['date']}|2".encode()).hexdigest()[:10]
+        seen.add(e["id"])
     out = {
         "updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "industries": tax["industries"],

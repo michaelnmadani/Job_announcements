@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="en-AU"><head><meta charset="utf-8"><title>How The Daily Roster works</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Besley:wght@900&family=Libre+Caslon+Condensed:wght@500;700&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap">
+<style>
+:root{--ink:#0a1224;--ink2:#101d37;--ink3:#152544;--line:#22365c;--line2:#344b7d;--text:#eaf0fb;--muted:#a5b5d3;--faint:#7387ae;--hi:#1c3a6e;--gold:#d9ad55;--gold2:#f1cf86;--crimson:#d2695f;--green:#8fc088;--blue:#7fa6c9;--paper:#fbfaf6;--paperink:#1b2333}
+*{box-sizing:border-box;margin:0}body{width:1920px;height:1080px;overflow:hidden;background:var(--ink);color:var(--text);font:400 30px/1.45 Inter,sans-serif}
+.serif{font-family:"Source Serif 4",serif}.mono{font-family:"JetBrains Mono",monospace}
+#world{position:absolute;left:0;top:0;width:1920px;will-change:transform}
+.stage{position:absolute;left:0;width:1920px;height:1080px}
+#spine{position:absolute;left:958px;top:0;width:4px;background:var(--line)}#done{position:absolute;left:958px;top:0;width:4px;background:linear-gradient(var(--gold),var(--gold2))}
+#dot{position:absolute;left:945px;top:530px;width:30px;height:30px;border-radius:50%;background:var(--gold2);box-shadow:0 0 0 10px rgba(217,173,85,.22),0 0 60px 18px rgba(241,207,134,.5)}
+#bar{position:absolute;left:0;top:0;width:1920px;height:104px;background:var(--ink);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:22px;padding:0 60px}
+.logo{width:52px;height:52px;border:2px solid var(--gold);color:var(--gold2);display:grid;place-items:center;font:700 34px "Source Serif 4",serif;border-radius:6px}
+#bar b{font:600 27px "Source Serif 4",serif}#pills{margin-left:auto;display:flex;gap:8px}#pills span{font:500 19px Inter;color:var(--faint);padding:8px 14px;border-radius:99px;border:1px solid transparent;white-space:nowrap}#pills span.on{color:var(--ink);background:var(--gold2)}#pills span.was{color:var(--muted)}
+.L{position:absolute;left:70px;top:150px;width:820px;height:870px;display:flex;flex-direction:column;justify-content:center}
+.R{position:absolute;left:1040px;top:150px;width:800px;height:870px;display:flex;flex-direction:column;justify-content:center}
+.R .n{font:500 24px Inter;color:var(--gold2);margin-bottom:16px}.R h2{font:600 66px/1.1 "Source Serif 4",serif;letter-spacing:-.015em;margin-bottom:26px;text-wrap:balance}.R p{font-size:32px;line-height:1.45;color:var(--muted);max-width:740px}
+.card{background:var(--ink2);border:1px solid var(--line);border-radius:16px;padding:30px 34px}.card h4{font:600 25px Inter;color:var(--gold2);margin-bottom:14px}
+.big{font:600 96px/1 "Source Serif 4",serif;color:var(--gold2);font-variant-numeric:tabular-nums}.cap{font-size:26px;color:var(--muted)}
+.chip{display:inline-block;border:1px solid var(--line2);background:var(--ink3);border-radius:99px;padding:8px 20px;font-size:25px;margin:0 10px 10px 0;white-space:nowrap}.chip b{color:var(--gold2)}
+.news{font-family:"Libre Caslon Condensed",serif;font-weight:700}
+</style></head><body>
+<div id="world"><div id="spine"></div><div id="done"></div></div><div id="dot"></div>
+<div id="bar"><div class="logo">D</div><b>The Daily Roster</b><div id="pills"></div></div>
+<div id="cover"></div><div id="end"></div>
+<script src="data.js"></script><script src="scene.js"></script></body></html>

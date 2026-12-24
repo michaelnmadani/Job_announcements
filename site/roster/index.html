@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Daily Roster · Australian job cuts and hiring</title>
+<meta name="description" content="A daily newspaper of Australian job announcements. Headlines written by a local language model and checked against the reports; ask it anything and it answers from the records.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Besley:wght@900&family=Libre+Caslon+Condensed:wght@500;700&family=Libre+Franklin:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap">
+<link rel="stylesheet" href="paper.css">
+</head>
+<body>
+<div class="strip"><span id="today"></span><span><a href="../">Control room</a><a href="../designs/">All layouts</a><a href="#/how">How this paper is made</a></span></div>
+<header class="mast">
+  <div class="ear" id="earL"></div>
+  <a class="name" href="#/">The Daily Roster</a>
+  <div class="ear r" id="earR"></div>
+</header>
+<nav class="sections" id="sections" aria-label="Sections"></nav>
+<form class="desk" id="desk" role="search">
+  <label for="q">Ask the paper</label>
+  <div class="field"><input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Which bank has cut the most jobs?"><button>Search</button></div>
+  <div class="tries" id="tries"></div>
+</form>
+<main id="page" tabindex="-1"><p class="wait">Going to press…</p></main>
+<footer id="foot"></footer>
+<noscript><p class="wait">This page needs JavaScript to lay out the paper.</p></noscript>
+<script src="../designs/core.js"></script>
+<script type="module" src="paper.js"></script>
+</body>
+</html>

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:29:42+00:00",
+ "updated": "2026-12-24T08:21:20+00:00",
  "industries": {
   "finance": "Finance, insurance & professional services",
   "resources": "Mining, energy & resources",
@@ -1713,7 +1713,7 @@
    ]
   },
   {
-   "id": "a7cf421f75",
+   "id": "c6f18f1681",
    "signature": "8cce9f632bfb",
    "company": "Australian National University",
    "tracked": true,
@@ -5408,7 +5408,7 @@
    ]
   },
   {
-   "id": "c9e30e60a5",
+   "id": "29d9e39ead",
    "signature": "075dc3899c9e",
    "company": "Canva",
    "tracked": true,

@@ -28,11 +28,19 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/cache@v4       # the local model, 5.7 GB, downloaded from Docker Hub once
+        with:
+          path: ~/.cache/jobs-paper
+          key: qwen3.5-9b-q4-03b74727a860
       - name: Collect and process
         id: run
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # optional: enables written summaries
+          MODEL_MINUTES: ${{ github.event_name == 'push' && '10' || '40' }}   # a code change should go live quickly
         run: python pipeline/run.py
       - name: Commit updated data
         run: |

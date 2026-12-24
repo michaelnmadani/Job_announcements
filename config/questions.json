@@ -1,0 +1,438 @@
+{
+ "_comment": "Test questions for the search desk. want: ids of passages that hold the answer (any one counts); 'a:Employer|YYYY-MM' means that announcement. trap: true means the records cannot answer it. show: true puts it on the page as an example, with a recorded answer. fresh: written after the search was tuned on the first list, and never tuned on, so its score is the fairer one.",
+ "questions": [
+  {
+   "q": "Which bank has cut the most jobs?",
+   "want": [
+    "i:finance"
+   ],
+   "show": true
+  },
+  {
+   "q": "What is happening at Westpac?",
+   "want": [
+    "c:Westpac",
+    "a:Westpac"
+   ],
+   "show": true
+  },
+  {
+   "q": "Why is Bunnings letting tech people go?",
+   "want": [
+    "a:Bunnings",
+    "c:Bunnings"
+   ],
+   "show": true
+  },
+  {
+   "q": "How many jobs are going at Channel Seven?",
+   "want": [
+    "a:Southern Cross Media (Seven)|2026-06"
+   ],
+   "show": true
+  },
+  {
+   "q": "Which cuts have been blamed on artificial intelligence?",
+   "want": [
+    "t:AI & automation"
+   ],
+   "show": true
+  },
+  {
+   "q": "Where are wages rising fastest?",
+   "want": [
+    "s:wages"
+   ],
+   "show": true
+  },
+  {
+   "q": "Which industries are hiring?",
+   "want": [
+    "s:vacancies",
+    "s:filled_jobs"
+   ],
+   "show": true
+  },
+  {
+   "q": "What was announced in June 2026?",
+   "want": [
+    "m:2026-06"
+   ],
+   "show": true
+  },
+  {
+   "q": "Which universities are cutting staff?",
+   "want": [
+    "i:public"
+   ],
+   "show": true
+  },
+  {
+   "q": "Compare job cuts at Qantas and Telstra",
+   "want": [
+    "c:Qantas",
+    "c:Telstra"
+   ],
+   "all": true,
+   "show": true
+  },
+  {
+   "q": "What is the unemployment rate?",
+   "want": [
+    "s:lf"
+   ],
+   "show": true
+  },
+  {
+   "q": "Who is moving work to India?",
+   "want": [
+    "t:Offshoring & outsourcing",
+    "a:Bunnings|2026-11"
+   ],
+   "show": true
+  },
+  {
+   "q": "What was the biggest single announcement?",
+   "want": [
+    "o:all"
+   ]
+  },
+  {
+   "q": "Total job cuts announced so far",
+   "want": [
+    "o:all",
+    "o:companies"
+   ]
+  },
+  {
+   "q": "Rank employers by jobs cut",
+   "want": [
+    "o:companies"
+   ]
+  },
+  {
+   "q": "What did ANZ announce in August 2025?",
+   "want": [
+    "a:ANZ|2025-08"
+   ]
+  },
+  {
+   "q": "NAB redundancies October 2026",
+   "want": [
+    "a:NAB|2026-10"
+   ]
+  },
+  {
+   "q": "Is the fashion chain Cue closing?",
+   "want": [
+    "a:Cue|2026-12"
+   ]
+  },
+  {
+   "q": "What happened to the Nike shops in Sydney?",
+   "want": [
+    "a:Nike store franchisee"
+   ]
+  },
+  {
+   "q": "Has the CSIRO been losing scientists?",
+   "want": [
+    "a:CSIRO",
+    "c:CSIRO"
+   ]
+  },
+  {
+   "q": "Which miners have shed workers?",
+   "want": [
+    "i:resources"
+   ]
+  },
+  {
+   "q": "Tomago smelter future",
+   "want": [
+    "a:Tomago Aluminium"
+   ]
+  },
+  {
+   "q": "Which retailers collapsed into administration?",
+   "want": [
+    "t:Insolvency",
+    "i:retail"
+   ]
+  },
+  {
+   "q": "What did unions say about bank restructures?",
+   "want": [
+    "t:Union response",
+    "i:finance",
+    "a:NAB",
+    "a:Westpac",
+    "a:Commonwealth Bank",
+    "a:ANZ",
+    "a:Bendigo Bank"
+   ]
+  },
+  {
+   "q": "How much is pay going up in health care?",
+   "want": [
+    "s:Q",
+    "s:wages"
+   ]
+  },
+  {
+   "q": "Job vacancies in construction",
+   "want": [
+    "s:E",
+    "s:vacancies"
+   ]
+  },
+  {
+   "q": "Is mining employment growing?",
+   "want": [
+    "s:B",
+    "s:filled_jobs"
+   ]
+  },
+  {
+   "q": "What were the largest cuts in 2025?",
+   "want": [
+    "y:2025"
+   ]
+  },
+  {
+   "q": "Which month this year was worst for job cuts?",
+   "want": [
+    "y:2026",
+    "o:all"
+   ]
+  },
+  {
+   "q": "Barbeques Galore",
+   "want": [
+    "a:Barbeques Galore|2026-06"
+   ]
+  },
+  {
+   "q": "Did Canva lay people off because of AI?",
+   "want": [
+    "a:Canva|2026-11"
+   ]
+  },
+  {
+   "q": "Telstra cuts and artificial intelligence",
+   "want": [
+    "a:Telstra",
+    "c:Telstra"
+   ]
+  },
+  {
+   "q": "airline pilots losing their jobs",
+   "want": [
+    "a:DHL's Tasman Cargo Airlines"
+   ]
+  },
+  {
+   "q": "What is the FSU saying about Bendigo Bank?",
+   "want": [
+    "a:Bendigo Bank",
+    "c:Bendigo Bank"
+   ]
+  },
+  {
+   "q": "government departments shedding public servants",
+   "want": [
+    "a:Australian Public Service",
+    "c:Australian Public Service",
+    "i:public",
+    "a:NSW Government",
+    "c:NSW Government"
+   ]
+  },
+  {
+   "q": "Are layoffs linked to mergers?",
+   "want": [
+    "t:Merger & acquisition"
+   ]
+  },
+  {
+   "q": "Which employers cut jobs in November 2026?",
+   "want": [
+    "m:2026-11"
+   ]
+  },
+  {
+   "q": "How many people have a job in Australia?",
+   "want": [
+    "s:lf"
+   ]
+  },
+  {
+   "q": "What did David Jones announce?",
+   "want": [
+    "a:David Jones"
+   ]
+  },
+  {
+   "q": "newsroom job losses at Nine",
+   "want": [
+    "a:Nine",
+    "c:Nine"
+   ]
+  },
+  {
+   "q": "Who won the AFL grand final?",
+   "trap": true
+  },
+  {
+   "q": "What is the best recipe for lamingtons?",
+   "trap": true
+  },
+  {
+   "q": "How many jobs has Aldi cut in Germany?",
+   "trap": true
+  },
+  {
+   "q": "What is the salary of the Westpac chief executive?",
+   "trap": true
+  },
+  {
+   "q": "Will interest rates fall next year?",
+   "trap": true
+  },
+  {
+   "q": "What is the capital of Mongolia?",
+   "trap": true
+  }
+ ],
+ "fresh": [
+  {
+   "q": "How bad has 2026 been for Commonwealth Bank staff?",
+   "want": [
+    "c:Commonwealth Bank",
+    "a:Commonwealth Bank"
+   ]
+  },
+  {
+   "q": "Are teachers or lecturers being made redundant?",
+   "want": [
+    "i:public",
+    "t:Government funding & policy"
+   ]
+  },
+  {
+   "q": "Who cut 850 jobs?",
+   "want": [
+    "a:Qantas|2026-11",
+    "c:Qantas"
+   ]
+  },
+  {
+   "q": "Which sector lost the most positions?",
+   "want": [
+    "o:all"
+   ]
+  },
+  {
+   "q": "Give me the November 2026 round-up",
+   "want": [
+    "m:2026-11"
+   ]
+  },
+  {
+   "q": "Are hospitality wages going up?",
+   "want": [
+    "s:H",
+    "s:wages"
+   ]
+  },
+  {
+   "q": "What happened at Rio Tinto and BHP?",
+   "want": [
+    "c:Rio Tinto",
+    "a:Rio Tinto",
+    "c:BHP",
+    "a:BHP"
+   ]
+  },
+  {
+   "q": "Factory closures",
+   "want": [
+    "i:manufacturing",
+    "t:Closure"
+   ]
+  },
+  {
+   "q": "How many people did Mosaic Brands let go?",
+   "want": [
+    "a:Mosaic Brands"
+   ]
+  },
+  {
+   "q": "Is offshoring behind the bank cuts?",
+   "want": [
+    "t:Offshoring & outsourcing"
+   ]
+  },
+  {
+   "q": "Did employment go up or down in November?",
+   "want": [
+    "s:lf"
+   ]
+  },
+  {
+   "q": "Kmart robots replacing workers",
+   "want": [
+    "a:Kmart",
+    "c:Kmart"
+   ]
+  },
+  {
+   "q": "What is going on at Australian National University?",
+   "want": [
+    "a:Australian National University",
+    "c:Australian National University"
+   ]
+  },
+  {
+   "q": "biggest cuts in mining",
+   "want": [
+    "i:resources"
+   ]
+  },
+  {
+   "q": "Which industries are losing jobs according to the ABS?",
+   "want": [
+    "s:filled_jobs"
+   ]
+  },
+  {
+   "q": "Suncorp redundancies",
+   "want": [
+    "a:Suncorp",
+    "c:Suncorp"
+   ]
+  },
+  {
+   "q": "What do we know about the Optus cuts?",
+   "want": [
+    "a:Optus",
+    "c:Optus"
+   ]
+  },
+  {
+   "q": "software companies laying off staff",
+   "want": [
+    "i:tech",
+    "t:AI & automation"
+   ]
+  },
+  {
+   "q": "Is the tourism minister resigning?",
+   "trap": true
+  },
+  {
+   "q": "How do I apply for JobSeeker?",
+   "trap": true
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "e1229167f9e910": {
+  "q": "Which bank has cut the most jobs?",
+  "raw": "ANZ has cut the most jobs with 3,500 positions announced between January 2025 and December 2026 [1]. Other major cuts include NAB with 3,070 jobs and Westpac with 1,974 jobs during the same period [1].",
+  "in": 1152,
+  "out": 66,
+  "ms": 16067,
+  "tries": 1
+ },
+ "21338daef245e2": {
+  "q": "What is happening at Westpac?",
+  "raw": "Westpac has announced a total of 1,974 job cuts across multiple announcements from January 2025 to December 2026 [1]. Specific rounds include about 1,500 jobs in May 2025, about 200 jobs in September 2025, and about 140 jobs in October 2026 [1]. No specific job figure was reported for the March 2026 announcement, though union concerns were raised [2].",
+  "in": 1300,
+  "out": 110,
+  "ms": 42673,
+  "tries": 1
+ },
+ "80dda01a80678a": {
+  "q": "Why is Bunnings letting tech people go?",
+  "raw": "Bunnings is cutting approximately 350 tech jobs due to an offshoring strategy that moves technology roles to India and the Philippines alongside an AI-driven push [2]. This decision involves handing over work to TCS teams starting in December 2026 [3].",
+  "in": 791,
+  "out": 58,
+  "ms": 28348,
+  "tries": 1
+ },
+ "3e1a923a213ff9": {
+  "q": "How many jobs are going at Channel Seven?",
+  "raw": "Southern Cross Media (Seven) is cutting up to 300 jobs due to a TV ad slump and the Seven West merger [2]. Some reports also state that up to 200 staff are to go [2].",
+  "in": 672,
+  "out": 48,
+  "ms": 23324,
+  "tries": 1
+ }
+}

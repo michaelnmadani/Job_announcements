@@ -1,0 +1,125 @@
+{
+ "model": "Qwen 3.5 9B",
+ "sentences": 9,
+ "refused": 0,
+ "answers": [
+  {
+   "q": "Which bank has cut the most jobs?",
+   "show": true,
+   "say": [
+    {
+     "text": "ANZ has cut the most jobs with 3,500 positions announced between January 2025 and December 2026 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Other major cuts include NAB with 3,070 jobs and Westpac with 1,974 jobs during the same period [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "i:finance",
+    "a:9875e61ea1",
+    "a:4413e511b3",
+    "a:e584304f7f",
+    "a:70b40992e8"
+   ],
+   "in": 1152,
+   "out": 66,
+   "ms": 16067
+  },
+  {
+   "q": "What is happening at Westpac?",
+   "show": true,
+   "say": [
+    {
+     "text": "Westpac has announced a total of 1,974 job cuts across multiple announcements from January 2025 to December 2026 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Specific rounds include about 1,500 jobs in May 2025, about 200 jobs in September 2025, and about 140 jobs in October 2026 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "No specific job figure was reported for the March 2026 announcement, though union concerns were raised [2].",
+     "cites": [
+      2
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "c:Westpac",
+    "a:80bbff7a7b",
+    "a:ea8dbb1465",
+    "a:98bdde035d",
+    "a:c25324af33:2"
+   ],
+   "in": 1300,
+   "out": 110,
+   "ms": 42673
+  },
+  {
+   "q": "Why is Bunnings letting tech people go?",
+   "show": true,
+   "say": [
+    {
+     "text": "Bunnings is cutting approximately 350 tech jobs due to an offshoring strategy that moves technology roles to India and the Philippines alongside an AI-driven push [2].",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "text": "This decision involves handing over work to TCS teams starting in December 2026 [3].",
+     "cites": [
+      3
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "c:Bunnings",
+    "a:5cb6c3802e",
+    "a:2e1e3a39a5",
+    "a:5cb6c3802e:1"
+   ],
+   "in": 791,
+   "out": 58,
+   "ms": 28348
+  },
+  {
+   "q": "How many jobs are going at Channel Seven?",
+   "show": true,
+   "say": [
+    {
+     "text": "Southern Cross Media (Seven) is cutting up to 300 jobs due to a TV ad slump and the Seven West merger [2].",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "text": "Some reports also state that up to 200 staff are to go [2].",
+     "cites": [
+      2
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "a:2d8e884549:1",
+    "a:2d8e884549"
+   ],
+   "in": 672,
+   "out": 48,
+   "ms": 23324
+  }
+ ]
+}
