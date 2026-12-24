@@ -1,7 +1,7 @@
 {
  "model": "Qwen 3.5 9B",
- "sentences": 68,
- "refused": 2,
+ "sentences": 77,
+ "refused": 3,
  "answers": [
   {
    "q": "Which bank has cut the most jobs?",
@@ -923,6 +923,127 @@
    "in": 932,
    "out": 47,
    "ms": 63507
+  },
+  {
+   "q": "Telstra cuts and artificial intelligence",
+   "show": false,
+   "say": [
+    {
+     "text": "Telstra announced cuts of about 550 jobs in July 2025 and about 100 jobs in May 2026, with both rounds linked to themes of AI and automation [2][3].",
+     "cites": [
+      2,
+      3
+     ]
+    },
+    {
+     "text": "A separate announcement in February 2026 involved about 209 jobs related to an AI joint venture and offshoring [4].",
+     "cites": [
+      4
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "c:Telstra",
+    "a:09b0ebdde9",
+    "a:7291e01685",
+    "a:d58550dd5e",
+    "a:d58550dd5e:1"
+   ],
+   "in": 1024,
+   "out": 79,
+   "ms": 93996
+  },
+  {
+   "q": "airline pilots losing their jobs",
+   "show": false,
+   "say": [
+    {
+     "text": "About 30 pilot jobs are being cut at DHL's Tasman Cargo Airlines [2].",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "text": "No other source reports a specific number of airline pilots losing their jobs, though Qantas announced cuts of 1,350 and 850 roles in other areas [1][5].",
+     "cites": [
+      1,
+      5
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "i:transport",
+    "a:c039648ce8",
+    "a:669e9d5024",
+    "a:dec03b42ab",
+    "a:650651e0d1"
+   ],
+   "in": 954,
+   "out": 60,
+   "ms": 12817
+  },
+  {
+   "q": "What is the FSU saying about Bendigo Bank?",
+   "show": false,
+   "say": [
+    {
+     "text": "The Finance Sector Union reported on Bendigo Bank's September 2026 job cuts and called for support regarding redundancy and redeployment rights [2].",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "text": "The FSU also called on the federal government to prevent further AI job losses during the April 2026 restructure [3].",
+     "cites": [
+      3
+     ]
+    }
+   ],
+   "refused": 1,
+   "hits": [
+    "c:Bendigo Bank",
+    "a:4413e511b3",
+    "a:c96066c70c",
+    "a:9875e61ea1",
+    "a:70b40992e8"
+   ],
+   "in": 1078,
+   "out": 75,
+   "ms": 15972
+  },
+  {
+   "q": "government departments shedding public servants",
+   "show": false,
+   "say": [
+    {
+     "text": "No specific job figure was reported for government departments shedding public servants in the provided sources [2][3][4][5].",
+     "cites": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "While one source notes a review calling for more than 2,000 jobs cut in the Victorian Public Service, it does not attribute this to specific government departments [4].",
+     "cites": [
+      4
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "i:public",
+    "a:c5896c2831",
+    "a:c74e022999",
+    "a:0e75f031d3",
+    "a:5bc93bca6e"
+   ],
+   "in": 749,
+   "out": 65,
+   "ms": 69195
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "model": "Qwen 3.5 9B",
- "written": 45,
- "outlet": 183,
+ "written": 46,
+ "outlet": 182,
  "items": {
   "6b0c1192d2": {
    "headline": "At least 300 jobs cut at SA mining operations linked to GFG Alliance",
@@ -1040,53 +1040,59 @@
    "waiting": true
   },
   "51f85bdb2e": {
+   "company": "Australian Unity",
+   "month": "2026-05",
    "headline": "Australian Unity axes 195 staff under new CEO",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "The Australian",
-   "waiting": true
+   "outlet": "The Australian"
   },
   "dec03b42ab": {
+   "company": "Virgin Australia",
+   "month": "2026-05",
    "headline": "Virgin Australia cuts corporate staff as costs spiral for airlines",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "The Sydney Morning Herald",
-   "waiting": true
+   "outlet": "The Sydney Morning Herald"
   },
   "dbeebf4750": {
+   "company": "NAB",
+   "month": "2026-05",
    "headline": "NAB plans 1,000 more India, Vietnam hires as Australian job cuts continue",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "People Matters ANZ",
-   "waiting": true
+   "outlet": "People Matters ANZ"
   },
   "569f97ad4b": {
-   "headline": "CBA chief Matt Comyn warns against 'false reassurance' on AI job losses",
+   "company": "Commonwealth Bank",
+   "month": "2026-05",
+   "headline": "Commonwealth Bank warns against 'false reassurance' on AI job losses",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "HRD Australia",
-   "waiting": true
+   "by": "model"
   },
   "7291e01685": {
+   "company": "Telstra",
+   "month": "2026-05",
    "headline": "Telstra’s AI dream has begun - with over 100 job cuts",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "The Australian",
-   "waiting": true
+   "outlet": "The Australian"
   },
   "6c01e6d1a8": {
+   "company": "Dashdot",
+   "month": "2026-06",
    "headline": "Dashdot collapses and cuts 40 jobs, claims tax changes have spooked property investors",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "SmartCompany",
-   "waiting": true
+   "outlet": "SmartCompany"
   },
   "e398d438d7": {
+   "company": "Barbeques Galore",
+   "month": "2026-06",
    "headline": "Barbeques Galore collapses with 62 stores to shut, 500 jobs axed after rescue deal fails",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "7NEWS",
-   "waiting": true
+   "outlet": "7NEWS"
   },
   "fdac4e59d8": {
    "company": "Australian National University",

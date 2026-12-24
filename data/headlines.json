@@ -1579,5 +1579,175 @@
     "refused": []
    }
   ]
+ },
+ "650dcdaad58f": {
+  "company": "Barbeques Galore",
+  "month": "2026-06",
+  "headline": "Barbeques Galore collapses with 62 stores to shut, 500 jobs axed after rescue deal fails",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "7NEWS",
+  "tries": [
+   {
+    "headline": "Barbeques Galore to close with up to 500 jobs to go",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "The retailer collapses after a rescue deal fails, leaving 62 stores to shut.",
+    "standfirst_refused": [
+     "the reports do not support the words \"retailer\", \"leaving\""
+    ]
+   },
+   {
+    "headline": "Barbeques Galore closes with up to 500 jobs to go",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "The retailer collapses after a rescue deal fails, causing 62 stores to shut.",
+    "standfirst_refused": [
+     "the reports do not support the words \"retailer\", \"causing\""
+    ]
+   },
+   {
+    "headline": "Barbeques Galore closes after rescue deal fails and stores shut",
+    "refused": [
+     "the reports are not certain; keep \"to shut\""
+    ],
+    "standfirst": "The company says up to 500 jobs are to go as 62 stores shut following the failed agreement.",
+    "standfirst_refused": [
+     "the reports do not support the word \"agreement\""
+    ]
+   }
+  ]
+ },
+ "07af4e8fbfc6": {
+  "company": "Dashdot",
+  "month": "2026-06",
+  "headline": "Dashdot collapses and cuts 40 jobs, claims tax changes have spooked property investors",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "SmartCompany",
+  "tries": [
+   {
+    "headline": "Dashdot collapses and cuts 40 jobs, claims tax changes have spooked property investors",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Dashdot collapses and cuts 40 jobs, claims tax changes have spooked property investors",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   }
+  ]
+ },
+ "ac9eb682d872": {
+  "company": "Telstra",
+  "month": "2026-05",
+  "headline": "Telstra’s AI dream has begun - with over 100 job cuts",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "The Australian",
+  "tries": [
+   {
+    "headline": "Telstra plans 100 job cuts as AI dream begins",
+    "refused": [
+     "the reports do not support the word \"begins\"",
+     "the reports qualify 100, for example with \"up to\", \"about\" or \"at risk\"; keep that"
+    ]
+   },
+   {
+    "headline": "Telstra says over 100 jobs at risk as AI dream begins",
+    "refused": [
+     "the reports do not support the words \"risk\", \"begins\""
+    ]
+   }
+  ]
+ },
+ "da96abfcf091": {
+  "company": "Commonwealth Bank",
+  "month": "2026-05",
+  "headline": "Commonwealth Bank warns against 'false reassurance' on AI job losses",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Commonwealth Bank warns against false reassurance on AI job losses",
+    "refused": [
+     "the reports only use 'false', 'reassurance' in quote marks, as someone's claim; keep the quote marks or leave it out"
+    ]
+   },
+   {
+    "headline": "Commonwealth Bank warns against 'false reassurance' on AI job losses",
+    "refused": []
+   }
+  ]
+ },
+ "3e1e830a0281": {
+  "company": "NAB",
+  "month": "2026-05",
+  "headline": "NAB plans 1,000 more India, Vietnam hires as Australian job cuts continue",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "People Matters ANZ",
+  "tries": [
+   {
+    "headline": "NAB plans 1,000 more India, Vietnam hires as Australian job cuts continue",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "NAB plans 1,000 more hires in India, Vietnam as Australian cuts continue",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   }
+  ]
+ },
+ "1b923f82f4a0": {
+  "company": "Virgin Australia",
+  "month": "2026-05",
+  "headline": "Virgin Australia cuts corporate staff as costs spiral for airlines",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "The Sydney Morning Herald",
+  "tries": [
+   {
+    "headline": "Virgin Australia cuts corporate staff as costs spiral",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Virgin Australia cuts corporate staff as costs spiral",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   }
+  ]
+ },
+ "1eb5adb9c75d": {
+  "company": "Australian Unity",
+  "month": "2026-05",
+  "headline": "Australian Unity axes 195 staff under new CEO",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "The Australian",
+  "tries": [
+   {
+    "headline": "Australian Unity axes 195 staff under new CEO",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Australian Unity cuts 195 staff under new CEO",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   }
+  ]
  }
 }

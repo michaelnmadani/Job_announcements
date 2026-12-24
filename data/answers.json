@@ -246,5 +246,37 @@
   "out": 47,
   "ms": 63507,
   "tries": 1
+ },
+ "a6d6bf083ca710": {
+  "q": "Telstra cuts and artificial intelligence",
+  "raw": "Telstra announced cuts of about 550 jobs in July 2025 and about 100 jobs in May 2026, with both rounds linked to themes of AI and automation [2][3]. A separate announcement in February 2026 involved about 209 jobs related to an AI joint venture and offshoring [4].",
+  "in": 1024,
+  "out": 79,
+  "ms": 93996,
+  "tries": 1
+ },
+ "984bbac0fb72fc": {
+  "q": "airline pilots losing their jobs",
+  "raw": "About 30 pilot jobs are being cut at DHL's Tasman Cargo Airlines [2]. No other source reports a specific number of airline pilots losing their jobs, though Qantas announced cuts of 1,350 and 850 roles in other areas [1][5].",
+  "in": 954,
+  "out": 60,
+  "ms": 12817,
+  "tries": 2
+ },
+ "520e648fb54d7c": {
+  "q": "What is the FSU saying about Bendigo Bank?",
+  "raw": "No figure was reported for the FSU's statement in the provided sources. The Finance Sector Union reported on Bendigo Bank's September 2026 job cuts and called for support regarding redundancy and redeployment rights [2]. The FSU also called on the federal government to prevent further AI job losses during the April 2026 restructure [3].",
+  "in": 1078,
+  "out": 75,
+  "ms": 15972,
+  "tries": 2
+ },
+ "908f44f7cc6718": {
+  "q": "government departments shedding public servants",
+  "raw": "No specific job figure was reported for government departments shedding public servants in the provided sources [2, 3, 4, 5]. While one source notes a review calling for more than 2,000 jobs cut in the Victorian Public Service, it does not attribute this to specific government departments [4].",
+  "in": 749,
+  "out": 65,
+  "ms": 69195,
+  "tries": 1
  }
 }
