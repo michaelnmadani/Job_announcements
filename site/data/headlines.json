@@ -1,7 +1,7 @@
 {
  "model": "Qwen 3.5 9B",
- "written": 87,
- "outlet": 141,
+ "written": 100,
+ "outlet": 128,
  "items": {
   "6b0c1192d2": {
    "headline": "At least 300 jobs cut at SA mining operations linked to GFG Alliance",
@@ -452,123 +452,127 @@
    "waiting": true
   },
   "98bdde035d": {
-   "headline": "Westpac slashing 200 jobs in major blow for everyday banking customers: 'Callous and short-sighted'",
-   "standfirst": null,
-   "by": "outlet",
-   "outlet": "Yahoo Finance Australia",
-   "waiting": true
+   "company": "Westpac",
+   "month": "2025-09",
+   "headline": "Westpac to cut 200 teller jobs as it adds lending roles",
+   "standfirst": "The bank plans to axe the positions while appointing more bankers in a major restructure.",
+   "by": "model"
   },
   "65eb220c6c": {
-   "headline": "Professional Life: Accenture Australia cuts workforce by 10pc",
+   "company": "Accenture",
+   "month": "2025-09",
+   "headline": "Accenture cuts workforce by 10pc for staff unable to adapt to AI roles",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "Australian Financial Review",
-   "waiting": true
+   "by": "model"
   },
   "b2b4230fd9": {
+   "company": "Endeavour Group",
+   "month": "2025-09",
    "headline": "Katie Dally Departs Endeavour Group Amid Marketing Team Restructure",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "B&T",
-   "waiting": true
+   "outlet": "B&T"
   },
   "3607696546": {
-   "headline": "Alcoa to take $1.35b hit from WA refinery closure, 220 jobs axed",
+   "company": "Alcoa",
+   "month": "2025-09",
+   "headline": "Alcoa confirms Kwinana refinery closure and 220 job cuts",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "Australian Financial Review",
-   "waiting": true
+   "by": "model"
   },
   "6d4ff14fc2": {
-   "headline": "Seven Nike-branded stores close, more than 100 workers without a job after franchisee collapse",
+   "company": "Nike store franchisee",
+   "month": "2025-09",
+   "headline": "Nike store franchisee closes seven Sydney stores and terminates more than 100 jobs",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "SmartCompany",
-   "waiting": true
+   "by": "model"
   },
   "8579b0f49d": {
-   "headline": "CBA caught advertising roles in India for redundant positions",
+   "company": "Commonwealth Bank",
+   "month": "2025-10",
+   "headline": "Commonwealth Bank advertising roles in India for redundant positions",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "Australian Financial Review",
-   "waiting": true
+   "by": "model"
   },
   "b412dea87a": {
-   "headline": "Staff be damned, yet again, as Qantas announce brutal decision to close more bases",
+   "company": "Qantas",
+   "month": "2025-10",
+   "headline": "Qantas announces decision to close more bases",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "Crikey",
-   "waiting": true
+   "by": "model"
   },
   "30d2e365da": {
+   "company": "Kenworth",
+   "month": "2025-10",
    "headline": "Kenworth axes 250 jobs at Melbourne plant",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "7NEWS",
-   "waiting": true
+   "outlet": "7NEWS"
   },
   "4ccda7eea5": {
-   "headline": "Curators among 45 jobs to be axed at Art Gallery of NSW",
+   "company": "Art Gallery",
+   "month": "2025-10",
+   "headline": "Art Gallery of NSW to axe 45 jobs including curators",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "ABC News",
-   "waiting": true
+   "by": "model"
   },
   "fe2aae1f84": {
+   "company": "Rio Tinto",
+   "month": "2025-10",
    "headline": "Simon Trott adds to speculation a major cull of Rio Tinto’s middle management is coming soon",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "The West Australian",
-   "waiting": true
+   "outlet": "The West Australian"
   },
   "3cabb6fef9": {
-   "headline": "Calls for parliamentary inquiry into Transport for NSW mass job cull",
+   "company": "NSW Government",
+   "month": "2025-10",
+   "headline": "NSW Government faces calls for parliamentary inquiry into mass job cull",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "The Mandarin",
-   "waiting": true
+   "by": "model"
   },
   "70c8d0e6ee": {
-   "headline": "BHP slams coal royalties as mine closure and more job cuts loom",
+   "company": "BHP",
+   "month": "2025-10",
+   "headline": "BHP says job cuts inevitable as mine scales back",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "The Courier-Mail",
-   "waiting": true
+   "by": "model"
   },
   "87ecfb8b1d": {
-   "headline": "NAB updates C-suite, reshuffling tech sector amid job cuts",
+   "company": "NAB",
+   "month": "2025-10",
+   "headline": "NAB reshuffles tech sector amid job cuts",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "Australian Broker",
-   "waiting": true
+   "by": "model"
   },
   "0d659ce4b6": {
-   "headline": "Target to cut up to 8% of corporate roles as retailer streamlines operations",
+   "company": "Target",
+   "month": "2025-10",
+   "headline": "Target to cut up to 8% of corporate roles",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "HRD Australia",
-   "waiting": true
+   "by": "model"
   },
   "a0cd29e725": {
-   "headline": "Amazon Australia responds as 30,000 staff set to lose jobs in global restructuring plan",
+   "company": "Amazon",
+   "month": "2025-10",
+   "headline": "Amazon plans job cuts as part of global restructuring",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "Yahoo Finance Australia",
-   "waiting": true
+   "by": "model"
   },
   "cf095b6373": {
+   "company": "Optus",
+   "month": "2025-10",
    "headline": "Optus cuts staff perks and eyes Sydney campus sublease in bid to slash costs",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "Capital Brief",
-   "waiting": true
+   "outlet": "Capital Brief"
   },
   "a7d9048a5e": {
-   "headline": "1500 jobs on the line: Tomago Aluminium warning closure could be only option",
+   "company": "Tomago Aluminium",
+   "month": "2025-10",
+   "headline": "Tomago Aluminium warns closure could be only option",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "Newcastle Herald",
-   "waiting": true
+   "by": "model"
   },
   "83a28c204b": {
    "company": "Westpac",

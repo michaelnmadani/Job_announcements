@@ -3259,5 +3259,301 @@
     "refused": []
    }
   ]
+ },
+ "76a3b5d1dbb5": {
+  "company": "Tomago Aluminium",
+  "month": "2025-10",
+  "headline": "Tomago Aluminium warns closure could be only option",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Tomago Aluminium warns closure could be only option",
+    "refused": []
+   }
+  ]
+ },
+ "da643df18fc6": {
+  "company": "Optus",
+  "month": "2025-10",
+  "headline": "Optus cuts staff perks and eyes Sydney campus sublease in bid to slash costs",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "Capital Brief",
+  "tries": [
+   {
+    "headline": "Optus cuts staff perks and eyes Sydney campus sublease",
+    "refused": [
+     "the reports are not certain; keep \"to slash\""
+    ]
+   },
+   {
+    "headline": "Optus cuts staff perks and eyes Sydney campus sublease to slash costs",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   }
+  ]
+ },
+ "d3a24d347d51": {
+  "company": "Amazon",
+  "month": "2025-10",
+  "headline": "Amazon plans job cuts as part of global restructuring",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Amazon cuts 14,000 jobs as it ramps up AI push",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb",
+     "the reports disagree on the number (14,000, 30,000); leave it out"
+    ],
+    "standfirst": "Sources say as many as 30,000 corporate jobs could be cut in the global restructuring plan.",
+    "standfirst_refused": [
+     "the reports disagree on the number (14,000, 30,000); leave it out"
+    ]
+   },
+   {
+    "headline": "Amazon plans job cuts as part of global restructuring",
+    "refused": [],
+    "standfirst": "Sources say the moves affect corporate roles, while other reports suggest about 14,000 positions are at risk.",
+    "standfirst_refused": [
+     "the reports do not support the word \"risk\"",
+     "the reports disagree on the number (14,000, 30,000); leave it out"
+    ]
+   }
+  ]
+ },
+ "396a0e65e8bf": {
+  "company": "Target",
+  "month": "2025-10",
+  "headline": "Target to cut up to 8% of corporate roles",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Target to cut up to 8% of corporate roles",
+    "refused": []
+   }
+  ]
+ },
+ "ac918ea455af": {
+  "company": "NAB",
+  "month": "2025-10",
+  "headline": "NAB reshuffles tech sector amid job cuts",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "NAB updates C-suite, reshuffles tech sector amid job cuts",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "NAB reshuffles tech sector amid job cuts",
+    "refused": []
+   }
+  ]
+ },
+ "86ad70690df9": {
+  "company": "BHP",
+  "month": "2025-10",
+  "headline": "BHP says job cuts inevitable as mine scales back",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "BHP says job cuts inevitable as mine scales back",
+    "refused": []
+   }
+  ]
+ },
+ "6be52fd149f8": {
+  "company": "NSW Government",
+  "month": "2025-10",
+  "headline": "NSW Government faces calls for parliamentary inquiry into mass job cull",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "NSW Government faces calls for parliamentary inquiry into mass job cull",
+    "refused": []
+   }
+  ]
+ },
+ "7f60f9b25ef9": {
+  "company": "Rio Tinto",
+  "month": "2025-10",
+  "headline": "Simon Trott adds to speculation a major cull of Rio Tinto’s middle management is coming soon",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "The West Australian",
+  "tries": [
+   {
+    "headline": "Simon Trott adds to speculation a major cull of Rio Tinto's middle management is coming soon",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb",
+     "the headline is too long"
+    ]
+   },
+   {
+    "headline": "Rio Tinto middle manager cull speculation grows",
+    "refused": [
+     "the reports do not support the words \"manager\", \"grows\""
+    ]
+   }
+  ]
+ },
+ "513102ec863b": {
+  "company": "Art Gallery",
+  "month": "2025-10",
+  "headline": "Art Gallery of NSW to axe 45 jobs including curators",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Art Gallery of NSW to axe 45 jobs including curators",
+    "refused": []
+   }
+  ]
+ },
+ "0917b3ab5977": {
+  "company": "Kenworth",
+  "month": "2025-10",
+  "headline": "Kenworth axes 250 jobs at Melbourne plant",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "7NEWS",
+  "tries": [
+   {
+    "headline": "Kenworth to axe 250 jobs at Melbourne plant",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Kenworth to axe 250 jobs at Melbourne plant",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   }
+  ]
+ },
+ "9368aa9c146f": {
+  "company": "Qantas",
+  "month": "2025-10",
+  "headline": "Qantas announces decision to close more bases",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Qantas announces decision to close more bases",
+    "refused": []
+   }
+  ]
+ },
+ "c77fdc1c38e8": {
+  "company": "Commonwealth Bank",
+  "month": "2025-10",
+  "headline": "Commonwealth Bank advertising roles in India for redundant positions",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Commonwealth Bank advertising roles in India for redundant positions",
+    "refused": []
+   }
+  ]
+ },
+ "91e091c0cfda": {
+  "company": "Nike store franchisee",
+  "month": "2025-09",
+  "headline": "Nike store franchisee closes seven Sydney stores and terminates more than 100 jobs",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Nike store franchisee closes seven Sydney stores and terminates more than 100 jobs",
+    "refused": [],
+    "standfirst": "The closures affect several locations across Sydney as the franchisee collapses.",
+    "standfirst_refused": [
+     "the reports do not support the word \"locations\""
+    ]
+   },
+   {
+    "headline": "Nike store franchisee ends more than 100 jobs as seven stores close",
+    "refused": [
+     "the reports do not support the word \"ends\""
+    ],
+    "standfirst": "The closures affect several Sydney locations following the collapse of the franchisee.",
+    "standfirst_refused": [
+     "the reports do not support the word \"locations\""
+    ]
+   }
+  ]
+ },
+ "6cdfcb52f2bc": {
+  "company": "Alcoa",
+  "month": "2025-09",
+  "headline": "Alcoa confirms Kwinana refinery closure and 220 job cuts",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Alcoa confirms Kwinana refinery closure and 220 job cuts",
+    "refused": []
+   }
+  ]
+ },
+ "ed51ea26a597": {
+  "company": "Endeavour Group",
+  "month": "2025-09",
+  "headline": "Katie Dally Departs Endeavour Group Amid Marketing Team Restructure",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "B&T",
+  "tries": [
+   {
+    "headline": "Katie Dally departs Endeavour Group amid marketing team restructure",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Katie Dally departs Endeavour Group amid marketing team restructure",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   }
+  ]
+ },
+ "d1654139683f": {
+  "company": "Accenture",
+  "month": "2025-09",
+  "headline": "Accenture cuts workforce by 10pc for staff unable to adapt to AI roles",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Accenture cuts workforce by 10pc for staff unable to adapt to AI roles",
+    "refused": []
+   }
+  ]
+ },
+ "a106beba2561": {
+  "company": "Westpac",
+  "month": "2025-09",
+  "headline": "Westpac to cut 200 teller jobs as it adds lending roles",
+  "standfirst": "The bank plans to axe the positions while appointing more bankers in a major restructure.",
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Westpac to cut 200 teller jobs as it adds lending roles",
+    "refused": [],
+    "standfirst": "The bank plans to axe the positions while appointing more bankers in a major restructure.",
+    "standfirst_refused": []
+   }
+  ]
  }
 }

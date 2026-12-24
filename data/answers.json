@@ -31,6 +31,14 @@
   "ms": 23324,
   "tries": 1
  },
+ "60545da2b1534c": {
+  "q": "Which cuts have been blamed on artificial intelligence?",
+  "raw": "Over the period from January 2025 to December 2026, there were 41 announcements of job cuts linked to AI and automation, totaling 10,610 jobs [1]. The largest specific cuts attributed to this trend include 3,500 at ANZ in August 2025 and 2,500 at NAB in October 2026 [1]. Individual reports also detail cuts of 2,000 at WiseTech Global in February 2026 and 850 at Qantas in November 2026 due to AI initiatives [2][3].",
+  "in": 1451,
+  "out": 138,
+  "ms": 26077,
+  "tries": 2
+ },
  "2ea2b7876f0dd3": {
   "q": "Where are wages rising fastest?",
   "raw": "Wages are rising fastest in the health care and social assistance industry at 4.9% over the year to the September quarter 2026 [1]. Mining follows at 4.2%, while accommodation and food services and transport, postal and warehousing both grew by 4.1% and 4.0% respectively [1].",
@@ -93,6 +101,14 @@
   "in": 946,
   "out": 70,
   "ms": 97958,
+  "tries": 1
+ },
+ "71e1fdbbe8dd43": {
+  "q": "Total job cuts announced so far",
+  "raw": "Total job cuts announced across Australia from January 2025 to December 2026 amount to 32,312 jobs based on 86 announcements that provided figures, though the true total is higher as many announcements gave no number [1]. The largest single announcements include ANZ with 3,500 cuts in August 2025 and NAB with 2,500 cuts in October 2026 [1].",
+  "in": 1028,
+  "out": 99,
+  "ms": 61043,
   "tries": 1
  },
  "a92e9ac6c9ce3d": {
@@ -207,6 +223,14 @@
   "ms": 96959,
   "tries": 1
  },
+ "ae9f3ed95d4e69": {
+  "q": "Which month this year was worst for job cuts?",
+  "raw": "November 2026 was the worst month for job cuts with 6,239 positions lost [1]. This figure was higher than the next worst month, October 2026, which saw 3,190 cuts [1].",
+  "in": 1204,
+  "out": 55,
+  "ms": 60255,
+  "tries": 1
+ },
  "92fb3c4d8314c5": {
   "q": "Barbeques Galore",
   "raw": "Barbeques Galore is set to close with up to 500 jobs to go after a rescue deal failed [1]. The company plans to shut 62 stores, affecting workers in the retail, hospitality, and gaming industries [1]. These reports were published in June 2026 following the collapse of the business [1].",
@@ -263,6 +287,14 @@
   "ms": 44245,
   "tries": 2
  },
+ "3bde8a2cc15969": {
+  "q": "Which employers cut jobs in November 2026?",
+  "raw": "In November 2026, 19 employers announced job cuts, with the largest reductions reported at David Jones (1,500), Canva (1,000), Suncorp (1,000), Qantas (850), Woodside (500), and General Pants Co (500) [1]. Specific reports also detail cuts at Bunnings (about 350 jobs) due to offshoring and AI, while Nine and Lendlease announced reductions without providing specific figures [2][3][4].",
+  "in": 1091,
+  "out": 121,
+  "ms": 67311,
+  "tries": 1
+ },
  "9a0bcab6ce348d": {
   "q": "How many people have a job in Australia?",
   "raw": "Australia had 14,731,100 people employed in November 2026 [3]. There were also 16,264,300 filled jobs recorded in the September quarter 2026 [4].",
@@ -301,6 +333,14 @@
   "in": 736,
   "out": 91,
   "ms": 95574,
+  "tries": 1
+ },
+ "b85c94f7838fb2": {
+  "q": "What was announced in November 2026?",
+  "raw": "In November 2026, 19 job cut announcements were made, with 11 of them specifying a total of 6,239 jobs lost [1]. Specific companies included David Jones cutting 1,500 roles, Canva and Suncorp each cutting 1,000, and Qantas cutting 850 [1]. Several other employers like Nine, Lendlease, and Rio Tinto were reported to have cuts or closures, though no specific job figures were provided for them [2][4][5].",
+  "in": 946,
+  "out": 117,
+  "ms": 60607,
   "tries": 1
  },
  "016e478b30391e": {
