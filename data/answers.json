@@ -1,12 +1,4 @@
 {
- "e1229167f9e910": {
-  "q": "Which bank has cut the most jobs?",
-  "raw": "ANZ has cut the most jobs with 3,500 positions announced between January 2025 and December 2026 [1]. Other major cuts include NAB with 3,070 jobs and Westpac with 1,974 jobs during the same period [1].",
-  "in": 1152,
-  "out": 66,
-  "ms": 16067,
-  "tries": 1
- },
  "21338daef245e2": {
   "q": "What is happening at Westpac?",
   "raw": "Westpac has announced a total of 1,974 job cuts across multiple announcements from January 2025 to December 2026 [1]. Specific rounds include about 1,500 jobs in May 2025, about 200 jobs in September 2025, and about 140 jobs in October 2026 [1]. No specific job figure was reported for the March 2026 announcement, though union concerns were raised [2].",
@@ -31,6 +23,14 @@
   "ms": 23324,
   "tries": 1
  },
+ "60545da2b1534c": {
+  "q": "Which cuts have been blamed on artificial intelligence?",
+  "raw": "Forty-one announcements between January 2025 and December 2026 link job cuts to AI and automation, totaling 10,610 reported positions [1]. Major examples include ANZ cutting 3,500 jobs in August 2025 and NAB cutting 2,500 in October 2026 [1]. Specific instances include WiseTech Global planning to cut 2,000 jobs in February 2026 and Qantas blaming 850 cuts on an AI push in November 2026 [2][3].",
+  "in": 1451,
+  "out": 128,
+  "ms": 56743,
+  "tries": 1
+ },
  "2ea2b7876f0dd3": {
   "q": "Where are wages rising fastest?",
   "raw": "Wages are rising fastest in the health care and social assistance industry at 4.9% over the year to the September quarter 2026 [1]. Mining follows at 4.2%, while accommodation and food services and transport, postal and warehousing both grew by 4.1% and 4.0% respectively [1].",
@@ -38,14 +38,6 @@
   "out": 73,
   "ms": 112066,
   "tries": 1
- },
- "b53653b7fe1d35": {
-  "q": "Which industries are hiring?",
-  "raw": "Several industries are currently hiring, with Transport, postal and warehousing leading at +6.4% change in filled jobs over the year to the September quarter 2026 [1]. Construction is also adding jobs at +3.5%, followed by Health care and social assistance at +3.4% [1]. Overall, there were 16,264,300 filled jobs in the September quarter 2026, which is up 1.5% over the year [3].",
-  "in": 1116,
-  "out": 108,
-  "ms": 66814,
-  "tries": 2
  },
  "b03f89b136f0ab": {
   "q": "What was announced in June 2026?",
@@ -85,22 +77,6 @@
   "in": 1287,
   "out": 91,
   "ms": 93381,
-  "tries": 1
- },
- "71e4098e13d122": {
-  "q": "What was the biggest single announcement?",
-  "raw": "The biggest single announcement was ANZ cutting 3,500 jobs in August 2025 [1]. Other major single announcements included NAB with 2,500 cuts in October 2026 and MA Services Group with 1,700 cuts in December 2025 [1].",
-  "in": 946,
-  "out": 70,
-  "ms": 97958,
-  "tries": 1
- },
- "a92e9ac6c9ce3d": {
-  "q": "Rank employers by jobs cut",
-  "raw": "The top employers by total job cuts from January 2025 to December 2026 are ANZ with 3,500, NAB with 3,070, and Westpac with 1,974 [1]. Other significant cutters include MA Services Group with 1,700, Tomago Aluminium with 1,500, and David Jones with 1,500 [1].",
-  "in": 1342,
-  "out": 96,
-  "ms": 144308,
   "tries": 1
  },
  "0b672afe9de904": {
@@ -167,14 +143,6 @@
   "ms": 62119,
   "tries": 1
  },
- "335c77a545e6c4": {
-  "q": "What did unions say about bank restructures?",
-  "raw": "The unions described bank restructures as \"horrendous\" and \"totally unacceptable\" while calling for better support for displaced workers [2][4]. They also criticized the plans as a \"race to the bottom\" regarding AI job losses and disputed the pay deals associated with the cuts [5][3].",
-  "in": 1203,
-  "out": 63,
-  "ms": 59307,
-  "tries": 2
- },
  "6c1125d3d37ce5": {
   "q": "How much is pay going up in health care?",
   "raw": "Pay in health care rose 4.9% over the year to the September quarter 2026 [1].",
@@ -199,12 +167,12 @@
   "ms": 85753,
   "tries": 1
  },
- "c84a0236acb5af": {
-  "q": "What were the largest cuts in 2025?",
-  "raw": "The largest single job cut announcement in 2025 was ANZ with 3,500 positions in August 2025 [1]. Other major cuts included MA Services Group with 1,700 in December 2025 and Westpac with 1,500 in May 2025 [1].",
-  "in": 1139,
-  "out": 75,
-  "ms": 96959,
+ "ae9f3ed95d4e69": {
+  "q": "Which month this year was worst for job cuts?",
+  "raw": "November 2026 was the worst month for job cuts with 6,239 positions lost [1]. This figure was higher than the next worst month, October 2026, which saw 3,190 cuts [1].",
+  "in": 1204,
+  "out": 55,
+  "ms": 47014,
   "tries": 1
  },
  "92fb3c4d8314c5": {
@@ -263,12 +231,12 @@
   "ms": 44245,
   "tries": 2
  },
- "9a0bcab6ce348d": {
-  "q": "How many people have a job in Australia?",
-  "raw": "Australia had 14,731,100 people employed in November 2026 [3]. There were also 16,264,300 filled jobs recorded in the September quarter 2026 [4].",
-  "in": 1108,
-  "out": 55,
-  "ms": 67092,
+ "3bde8a2cc15969": {
+  "q": "Which employers cut jobs in November 2026?",
+  "raw": "In November 2026, 19 employers announced job cuts, with the largest being David Jones, Canva, and Suncorp each cutting 1,000 jobs [1]. Specific reports also detail Bunnings cutting about 350 jobs due to offshoring and AI, while Nine and Lendlease announced cuts without providing specific figures [2][3][4].",
+  "in": 1091,
+  "out": 84,
+  "ms": 51399,
   "tries": 1
  },
  "86fe99a92ef62a": {
@@ -303,6 +271,14 @@
   "ms": 95574,
   "tries": 1
  },
+ "b85c94f7838fb2": {
+  "q": "What was announced in November 2026?",
+  "raw": "In November 2026, there were 19 job cut announcements totaling 6,239 jobs, with the largest being 1,500 at David Jones [1]. Specific reports also noted that Nine faced cuts without a specific figure while mandating a return to the office, and Suncorp announced redundancies reaching close to 1,000 roles [2][3]. Additionally, Tarac was set to close with all roles going, and Lendlease began cutting jobs to tackle debt [4][5].",
+  "in": 946,
+  "out": 113,
+  "ms": 75400,
+  "tries": 2
+ },
  "016e478b30391e": {
   "q": "What was announced in October 2026?",
   "raw": "In October 2026, ten job cut announcements were made, with five of them specifying a total of 3,190 jobs across industries like finance and mining [1]. The largest single cut was 2,500 jobs at NAB, while other companies such as BHP, EnergyAustralia, Westpac, and Charles Sturt University also announced reductions [1]. Several other firms including South32, Macquarie, AMP, ING Australia, and PwC reported restructuring or changes without providing specific job figures [1][2][5].",
@@ -310,6 +286,14 @@
   "out": 118,
   "ms": 97516,
   "tries": 1
+ },
+ "52fbe2bde083d4": {
+  "q": "What was announced in September 2026?",
+  "raw": "Seven job cut announcements were made in September 2026, with three reports providing specific figures totaling 416 positions lost [1]. The largest single cut was 230 jobs at the Commonwealth Bank, followed by 140 at Bendigo Bank and 46 at the ABC [1]. Other companies such as Uber, ANZ, La Trobe University, and Kmart also reported cuts without providing exact numbers [1].",
+  "in": 744,
+  "out": 93,
+  "ms": 34179,
+  "tries": 2
  },
  "6b417ad8f21155": {
   "q": "What was announced in August 2026?",
@@ -319,6 +303,14 @@
   "ms": 93943,
   "tries": 1
  },
+ "36e5701b416b60": {
+  "q": "What was announced in July 2026?",
+  "raw": "In July 2026, six job cut announcements were made, with two specifying figures totaling 100 jobs [1]. The largest cuts were 70 jobs at Culture Amp and 30 jobs at Nine, while Microsoft, KPMG, Xero, and Qantas were also reported without specific Australian figures [1].",
+  "in": 902,
+  "out": 71,
+  "ms": 47874,
+  "tries": 2
+ },
  "547f87ea95fe7f": {
   "q": "What was announced in May 2026?",
   "raw": "In May 2026, eleven job cut announcements were made, with three specific figures totaling 395 positions across Australian Unity, CSIRO, and Telstra [1]. While other companies like ANZ and Virgin Australia also reported cuts, no exact job numbers were provided for those instances [4][5].",
@@ -326,6 +318,14 @@
   "out": 66,
   "ms": 72652,
   "tries": 1
+ },
+ "d110b45eaa254d": {
+  "q": "What was announced in March 2026?",
+  "raw": "In March 2026, nine job cut announcements were made, with four specifying a total of 808 positions across industries like mining, retail, and finance [1]. Specific reports included McGrathNicol cutting 238 jobs, Envato cutting 200, Crown Resorts cutting 200, and NAB cutting 170 [1]. Other companies such as CSIRO, Canva, and Atlassian also reported cuts or restructuring, though some headlines did not provide exact figures [2][3][5].",
+  "in": 963,
+  "out": 114,
+  "ms": 73031,
+  "tries": 2
  },
  "8dece596f23f6e": {
   "q": "What was announced in February 2026?",
@@ -351,6 +351,22 @@
   "ms": 86759,
   "tries": 1
  },
+ "72b5d81fe62383": {
+  "q": "What was announced in November 2025?",
+  "raw": "In November 2025, nine job cut announcements were made, with five of them totaling 740 jobs [1]. The largest single cut was at CSIRO with 350 jobs, followed by Rio Tinto with 180 jobs [1]. Other entities like Menulog announced closures affecting 120 employees, while reports on the Australian Public Service and University of Technology Sydney did not provide specific figures [4][1].",
+  "in": 1044,
+  "out": 95,
+  "ms": 68061,
+  "tries": 1
+ },
+ "a039d8e7aef61b": {
+  "q": "What was announced in October 2025?",
+  "raw": "In October 2025, 16 job cut announcements were made, with 6 of them specifying a total of 2,256 jobs [1]. Specific figures included 1,500 cuts at Tomago Aluminium, 300 at AGL, and 250 at Kenworth [1]. Other companies like Qantas and NAB reported closures or restructuring without providing specific job numbers [2][4].",
+  "in": 965,
+  "out": 93,
+  "ms": 70045,
+  "tries": 1
+ },
  "39252965ee6cb0": {
   "q": "What was announced in September 2025?",
   "raw": "In September 2025, 15 job cut announcements were made, with 7 of them specifying a total of 1,955 jobs [1]. The largest single cut was 750 jobs at BHP, followed by 400 jobs at NAB and 200 jobs each at Bank of Queensland and Westpac [1]. Several other companies, including Lion and Rio Tinto, announced restructuring or executive cuts without reporting specific job figures [3][4].",
@@ -359,12 +375,20 @@
   "ms": 105421,
   "tries": 1
  },
- "ee5b8865ca2ccc": {
-  "q": "What was announced in June 2025?",
-  "raw": "Seven job cut announcements were made in June 2025, with 550 positions lost in total across industries including transport and media [1]. The largest single announcement was Qantas cutting 500 jobs, while the ABC announced about 50 redundancies [5][2]. No specific job figures were reported for the Victorian Public Service, Macquarie, Macquarie University, Network Ten, or Origin Energy [1].",
-  "in": 870,
-  "out": 92,
-  "ms": 75486,
+ "165bc084ff53df": {
+  "q": "What was announced in August 2025?",
+  "raw": "Six job cut announcements were made in August 2025, including a total of 3,500 cuts at ANZ and unspecified cuts at Aurizon, CSL, Commonwealth Bank, NSW Government, and HSBC Australia [1]. Specific reasons cited for these cuts included cost cutting, AI and automation, and restructuring, with reports noting that CSL plans to cut 15% of its global workforce [4][5].",
+  "in": 936,
+  "out": 89,
+  "ms": 44604,
+  "tries": 2
+ },
+ "9d7918d37392f0": {
+  "q": "What was announced in July 2025?",
+  "raw": "In July 2025, fourteen job cut announcements were made, totaling 1,545 reported positions, with the largest being 950 cuts by the NSW Government [1]. Specific companies mentioned without a specific job figure include Glencore, WiseTech Global, Chevron, and Santos [2][3][4][5].",
+  "in": 726,
+  "out": 72,
+  "ms": 32302,
   "tries": 2
  },
  "0357f448448e6c": {
@@ -391,12 +415,12 @@
   "ms": 51749,
   "tries": 2
  },
- "2d19ceedadcc59": {
-  "q": "What was announced in January 2025?",
-  "raw": "In January 2025, four job cut announcements were made, totaling 1,390 reported positions across retail, hospitality, gaming, and manufacturing [1]. The largest single cut involved Mosaic Brands with 900 jobs, followed by Whyalla Steelworks with 300 jobs and Wesfarmers with 190 jobs [1]. One announcement regarding Australian Community Media was reported without a specific job figure [2].",
-  "in": 874,
-  "out": 93,
-  "ms": 57892,
+ "2ce3b2b8c14670": {
+  "q": "What was announced in February 2025?",
+  "raw": "Five job cut announcements were made in February 2025, but none included a specific job figure [1]. These cuts involved companies such as Australian National University, Salesforce, Woolworths, EY, and Rio Tinto [1].",
+  "in": 691,
+  "out": 51,
+  "ms": 40546,
   "tries": 1
  },
  "ab86358d9b8d2a": {
@@ -407,20 +431,12 @@
   "ms": 86456,
   "tries": 1
  },
- "c1f425d11dbf50": {
-  "q": "Which universities and government agencies have cut the most jobs?",
-  "raw": "NSW Government cut the most jobs with 950, followed by CSIRO with 450 and the University of Technology Sydney with 260 [1]. The University of Melbourne announced cuts of about 179 jobs in November 2026, while Charles Sturt University reported cutting about 100 jobs in October 2026 [2][5].",
-  "in": 747,
-  "out": 83,
-  "ms": 62502,
-  "tries": 1
- },
- "2c1575014314c4": {
-  "q": "Which banks and finance firms have cut the most jobs?",
-  "raw": "ANZ has cut the most jobs with 3,500, followed by NAB with 3,070 and Westpac with 1,974 [1]. These figures are part of a total of 11,792 jobs cut across 22 announcements between January 2025 and December 2026 [1].",
-  "in": 888,
-  "out": 79,
-  "ms": 72775,
+ "d88a581a762949": {
+  "q": "Which tech and media companies have cut the most jobs?",
+  "raw": "Canva cut the most jobs with 1,000 positions, followed by Telstra with 859 and Southern Cross Media with 300 [1]. These figures cover announcements from January 2025 to December 2026 within the technology, telecommunications, and media sectors [1].",
+  "in": 737,
+  "out": 67,
+  "ms": 59215,
   "tries": 1
  },
  "208f59e2cb0d0c": {
@@ -429,190 +445,6 @@
   "in": 919,
   "out": 65,
   "ms": 66988,
-  "tries": 1
- },
- "e1035c6a7b1087": {
-  "q": "Which transport and construction companies have cut the most jobs?",
-  "raw": "Qantas has cut the most jobs with 1,350 positions announced between January 2025 and December 2026 [1]. Downer followed with 100 job cuts in May 2025, while Aurizon and Transurban announced cuts without reporting specific figures [1][2][3]. DHL's Tasman Cargo Airlines also cut about 30 jobs in December 2026 [4].",
-  "in": 705,
-  "out": 94,
-  "ms": 115453,
-  "tries": 1
- },
- "57bc368c2424b8": {
-  "q": "Which job cuts are linked to offshoring?",
-  "raw": "Between January 2025 and December 2026, 23 announcements linked to offshoring and outsourcing accounted for 5,190 jobs, with the largest being NAB's 2,500 cuts in October 2026 [1]. Specific examples include Bunnings cutting about 350 jobs in November 2026 and Telstra reducing 209 jobs in February 2026 [2][3].",
-  "in": 1232,
-  "out": 102,
-  "ms": 102744,
-  "tries": 1
- },
- "313da3b0c262e6": {
-  "q": "Where have unions fought job cuts?",
-  "raw": "Unions have fought job cuts at Westpac, Canva, Commonwealth Bank, BHP, Acenda, Bendigo Bank, CIT, and ANZ, with a total of 4,071 jobs reported across 18 announcements from January 2025 to December 2026 [1]. Specific instances include the largest cut of 1,500 jobs at Westpac in May 2025 and 1,000 jobs at Canva in November 2026 [1]. No specific job figures were reported for the union responses regarding ANZ in January 2026 or CIT in August 2026 [2][3].",
-  "in": 969,
-  "out": 146,
-  "ms": 109543,
-  "tries": 2
- },
- "6ee51ecfa5ad57": {
-  "q": "Which job cuts followed a merger?",
-  "raw": "Between January 2025 and December 2026, nine announcements linked to mergers or takeovers reported a total of 610 job cuts [1]. The largest single instance involved Southern Cross Media (Seven) cutting 300 jobs in June 2026 [1]. Other employers in this category included Acenda Life, ING Australia, AMP, ANZ, Canva, NAB, Nine, and the University of Technology Sydney [1].",
-  "in": 1040,
-  "out": 100,
-  "ms": 74575,
-  "tries": 1
- },
- "e0e37ce0f43645": {
-  "q": "How many jobs have been cut in total?",
-  "raw": "A total of 32,312 jobs were cut across 86 announcements that provided a figure between January 2025 and December 2026 [2]. The true total is likely higher because many of the 228 total announcements did not report a specific number [2].",
-  "in": 1113,
-  "out": 65,
-  "ms": 56437,
-  "tries": 1
- },
- "b3343f0c7f1af3": {
-  "q": "Which industry has cut the most jobs?",
-  "raw": "The Finance, insurance & professional services industry has cut the most jobs with 11,792 positions lost [2]. This figure is higher than the next largest sector, Mining, energy & resources, which lost 5,808 jobs [2].",
-  "in": 1182,
-  "out": 55,
-  "ms": 81390,
-  "tries": 1
- },
- "a40c33b94bcdfe": {
-  "q": "Where are job vacancies rising?",
-  "raw": "Job vacancies are rising fastest in the mining industry, which saw a +27.9% increase, followed by other services with a +26.6% rise [1]. These figures represent the change in vacancies over the year to the September quarter 2026 [1].",
-  "in": 1119,
-  "out": 60,
-  "ms": 66315,
-  "tries": 1
- },
- "60545da2b1534c": {
-  "q": "Which cuts have been blamed on artificial intelligence?",
-  "raw": "Forty-one announcements between January 2025 and December 2026 link job cuts to AI and automation, totaling 10,610 reported positions [1]. Major examples include ANZ cutting 3,500 jobs in August 2025 and NAB cutting 2,500 in October 2026 [1]. Specific instances include WiseTech Global planning to cut 2,000 jobs in February 2026 and Qantas blaming 850 cuts on an AI push in November 2026 [2][3].",
-  "in": 1451,
-  "out": 128,
-  "ms": 56743,
-  "tries": 1
- },
- "71e1fdbbe8dd43": {
-  "q": "Total job cuts announced so far",
-  "raw": "A total of 32,312 jobs were cut across 86 announcements that included a figure between January 2025 and December 2026, though the true total is higher because many announcements did not report a number [1]. The largest single announcement was ANZ cutting 3,500 jobs in August 2025 [1].",
-  "in": 1028,
-  "out": 80,
-  "ms": 36253,
-  "tries": 1
- },
- "ae9f3ed95d4e69": {
-  "q": "Which month this year was worst for job cuts?",
-  "raw": "November 2026 was the worst month for job cuts with 6,239 positions lost [1]. This figure was higher than the next worst month, October 2026, which saw 3,190 cuts [1].",
-  "in": 1204,
-  "out": 55,
-  "ms": 47014,
-  "tries": 1
- },
- "3bde8a2cc15969": {
-  "q": "Which employers cut jobs in November 2026?",
-  "raw": "In November 2026, 19 employers announced job cuts, with the largest being David Jones, Canva, and Suncorp each cutting 1,000 jobs [1]. Specific reports also detail Bunnings cutting about 350 jobs due to offshoring and AI, while Nine and Lendlease announced cuts without providing specific figures [2][3][4].",
-  "in": 1091,
-  "out": 84,
-  "ms": 51399,
-  "tries": 1
- },
- "b85c94f7838fb2": {
-  "q": "What was announced in November 2026?",
-  "raw": "In November 2026, there were 19 job cut announcements totaling 6,239 jobs, with the largest being 1,500 at David Jones [1]. Specific reports also noted that Nine faced cuts without a specific figure while mandating a return to the office, and Suncorp announced redundancies reaching close to 1,000 roles [2][3]. Additionally, Tarac was set to close with all roles going, and Lendlease began cutting jobs to tackle debt [4][5].",
-  "in": 946,
-  "out": 113,
-  "ms": 75400,
-  "tries": 2
- },
- "52fbe2bde083d4": {
-  "q": "What was announced in September 2026?",
-  "raw": "Seven job cut announcements were made in September 2026, with three reports providing specific figures totaling 416 positions lost [1]. The largest single cut was 230 jobs at the Commonwealth Bank, followed by 140 at Bendigo Bank and 46 at the ABC [1]. Other companies such as Uber, ANZ, La Trobe University, and Kmart also reported cuts without providing exact numbers [1].",
-  "in": 744,
-  "out": 93,
-  "ms": 34179,
-  "tries": 2
- },
- "36e5701b416b60": {
-  "q": "What was announced in July 2026?",
-  "raw": "In July 2026, six job cut announcements were made, with two specifying figures totaling 100 jobs [1]. The largest cuts were 70 jobs at Culture Amp and 30 jobs at Nine, while Microsoft, KPMG, Xero, and Qantas were also reported without specific Australian figures [1].",
-  "in": 902,
-  "out": 71,
-  "ms": 47874,
-  "tries": 2
- },
- "e5eab3e7eac213": {
-  "q": "What was announced in April 2026?",
-  "raw": "Fourteen job announcements were reported in April 2026, including cuts of 100 jobs at Commonwealth Bank and 20 jobs at Nine [1]. Specific figures were also noted for Finder with 54 jobs cut in one round and another 54 in a subsequent round [4], while other entities like Santos, Telstra, and the Australian Public Service had reports without specific job numbers [2][3][5].",
-  "in": 707,
-  "out": 91,
-  "ms": 36744,
-  "tries": 2
- },
- "d110b45eaa254d": {
-  "q": "What was announced in March 2026?",
-  "raw": "In March 2026, nine job cut announcements were made, with four specifying a total of 808 positions across industries like mining, retail, and finance [1]. Specific reports included McGrathNicol cutting 238 jobs, Envato cutting 200, Crown Resorts cutting 200, and NAB cutting 170 [1]. Other companies such as CSIRO, Canva, and Atlassian also reported cuts or restructuring, though some headlines did not provide exact figures [2][3][5].",
-  "in": 963,
-  "out": 114,
-  "ms": 73031,
-  "tries": 2
- },
- "72b5d81fe62383": {
-  "q": "What was announced in November 2025?",
-  "raw": "In November 2025, nine job cut announcements were made, with five of them totaling 740 jobs [1]. The largest single cut was at CSIRO with 350 jobs, followed by Rio Tinto with 180 jobs [1]. Other entities like Menulog announced closures affecting 120 employees, while reports on the Australian Public Service and University of Technology Sydney did not provide specific figures [4][1].",
-  "in": 1044,
-  "out": 95,
-  "ms": 68061,
-  "tries": 1
- },
- "a039d8e7aef61b": {
-  "q": "What was announced in October 2025?",
-  "raw": "In October 2025, 16 job cut announcements were made, with 6 of them specifying a total of 2,256 jobs [1]. Specific figures included 1,500 cuts at Tomago Aluminium, 300 at AGL, and 250 at Kenworth [1]. Other companies like Qantas and NAB reported closures or restructuring without providing specific job numbers [2][4].",
-  "in": 965,
-  "out": 93,
-  "ms": 70045,
-  "tries": 1
- },
- "165bc084ff53df": {
-  "q": "What was announced in August 2025?",
-  "raw": "Six job cut announcements were made in August 2025, including a total of 3,500 cuts at ANZ and unspecified cuts at Aurizon, CSL, Commonwealth Bank, NSW Government, and HSBC Australia [1]. Specific reasons cited for these cuts included cost cutting, AI and automation, and restructuring, with reports noting that CSL plans to cut 15% of its global workforce [4][5].",
-  "in": 936,
-  "out": 89,
-  "ms": 44604,
-  "tries": 2
- },
- "9d7918d37392f0": {
-  "q": "What was announced in July 2025?",
-  "raw": "In July 2025, fourteen job cut announcements were made, totaling 1,545 reported positions, with the largest being 950 cuts by the NSW Government [1]. Specific companies mentioned without a specific job figure include Glencore, WiseTech Global, Chevron, and Santos [2][3][4][5].",
-  "in": 726,
-  "out": 72,
-  "ms": 32302,
-  "tries": 2
- },
- "2ce3b2b8c14670": {
-  "q": "What was announced in February 2025?",
-  "raw": "Five job cut announcements were made in February 2025, but none included a specific job figure [1]. These cuts involved companies such as Australian National University, Salesforce, Woolworths, EY, and Rio Tinto [1].",
-  "in": 691,
-  "out": 51,
-  "ms": 40546,
-  "tries": 1
- },
- "9bbd9388b07a55": {
-  "q": "Which manufacturers have cut the most jobs?",
-  "raw": "Whyalla Steelworks and Kenworth have cut the most jobs in manufacturing and food processing, with 300 and 250 positions respectively. These figures come from announcements made in January 2025 and October 2025 [1][2][5].",
-  "in": 848,
-  "out": 59,
-  "ms": 43360,
-  "tries": 2
- },
- "d88a581a762949": {
-  "q": "Which tech and media companies have cut the most jobs?",
-  "raw": "Canva cut the most jobs with 1,000 positions, followed by Telstra with 859 and Southern Cross Media with 300 [1]. These figures cover announcements from January 2025 to December 2026 within the technology, telecommunications, and media sectors [1].",
-  "in": 737,
-  "out": 67,
-  "ms": 59215,
   "tries": 1
  },
  "d3c437962088d4": {
@@ -631,6 +463,14 @@
   "ms": 50820,
   "tries": 1
  },
+ "57bc368c2424b8": {
+  "q": "Which job cuts are linked to offshoring?",
+  "raw": "Between January 2025 and December 2026, 23 announcements linked to offshoring and outsourcing accounted for 5,190 jobs, with the largest being NAB's 2,500 cuts in October 2026 [1]. Specific examples include Bunnings cutting about 350 jobs in November 2026 and Telstra reducing 209 jobs in February 2026 [2][3].",
+  "in": 1232,
+  "out": 102,
+  "ms": 102744,
+  "tries": 1
+ },
  "795d9706d76ef1": {
   "q": "Which job cuts are linked to AI?",
   "raw": "A total of 41 announcements linked to AI and automation reported 10,610 job cuts between January 2025 and December 2026, with the largest being ANZ cutting 3,500 jobs in August 2025 [1]. Specific examples include WiseTech Global cutting 2,000 jobs in February 2026 and Atlassian cutting 1,600 jobs in March 2026 [2][3]. While NAB cut 2,500 jobs in October 2026, one report explicitly stated these were not linked to AI [4].",
@@ -639,13 +479,21 @@
   "ms": 87371,
   "tries": 2
  },
- "b49560b9ce7adc": {
-  "q": "Which industries are losing jobs?",
-  "raw": "No figure was reported for the specific industries losing jobs in the round-up source [2]. According to the latest data, industries shrinking in filled jobs include Retail trade, Information media and telecommunications, Manufacturing, and Agriculture, forestry and fishing [4].",
-  "in": 1175,
-  "out": 50,
-  "ms": 29864,
+ "313da3b0c262e6": {
+  "q": "Where have unions fought job cuts?",
+  "raw": "Unions have fought job cuts at Westpac, Canva, Commonwealth Bank, BHP, Acenda, Bendigo Bank, CIT, and ANZ, with a total of 4,071 jobs reported across 18 announcements from January 2025 to December 2026 [1]. Specific instances include the largest cut of 1,500 jobs at Westpac in May 2025 and 1,000 jobs at Canva in November 2026 [1]. No specific job figures were reported for the union responses regarding ANZ in January 2026 or CIT in August 2026 [2][3].",
+  "in": 969,
+  "out": 146,
+  "ms": 109543,
   "tries": 2
+ },
+ "a40c33b94bcdfe": {
+  "q": "Where are job vacancies rising?",
+  "raw": "Job vacancies are rising fastest in the mining industry, which saw a +27.9% increase, followed by other services with a +26.6% rise [1]. These figures represent the change in vacancies over the year to the September quarter 2026 [1].",
+  "in": 1119,
+  "out": 60,
+  "ms": 66315,
+  "tries": 1
  },
  "c10ab4a92ad787": {
   "q": "Which industries have the slowest wage growth?",
