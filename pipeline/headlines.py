@@ -12,12 +12,14 @@ from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 import local_llm
-from build_events import job_figures
+from build_events import STRICT_AU, job_figures
 from common import CONFIG, DATA, RAW, load_json, save_json
 from grounding import check, copied, tokens
 
 STORE = RAW / "headlines.json"      # everything written so far, with its tries
 JOBS = re.compile(r"\b(jobs?|roles?|positions?|staff|workers?|employees|people|pilots?|redundan\w+|lay-?offs?|laid|cut(s|ting)?|ax(e|es|ed|ing)|sack\w*|slash\w*|shed\w*|clos(e|es|ed|ing|ure|ures)|shut\w*|collaps\w+|administration|liquidat\w+|restructur\w+|offshor\w+|outsourc\w+|hir(e|es|ing)|workforce|headcount)\b", re.I)
+GLOBAL = {c["name"] for c in load_json(CONFIG / "companies.json")["companies"] if c.get("global")}
+WORLD = re.compile(r"\b(global(ly)?|world-?wide|across the world|around the world)\b", re.I)
 SPIKED = load_json(CONFIG / "spiked.json")["headlines"]
 VERSION = 1                         # raise this to have every headline written again
 MIN_REPORTS = 3                     # fewer different reports than this and there is nothing to add in a second sentence
@@ -61,7 +63,8 @@ def names_employer(text, names):
 def context(e):
     """What the model's words are checked against."""
     reps = distinct(e)
-    extra = " ".join([e["company"], *(s["publisher"] + " " + s["date"] for s in reps), e["summary"] if e["signature"] == "manual" else ""])
+    extra = " ".join([e["company"], *(s["publisher"] + " " + s["date"] for s in reps), e["summary"] if e["signature"] == "manual" else "",
+                      "global globally worldwide" if e["company"] in GLOBAL else ""])
     return [s["title"] for s in reps], extra
 
 
@@ -71,6 +74,26 @@ def alike(a, b):
     return len(a & b) / len(a | b) >= 0.75
 
 
+def worldwide(e, titles, names):
+    """Does a global employer's only number lack any tie to Australia?"""
+    here = re.compile("|".join(rf"\b{re.escape(n)} Australia\b" for n in names) + r"|\bin Australia\b|\b(WA|NSW|SA|Victorian?|Queensland|Qld|Tasmanian?|Sydney|Melbourne|Brisbane|Perth|Adelaide|Canberra)\b")
+    return e["jobs"] is None and e["company"] in GLOBAL and any(job_figures(t) for t in titles) \
+        and not any(job_figures(t) and (STRICT_AU.search(t) or here.search(t)) for t in titles)
+
+
+def count(text, e, titles, names):
+    """A number the records did not take as the job figure: is it in dispute, or worldwide?"""
+    said = set(job_figures(text))
+    if e["jobs"] is not None or not said:
+        return []
+    given = {n for t in titles for n in job_figures(t)}
+    if len(given) > 1:
+        return [f"the reports disagree on the number ({', '.join(f'{n:,}' for n in sorted(given))}); leave it out"]
+    if not WORLD.search(text) and worldwide(e, titles, names):
+        return ['the reports do not say that number is Australian; say "worldwide" if it is, or leave it out']
+    return []
+
+
 def refuse(h, e, names):
     titles, extra = context(e)
     why = check(h, titles, names, e["jobs"], extra)
@@ -78,6 +101,7 @@ def refuse(h, e, names):
         why.append("the headline must name the employer")
     if copied(h, titles):
         why.append("it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb")
+    why += count(h, e, titles, names)
     if not JOBS.search(h) and all(JOBS.search(x["title"]) for x in e["sources"]):
         why.append("say what is happening to jobs")
     if any(alike(h, s) for s in SPIKED):
@@ -108,7 +132,7 @@ def write(url, e, names, end=float("inf")):
         h = out["headline"].strip().rstrip(".")
         why = refuse(h, e, names)
         s = (out.get("standfirst") or "").strip()
-        why2 = check(s, titles, names, None, extra) if s else []
+        why2 = check(s, titles, names, None, extra) + count(s, e, titles, names) if s else []
         tries.append({"headline": h, "refused": why, **({"standfirst": s, "standfirst_refused": why2} if s else {})})
         if not why and head is None:
             head = h

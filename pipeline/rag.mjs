@@ -76,6 +76,9 @@ if (want('answers') || steps.includes('pending')) {
     const r = await search(index, embedder, x.q), p = prompt(r);
     jobs.push({ ...x, r, p, key: crypto.createHash('sha1').update(VERSION + RULES + p).digest('hex').slice(0, 14) });
   }
+  // These questions were picked because the records cover them, so a decline is a miss: ask once more, and never print it.
+  const none = t => t.startsWith(NOTHING.slice(0, -1)), HINT = '\n(The sources do cover this question. Start from the round-up.)';
+  for (const [k, s] of Object.entries(store)) if (none(s.raw) && s.tries < 2) delete store[k];
   const todo = jobs.filter(j => !store[j.key]);
   console.log(`answers: ${jobs.length} questions, ${todo.length} to write`);
   if (steps.includes('pending')) process.exit(todo.length ? 1 : 0);
@@ -91,7 +94,7 @@ if (want('answers') || steps.includes('pending')) {
       let a, v, tries = 0;      // a second try if a sentence fails; the try with the fewest failures is kept
       for (const temp of [0.1, 0.5]) {
         if (tries && Date.now() > end) break;
-        const b = await ask(j.p, temp), w = verify(b.text, j.r.hits, index.names, j.q), bad = x => x.filter(y => !y.ok).length / x.length; tries++;
+        const b = await ask(j.p + (a && none(a.text) ? HINT : ''), temp), w = verify(b.text, j.r.hits, index.names, j.q), bad = x => x.filter(y => !y.ok || y.none).length / x.length; tries++;
         if (!a || bad(w) < bad(v)) { a = b; v = w; }
         if (!bad(v)) break;
       }

@@ -14,6 +14,7 @@ from datetime import date
 
 from build_events import job_figures
 from common import CONFIG, DATA, load_json, save_json
+from headlines import worldwide
 
 MON = "January February March April May June July August September October November December".split()
 MAX_WORDS = 130
@@ -49,11 +50,23 @@ def count(n, word):
     return f"{n} {word}{'' if n == 1 else 's'}"
 
 
+ALIAS = {c["name"]: [c["name"], *c.get("aliases", [])] for c in load_json(CONFIG / "companies.json")["companies"]}
+
+
+def world(e):
+    return worldwide(e, [s["title"] for s in e["sources"]], ALIAS.get(e["company"], [e["company"]]))
+
+
 def jobs_line(e):
     if e["jobs"]:
         return f"About {e['jobs']:,} jobs, going by the headlines."
     if e["jobs_note"].startswith("continuing"):
         return "Follow-up coverage of an earlier announcement, so no jobs are added to the count."
+    quoted = sorted({n for s in e["sources"] for n in job_figures(s["title"])})
+    if world(e):
+        return "The headlines do not say how many of the jobs are in Australia."
+    if quoted:
+        return "The headlines give different numbers, so none is added to the totals." if len(quoted) > 1 else "The number in the headlines is not added to the totals."
     if e["jobs_note"] in ("hundreds", "thousands", "dozens"):
         return f"The headlines say {e['jobs_note']} of jobs, without an exact number."
     return "The headlines give no job figure."
@@ -107,7 +120,8 @@ def build():
         parts.append(cur)
         for n, p in enumerate(parts[:4]):
             put(f"a:{e['id']}" + (f":{n}" if n else ""), "announcement", f"{e['company']}, {month(e['month'])}", head + "Reports: " + " ".join(p),
-                event=e["id"], company=e["company"], industry=e["industry"], month=e["month"], jobs=e["jobs"])
+                event=e["id"], company=e["company"], industry=e["industry"], month=e["month"], jobs=e["jobs"], **({"world": True} if world(e) else {}),
+                **({"quoted": True} if not e["jobs"] and any(job_figures(s["title"]) for s in e["sources"]) else {}))
 
     groups = defaultdict(list)
     for e in events:

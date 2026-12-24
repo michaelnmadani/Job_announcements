@@ -180,28 +180,6 @@
    }
   ]
  },
- "52d726be0575": {
-  "company": "ANZ",
-  "month": "2026-12",
-  "headline": "ANZ office days rise to three or four full days a week from April 2027, after job cuts and restructures",
-  "standfirst": null,
-  "by": "outlet",
-  "outlet": "The Aussie Corporate",
-  "tries": [
-   {
-    "headline": "ANZ office days rise to three or four from April 2027",
-    "refused": [
-     "say what is happening to jobs"
-    ]
-   },
-   {
-    "headline": "ANZ office days rise to three or four full days a week",
-    "refused": [
-     "say what is happening to jobs"
-    ]
-   }
-  ]
- },
  "b70b3fa0365d": {
   "company": "AMP",
   "month": "2026-12",
@@ -580,28 +558,6 @@
    }
   ]
  },
- "c11af931926f": {
-  "company": "Salesforce",
-  "month": "2026-12",
-  "headline": "Salesforce redundancies in Sydney from 31 January are unconfirmed",
-  "standfirst": null,
-  "by": "outlet",
-  "outlet": "The Aussie Corporate",
-  "tries": [
-   {
-    "headline": "Salesforce redundancies in Sydney from 31 January are unconfirmed",
-    "refused": [
-     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
-    ]
-   },
-   {
-    "headline": "Salesforce Sydney redundancies from 31 January are unconfirmed",
-    "refused": [
-     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
-    ]
-   }
-  ]
- },
  "495321ac2024": {
   "company": "Qantas",
   "month": "2026-11",
@@ -844,25 +800,6 @@
    }
   ]
  },
- "13dec0fa21aa": {
-  "company": "South32",
-  "month": "2026-10",
-  "headline": "South32 faces GEMCO redundancies due to flooding and high costs",
-  "standfirst": null,
-  "by": "model",
-  "tries": [
-   {
-    "headline": "South32 faces flooding impacts and high costs",
-    "refused": [
-     "say what is happening to jobs"
-    ]
-   },
-   {
-    "headline": "South32 faces GEMCO redundancies due to flooding and high costs",
-    "refused": []
-   }
-  ]
- },
  "cd3bc4df03aa": {
   "company": "Charles Sturt University",
   "month": "2026-10",
@@ -873,6 +810,28 @@
    {
     "headline": "Charles Sturt University slashes 100 jobs amid $35m shortfall",
     "refused": []
+   }
+  ]
+ },
+ "c11af931926f": {
+  "company": "Salesforce",
+  "month": "2026-12",
+  "headline": "Salesforce redundancies in Sydney from 31 January are unconfirmed",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "The Aussie Corporate",
+  "tries": [
+   {
+    "headline": "Salesforce redundancies in Sydney from 31 January are unconfirmed",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Salesforce Sydney redundancies from 31 January are unconfirmed",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
    }
   ]
  },
@@ -892,6 +851,61 @@
    {
     "headline": "Bunnings cuts about 230 tech jobs with handover to TCS",
     "refused": []
+   }
+  ]
+ },
+ "14f321820fa1": {
+  "company": "BHP",
+  "month": "2026-10",
+  "headline": "BHP to cut about 300 Pilbara iron ore jobs",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "BHP cuts 300 Pilbara jobs as costs surge",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "White collar job cuts could reach 30% in some teams while unions criticise the timing.",
+    "standfirst_refused": [
+     "the reports do not support the word \"timing\""
+    ]
+   },
+   {
+    "headline": "BHP to cut about 300 Pilbara iron ore jobs",
+    "refused": [],
+    "standfirst": "The move involves white collar roles in some teams where reductions could reach 30%.",
+    "standfirst_refused": [
+     "the reports do not support the word \"reductions\""
+    ]
+   }
+  ]
+ },
+ "91ec8c2a9f2b": {
+  "company": "NAB",
+  "month": "2026-10",
+  "headline": "NAB to cut up to 2,500 jobs in cost overhaul",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "NAB to cut up to 2,500 jobs in corporate overhaul",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "The bank states the moves are not about AI and will use fewer consultants and contractors.",
+    "standfirst_refused": [
+     "the reports do not support the word \"states\""
+    ]
+   },
+   {
+    "headline": "NAB to cut up to 2,500 jobs in cost overhaul",
+    "refused": [],
+    "standfirst": "The bank says the changes are not about artificial intelligence but involve using fewer consultants.",
+    "standfirst_refused": [
+     "the reports do not support the word \"using\"",
+     "the reports only use 'changes' in quote marks, as someone's claim; keep the quote marks or leave it out"
+    ]
    }
   ]
  },
@@ -936,30 +950,24 @@
    }
   ]
  },
- "91ec8c2a9f2b": {
-  "company": "NAB",
-  "month": "2026-10",
-  "headline": "NAB to cut up to 2,500 jobs in cost overhaul",
+ "360d2e6ca439": {
+  "company": "La Trobe University",
+  "month": "2026-09",
+  "headline": "La Trobe University announces voluntary redundancies",
   "standfirst": null,
-  "by": "model",
+  "by": "outlet",
+  "outlet": "The Aussie Corporate",
   "tries": [
    {
-    "headline": "NAB to cut up to 2,500 jobs in corporate overhaul",
+    "headline": "La Trobe University announces voluntary redundancies",
     "refused": [
      "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
-    ],
-    "standfirst": "The bank states the moves are not about AI and will use fewer consultants and contractors.",
-    "standfirst_refused": [
-     "the reports do not support the word \"states\""
     ]
    },
    {
-    "headline": "NAB to cut up to 2,500 jobs in cost overhaul",
-    "refused": [],
-    "standfirst": "The bank says the changes are not about artificial intelligence but involve using fewer consultants.",
-    "standfirst_refused": [
-     "the reports do not support the word \"using\"",
-     "the reports only use 'changes' in quote marks, as someone's claim; keep the quote marks or leave it out"
+    "headline": "La Trobe University announces voluntary redundancies",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
     ]
    }
   ]
@@ -994,55 +1002,6 @@
     "refused": [],
     "standfirst": "The cuts affect Risk, Institutional Banking and Finance teams and are not AI-driven according to a spokesperson.",
     "standfirst_refused": []
-   }
-  ]
- },
- "14f321820fa1": {
-  "company": "BHP",
-  "month": "2026-10",
-  "headline": "BHP to cut about 300 Pilbara iron ore jobs",
-  "standfirst": null,
-  "by": "model",
-  "tries": [
-   {
-    "headline": "BHP cuts 300 Pilbara jobs as costs surge",
-    "refused": [
-     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
-    ],
-    "standfirst": "White collar job cuts could reach 30% in some teams while unions criticise the timing.",
-    "standfirst_refused": [
-     "the reports do not support the word \"timing\""
-    ]
-   },
-   {
-    "headline": "BHP to cut about 300 Pilbara iron ore jobs",
-    "refused": [],
-    "standfirst": "The move involves white collar roles in some teams where reductions could reach 30%.",
-    "standfirst_refused": [
-     "the reports do not support the word \"reductions\""
-    ]
-   }
-  ]
- },
- "360d2e6ca439": {
-  "company": "La Trobe University",
-  "month": "2026-09",
-  "headline": "La Trobe University announces voluntary redundancies",
-  "standfirst": null,
-  "by": "outlet",
-  "outlet": "The Aussie Corporate",
-  "tries": [
-   {
-    "headline": "La Trobe University announces voluntary redundancies",
-    "refused": [
-     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
-    ]
-   },
-   {
-    "headline": "La Trobe University announces voluntary redundancies",
-    "refused": [
-     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
-    ]
    }
   ]
  },
@@ -1337,6 +1296,47 @@
    }
   ]
  },
+ "13dec0fa21aa": {
+  "company": "South32",
+  "month": "2026-10",
+  "headline": "South32 faces GEMCO redundancies due to flooding and high costs",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "South32 faces flooding impacts and high costs",
+    "refused": [
+     "say what is happening to jobs"
+    ]
+   },
+   {
+    "headline": "South32 faces GEMCO redundancies due to flooding and high costs",
+    "refused": []
+   }
+  ]
+ },
+ "52d726be0575": {
+  "company": "ANZ",
+  "month": "2026-12",
+  "headline": "ANZ office days rise to three or four full days a week from April 2027, after job cuts and restructures",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "The Aussie Corporate",
+  "tries": [
+   {
+    "headline": "ANZ office days rise to three or four from April 2027",
+    "refused": [
+     "say what is happening to jobs"
+    ]
+   },
+   {
+    "headline": "ANZ office days rise to three or four full days a week",
+    "refused": [
+     "say what is happening to jobs"
+    ]
+   }
+  ]
+ },
  "af1c2d73a063": {
   "company": "Qantas",
   "month": "2026-07",
@@ -1401,36 +1401,6 @@
     "headline": "Nine to axe 30 jobs at the Age and SMH",
     "refused": [],
     "standfirst": "The cuts are part of a restructure to drive a digital push.",
-    "standfirst_refused": []
-   }
-  ]
- },
- "b30c4012bc9c": {
-  "company": "KPMG",
-  "month": "2026-07",
-  "headline": "KPMG Australia cuts 500 staff following audit scandal fallout",
-  "standfirst": "Reports also indicate plans to reduce partner pay and sack dozens of partners.",
-  "by": "model",
-  "tries": [
-   {
-    "headline": "KPMG Australia cuts 500 staff following audit scandal fallout",
-    "refused": [],
-    "standfirst": "Reports also indicate plans to reduce partner pay and sack dozens of partners.",
-    "standfirst_refused": []
-   }
-  ]
- },
- "a93613e4cb72": {
-  "company": "Microsoft",
-  "month": "2026-07",
-  "headline": "Microsoft cuts 4,800 jobs as it revamps Xbox",
-  "standfirst": "The layoffs affect Australian offices amid a shift to AI.",
-  "by": "model",
-  "tries": [
-   {
-    "headline": "Microsoft cuts 4,800 jobs as it revamps Xbox",
-    "refused": [],
-    "standfirst": "The layoffs affect Australian offices amid a shift to AI.",
     "standfirst_refused": []
    }
   ]
@@ -1576,6 +1546,1716 @@
   "tries": [
    {
     "headline": "ANU faces ruthless cost-cutting and furious staff",
+    "refused": []
+   }
+  ]
+ },
+ "07af4e8fbfc6": {
+  "company": "Dashdot",
+  "month": "2026-06",
+  "headline": "Dashdot collapses and cuts 40 jobs",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Dashdot collapses and cuts 40 jobs",
+    "refused": []
+   }
+  ]
+ },
+ "ac9eb682d872": {
+  "company": "Telstra",
+  "month": "2026-05",
+  "headline": "Telstra’s AI dream has begun - with over 100 job cuts",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "The Australian",
+  "tries": [
+   {
+    "headline": "Telstra plans 100 job cuts as AI dream begins",
+    "refused": [
+     "the reports do not support the word \"begins\"",
+     "the reports qualify 100, for example with \"up to\", \"about\" or \"at risk\"; keep that"
+    ]
+   },
+   {
+    "headline": "Telstra plans 100 job cuts as part of AI dream",
+    "refused": [
+     "the reports qualify 100, for example with \"up to\", \"about\" or \"at risk\"; keep that"
+    ]
+   }
+  ]
+ },
+ "da96abfcf091": {
+  "company": "Commonwealth Bank",
+  "month": "2026-05",
+  "headline": "Commonwealth Bank boss warns of job losses from AI",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Commonwealth Bank boss warns of job losses from AI",
+    "refused": []
+   }
+  ]
+ },
+ "3e1e830a0281": {
+  "company": "NAB",
+  "month": "2026-05",
+  "headline": "NAB plans India, Vietnam hires as Australian jobs cut",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "NAB plans 1,000 more India, Vietnam hires as Australian job cuts continue",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "NAB plans India, Vietnam hires as Australian jobs cut",
+    "refused": []
+   }
+  ]
+ },
+ "650dcdaad58f": {
+  "company": "Barbeques Galore",
+  "month": "2026-06",
+  "headline": "Barbeques Galore collapses with 62 stores to shut, 500 jobs axed after rescue deal fails",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "7NEWS",
+  "tries": [
+   {
+    "headline": "Barbeques Galore to close with up to 500 jobs to go",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "The retailer collapses after a rescue deal fails, leaving 62 stores to shut.",
+    "standfirst_refused": [
+     "the reports do not support the words \"retailer\", \"leaving\""
+    ]
+   },
+   {
+    "headline": "Barbeques Galore closes with up to 500 jobs to go",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "The chain collapses after a rescue deal fails, with up to 62 stores set to shut.",
+    "standfirst_refused": [
+     "the reports do not support the word \"chain\""
+    ]
+   },
+   {
+    "headline": "Barbeques Galore closes as 62 stores shut and 500 jobs lost",
+    "refused": [
+     "the reports are not certain; keep \"to shut\""
+    ],
+    "standfirst": "The company announced the closures after a rescue deal failed, putting hundreds of workers at risk of redundancy.",
+    "standfirst_refused": [
+     "the reports do not support the words \"putting\", \"risk\"",
+     "the reports are not certain; keep \"to shut\""
+    ]
+   }
+  ]
+ },
+ "1b923f82f4a0": {
+  "company": "Virgin Australia",
+  "month": "2026-05",
+  "headline": "Virgin Australia cuts corporate staff as costs spiral for airlines",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "The Sydney Morning Herald",
+  "tries": [
+   {
+    "headline": "Virgin Australia cuts corporate staff as costs spiral",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Virgin Australia cuts corporate staff as costs spiral",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   }
+  ]
+ },
+ "1eb5adb9c75d": {
+  "company": "Australian Unity",
+  "month": "2026-05",
+  "headline": "Australian Unity cuts 195 roles under new CEO",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Australian Unity axes 195 staff under new CEO",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Australian Unity cuts 195 roles under new CEO",
+    "refused": []
+   }
+  ]
+ },
+ "6ea9980c3d73": {
+  "company": "LinkedIn",
+  "month": "2026-05",
+  "headline": "LinkedIn hits Australia with job cuts as global cull claims 875 roles",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "LinkedIn job cuts hit Australia as global cull claims 875 roles",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "LinkedIn hits Australia with job cuts as global cull claims 875 roles",
+    "refused": []
+   }
+  ]
+ },
+ "2cdc29c2a719": {
+  "company": "Westpac",
+  "month": "2026-05",
+  "headline": "Westpac cuts jobs in wealth arm amid long-running simplification push",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "Australian Financial Review",
+  "tries": [
+   {
+    "headline": "Westpac cuts jobs in wealth arm amid simplification push",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Westpac cuts jobs in wealth arm amid simplification push",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   }
+  ]
+ },
+ "007b39bc900a": {
+  "company": "WiseTech Global",
+  "month": "2026-05",
+  "headline": "WiseTech staff in limbo as AI touted as better than humans",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "WiseTech staff in limbo as AI touted as better than humans",
+    "refused": [],
+    "standfirst": "The company faces employee backlash for delayed redundancies and a CEO receiving a threat of violence over the cuts.",
+    "standfirst_refused": [
+     "the reports only use 'threat', 'violence' in quote marks, as someone's claim; keep the quote marks or leave it out"
+    ]
+   },
+   {
+    "headline": "WiseTech staff in limbo as AI touted as better than humans",
+    "refused": [],
+    "standfirst": "The company faces employee backlash for delayed redundancies while a CEO receives a threat of violence over the cuts.",
+    "standfirst_refused": [
+     "the reports only use 'threat', 'violence' in quote marks, as someone's claim; keep the quote marks or leave it out"
+    ]
+   }
+  ]
+ },
+ "81b1e84bfaf9": {
+  "company": "CSIRO",
+  "month": "2026-05",
+  "headline": "CSIRO confirms nearly 100 redundancies despite a $387 million funding injection",
+  "standfirst": "Scientists warn the cuts could mean Australia is unable to provide climate projections to global reports.",
+  "by": "model",
+  "tries": [
+   {
+    "headline": "CSIRO confirms nearly 100 redundancies despite a $387 million funding injection",
+    "refused": [],
+    "standfirst": "Scientists warn the cuts to climate science jobs could prevent Australia from providing global climate projections.",
+    "standfirst_refused": [
+     "the reports do not support the word \"prevent\""
+    ]
+   },
+   {
+    "headline": "CSIRO confirms nearly 100 redundancies despite $387 million funding boost",
+    "refused": [],
+    "standfirst": "Scientists warn the cuts could mean Australia is unable to provide climate projections to global reports.",
+    "standfirst_refused": []
+   }
+  ]
+ },
+ "ade728896ae7": {
+  "company": "Rio Tinto",
+  "month": "2026-05",
+  "headline": "Mass job cuts loom for Rio Tinto's Perth iron ore workforce",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Mass job cuts loom for Rio Tinto's Perth iron ore workforce",
+    "refused": []
+   }
+  ]
+ },
+ "20a837d9de9b": {
+  "company": "ANZ",
+  "month": "2026-05",
+  "headline": "ANZ axes thousands of roles as profit surges",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "ANZ profit surges as thousands of roles axed",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "ANZ axes thousands of roles as profit surges",
+    "refused": []
+   }
+  ]
+ },
+ "5944d67806f4": {
+  "company": "Telstra",
+  "month": "2026-04",
+  "headline": "Telstra International cutting jobs amid AI push",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "ACS Information Age",
+  "tries": [
+   {
+    "headline": "Telstra International cutting jobs amid AI push",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Telstra International cutting jobs amid AI push",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   }
+  ]
+ },
+ "6decf02fafa1": {
+  "company": "Nine",
+  "month": "2026-04",
+  "headline": "Nine Simplifies & Streamlines TV News Operation With 20 Jobs To Go",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "B&T",
+  "tries": [
+   {
+    "headline": "Nine cuts 20 jobs as part of Future News consolidation project",
+    "refused": [
+     "the reports only use 'Future' in quote marks, as someone's claim; keep the quote marks or leave it out"
+    ],
+    "standfirst": "Reports indicate the redundancies affect all roles within the TV news operation.",
+    "standfirst_refused": []
+   },
+   {
+    "headline": "Nine cuts 20 jobs as part of Future News consolidation project",
+    "refused": [
+     "the reports only use 'Future' in quote marks, as someone's claim; keep the quote marks or leave it out"
+    ],
+    "standfirst": "Reports indicate the redundancies affect roles within the TV news operation and may see further cuts.",
+    "standfirst_refused": []
+   }
+  ]
+ },
+ "284590d8f53d": {
+  "company": "Home Affairs",
+  "month": "2026-04",
+  "headline": "Home Affairs starts redundancy drive amid 'financial pressures'",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Home Affairs to cut hundreds of jobs amid financial pressures",
+    "refused": [
+     "the reports only use 'financial', 'pressures' in quote marks, as someone's claim; keep the quote marks or leave it out"
+    ],
+    "standfirst": "The agency has started a redundancy drive, raising fears for Torres Strait border security.",
+    "standfirst_refused": [
+     "the reports do not support the words \"agency\", \"raising\""
+    ]
+   },
+   {
+    "headline": "Home Affairs starts redundancy drive amid 'financial pressures'",
+    "refused": [],
+    "standfirst": "Hundreds of jobs are to be cut as fears grow for Torres Strait border security.",
+    "standfirst_refused": [
+     "the reports do not support the word \"grow\""
+    ]
+   }
+  ]
+ },
+ "addf600a36d2": {
+  "company": "Commonwealth Bank",
+  "month": "2026-04",
+  "headline": "Commonwealth Bank to cut more than 100 jobs in AI push",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Commonwealth Bank to cut more than 100 jobs in AI push",
+    "refused": [],
+    "standfirst": "The bank cites changing needs and simplification as it hollows out frontline services.",
+    "standfirst_refused": [
+     "the reports only use 'simplification' in quote marks, as someone's claim; keep the quote marks or leave it out"
+    ]
+   },
+   {
+    "headline": "Commonwealth Bank to cut more than 100 jobs amid AI push",
+    "refused": [],
+    "standfirst": "The bank cites changing needs and simplification as it hollows out frontline services.",
+    "standfirst_refused": [
+     "the reports only use 'simplification' in quote marks, as someone's claim; keep the quote marks or leave it out"
+    ]
+   }
+  ]
+ },
+ "5b684b72f992": {
+  "company": "Finder",
+  "month": "2026-04",
+  "headline": "Finder sheds 54 more jobs in another global headcount cull",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "Startup Daily",
+  "tries": [
+   {
+    "headline": "Finder cuts 54 jobs in latest global redundancy round",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Finder cuts 54 jobs in latest global redundancy round",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   }
+  ]
+ },
+ "c25dfb14f800": {
+  "company": "Bankwest",
+  "month": "2026-04",
+  "headline": "Bankwest axes more jobs as rout continues",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "More jobs axed as Bankwest rout continues",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Bankwest axes more jobs as rout continues",
+    "refused": []
+   }
+  ]
+ },
+ "050b4303bb2b": {
+  "company": "Newcastle Permanent",
+  "month": "2026-04",
+  "headline": "Newcastle Permanent axes seven jobs in outsourcing decision",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Newcastle Permanent axes seven jobs in outsourcing decision",
+    "refused": []
+   }
+  ]
+ },
+ "2d152fb76979": {
+  "company": "Westpac",
+  "month": "2026-04",
+  "headline": "Westpac should pause job cuts in risk control as mortgage fraud climbs",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "Australian Financial Review",
+  "tries": [
+   {
+    "headline": "Westpac should pause job cuts in risk control as mortgage fraud climbs",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Westpac to pause job cuts in risk control as fraud climbs",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   }
+  ]
+ },
+ "68c1a93b61d0": {
+  "company": "Whyalla Steelworks",
+  "month": "2026-04",
+  "headline": "Whyalla Steelworks workers told to take leave without pay or be sacked",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Whyalla Steelworks workers told to take leave without pay or be sacked",
+    "refused": []
+   }
+  ]
+ },
+ "9b25c7daed72": {
+  "company": "Optus",
+  "month": "2026-04",
+  "headline": "Optus cuts comms roles as NBN Co alumni move in",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "Mumbrella",
+  "tries": [
+   {
+    "headline": "Optus cuts comms roles as NBN Co alumni move in",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Optus cuts comms roles as NBN Co alumni move in",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   }
+  ]
+ },
+ "87228599b259": {
+  "company": "Australian Public Service",
+  "month": "2026-04",
+  "headline": "Central agencies offer redundancies across Australian Public Service",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Central agencies offer redundancies across Australian Public Service",
+    "refused": []
+   }
+  ]
+ },
+ "6f0b924adda8": {
+  "company": "Santos",
+  "month": "2026-04",
+  "headline": "Santos eyes relocation as SA jobs at risk",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Santos eyes relocation as SA jobs at risk",
+    "refused": []
+   }
+  ]
+ },
+ "8249c8f4c2ab": {
+  "company": "Foxtel",
+  "month": "2026-04",
+  "headline": "DAZN-owned Foxtel slashes more jobs amid Kayo price hikes",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "Crikey",
+  "tries": [
+   {
+    "headline": "Foxtel slashes more jobs amid Kayo price hikes",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Foxtel slashes more jobs amid Kayo price hikes",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   }
+  ]
+ },
+ "d3990c6a6df8": {
+  "company": "Bendigo Bank",
+  "month": "2026-04",
+  "headline": "Bendigo Bank axing jobs after signing new technology deals",
+  "standfirst": "The bank says this follows partnerships with Infosys and Genpact, while a union has called on the federal government to prevent further AI job losses.",
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Bendigo Bank axing jobs after signing new technology deals",
+    "refused": [],
+    "standfirst": "Reports state the bank is cutting roles following partnerships with Infosys and Genpact, with unions calling for government intervention.",
+    "standfirst_refused": [
+     "the reports do not support the word \"intervention\""
+    ]
+   },
+   {
+    "headline": "Bendigo Bank axing an unknown number of jobs after signing two new technology deals",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "The bank says this follows partnerships with Infosys and Genpact, while a union has called on the federal government to prevent further AI job losses.",
+    "standfirst_refused": []
+   }
+  ]
+ },
+ "20003c2b67f1": {
+  "company": "Canva",
+  "month": "2026-03",
+  "headline": "Canva job cut fears sparked by deleted Slack note",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Canva job cut fears sparked by deleted Slack note",
+    "refused": []
+   }
+  ]
+ },
+ "0cef699f4829": {
+  "company": "Crown Resorts",
+  "month": "2026-03",
+  "headline": "Crown Melbourne to cut 200 jobs amid 'challenging economic conditions'",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "Nine",
+  "tries": [
+   {
+    "headline": "Crown Melbourne to cut 200 jobs amid challenging economic conditions",
+    "refused": [
+     "the reports only use 'challenging', 'economic', 'conditions' in quote marks, as someone's claim; keep the quote marks or leave it out",
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Crown Melbourne to cut 200 jobs amid 'challenging economic conditions'",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   }
+  ]
+ },
+ "d7c02d5a66fe": {
+  "company": "NAB",
+  "month": "2026-03",
+  "headline": "NAB to cut 170 jobs in business division amid offshore expansion",
+  "standfirst": "Reports indicate the cuts affect the business division while roles are added internationally.",
+  "by": "model",
+  "tries": [
+   {
+    "headline": "NAB to cut 170 jobs in business division amid offshore expansion",
+    "refused": [],
+    "standfirst": "Reports also indicate a separate axe of 447 Australian roles linked to a shift to India and Vietnam.",
+    "standfirst_refused": [
+     "the reports do not support the words \"separate\", \"linked\""
+    ]
+   },
+   {
+    "headline": "NAB to cut 170 jobs amid offshore expansion and restructuring",
+    "refused": [],
+    "standfirst": "Reports indicate the cuts affect the business division while roles are added internationally.",
+    "standfirst_refused": []
+   }
+  ]
+ },
+ "b0847cebe73c": {
+  "company": "Westpac",
+  "month": "2026-03",
+  "headline": "Westpac job cuts spread across bank as workers warn no role feels safe",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "Finance Sector Union",
+  "tries": [
+   {
+    "headline": "Westpac job cuts spread across bank as workers warn no role feels safe",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "Staff vanish amid the cuts, sparking union fears over the security of bank jobs.",
+    "standfirst_refused": [
+     "the reports do not support the word \"security\""
+    ]
+   },
+   {
+    "headline": "Westpac job cuts spread across bank as workers warn no role feels safe",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "Staff say positions are at risk and the cuts have sparked union fears over bank jobs.",
+    "standfirst_refused": []
+   }
+  ]
+ },
+ "b1cd474f12e5": {
+  "company": "McGrathNicol",
+  "month": "2026-03",
+  "headline": "McGrathNicol axes 238 workers at Gupta’s failed Tahmoor Coal",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "Australian Financial Review",
+  "tries": [
+   {
+    "headline": "McGrathNicol axes 238 workers at Gupta's failed Tahmoor Coal",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "McGrathNicol to axe 238 workers at Gupta's failed Tahmoor Coal",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   }
+  ]
+ },
+ "b30c4012bc9c": {
+  "company": "KPMG",
+  "month": "2026-07",
+  "headline": "KPMG Australia to cut hundreds of jobs following audit scandal",
+  "standfirst": "Reports also indicate plans to reduce partner pay and sack dozens of partners.",
+  "by": "model",
+  "tries": [
+   {
+    "headline": "KPMG Australia cuts 500 staff following audit scandal fallout",
+    "refused": [
+     "the reports disagree on the number (400, 500, 1,000); leave it out"
+    ],
+    "standfirst": "Reports also indicate plans to reduce partner pay and sack dozens of partners.",
+    "standfirst_refused": []
+   },
+   {
+    "headline": "KPMG Australia to cut hundreds of jobs following audit scandal",
+    "refused": [],
+    "standfirst": "Reports indicate the firm is reducing staff numbers and may also lower partner pay.",
+    "standfirst_refused": [
+     "the reports do not support the word \"lower\""
+    ]
+   }
+  ]
+ },
+ "a93613e4cb72": {
+  "company": "Microsoft",
+  "month": "2026-07",
+  "headline": "Microsoft cuts 4,800 jobs as it revamps Xbox in latest wave of mass layoffs",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "The Guardian",
+  "tries": [
+   {
+    "headline": "Microsoft cuts 4,800 jobs as it revamps Xbox",
+    "refused": [
+     "that number is worldwide; say \"worldwide\" or leave it out"
+    ],
+    "standfirst": "The layoffs affect Australian offices amid a shift to AI.",
+    "standfirst_refused": []
+   },
+   {
+    "headline": "Microsoft cuts 4,800 jobs as it revamps Xbox",
+    "refused": [
+     "that number is worldwide; say \"worldwide\" or leave it out"
+    ],
+    "standfirst": "The layoffs include Australian offices and are linked to a shift towards artificial intelligence.",
+    "standfirst_refused": [
+     "the reports do not support the words \"linked\", \"towards\""
+    ]
+   }
+  ]
+ },
+ "3d0bd737b346": {
+  "company": "Atlassian",
+  "month": "2026-03",
+  "headline": "First came the AI ‘teammates’, then the layoffs: the new reality for Atlassian staff now looking for work",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "The Guardian",
+  "tries": [
+   {
+    "headline": "Atlassian cuts 1,600 jobs in pivot to AI investment",
+    "refused": [
+     "that number is worldwide; say \"worldwide\" or leave it out"
+    ],
+    "standfirst": "The company states the workforce reduction is due to AI investment, with some reports noting the cuts affect Australian staff.",
+    "standfirst_refused": [
+     "the reports do not support the words \"states\", \"reduction\""
+    ]
+   },
+   {
+    "headline": "Atlassian cuts 1,600 jobs in pivot to AI",
+    "refused": [
+     "that number is worldwide; say \"worldwide\" or leave it out"
+    ],
+    "standfirst": "The company is making the move to invest more in artificial intelligence.",
+    "standfirst_refused": []
+   },
+   {
+    "headline": "Atlassian cuts 1,600 workers in pivot to AI",
+    "refused": [
+     "that number is worldwide; say \"worldwide\" or leave it out"
+    ],
+    "standfirst": "The company is reducing its workforce globally to invest more in artificial intelligence.",
+    "standfirst_refused": [
+     "the reports do not support the word \"reducing\""
+    ]
+   }
+  ]
+ },
+ "d881cffa5734": {
+  "company": "Meta",
+  "month": "2026-04",
+  "headline": "Meta to cut 10% of its workforce as Zuckerberg redirects billions toward AI",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "HRD Australia",
+  "tries": [
+   {
+    "headline": "Meta plans to cut 8000 jobs as it redirects funds toward AI",
+    "refused": [
+     "the reports do not support the word \"funds\"",
+     "the reports disagree on the number (1,000, 8,000); leave it out"
+    ],
+    "standfirst": "Reports indicate the workforce reduction affects Australian staff and follows the loss of a contract by a Kenyan firm.",
+    "standfirst_refused": [
+     "the reports do not support the word \"reduction\""
+    ]
+   },
+   {
+    "headline": "Meta plans to cut 8000 jobs to redirect billions toward AI",
+    "refused": [
+     "the reports disagree on the number (1,000, 8,000); leave it out"
+    ],
+    "standfirst": "A Kenyan firm is also reported to sack more than 1,000 workers after losing a Meta contract.",
+    "standfirst_refused": [
+     "the reports disagree on the number (1,000, 8,000); leave it out"
+    ]
+   },
+   {
+    "headline": "Meta to cut 10 per cent of workforce as Zuckerberg redirects billions toward AI",
+    "refused": [
+     "the reports do not support the word \"cent\"",
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb",
+     "the reports disagree on the number (1,000, 8,000); leave it out"
+    ],
+    "standfirst": "The job reductions affect Australian staff and follow the loss of a contract by a Kenyan firm.",
+    "standfirst_refused": [
+     "the reports do not support the word \"reductions\""
+    ]
+   }
+  ]
+ },
+ "883a809991b6": {
+  "company": "Envato",
+  "month": "2026-03",
+  "headline": "Envato to lay off 200 employees due to AI",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Shutterstock-owned Envato to lay off 200 employees due to AI",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Envato to lay off 200 employees due to AI",
+    "refused": []
+   }
+  ]
+ },
+ "b09b29af012a": {
+  "company": "CSIRO",
+  "month": "2026-03",
+  "headline": "Looming CSIRO job cuts come at 'critical moment' for climate change action",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "ABC News",
+  "tries": [
+   {
+    "headline": "CSIRO job cuts come at critical moment for climate change action",
+    "refused": [
+     "the reports only use 'critical', 'moment' in quote marks, as someone's claim; keep the quote marks or leave it out",
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "CSIRO faces looming job cuts at critical moment for climate action",
+    "refused": [
+     "the reports only use 'critical', 'moment' in quote marks, as someone's claim; keep the quote marks or leave it out"
+    ]
+   }
+  ]
+ },
+ "6fd661abf557": {
+  "company": "Canva",
+  "month": "2026-03",
+  "headline": "Canva refutes job loss reports amid Leonardo.ai integration",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "SmartCompany",
+  "tries": [
+   {
+    "headline": "Canva denies job losses as Leonardo.AI comes into the fold",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "Three reports from March 2, 2026, state that Canva refutes claims of job cuts during its Leonardo.ai integration.",
+    "standfirst_refused": [
+     "the reports do not support the words \"March\", \"state\", \"claims\""
+    ]
+   },
+   {
+    "headline": "Canva denies job losses as Leonardo.AI comes into the fold",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "Three reports from March 2, 2026, say the company refutes claims of cuts during the integration.",
+    "standfirst_refused": [
+     "the reports do not support the words \"March\", \"claims\""
+    ]
+   }
+  ]
+ },
+ "978778e325ca": {
+  "company": "Block",
+  "month": "2026-02",
+  "headline": "Block cuts 4,000 jobs worldwide as it goes all in on AI",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Block to cut 4,000 jobs as it goes all in on AI",
+    "refused": [
+     "that number is worldwide; say \"worldwide\" or leave it out"
+    ],
+    "standfirst": "The layoffs include Australia's Afterpay marketing staff, with reports citing advances in artificial intelligence as the reason.",
+    "standfirst_refused": [
+     "the reports do not support the words \"citing\", \"reason\""
+    ]
+   },
+   {
+    "headline": "Block cuts 4,000 jobs worldwide as it goes all in on AI",
+    "refused": [],
+    "standfirst": "The layoffs wipe out Australia's Afterpay marketing staff while the total number remains worldwide.",
+    "standfirst_refused": [
+     "the reports do not support the word \"remains\""
+    ]
+   }
+  ]
+ },
+ "95c46bf16bcf": {
+  "company": "Optus",
+  "month": "2026-02",
+  "headline": "Optus plans to cut 200 jobs",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Optus to cut 200 jobs after horror year",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Optus plans to cut 200 jobs",
+    "refused": []
+   }
+  ]
+ },
+ "8683f4c10a21": {
+  "company": "WiseTech Global",
+  "month": "2026-02",
+  "headline": "WiseTech Global to cut 2,000 jobs as AI transition ramps up",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "WiseTech Global to cut 2,000 jobs as AI transition begins",
+    "refused": [
+     "the reports do not support the word \"begins\""
+    ],
+    "standfirst": "The company cites AI efficiency and plans to axe developer and customer service roles.",
+    "standfirst_refused": [
+     "the reports only use 'efficiency' in quote marks, as someone's claim; keep the quote marks or leave it out"
+    ]
+   },
+   {
+    "headline": "WiseTech Global to cut 2,000 jobs as AI transition ramps up",
+    "refused": [],
+    "standfirst": "The company plans to axe developer and customer service roles in a two-year pivot, citing AI efficiency.",
+    "standfirst_refused": [
+     "the reports only use 'efficiency' in quote marks, as someone's claim; keep the quote marks or leave it out"
+    ]
+   }
+  ]
+ },
+ "2b86743e3c98": {
+  "company": "Commonwealth Bank",
+  "month": "2026-02",
+  "headline": "Commonwealth Bank cuts 300 jobs amid AI push and $5bn profit",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Commonwealth Bank cuts 300 jobs amid AI push and $5bn profit",
+    "refused": [],
+    "standfirst": "The bank says it will retrain workers while a union calls the plan unacceptable.",
+    "standfirst_refused": [
+     "the reports do not support the word \"calls\"",
+     "the reports only use 'unacceptable' in quote marks, as someone's claim; keep the quote marks or leave it out"
+    ]
+   },
+   {
+    "headline": "Commonwealth Bank cuts 300 jobs amid plans to retrain workers for AI",
+    "refused": [],
+    "standfirst": "A union describes the plan as totally unacceptable following the bank's $5 billion profit.",
+    "standfirst_refused": [
+     "the reports do not support the word \"describes\"",
+     "the reports only use 'unacceptable' in quote marks, as someone's claim; keep the quote marks or leave it out"
+    ]
+   }
+  ]
+ },
+ "0de532391e0b": {
+  "company": "Qantas",
+  "month": "2026-02",
+  "headline": "‘Greedy’ Qantas slammed for bumper profits amid layoffs",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "Australian Aviation",
+  "tries": [
+   {
+    "headline": "Qantas job cuts hit headquarters amid leadership changes",
+    "refused": [
+     "the reports do not support the word \"changes\"",
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Qantas job cuts hit headquarters amid leadership rejig",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Qantas job cuts hit headquarters amid leadership change",
+    "refused": [
+     "the reports do not support the word \"change\"",
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   }
+  ]
+ },
+ "dd9e895e646b": {
+  "company": "Crown Resorts",
+  "month": "2026-02",
+  "headline": "Crown Resorts plans to take IT, finance offshore",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Crown Resorts to take IT and finance offshore",
+    "refused": [
+     "the reports are not certain; keep \"to go\""
+    ]
+   },
+   {
+    "headline": "Crown Resorts plans to take IT, finance offshore",
+    "refused": []
+   }
+  ]
+ },
+ "6538c840c121": {
+  "company": "Santos",
+  "month": "2026-02",
+  "headline": "Santos cuts 400 jobs and may sell assets",
+  "standfirst": "The company also plans to sell assets and shift toward an export-led future.",
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Santos culls 400 jobs as boss pockets enormous bonus",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "The company also plans to sell assets and shift toward an export-led future.",
+    "standfirst_refused": []
+   },
+   {
+    "headline": "Santos cuts 400 jobs and may sell assets",
+    "refused": [],
+    "standfirst": "The company says the workforce reduction and potential asset sales mark a shift toward an export-led future.",
+    "standfirst_refused": [
+     "the reports do not support the words \"reduction\", \"potential\""
+    ]
+   }
+  ]
+ },
+ "e57800d75dae": {
+  "company": "University of Technology Sydney",
+  "month": "2026-02",
+  "headline": "University of Technology Sydney to cull more than 100 jobs",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "UTS to cull more than 100 jobs after regulator rejects union claim",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "University of Technology Sydney to cull more than 100 jobs",
+    "refused": []
+   }
+  ]
+ },
+ "6cccff3bef69": {
+  "company": "Origin Energy",
+  "month": "2026-02",
+  "headline": "300 mine jobs at risk in standoff with Origin Energy",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "The Daily Telegraph",
+  "tries": [
+   {
+    "headline": "300 mine jobs at risk in standoff with Origin Energy",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "300 mine jobs at risk in dispute with Origin Energy",
+    "refused": [
+     "the reports do not support the word \"dispute\"",
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   }
+  ]
+ },
+ "152881145c33": {
+  "company": "Telstra",
+  "month": "2026-02",
+  "headline": "Telstra to cut up to 650 roles as AI joint venture axes 209 jobs",
+  "standfirst": "The cuts involve an AI joint venture and some positions will be outsourced to India.",
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Telstra to axe up to 650 roles in mass redundancy round",
+    "refused": [
+     "the job figure should be 209"
+    ],
+    "standfirst": "The cuts involve an AI joint venture and some positions will be outsourced to India.",
+    "standfirst_refused": []
+   },
+   {
+    "headline": "Telstra to cut up to 650 roles as AI joint venture axes 209 jobs",
+    "refused": [],
+    "standfirst": "The company also plans to outsource some work to India while reporting a $1.2b half-year profit.",
+    "standfirst_refused": []
+   }
+  ]
+ },
+ "6f947796a74b": {
+  "company": "NAB",
+  "month": "2026-01",
+  "headline": "NAB axes consumer finance roles following Citi retail integration",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "NAB axes consumer finance roles post Citi Australia retail integration",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "NAB axes consumer finance roles following Citi retail integration",
+    "refused": []
+   }
+  ]
+ },
+ "98d831d6ec34": {
+  "company": "CSIRO",
+  "month": "2026-01",
+  "headline": "CSIRO preens HQ amid job cuts",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "The Australian",
+  "tries": [
+   {
+    "headline": "CSIRO preens HQ amid job cuts",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "CSIRO preens headquarters despite job cuts",
+    "refused": [
+     "the reports do not support the word \"despite\""
+    ]
+   }
+  ]
+ },
+ "13efa74a3d57": {
+  "company": "Myer",
+  "month": "2026-01",
+  "headline": "Myer to cut around 40 jobs in apparel brands",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Myer to cut around 40 jobs in management model overhaul",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "The cuts affect management roles at Just Jeans, Jay Jays and Dotti as part of a simplification of operations.",
+    "standfirst_refused": [
+     "the reports do not support the word \"simplification\""
+    ]
+   },
+   {
+    "headline": "Myer to cut around 40 jobs in apparel brands",
+    "refused": [],
+    "standfirst": "The retailer says the changes affect management roles at Just Jeans, Jay Jays and Dotti.",
+    "standfirst_refused": [
+     "the reports do not support the word \"changes\""
+    ]
+   }
+  ]
+ },
+ "3a0273456802": {
+  "company": "Network Ten",
+  "month": "2026-01",
+  "headline": "Network Ten jobs lost after Channel 10 Adelaide department moves",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Network Ten jobs lost after Channel 10 Adelaide department moves",
+    "refused": []
+   }
+  ]
+ },
+ "aed53a14d272": {
+  "company": "ANZ",
+  "month": "2026-01",
+  "headline": "Australia's Finance Sector Union slams ANZ over job cuts at Suncorp Bank divisions",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "Reuters",
+  "tries": [
+   {
+    "headline": "ANZ blasted by FSU over Suncorp job cuts",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "The Australia's Finance Sector Union criticises the bank regarding reductions at Suncorp Bank divisions.",
+    "standfirst_refused": [
+     "the reports do not support the words \"regarding\", \"reductions\""
+    ]
+   },
+   {
+    "headline": "ANZ blasted by union over Suncorp job cuts",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "The Australia's Finance Sector Union criticises the bank's moves at the Suncorp Bank divisions.",
+    "standfirst_refused": []
+   },
+   {
+    "headline": "ANZ faces criticism from FSU regarding Suncorp job cuts",
+    "refused": [
+     "the reports do not support the word \"regarding\""
+    ],
+    "standfirst": "The Australia's Finance Sector Union has slammed the bank over the redundancies at its Suncorp Bank divisions.",
+    "standfirst_refused": []
+   }
+  ]
+ },
+ "be6f7e6754d8": {
+  "company": "People First Bank",
+  "month": "2026-01",
+  "headline": "People First Bank says customers and staff are second as branches culled",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "People First Bank says customers and staff are second as branches culled",
+    "refused": []
+   }
+  ]
+ },
+ "3071f253ca0b": {
+  "company": "Lactalis",
+  "month": "2026-01",
+  "headline": "Lactalis to shut South Brisbane facility, costing up to 200 jobs",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "Inside FMCG",
+  "tries": [
+   {
+    "headline": "Lactalis to shut South Brisbane facility, costing up to 200 jobs",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Lactalis plans to shut South Brisbane facility, affecting up to 200 jobs",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   }
+  ]
+ },
+ "b17964b2e80c": {
+  "company": "University of Technology Sydney",
+  "month": "2026-01",
+  "headline": "Cracks in VC’s grandiose UTS restructure",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "Australian Financial Review",
+  "tries": [
+   {
+    "headline": "Cracks in VC's grandiose UTS restructure",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Cracks in University of Technology Sydney vice-chancellor's restructure",
+    "refused": [
+     "the reports do not support the words \"vice\", \"chancellor's\""
+    ]
+   }
+  ]
+ },
+ "c1c9ba20934d": {
+  "company": "MA Services Group",
+  "month": "2025-12",
+  "headline": "Security giant MA Services Group collapses, threatening 1700 jobs",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "Australian Financial Review",
+  "tries": [
+   {
+    "headline": "Security giant MA Services Group collapses, threatening 1700 jobs",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "MA Services Group collapses, threatening 1700 jobs",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   }
+  ]
+ },
+ "88f8cc8d0a40": {
+  "company": "Glencore",
+  "month": "2025-12",
+  "headline": "Glencore axe swings on nickel mine jobs",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Glencore axe swings on nickel mine jobs at Murrin Murrin",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Glencore axe swings on nickel mine jobs",
+    "refused": []
+   }
+  ]
+ },
+ "d42ae4b4dd91": {
+  "company": "Victorian Public Service",
+  "month": "2025-12",
+  "headline": "Victorian Public Service Review calls for major restructuring, more than 2,000 jobs cut",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "HRD Australia",
+  "tries": [
+   {
+    "headline": "Victorian Public Service Review calls for major restructuring, more than 2,000 jobs cut",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Victorian Public Service Review calls for major restructuring and more than 2,000 jobs cut",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   }
+  ]
+ },
+ "675d7d7363b3": {
+  "company": "Qantas",
+  "month": "2025-12",
+  "headline": "Qantas restructure includes redundancies and workers wait for bulk of $160m",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Qantas announces major restructure and redundancies amid regional aviation challenges",
+    "refused": [
+     "the reports do not support the word \"challenges\""
+    ],
+    "standfirst": "The airline's boss describes the situation as an uphill battle against rivals while some workers wait for compensation.",
+    "standfirst_refused": [
+     "the reports do not support the words \"airline's\", \"describes\", \"situation\", \"compensation\"",
+     "the reports only use 'uphill', 'battle' in quote marks, as someone's claim; keep the quote marks or leave it out"
+    ]
+   },
+   {
+    "headline": "Qantas restructure includes redundancies and workers wait for bulk of $160m",
+    "refused": [],
+    "standfirst": "The boss describes the situation as an 'uphill battle' against rivals while Hudson reveals a major restructure.",
+    "standfirst_refused": [
+     "the reports do not support the words \"describes\", \"situation\""
+    ]
+   }
+  ]
+ },
+ "8043680d91c6": {
+  "company": "Bank of Queensland",
+  "month": "2025-12",
+  "headline": "Bank of Queensland workers reeling from new job cuts",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Bank of Queensland workers reeling from new job cuts",
+    "refused": []
+   }
+  ]
+ },
+ "2473bee3cfa0": {
+  "company": "Bendigo Bank",
+  "month": "2025-12",
+  "headline": "Bendigo Bank’s quiet jobs cull shows banking’s long winter is here",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "Australian Financial Review",
+  "tries": [
+   {
+    "headline": "Bendigo Bank's quiet jobs cull shows banking's long winter is here",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Bendigo Bank implements quiet jobs cull",
+    "refused": [
+     "the reports do not support the word \"implements\""
+    ]
+   }
+  ]
+ },
+ "f488dadb0257": {
+  "company": "University of Technology Sydney",
+  "month": "2025-11",
+  "headline": "UTS walks back course cut and redundancy plans",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "UTS walks back course cut and redundancy plans",
+    "refused": []
+   }
+  ]
+ },
+ "b3c9dc7cff8e": {
+  "company": "EnergyAustralia",
+  "month": "2025-11",
+  "headline": "EnergyAustralia scraps 100 jobs at Melbourne office in big shake-up",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "Nine",
+  "tries": [
+   {
+    "headline": "EnergyAustralia scraps 100 jobs at Melbourne office",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "EnergyAustralia scraps 100 jobs at Melbourne office",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   }
+  ]
+ },
+ "b14d957bf00f": {
+  "company": "Australian Public Service",
+  "month": "2025-11",
+  "headline": "APS bosses told to find big savings, sparking fears of public service job losses",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "Region",
+  "tries": [
+   {
+    "headline": "APS bosses told to find big savings, sparking fears of job losses",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "APS bosses told to find big savings, sparking fears of job losses",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   }
+  ]
+ },
+ "37f65f3aaa23": {
+  "company": "Culture Amp",
+  "month": "2025-11",
+  "headline": "Culture Amp to cut 60 jobs amid AI focus",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Culture Amp cuts 60 jobs as AI focus grows",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Culture Amp to cut 60 jobs amid AI focus",
+    "refused": []
+   }
+  ]
+ },
+ "9f3ce10dd1f0": {
+  "company": "Rio Tinto",
+  "month": "2025-11",
+  "headline": "Rio Tinto to slash alumina production in Qld with 180 jobs affected",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "ABC News",
+  "tries": [
+   {
+    "headline": "Rio Tinto to cut 180 jobs at Queensland refinery",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "The company will slash alumina production in Queensland with the roles affected.",
+    "standfirst_refused": []
+   },
+   {
+    "headline": "Rio Tinto cuts 180 jobs at Queensland refinery",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "The company is slashing alumina production with the positions affected.",
+    "standfirst_refused": []
+   },
+   {
+    "headline": "Rio Tinto cuts 180 jobs at Queensland refinery",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "The company is slashing alumina production at the Queensland refinery.",
+    "standfirst_refused": []
+   }
+  ]
+ },
+ "1d2f264432e9": {
+  "company": "CSIRO",
+  "month": "2025-11",
+  "headline": "CSIRO plans up to 350 new job cuts as part of major overhaul",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "CSIRO to cut up to 350 research jobs in major overhaul",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "The organisation receives a $233m funding boost but still plans to slash hundreds of roles as part of a cost-cutting drive.",
+    "standfirst_refused": [
+     "the reports do not support the word \"organisation\""
+    ]
+   },
+   {
+    "headline": "CSIRO plans up to 350 new job cuts as part of major overhaul",
+    "refused": [],
+    "standfirst": "The organisation faces the reductions despite receiving a $233m funding boost.",
+    "standfirst_refused": [
+     "the reports do not support the words \"organisation\", \"reductions\", \"despite\""
+    ]
+   }
+  ]
+ },
+ "6233ff07e303": {
+  "company": "Menulog",
+  "month": "2025-11",
+  "headline": "Menulog closing in Australia, affecting thousands of delivery drivers and 120 employees",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "The Guardian",
+  "tries": [
+   {
+    "headline": "Menulog closing in Australia, affecting thousands of delivery drivers and 120 employees",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb",
+     "that number is worldwide; say \"worldwide\" or leave it out"
+    ],
+    "standfirst": "The shutdown follows 20 years of operation and will result in 120 job cuts.",
+    "standfirst_refused": [
+     "the reports do not support the word \"operation\"",
+     "that number is worldwide; say \"worldwide\" or leave it out"
+    ]
+   },
+   {
+    "headline": "Menulog to close in Australia, 120 jobs cut",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb",
+     "that number is worldwide; say \"worldwide\" or leave it out"
+    ],
+    "standfirst": "The shutdown affects thousands of delivery workers and ends the company's local operations after 20 years.",
+    "standfirst_refused": [
+     "the reports do not support the words \"ends\", \"local\", \"operations\""
+    ]
+   },
+   {
+    "headline": "Menulog to close in Australia affecting 120 employees",
+    "refused": [
+     "that number is worldwide; say \"worldwide\" or leave it out"
+    ],
+    "standfirst": "The move impacts thousands of delivery drivers as the company shuts down its Australian business.",
+    "standfirst_refused": []
+   }
+  ]
+ },
+ "c663e19b829c": {
+  "company": "Nine",
+  "month": "2025-11",
+  "headline": "Nine cuts 50 jobs in broadcast and streaming efficiency drive",
+  "standfirst": "The cuts affect the streaming and broadcast division, including high profile presenters and a Melbourne newsroom merger.",
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Nine cuts 50 jobs in broadcast and streaming efficiency drive",
+    "refused": [],
+    "standfirst": "The redundancies affect high-profile presenters and merge TV silos while sparing the Perth newsroom.",
+    "standfirst_refused": [
+     "the reports only use 'silos' in quote marks, as someone's claim; keep the quote marks or leave it out"
+    ]
+   },
+   {
+    "headline": "Nine to cut 50 jobs in broadcast efficiency drive",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "The cuts affect the streaming and broadcast division, including high profile presenters and a Melbourne newsroom merger.",
+    "standfirst_refused": []
+   }
+  ]
+ },
+ "f87b4360530d": {
+  "company": "South32",
+  "month": "2025-11",
+  "headline": "South32 adds to Worsley cull with Perth HQ sackings",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "The West Australian",
+  "tries": [
+   {
+    "headline": "South32 adds to Worsley cull with Perth HQ sackings",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "South32 adds to Worsley cull with Perth HQ sackings",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   }
+  ]
+ },
+ "cea378d09074": {
+  "company": "ANZ",
+  "month": "2025-10",
+  "headline": "ANZ lays off 3500 workers amid restructuring and compliance costs",
+  "standfirst": "The bank flags a $721 million hit to second-half profit from restructuring and compliance costs.",
+  "by": "model",
+  "tries": [
+   {
+    "headline": "ANZ CEO not proud of decision to lay off 3500 workers",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "The bank flags a $721 million hit to second-half profit from restructuring and compliance costs.",
+    "standfirst_refused": []
+   },
+   {
+    "headline": "ANZ lays off 3500 workers amid restructuring and compliance costs",
+    "refused": [],
+    "standfirst": "The bank flags a $721 million profit hit and pays $414 million to sacked staff.",
+    "standfirst_refused": [
+     "the reports do not support the word \"pays\""
+    ]
+   }
+  ]
+ },
+ "a03386eb8782": {
+  "company": "AGL",
+  "month": "2025-10",
+  "headline": "AGL to cut 300 jobs to accelerate green transition",
+  "standfirst": "The cuts affect coal power workers as the company accelerates its green transition.",
+  "by": "model",
+  "tries": [
+   {
+    "headline": "AGL to cut 300 jobs as part of clean energy push",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "The cuts affect coal power workers as the company accelerates its green transition.",
+    "standfirst_refused": []
+   },
+   {
+    "headline": "AGL to cut 300 jobs to accelerate green transition",
+    "refused": [],
+    "standfirst": "The coal power workers are braced for the hit as the company implements the changes.",
+    "standfirst_refused": [
+     "the reports do not support the words \"implements\", \"changes\""
+    ]
+   }
+  ]
+ },
+ "28218fbd031c": {
+  "company": "Flinders University",
+  "month": "2025-10",
+  "headline": "Flinders University axes 27 staff including algal bloom expert",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Flinders University axes 27 staff including algal bloom expert",
+    "refused": []
+   }
+  ]
+ },
+ "9fff6002822d": {
+  "company": "Westpac",
+  "month": "2025-10",
+  "headline": "Westpac axes 134 retail jobs as senior leaders exit business bank",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Westpac axes 134 retail jobs as senior leaders exit business bank",
     "refused": []
    }
   ]

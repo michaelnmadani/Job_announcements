@@ -538,12 +538,14 @@
    "id": "a:e77a820b43",
    "kind": "announcement",
    "title": "EY, February 2025",
-   "text": "EY, February 2025. Industry: banks, insurers, finance and professional services. The headlines give no job figure. Themes: Restructure. Reports: \"EY to cut about 100 staff, warns of ‘targeted restructuring’\" (Australian Financial Review, 26 February 2025). \"Job cuts loom at EY as firm reconsiders stand-alone legal practice\" (Australian Financial Review, 13 February 2025). \"EY Australia to consider 'targeted restructuring' as difficult operating conditions persist\" (Reuters, 25 February 2025).",
+   "text": "EY, February 2025. Industry: banks, insurers, finance and professional services. The headlines do not say how many of the jobs are in Australia. Themes: Restructure. Reports: \"EY to cut about 100 staff, warns of ‘targeted restructuring’\" (Australian Financial Review, 26 February 2025). \"Job cuts loom at EY as firm reconsiders stand-alone legal practice\" (Australian Financial Review, 13 February 2025). \"EY Australia to consider 'targeted restructuring' as difficult operating conditions persist\" (Reuters, 25 February 2025).",
    "event": "e77a820b43",
    "company": "EY",
    "industry": "finance",
    "month": "2025-02",
-   "jobs": null
+   "jobs": null,
+   "world": true,
+   "quoted": true
   },
   {
    "id": "a:eafb038121",
@@ -989,12 +991,14 @@
    "id": "a:8faabccaa8",
    "kind": "announcement",
    "title": "Microsoft, July 2025",
-   "text": "Microsoft, July 2025. Industry: technology, telecommunications and media. The headlines give no job figure. Themes: AI & automation. Reports: \"Microsoft reveals 40 jobs most and least likely to be affected by AI as Aussie companies sack people for new tech\" (Yahoo Finance Australia, 31 July 2025).",
+   "text": "Microsoft, July 2025. Industry: technology, telecommunications and media. The headlines do not say how many of the jobs are in Australia. Themes: AI & automation. Reports: \"Microsoft reveals 40 jobs most and least likely to be affected by AI as Aussie companies sack people for new tech\" (Yahoo Finance Australia, 31 July 2025).",
    "event": "8faabccaa8",
    "company": "Microsoft",
    "industry": "tech",
    "month": "2025-07",
-   "jobs": null
+   "jobs": null,
+   "world": true,
+   "quoted": true
   },
   {
    "id": "a:8171a560bd",
@@ -1011,12 +1015,14 @@
    "id": "a:c07179737b",
    "kind": "announcement",
    "title": "CSL, August 2025",
-   "text": "CSL, August 2025. Industry: manufacturing and food processing. The headlines say thousands of jobs, without an exact number. Themes: Restructure. Reports: \"CSL to axe up to 3,000 employees and spin off vaccine arm; shares tumble\" (Reuters, 19 August 2025). \"Australian pharmaceutical giant CSL to slash thousands of jobs, spin off vaccine business\" (Nine, 18 August 2025). \"CSL to cut 15% of workforce\" (HR Leader, 19 August 2025). \"CSL to cut 15% of global workforce in major restructure\" (HRD Australia, 19 August 2025).",
+   "text": "CSL, August 2025. Industry: manufacturing and food processing. The headlines do not say how many of the jobs are in Australia. Themes: Restructure. Reports: \"CSL to axe up to 3,000 employees and spin off vaccine arm; shares tumble\" (Reuters, 19 August 2025). \"Australian pharmaceutical giant CSL to slash thousands of jobs, spin off vaccine business\" (Nine, 18 August 2025). \"CSL to cut 15% of workforce\" (HR Leader, 19 August 2025). \"CSL to cut 15% of global workforce in major restructure\" (HRD Australia, 19 August 2025).",
    "event": "c07179737b",
    "company": "CSL",
    "industry": "manufacturing",
    "month": "2025-08",
-   "jobs": null
+   "jobs": null,
+   "world": true,
+   "quoted": true
   },
   {
    "id": "a:e57b7ec04b",
@@ -1275,12 +1281,13 @@
    "id": "a:3607696546",
    "kind": "announcement",
    "title": "Alcoa, September 2025",
-   "text": "Alcoa, September 2025. Industry: mining, energy and resources. The headlines give no job figure. Themes: Closure. Places named: WA. Reports: \"Alcoa to take $1.35b hit from WA refinery closure, 220 jobs axed\" (Australian Financial Review, 30 September 2025). \"More jobs go as Alcoa confirms closure of Kwinana refinery\" (The West Australian, 29 September 2025).",
+   "text": "Alcoa, September 2025. Industry: mining, energy and resources. The number in the headlines is not added to the totals. Themes: Closure. Places named: WA. Reports: \"Alcoa to take $1.35b hit from WA refinery closure, 220 jobs axed\" (Australian Financial Review, 30 September 2025). \"More jobs go as Alcoa confirms closure of Kwinana refinery\" (The West Australian, 29 September 2025).",
    "event": "3607696546",
    "company": "Alcoa",
    "industry": "resources",
    "month": "2025-09",
-   "jobs": null
+   "jobs": null,
+   "quoted": true
   },
   {
    "id": "a:6d4ff14fc2",
@@ -1396,12 +1403,13 @@
    "id": "a:a0cd29e725",
    "kind": "announcement",
    "title": "Amazon, October 2025",
-   "text": "Amazon, October 2025. Industry: technology, telecommunications and media. The headlines give no job figure. Themes: AI & automation, Restructure. Reports: \"Amazon cuts 14,000 jobs as it ramps up AI push\" (ABC News, 28 October 2025). \"Amazon to cut about 14,000 corporate jobs in AI push\" (iTnews, 29 October 2025). \"Amazon Australia responds as 30,000 staff set to lose jobs in global restructuring plan\" (Yahoo Finance Australia, 27 October 2025). \"EXCLUSIVE: Amazon targets as many as 30,000 corporate job cuts, sources say\" (Reuters, 28 October 2025).",
+   "text": "Amazon, October 2025. Industry: technology, telecommunications and media. The headlines give different numbers, so none is added to the totals. Themes: AI & automation, Restructure. Reports: \"Amazon cuts 14,000 jobs as it ramps up AI push\" (ABC News, 28 October 2025). \"Amazon to cut about 14,000 corporate jobs in AI push\" (iTnews, 29 October 2025). \"Amazon Australia responds as 30,000 staff set to lose jobs in global restructuring plan\" (Yahoo Finance Australia, 27 October 2025). \"EXCLUSIVE: Amazon targets as many as 30,000 corporate job cuts, sources say\" (Reuters, 28 October 2025).",
    "event": "a0cd29e725",
    "company": "Amazon",
    "industry": "tech",
    "month": "2025-10",
-   "jobs": null
+   "jobs": null,
+   "quoted": true
   },
   {
    "id": "a:cf095b6373",
@@ -1467,7 +1475,8 @@
    "company": "ANZ",
    "industry": "finance",
    "month": "2025-10",
-   "jobs": null
+   "jobs": null,
+   "quoted": true
   },
   {
    "id": "a:a963a37216",
@@ -1506,12 +1515,13 @@
    "id": "a:d1a48c6e4a",
    "kind": "announcement",
    "title": "Menulog, November 2025",
-   "text": "Menulog, November 2025. Industry: retail, hospitality and gaming. The headlines say thousands of jobs, without an exact number. Themes: Closure. Reports: \"Menulog closing in Australia, affecting thousands of delivery drivers and 120 employees\" (The Guardian, 11 November 2025). \"Menulog to close in Australia, 120 jobs to go\" (Nine, 12 November 2025). \"Menulog to shut down after 20 years, 120 jobs cut\" (SmartCompany, 12 November 2025).",
+   "text": "Menulog, November 2025. Industry: retail, hospitality and gaming. The number in the headlines is not added to the totals. Themes: Closure. Reports: \"Menulog closing in Australia, affecting thousands of delivery drivers and 120 employees\" (The Guardian, 11 November 2025). \"Menulog to close in Australia, 120 jobs to go\" (Nine, 12 November 2025). \"Menulog to shut down after 20 years, 120 jobs cut\" (SmartCompany, 12 November 2025).",
    "event": "d1a48c6e4a",
    "company": "Menulog",
    "industry": "retail",
    "month": "2025-11",
-   "jobs": null
+   "jobs": null,
+   "quoted": true
   },
   {
    "id": "a:878e2c37aa",
@@ -1880,12 +1890,14 @@
    "id": "a:9be472496d",
    "kind": "announcement",
    "title": "Block, February 2026",
-   "text": "Block, February 2026. Industry: technology, telecommunications and media. The headlines give no job figure. Themes: AI & automation, Weak demand & market conditions. Reports: \"Jack Dorsey to cut 4,000 jobs due to AI advances at Square parent Block\" (The Guardian, 27 February 2026). \"4000 job cuts: Afterpay owner Block next to wield the AI axe\" (The Australian, 27 February 2026). \"4,000 jobs cut as Block goes all in on AI\" (ACS Information Age, 2 March 2026). \"Block layoffs wipe out Australia’s Afterpay marketing staff\" (Mumbrella, 13 March 2026).",
+   "text": "Block, February 2026. Industry: technology, telecommunications and media. The headlines do not say how many of the jobs are in Australia. Themes: AI & automation, Weak demand & market conditions. Reports: \"Jack Dorsey to cut 4,000 jobs due to AI advances at Square parent Block\" (The Guardian, 27 February 2026). \"4000 job cuts: Afterpay owner Block next to wield the AI axe\" (The Australian, 27 February 2026). \"4,000 jobs cut as Block goes all in on AI\" (ACS Information Age, 2 March 2026). \"Block layoffs wipe out Australia’s Afterpay marketing staff\" (Mumbrella, 13 March 2026).",
    "event": "9be472496d",
    "company": "Block",
    "industry": "tech",
    "month": "2026-02",
-   "jobs": null
+   "jobs": null,
+   "world": true,
+   "quoted": true
   },
   {
    "id": "a:c9e30e60a5",
@@ -1924,34 +1936,40 @@
    "id": "a:5ea06e81a5",
    "kind": "announcement",
    "title": "Atlassian, March 2026",
-   "text": "Atlassian, March 2026. Industry: technology, telecommunications and media. The headlines say hundreds of jobs, without an exact number. Themes: AI & automation, Restructure. Reports: \"‘Devastating blow’: Atlassian lays off 1,600 workers ahead of AI push\" (The Guardian, 11 March 2026). \"Atlassian cuts 1,600 jobs to invest more in AI\" (ACS Information Age, 12 March 2026). \"Atlassian cuts 1600 jobs in AI restructure\" (Startup Daily, 12 March 2026). \"Mike Cannon-Brookes’ Atlassian cuts 1600 jobs in major pivot to AI\" (The Australian, 12 March 2026). \"Aussie software giant Atlassian cuts 1600 jobs in push to AI\" (Nine, 12 March 2026). \"Atlassian lays off 1,600 employees in latest pivot to AI\" (SmartCompany, 12 March 2026). \"Atlassian cuts hundreds of Australian jobs as AI slashes labour needs\" (ABC News, 11 March 2026).",
+   "text": "Atlassian, March 2026. Industry: technology, telecommunications and media. The headlines do not say how many of the jobs are in Australia. Themes: AI & automation, Restructure. Reports: \"‘Devastating blow’: Atlassian lays off 1,600 workers ahead of AI push\" (The Guardian, 11 March 2026). \"Atlassian cuts 1,600 jobs to invest more in AI\" (ACS Information Age, 12 March 2026). \"Atlassian cuts 1600 jobs in AI restructure\" (Startup Daily, 12 March 2026). \"Mike Cannon-Brookes’ Atlassian cuts 1600 jobs in major pivot to AI\" (The Australian, 12 March 2026). \"Aussie software giant Atlassian cuts 1600 jobs in push to AI\" (Nine, 12 March 2026). \"Atlassian lays off 1,600 employees in latest pivot to AI\" (SmartCompany, 12 March 2026). \"Atlassian cuts hundreds of Australian jobs as AI slashes labour needs\" (ABC News, 11 March 2026).",
    "event": "5ea06e81a5",
    "company": "Atlassian",
    "industry": "tech",
    "month": "2026-03",
-   "jobs": null
+   "jobs": null,
+   "world": true,
+   "quoted": true
   },
   {
    "id": "a:5ea06e81a5:1",
    "kind": "announcement",
    "title": "Atlassian, March 2026",
-   "text": "Atlassian, March 2026. Industry: technology, telecommunications and media. The headlines say hundreds of jobs, without an exact number. Themes: AI & automation, Restructure. Reports: \"Atlassian to cut roughly 10% jobs in pivot to AI\" (Reuters, 11 March 2026). \"Losses growing, staff cut: Atlassian’s billionaire boss faces his AI test\" (The Sydney Morning Herald, 12 March 2026). \"Atlassian cuts workforce by 10% due to AI investment\" (HRD Australia, 12 March 2026). \"Atlassian empty: Jobs cut, shares plummet\" (news.com.au, 13 March 2026). \"Atlassian AI job losses just the beginning as start-ups look to cut\" (Australian Financial Review, 16 March 2026). \"Atlassian’s AI job cuts spark warnings of a ‘chaos tsunami’ for the workforce\" (HRD Australia, 17 March 2026).",
+   "text": "Atlassian, March 2026. Industry: technology, telecommunications and media. The headlines do not say how many of the jobs are in Australia. Themes: AI & automation, Restructure. Reports: \"Atlassian to cut roughly 10% jobs in pivot to AI\" (Reuters, 11 March 2026). \"Losses growing, staff cut: Atlassian’s billionaire boss faces his AI test\" (The Sydney Morning Herald, 12 March 2026). \"Atlassian cuts workforce by 10% due to AI investment\" (HRD Australia, 12 March 2026). \"Atlassian empty: Jobs cut, shares plummet\" (news.com.au, 13 March 2026). \"Atlassian AI job losses just the beginning as start-ups look to cut\" (Australian Financial Review, 16 March 2026). \"Atlassian’s AI job cuts spark warnings of a ‘chaos tsunami’ for the workforce\" (HRD Australia, 17 March 2026).",
    "event": "5ea06e81a5",
    "company": "Atlassian",
    "industry": "tech",
    "month": "2026-03",
-   "jobs": null
+   "jobs": null,
+   "world": true,
+   "quoted": true
   },
   {
    "id": "a:5ea06e81a5:2",
    "kind": "announcement",
    "title": "Atlassian, March 2026",
-   "text": "Atlassian, March 2026. Industry: technology, telecommunications and media. The headlines say hundreds of jobs, without an exact number. Themes: AI & automation, Restructure. Reports: \"First came the AI ‘teammates’, then the layoffs: the new reality for Atlassian staff now looking for work\" (The Guardian, 20 March 2026).",
+   "text": "Atlassian, March 2026. Industry: technology, telecommunications and media. The headlines do not say how many of the jobs are in Australia. Themes: AI & automation, Restructure. Reports: \"First came the AI ‘teammates’, then the layoffs: the new reality for Atlassian staff now looking for work\" (The Guardian, 20 March 2026).",
    "event": "5ea06e81a5",
    "company": "Atlassian",
    "industry": "tech",
    "month": "2026-03",
-   "jobs": null
+   "jobs": null,
+   "world": true,
+   "quoted": true
   },
   {
    "id": "a:01744ae14b",
@@ -2078,12 +2096,14 @@
    "id": "a:3cdd251737",
    "kind": "announcement",
    "title": "Meta, April 2026",
-   "text": "Meta, April 2026. Industry: technology, telecommunications and media. The headlines give no job figure. Themes: AI & automation. Reports: \"Kenyan firm sacks more than 1,000 workers after losing Meta contract\" (The Guardian, 17 April 2026). \"Meta to slash 8000 jobs as tech giant embarks on aggressive AI spend\" (Nine, 23 April 2026). \"Australian staff on edge as Meta slashes 8000 jobs\" (The Sydney Morning Herald, 24 April 2026). \"Meta to cut 10% of its workforce as Zuckerberg redirects billions toward AI\" (HRD Australia, 23 April 2026).",
+   "text": "Meta, April 2026. Industry: technology, telecommunications and media. The headlines do not say how many of the jobs are in Australia. Themes: AI & automation. Reports: \"Kenyan firm sacks more than 1,000 workers after losing Meta contract\" (The Guardian, 17 April 2026). \"Meta to slash 8000 jobs as tech giant embarks on aggressive AI spend\" (Nine, 23 April 2026). \"Australian staff on edge as Meta slashes 8000 jobs\" (The Sydney Morning Herald, 24 April 2026). \"Meta to cut 10% of its workforce as Zuckerberg redirects billions toward AI\" (HRD Australia, 23 April 2026).",
    "event": "3cdd251737",
    "company": "Meta",
    "industry": "tech",
    "month": "2026-04",
-   "jobs": null
+   "jobs": null,
+   "world": true,
+   "quoted": true
   },
   {
    "id": "a:873aa5638c",
@@ -2122,12 +2142,13 @@
    "id": "a:caf33bed57",
    "kind": "announcement",
    "title": "Finder, April 2026",
-   "text": "Finder, April 2026. Industry: other employers. The headlines give no job figure. Reports: \"Finder cuts 54 jobs in latest global redundancy round\" (SmartCompany, 22 April 2026). \"Finder sheds 54 more jobs in another global headcount cull\" (Startup Daily, 23 April 2026).",
+   "text": "Finder, April 2026. Industry: other employers. The number in the headlines is not added to the totals. Reports: \"Finder cuts 54 jobs in latest global redundancy round\" (SmartCompany, 22 April 2026). \"Finder sheds 54 more jobs in another global headcount cull\" (Startup Daily, 23 April 2026).",
    "event": "caf33bed57",
    "company": "Finder",
    "industry": "other",
    "month": "2026-04",
-   "jobs": null
+   "jobs": null,
+   "quoted": true
   },
   {
    "id": "a:445fb69113",
@@ -2243,12 +2264,13 @@
    "id": "a:2130083c8f",
    "kind": "announcement",
    "title": "LinkedIn, May 2026",
-   "text": "LinkedIn, May 2026. Industry: other employers. The headlines give no job figure. Reports: \"LinkedIn job cuts hit Australia as global cull claims 875 roles\" (Mediaweek, 15 May 2026). \"LinkedIn cuts hit Australia as global cull claims 875 jobs\" (The Sydney Morning Herald, 15 May 2026).",
+   "text": "LinkedIn, May 2026. Industry: other employers. The number in the headlines is not added to the totals. Reports: \"LinkedIn job cuts hit Australia as global cull claims 875 roles\" (Mediaweek, 15 May 2026). \"LinkedIn cuts hit Australia as global cull claims 875 jobs\" (The Sydney Morning Herald, 15 May 2026).",
    "event": "2130083c8f",
    "company": "LinkedIn",
    "industry": "other",
    "month": "2026-05",
-   "jobs": null
+   "jobs": null,
+   "quoted": true
   },
   {
    "id": "a:51f85bdb2e",
@@ -2441,56 +2463,62 @@
    "id": "a:d36e7a934a",
    "kind": "announcement",
    "title": "Microsoft, July 2026",
-   "text": "Microsoft, July 2026. Industry: technology, telecommunications and media. The headlines give no job figure. Themes: AI & automation. Reports: \"Microsoft cuts 4,800 jobs as it revamps Xbox in latest wave of mass layoffs\" (The Guardian, 6 July 2026). \"Microsoft cuts 4,800 jobs, Australia in firing line\" (ACS Information Age, 7 July 2026). \"Tech giant Microsoft swings axe on 4800 jobs\" (Nine, 6 July 2026). \"Microsoft lay-offs set to impact Australian offices amid shift to AI\" (7NEWS, 7 July 2026).",
+   "text": "Microsoft, July 2026. Industry: technology, telecommunications and media. The headlines do not say how many of the jobs are in Australia. Themes: AI & automation. Reports: \"Microsoft cuts 4,800 jobs as it revamps Xbox in latest wave of mass layoffs\" (The Guardian, 6 July 2026). \"Microsoft cuts 4,800 jobs, Australia in firing line\" (ACS Information Age, 7 July 2026). \"Tech giant Microsoft swings axe on 4800 jobs\" (Nine, 6 July 2026). \"Microsoft lay-offs set to impact Australian offices amid shift to AI\" (7NEWS, 7 July 2026).",
    "event": "d36e7a934a",
    "company": "Microsoft",
    "industry": "tech",
    "month": "2026-07",
-   "jobs": null
+   "jobs": null,
+   "world": true,
+   "quoted": true
   },
   {
    "id": "a:951cde16fc",
    "kind": "announcement",
    "title": "KPMG, July 2026",
-   "text": "KPMG, July 2026. Industry: banks, insurers, finance and professional services. The headlines say hundreds of jobs, without an exact number. Themes: Cost cutting, Weak demand & market conditions. Reports: \"KPMG axes 500 staff, spares audit culprits\" (The Australian, 20 August 2026). \"KPMG to cut almost 400 jobs after audit leaks scandal\" (ABC News, 23 August 2026). \"KPMG Australia to cut almost 400 jobs following scandal\" (HRD Australia, 24 August 2026). \"Scandal-hit KPMG Australia to cut nearly 400 jobs, warns of difficult market\" (Reuters, 24 August 2026). \"KPMG Australia says no decision made on workforce after media report of 1,000 job cuts\" (Reuters, 29 July 2026). \"KPMG will sack dozens of partners, 1000 staff amid audit scandal fallout\" (Australian Financial Review, 29 July 2026).",
+   "text": "KPMG, July 2026. Industry: banks, insurers, finance and professional services. The headlines give different numbers, so none is added to the totals. Themes: Cost cutting, Weak demand & market conditions. Reports: \"KPMG axes 500 staff, spares audit culprits\" (The Australian, 20 August 2026). \"KPMG to cut almost 400 jobs after audit leaks scandal\" (ABC News, 23 August 2026). \"KPMG Australia to cut almost 400 jobs following scandal\" (HRD Australia, 24 August 2026). \"Scandal-hit KPMG Australia to cut nearly 400 jobs, warns of difficult market\" (Reuters, 24 August 2026). \"KPMG Australia says no decision made on workforce after media report of 1,000 job cuts\" (Reuters, 29 July 2026). \"KPMG will sack dozens of partners, 1000 staff amid audit scandal fallout\" (Australian Financial Review, 29 July 2026).",
    "event": "951cde16fc",
    "company": "KPMG",
    "industry": "finance",
    "month": "2026-07",
-   "jobs": null
+   "jobs": null,
+   "quoted": true
   },
   {
    "id": "a:951cde16fc:1",
    "kind": "announcement",
    "title": "KPMG, July 2026",
-   "text": "KPMG, July 2026. Industry: banks, insurers, finance and professional services. The headlines say hundreds of jobs, without an exact number. Themes: Cost cutting, Weak demand & market conditions. Reports: \"KPMG begins 500 job cuts as audit scandal fallout deepens\" (The Australian, 19 August 2026). \"KPMG Australia to cut hundreds of jobs and reduce partner pay, AFR reports\" (Reuters, 14 July 2026). \"KPMG prepares to cut hundreds of staff amid leaks scandal\" (Australian Financial Review, 14 July 2026). \"KPMG Prepares to Cut Staff as Scandal Fallout Hits, AFR Says\" (Bloomberg, 14 July 2026). \"Job cuts and pay reductions being prepared at KPMG\" (HRD Australia, 15 July 2026). \"KPMG reportedly preparing to cut ‘hundreds’ of jobs\" (Nine, 15 July 2026).",
+   "text": "KPMG, July 2026. Industry: banks, insurers, finance and professional services. The headlines give different numbers, so none is added to the totals. Themes: Cost cutting, Weak demand & market conditions. Reports: \"KPMG begins 500 job cuts as audit scandal fallout deepens\" (The Australian, 19 August 2026). \"KPMG Australia to cut hundreds of jobs and reduce partner pay, AFR reports\" (Reuters, 14 July 2026). \"KPMG prepares to cut hundreds of staff amid leaks scandal\" (Australian Financial Review, 14 July 2026). \"KPMG Prepares to Cut Staff as Scandal Fallout Hits, AFR Says\" (Bloomberg, 14 July 2026). \"Job cuts and pay reductions being prepared at KPMG\" (HRD Australia, 15 July 2026). \"KPMG reportedly preparing to cut ‘hundreds’ of jobs\" (Nine, 15 July 2026).",
    "event": "951cde16fc",
    "company": "KPMG",
    "industry": "finance",
    "month": "2026-07",
-   "jobs": null
+   "jobs": null,
+   "quoted": true
   },
   {
    "id": "a:951cde16fc:2",
    "kind": "announcement",
    "title": "KPMG, July 2026",
-   "text": "KPMG, July 2026. Industry: banks, insurers, finance and professional services. The headlines say hundreds of jobs, without an exact number. Themes: Cost cutting, Weak demand & market conditions. Reports: \"KPMG ‘evaluating options’ amid talk of big job cuts\" (The West Australian, 29 July 2026). \"KPMG Australia says 'no final decisions' on job cuts amid audit scandal fallout\" (HRD Australia, 30 July 2026). \"KPMG prepares to unleash ‘project vector’, slashing staff and costs\" (Australian Financial Review, 20 August 2026). \"KPMG reportedly cutting hundreds of jobs\" (HR Leader, 21 August 2026). \"Scandal-hit KPMG rakes in billions, slashes jobs\" (The Canberra Times, 23 August 2026). \"‘Our failings’: KPMG boss on job cuts, trust\" (The Australian, 24 August 2026).",
+   "text": "KPMG, July 2026. Industry: banks, insurers, finance and professional services. The headlines give different numbers, so none is added to the totals. Themes: Cost cutting, Weak demand & market conditions. Reports: \"KPMG ‘evaluating options’ amid talk of big job cuts\" (The West Australian, 29 July 2026). \"KPMG Australia says 'no final decisions' on job cuts amid audit scandal fallout\" (HRD Australia, 30 July 2026). \"KPMG prepares to unleash ‘project vector’, slashing staff and costs\" (Australian Financial Review, 20 August 2026). \"KPMG reportedly cutting hundreds of jobs\" (HR Leader, 21 August 2026). \"Scandal-hit KPMG rakes in billions, slashes jobs\" (The Canberra Times, 23 August 2026). \"‘Our failings’: KPMG boss on job cuts, trust\" (The Australian, 24 August 2026).",
    "event": "951cde16fc",
    "company": "KPMG",
    "industry": "finance",
    "month": "2026-07",
-   "jobs": null
+   "jobs": null,
+   "quoted": true
   },
   {
    "id": "a:951cde16fc:3",
    "kind": "announcement",
    "title": "KPMG, July 2026",
-   "text": "KPMG, July 2026. Industry: banks, insurers, finance and professional services. The headlines say hundreds of jobs, without an exact number. Themes: Cost cutting, Weak demand & market conditions. Reports: \"KPMG slashes staff as ‘challenges created by our own failings’ start to bite\" (WAtoday and The Sydney Morning Herald, 24 August 2026). \"KPMG to slash hundreds of jobs\" (Nine, 24 August 2026). \"KPMG axes hundreds of jobs amid scandal\" (news.com.au, 24 August 2026). \"KPMG Australia cuts 5pc of staff as data scandal shrinks demand\" (Australian Financial Review, 24 August 2026). \"KPMG can’t even sack people properly\" (Australian Financial Review, 6 September 2026).",
+   "text": "KPMG, July 2026. Industry: banks, insurers, finance and professional services. The headlines give different numbers, so none is added to the totals. Themes: Cost cutting, Weak demand & market conditions. Reports: \"KPMG slashes staff as ‘challenges created by our own failings’ start to bite\" (WAtoday and The Sydney Morning Herald, 24 August 2026). \"KPMG to slash hundreds of jobs\" (Nine, 24 August 2026). \"KPMG axes hundreds of jobs amid scandal\" (news.com.au, 24 August 2026). \"KPMG Australia cuts 5pc of staff as data scandal shrinks demand\" (Australian Financial Review, 24 August 2026). \"KPMG can’t even sack people properly\" (Australian Financial Review, 6 September 2026).",
    "event": "951cde16fc",
    "company": "KPMG",
    "industry": "finance",
    "month": "2026-07",
-   "jobs": null
+   "jobs": null,
+   "quoted": true
   },
   {
    "id": "a:2b808a8dc8",
@@ -2617,12 +2645,14 @@
    "id": "a:20733ed419",
    "kind": "announcement",
    "title": "Uber, September 2026",
-   "text": "Uber, September 2026. Industry: transport, construction and logistics. The headlines give no job figure. Themes: Weak demand & market conditions. Reports: \"Australian staff caught up in Uber’s global cull of 3300 jobs\" (The Sydney Morning Herald and The Age, 3 September 2026). \"Australian Uber staff cut as 3,300 jobs slashed\" (ACS Information Age, 4 September 2026). \"Uber Australia senior marketer goes in global job cuts\" (AdNews, 9 September 2026).",
+   "text": "Uber, September 2026. Industry: transport, construction and logistics. The headlines do not say how many of the jobs are in Australia. Themes: Weak demand & market conditions. Reports: \"Australian staff caught up in Uber’s global cull of 3300 jobs\" (The Sydney Morning Herald and The Age, 3 September 2026). \"Australian Uber staff cut as 3,300 jobs slashed\" (ACS Information Age, 4 September 2026). \"Uber Australia senior marketer goes in global job cuts\" (AdNews, 9 September 2026).",
    "event": "20733ed419",
    "company": "Uber",
    "industry": "transport",
    "month": "2026-09",
-   "jobs": null
+   "jobs": null,
+   "world": true,
+   "quoted": true
   },
   {
    "id": "a:5d12601dda",
@@ -2633,7 +2663,8 @@
    "company": "ANZ",
    "industry": "finance",
    "month": "2026-09",
-   "jobs": null
+   "jobs": null,
+   "quoted": true
   },
   {
    "id": "a:493c051014",
@@ -2848,23 +2879,26 @@
    "id": "a:b080bbaffd",
    "kind": "announcement",
    "title": "ING Australia, October 2026",
-   "text": "ING Australia, October 2026. Industry: banks, insurers, finance and professional services. The headlines give no job figure. Themes: Cost cutting, Restructure, Merger & acquisition. Reports: \"ING to cut 400 wholesale banking roles, and we hear Australia is part of it\" (The Aussie Corporate, 5 November 2026). \"ING Plans 400 Job Cuts as Quarterly Profit Misses Estimates\" (Bloomberg, 29 October 2026). \"ING posts €1.85bn profit and announces separate 400 job cuts\" (Retail Banker International, 30 October 2026). \"ING Australia's wholesale bank having a major restructure, 400 roles to go globally\" (The Aussie Corporate, 5 November 2026). \"ING confirms restructure rumours, says speculation on staff impact is ‘premature’\" (HR Leader, 11 November 2026). \"ING’s global corporate, institutional restructure heads Down Under\" (Australian Financial Review, 18 November 2026).",
+   "text": "ING Australia, October 2026. Industry: banks, insurers, finance and professional services. The number in the headlines is not added to the totals. Themes: Cost cutting, Restructure, Merger & acquisition. Reports: \"ING to cut 400 wholesale banking roles, and we hear Australia is part of it\" (The Aussie Corporate, 5 November 2026). \"ING Plans 400 Job Cuts as Quarterly Profit Misses Estimates\" (Bloomberg, 29 October 2026). \"ING posts €1.85bn profit and announces separate 400 job cuts\" (Retail Banker International, 30 October 2026). \"ING Australia's wholesale bank having a major restructure, 400 roles to go globally\" (The Aussie Corporate, 5 November 2026). \"ING confirms restructure rumours, says speculation on staff impact is ‘premature’\" (HR Leader, 11 November 2026). \"ING’s global corporate, institutional restructure heads Down Under\" (Australian Financial Review, 18 November 2026).",
    "event": "b080bbaffd",
    "company": "ING Australia",
    "industry": "finance",
    "month": "2026-10",
-   "jobs": null
+   "jobs": null,
+   "quoted": true
   },
   {
    "id": "a:f4e19fb692",
    "kind": "announcement",
    "title": "PwC, October 2026",
-   "text": "PwC, October 2026. Industry: banks, insurers, finance and professional services. The headlines give no job figure. Themes: AI & automation. Places named: ACT. Reports: \"PwC redundancies hit about 7 people in its Data and AI team, the firm confirms\" (The Aussie Corporate, 19 November 2026). \"PwC spin-off Scyne axes more staff in Canberra\" (The Australian, 29 October 2026).",
+   "text": "PwC, October 2026. Industry: banks, insurers, finance and professional services. The headlines do not say how many of the jobs are in Australia. Themes: AI & automation. Places named: ACT. Reports: \"PwC redundancies hit about 7 people in its Data and AI team, the firm confirms\" (The Aussie Corporate, 19 November 2026). \"PwC spin-off Scyne axes more staff in Canberra\" (The Australian, 29 October 2026).",
    "event": "f4e19fb692",
    "company": "PwC",
    "industry": "finance",
    "month": "2026-10",
-   "jobs": null
+   "jobs": null,
+   "world": true,
+   "quoted": true
   },
   {
    "id": "a:aa9073bf85",
@@ -3156,12 +3190,13 @@
    "id": "a:2ad33b74e3",
    "kind": "announcement",
    "title": "Deloitte, November 2026",
-   "text": "Deloitte, November 2026. Industry: banks, insurers, finance and professional services. The headlines give no job figure. Themes: Restructure. Reports: \"Deloitte Australia redundancies reach 100 people across Technology and Transformation in November\" (The Aussie Corporate, 26 November 2026).",
+   "text": "Deloitte, November 2026. Industry: banks, insurers, finance and professional services. The number in the headlines is not added to the totals. Themes: Restructure. Reports: \"Deloitte Australia redundancies reach 100 people across Technology and Transformation in November\" (The Aussie Corporate, 26 November 2026).",
    "event": "2ad33b74e3",
    "company": "Deloitte",
    "industry": "finance",
    "month": "2026-11",
-   "jobs": null
+   "jobs": null,
+   "quoted": true
   },
   {
    "id": "a:fb1454b8e4",
@@ -3282,7 +3317,8 @@
    "company": "Bunnings",
    "industry": "retail",
    "month": "2026-12",
-   "jobs": null
+   "jobs": null,
+   "quoted": true
   },
   {
    "id": "a:695a7b183a",

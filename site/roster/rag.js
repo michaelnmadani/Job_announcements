@@ -48,7 +48,7 @@ export class Index {
     this.len = this.tf.map(m => [...m.values()].reduce((a, b) => a + b, 0)); this.avg = this.len.reduce((a, b) => a + b, 0) / this.len.length;
     this.df = new Map(); this.tf.forEach(m => m.forEach((_, w) => this.df.set(w, (this.df.get(w) || 0) + 1)));
     this.names = Object.entries(corpus.employers).flatMap(([c, as]) => as.map(a => [a, c])).sort((a, b) => b[0].length - a[0].length);
-    this.names.counted = new Set(corpus.chunks.filter(c => c.kind === 'announcement' && c.jobs).map(c => c.company));     // employers with a job figure somewhere
+    this.names.counted = figured(corpus.chunks);
   }
   bm25(q, i) {
     let s = 0; const N = this.chunks.length;
@@ -152,8 +152,9 @@ const NAME = /(?<![.!?]\s|^)\b[A-Z][\w&'’-]+(?:\s+[A-Z][\w&'’-]+)*/g;
    - each figure and each name in the sentence is in the source
    - a job figure sits next to the employer it is given to, not just somewhere on the page
    - "most", "largest" and the like come from a round-up, which code has ranked, not from one announcement */
+export const figured = chunks => { const m = new Map(); for (const c of chunks) if (c.kind === 'announcement' && (c.jobs || c.quoted)) m.set(c.company, [...(m.get(c.company) || []), { month: c.month, jobs: c.jobs }]); return m; };     // employer → months with a number in the reports
 const DENIES = /\b(?:no|without|lacks?|lacking)\b(?:\s+[\w-]+){0,4}\s+(?:figures?|numbers?|totals?|counts?)\b|\b(?:figures?|numbers?|totals?|counts?)\b[^.;]{0,30}\b(?:not|never|unknown|undisclosed)\b|\b(?:not|never|n't)\b(?:\s+[\w-]+){0,4}\s+(?:figures?|numbers?|totals?|counts?)\b/i;
-const MONTH = /\b(?:January|February|March|April|May|June|July|August|September|October|November|December)\b/;
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'], MONTH = new RegExp(`\\b(${MONTHS.join('|')})\\b(?: (20\\d\\d))?`, 'g');
 export function verify(answer, hits, names, question = '') {
   const parts = answer.replace(/\[(\d+(?:\s*,\s*\d+)+)\]/g, (_, l) => l.split(/\s*,\s*/).map(n => `[${n}]`).join('')).replace(/\s+/g, ' ').trim()
     .match(/[^.!?]+(?:[.!?](?=\d)[^.!?]+)*[.!?]*(?:\s*\[\d+\])*[.]?\s*/g) || [];
@@ -173,7 +174,7 @@ export function verify(answer, hits, names, question = '') {
     const stray = who.filter(([, c]) => !aliases(c).some(a => low.includes(a))).map(w => w[0]);
     stray.push(...(rest.match(NAME) || []).filter(w => !flat(w).replace(/'s$/, '').split(/\s+/).every(x => low.includes(x.replace(/'s$/, '')))));
     if (stray.length) why.push(`${stray.join(', ')} is not in the source`);
-    const cuts = [...figures(bare)].filter(n => n >= 5 && !(n >= 1990 && n <= 2040) && new RegExp(`(?<![\\d.,])${n.toLocaleString('en-AU').replace('.', '\\.')}\\s+(?:\\w+\\s+){0,3}?(?:jobs?|roles?|staff|positions?|workers|people)\\b`).test(bare));
+    const cuts = [...figures(bare)].filter(n => n >= 5 && !(n >= 1990 && n <= 2040) && new RegExp(`(?<![\\d.,])${n.toLocaleString('en-AU').replace('.', '\\.')}\\s+(?:\\w+\\s+){0,3}?(?:jobs?|roles?|staff|positions?|workers|people|employees|layoffs|redundancies)\\b`).test(bare));
     if (who.length && cuts.length && !why.length) for (const n of cuts) {
       const near = src.some(c => (c.company && who.some(w => w[1] === c.company) && figures(c.text).has(n))
         || c.text.split(/[;.](?=\s|$)|", "/).some(cl => figures(cl).has(n) && who.some(w => aliases(w[1]).some(a => flat(cl).includes(a)))) || (figures(c.text.split(': ')[1] || '').has(n) && !c.company));
@@ -181,9 +182,12 @@ export function verify(answer, hits, names, question = '') {
     }
     const share = bare.match(/\b(?:primarily|mainly|mostly|largely|chiefly|predominantly|majority|nearly all|almost all|half)\b/i);
     if (share && !low.includes(share[0].toLowerCase())) why.push(`"${share[0].toLowerCase()}" is not in the source`);
+    const wide = cuts.find(n => src.some(c => c.world && who.some(w => w[1] === c.company) && figures(c.text).has(n)) && !src.some(c => !c.world && figures(c.text).has(n)));
+    if (wide && !/\b(?:global|world)/i.test(who.reduce((t, w) => t.replaceAll(w[0], ''), bare))) why.push(`${wide.toLocaleString('en-AU')} is not known to be Australian`);
     // "No figure was reported" has to hold for everything on file about that employer, unless the sentence is about one month.
     if (DENIES.test(bare)) {
-      const known = who.filter(([, c]) => names.counted?.has(c) && (!MONTH.test(bare + ' ' + question) || src.some(s => s.company === c && s.kind === 'announcement' && s.jobs)));
+      const when = [...(bare + ' ' + question).matchAll(MONTH)].map(m => [String(MONTHS.indexOf(m[1]) + 1).padStart(2, '0'), m[2]]);
+      const known = who.filter(([, c]) => { const all = names.counted?.get(c) || [], said = figures(bare); return !all.some(x => said.has(x.jobs)) && !cuts.some(n => src.some(s => s.company === c && figures(s.text).has(n))) && all.some(({ month: m }) => !when.length || when.some(([mm, y]) => m.slice(5) === mm && (!y || m.slice(0, 4) === y))); });
       if (known.length) why.push(`the records do hold a job figure for ${known.map(w => w[0]).join(' and ')}`);
     }
     if (/\b(most|largest|biggest|highest|fastest|worst|top)\b/i.test(bare) && src.every(c => c.kind === 'announcement')) why.push('one announcement cannot show a ranking');
