@@ -99,7 +99,7 @@ if (want('answers') || steps.includes('pending')) {
       console.log(`${String(++n).padStart(3)} ${(a.ms / 1000).toFixed(0)}s ${j.q}\n      ${v.map(x => (x.ok ? '' : `[REFUSED: ${x.why}] `) + x.text).join('\n      ')}`);
       if (n % 5 === 0) save(STORE, store);
     } };
-    await Promise.all(Array.from({ length: +(process.env.MODEL_SLOTS || 4) }, worker));
+    await Promise.all(Array.from({ length: +(process.env.MODEL_SLOTS || 1) }, worker));
     if (line.length) console.log(`out of time; ${line.length} left for the next run`);
   } finally {
     save(STORE, Object.fromEntries(jobs.filter(j => store[j.key]).map(j => [j.key, store[j.key]])));

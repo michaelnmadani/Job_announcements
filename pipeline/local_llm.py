@@ -20,7 +20,7 @@ REPO, DIGEST = "ai/qwen3.5", "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9
 IMAGE = "docker/model-runner@sha256:7414b4398da49a96ce431db3b6fb306b53e2906ef720cb2e29258c74fb4dca0f"
 CACHE = Path(os.environ.get("MODEL_DIR", Path.home() / ".cache" / "jobs-paper"))
 PORT = 8181
-SLOTS = int(os.environ.get("MODEL_SLOTS", "4"))   # requests answered together: writing is limited by memory speed, so four cost little more than one
+SLOTS = int(os.environ.get("MODEL_SLOTS", "1"))   # requests at once; on GitHub's 4 processors more than one was slower and timed out
 
 
 def fetch_blob(repo, digest, out):
