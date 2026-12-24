@@ -1,7 +1,7 @@
 {
  "model": "Qwen 3.5 9B",
  "sentences": 135,
- "refused": 10,
+ "refused": 9,
  "answers": [
   {
    "q": "Which bank has cut the most jobs?",
@@ -1588,13 +1588,21 @@
      ]
     },
     {
+     "text": "Downer followed with 100 job cuts in May 2025, while Aurizon and Transurban announced cuts without reporting specific figures [1][2][3].",
+     "cites": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
      "text": "DHL's Tasman Cargo Airlines also cut about 30 jobs in December 2026 [4].",
      "cites": [
       4
      ]
     }
    ],
-   "refused": 1,
+   "refused": 0,
    "hits": [
     "i:transport",
     "a:9c1528b177",

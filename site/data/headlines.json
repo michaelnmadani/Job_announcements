@@ -1,7 +1,7 @@
 {
  "model": "Qwen 3.5 9B",
- "written": 83,
- "outlet": 145,
+ "written": 87,
+ "outlet": 141,
  "items": {
   "6b0c1192d2": {
    "headline": "At least 300 jobs cut at SA mining operations linked to GFG Alliance",
@@ -571,39 +571,40 @@
    "waiting": true
   },
   "83a28c204b": {
-   "headline": "Westpac axes 134 retail jobs as grim trend sees major banks cull thousands of jobs",
+   "company": "Westpac",
+   "month": "2025-10",
+   "headline": "Westpac axes 134 retail jobs as senior leaders exit business bank",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "Yahoo Finance Australia",
-   "waiting": true
+   "by": "model"
   },
   "9cde520369": {
-   "headline": "‘Shocking’: Algal bloom expert among 27 Flinders staff axed",
+   "company": "Flinders University",
+   "month": "2025-10",
+   "headline": "Flinders University axes 27 staff including algal bloom expert",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "The Advertiser",
-   "waiting": true
+   "by": "model"
   },
   "74b61935ae": {
-   "headline": "Australia's AGL to cut 300 jobs as part of clean energy push",
-   "standfirst": null,
-   "by": "outlet",
-   "outlet": "Reuters",
-   "waiting": true
+   "company": "AGL",
+   "month": "2025-10",
+   "headline": "AGL to cut 300 jobs to accelerate green transition",
+   "standfirst": "The cuts affect coal power workers as the company accelerates its green transition.",
+   "by": "model"
   },
   "b28639c476": {
-   "headline": "ANZ responds to claim 'everything is chaos' as bank forks out $414 million to sacked workers",
-   "standfirst": null,
-   "by": "outlet",
-   "outlet": "Yahoo Finance Australia",
-   "waiting": true
+   "company": "ANZ",
+   "month": "2025-10",
+   "headline": "ANZ lays off 3500 workers amid restructuring and compliance costs",
+   "standfirst": "The bank flags a $721 million hit to second-half profit from restructuring and compliance costs.",
+   "by": "model"
   },
   "a963a37216": {
+   "company": "South32",
+   "month": "2025-11",
    "headline": "South32 adds to Worsley cull with Perth HQ sackings",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "The West Australian",
-   "waiting": true
+   "outlet": "The West Australian"
   },
   "ccec65e84f": {
    "company": "Nine",
