@@ -1,7 +1,7 @@
 {
  "model": "Qwen 3.5 9B",
  "written": 134,
- "outlet": 92,
+ "outlet": 91,
  "items": {
   "309905abaa": {
    "company": "GFG Alliance",
@@ -1461,14 +1461,6 @@
    "headline": "Mirvac cutting over 100 people in Development before Christmas",
    "standfirst": null,
    "by": "model"
-  },
-  "92f135e85c": {
-   "company": "Rio Tinto",
-   "month": "2026-11",
-   "headline": "Rio Tinto cuts jobs at Québec lithium project",
-   "standfirst": null,
-   "by": "outlet",
-   "outlet": "Mining.com.au"
   },
   "082eb73ae4": {
    "company": "University of Melbourne",
