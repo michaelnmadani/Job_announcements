@@ -77,7 +77,7 @@
   {"name": "Foxtel","aliases": [],"industry": "tech","links": {"website": "https://www.foxtelgroup.com.au"}},
   {"name": "Australian Community Media","aliases": ["ACM"],"industry": "tech","links": {"website": "https://www.acm.media"}},
   {"name": "BlueScope","aliases": ["BlueScope Steel"],"industry": "manufacturing","links": {"website": "https://www.bluescope.com","asx": "https://www.asx.com.au/markets/company/BSL"}},
-  {"name": "Whyalla Steelworks","aliases": ["GFG Alliance","Liberty Steel","OneSteel","InfraBuild","Liberty Bell Bay"],"industry": "manufacturing","links": {"website": "https://www.gfgalliance.com"}},
+  {"name": "GFG Alliance","aliases": ["Whyalla Steelworks","Liberty Steel","OneSteel","InfraBuild","Liberty Bell Bay"],"industry": "manufacturing","links": {"website": "https://www.gfgalliance.com"}},
   {"name": "Orica","aliases": [],"industry": "manufacturing","links": {"website": "https://www.orica.com","asx": "https://www.asx.com.au/markets/company/ORI"}},
   {"name": "Incitec Pivot","aliases": ["Dyno Nobel"],"industry": "manufacturing","links": {"website": "https://www.dynonobel.com","asx": "https://www.asx.com.au/markets/company/DNL"}},
   {"name": "Boral","aliases": [],"industry": "manufacturing","links": {"website": "https://www.boral.com.au"}},

@@ -97,6 +97,9 @@ def load_registry():
     return tax, {c["name"]: c for c in comps}, matchers
 
 
+CAMPUS = re.compile(r"\b(academics?|lecturers?|humanities|campus|universit\w+|students?)\b", re.I)      # "Macquarie" in these is the university, not the bank
+
+
 def find_company(title, matchers):
     best = None
     for rx, comp, name in matchers:
@@ -111,6 +114,8 @@ def find_company(title, matchers):
                 continue
         if best is None or m.start() < best[0]:
             best = (m.start(), comp["name"])
+    if best and best[1].startswith("Macquarie") and CAMPUS.search(title):
+        return "Macquarie University", any(c["name"] == "Macquarie University" for _, c, _ in matchers)
     if best:
         return best[1], True
     for rx in (SUBJECT, AT):

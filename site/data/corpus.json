@@ -1,15 +1,15 @@
 {
- "built": "2026-12-24T10:14:20+00:00",
+ "built": "2026-12-24T10:57:22+00:00",
  "reports": 771,
  "collected": 5388,
  "relevant": 908,
- "announcements": 228,
+ "announcements": 227,
  "first": "2025-01",
  "last": "2026-12",
  "employers": {
-  "Whyalla Steelworks": [
-   "Whyalla Steelworks",
+  "GFG Alliance": [
    "GFG Alliance",
+   "Whyalla Steelworks",
    "Liberty Steel",
    "OneSteel",
    "InfraBuild",
@@ -120,11 +120,6 @@
    "VPS",
    "Victorian public service",
    "Victorian public servants"
-  ],
-  "Macquarie": [
-   "Macquarie",
-   "Macquarie Group",
-   "Macquarie Bank"
   ],
   "Macquarie University": [
    "Macquarie University"
@@ -391,6 +386,11 @@
    "Charles Sturt University",
    "CSU"
   ],
+  "Macquarie": [
+   "Macquarie",
+   "Macquarie Group",
+   "Macquarie Bank"
+  ],
   "AMP": [
    "AMP"
   ],
@@ -458,12 +458,12 @@
  },
  "chunks": [
   {
-   "id": "a:6b0c1192d2",
+   "id": "a:309905abaa",
    "kind": "announcement",
-   "title": "Whyalla Steelworks, January 2025",
-   "text": "Whyalla Steelworks, January 2025. Industry: manufacturing and food processing. About 300 jobs, going by the headlines. Places named: SA. Reports: \"At least 300 jobs cut at SA mining operations linked to GFG Alliance\" (ABC News, 15 January 2025). \"Hundreds of job losses brought forward in shock move by Whyalla Steelworks operator\" (Nine, 16 January 2025).",
-   "event": "6b0c1192d2",
-   "company": "Whyalla Steelworks",
+   "title": "GFG Alliance, January 2025",
+   "text": "GFG Alliance, January 2025. Industry: manufacturing and food processing. About 300 jobs, going by the headlines. Places named: SA. Reports: \"At least 300 jobs cut at SA mining operations linked to GFG Alliance\" (ABC News, 15 January 2025). \"Hundreds of job losses brought forward in shock move by Whyalla Steelworks operator\" (Nine, 16 January 2025).",
+   "event": "309905abaa",
+   "company": "GFG Alliance",
    "industry": "manufacturing",
    "month": "2025-01",
    "jobs": 300
@@ -779,21 +779,10 @@
    "jobs": null
   },
   {
-   "id": "a:2e4eefedfe",
-   "kind": "announcement",
-   "title": "Macquarie, June 2025",
-   "text": "Macquarie, June 2025. Industry: banks, insurers, finance and professional services. The headlines give no job figure. Themes: Restructure. Reports: \"Academic jobs on the line in Macquarie restructure\" (Times Higher Education, 3 June 2025).",
-   "event": "2e4eefedfe",
-   "company": "Macquarie",
-   "industry": "finance",
-   "month": "2025-06",
-   "jobs": null
-  },
-  {
    "id": "a:fa0d6c692f",
    "kind": "announcement",
    "title": "Macquarie University, June 2025",
-   "text": "Macquarie University, June 2025. Industry: government, public sector, universities and education. The headlines give no job figure. Themes: Restructure. Reports: \"‘My heart just sank’: Macquarie University plans ‘savage’ job cuts\" (HR Leader, 9 June 2025). \"Proposed Macquarie University restructure will ‘hollow out’ humanities, academics say\" (The Guardian, 12 June 2025).",
+   "text": "Macquarie University, June 2025. Industry: government, public sector, universities and education. The headlines give no job figure. Themes: Restructure. Reports: \"Academic jobs on the line in Macquarie restructure\" (Times Higher Education, 3 June 2025). \"‘My heart just sank’: Macquarie University plans ‘savage’ job cuts\" (HR Leader, 9 June 2025). \"Proposed Macquarie University restructure will ‘hollow out’ humanities, academics say\" (The Guardian, 12 June 2025).",
    "event": "fa0d6c692f",
    "company": "Macquarie University",
    "industry": "public",
@@ -2082,12 +2071,12 @@
    "jobs": null
   },
   {
-   "id": "a:010fa195d3",
+   "id": "a:b02d7c1f25",
    "kind": "announcement",
-   "title": "Whyalla Steelworks, April 2026",
-   "text": "Whyalla Steelworks, April 2026. Industry: manufacturing and food processing. The headlines give no job figure. Places named: TAS. Reports: \"Liberty Bell Bay workers told to take leave without pay or be sacked\" (ABC News, 16 April 2026).",
-   "event": "010fa195d3",
-   "company": "Whyalla Steelworks",
+   "title": "GFG Alliance, April 2026",
+   "text": "GFG Alliance, April 2026. Industry: manufacturing and food processing. The headlines give no job figure. Places named: TAS. Reports: \"Liberty Bell Bay workers told to take leave without pay or be sacked\" (ABC News, 16 April 2026).",
+   "event": "b02d7c1f25",
+   "company": "GFG Alliance",
    "industry": "manufacturing",
    "month": "2026-04",
    "jobs": null
@@ -3398,32 +3387,32 @@
    "jobs": null
   },
   {
-   "id": "c:Whyalla Steelworks",
+   "id": "c:GFG Alliance",
    "kind": "round-up",
-   "title": "Whyalla Steelworks: every announcement",
-   "text": "Whyalla Steelworks, all announcements from January 2025 to December 2026: 2 announcements, 1 with a job figure, adding up to 300 jobs. By month: January 2025: about 300 jobs; April 2026: no figure. Industry: manufacturing and food processing.",
-   "company": "Whyalla Steelworks",
+   "title": "GFG Alliance: every announcement",
+   "text": "GFG Alliance, all announcements from January 2025 to December 2026: 2 announcements, 1 with a job figure, adding up to 300 jobs. By month: January 2025: about 300 jobs; April 2026: no figure. Industry: manufacturing and food processing.",
+   "company": "GFG Alliance",
    "industry": "manufacturing"
   },
   {
    "id": "i:manufacturing",
    "kind": "round-up",
    "title": "Manufacturing & food processing: totals",
-   "text": "Which employers in manufacturing and food processing cut the most jobs? January 2025 to December 2026: 8 announcements, 2 with a job figure, adding up to 550 jobs. Employers by total jobs in announced cuts: Whyalla Steelworks 300; Kenworth 250. Most announcements: Whyalla Steelworks 2; Bega 2; Coca-Cola Europacific Partners 1; CSL 1.",
+   "text": "Which employers in manufacturing and food processing cut the most jobs? January 2025 to December 2026: 8 announcements, 2 with a job figure, adding up to 550 jobs. Employers by total jobs in announced cuts: GFG Alliance 300; Kenworth 250. Most announcements: GFG Alliance 2; Bega 2; Coca-Cola Europacific Partners 1; CSL 1.",
    "industry": "manufacturing"
   },
   {
    "id": "m:2025-01",
    "kind": "round-up",
    "title": "January 2025 in review",
-   "text": "Job cuts announced in January 2025: 4 announcements, 3 with a job figure, adding up to 1,390 jobs. Largest: Mosaic Brands 900 (January 2025); Whyalla Steelworks 300 (January 2025); Wesfarmers 190 (January 2025). By industry: Retail, hospitality & gaming 1,090; Manufacturing & food processing 300. Also reported, without a figure: Australian Community Media.",
+   "text": "Job cuts announced in January 2025: 4 announcements, 3 with a job figure, adding up to 1,390 jobs. Largest: Mosaic Brands 900 (January 2025); GFG Alliance 300 (January 2025); Wesfarmers 190 (January 2025). By industry: Retail, hospitality & gaming 1,090; Manufacturing & food processing 300. Also reported, without a figure: Australian Community Media.",
    "month": "2025-01"
   },
   {
    "id": "y:2025",
    "kind": "round-up",
    "title": "2025 in review",
-   "text": "Job cuts announced in 2025: 100 announcements, 36 with a job figure, adding up to 16,513 jobs. Largest single announcements: ANZ 3,500 (August 2025); MA Services Group 1,700 (December 2025); Westpac 1,500 (May 2025); Tomago Aluminium 1,500 (October 2025); NSW Government 950 (July 2025); Mosaic Brands 900 (January 2025). Months ranked by jobs in announced cuts: August 2025 3,500; October 2025 2,256; May 2025 2,113; September 2025 1,955; December 2025 1,700; July 2025 1,545; January 2025 1,390; March 2025 764; November 2025 740; June 2025 550; February 2025 0; April 2025 0. By industry: Finance, insurance & professional services 6,611; Mining, energy & resources 3,020; Other / unclassified 1,805; Retail, hospitality & gaming 1,790; Public sector & education 1,487; Technology, telecom & media 650; Transport, construction & logistics 600; Manufacturing & food processing 550.",
+   "text": "Job cuts announced in 2025: 99 announcements, 36 with a job figure, adding up to 16,513 jobs. Largest single announcements: ANZ 3,500 (August 2025); MA Services Group 1,700 (December 2025); Westpac 1,500 (May 2025); Tomago Aluminium 1,500 (October 2025); NSW Government 950 (July 2025); Mosaic Brands 900 (January 2025). Months ranked by jobs in announced cuts: August 2025 3,500; October 2025 2,256; May 2025 2,113; September 2025 1,955; December 2025 1,700; July 2025 1,545; January 2025 1,390; March 2025 764; November 2025 740; June 2025 550; February 2025 0; April 2025 0. By industry: Finance, insurance & professional services 6,611; Mining, energy & resources 3,020; Other / unclassified 1,805; Retail, hospitality & gaming 1,790; Public sector & education 1,487; Technology, telecom & media 650; Transport, construction & logistics 600; Manufacturing & food processing 550.",
    "year": "2025"
   },
   {
@@ -3510,14 +3499,14 @@
    "id": "i:finance",
    "kind": "round-up",
    "title": "Finance, insurance & professional services: totals",
-   "text": "Which employers in banks, insurers, finance and professional services cut the most jobs? January 2025 to December 2026: 57 announcements, 22 with a job figure, adding up to 11,792 jobs. Employers by total jobs in announced cuts: ANZ 3,500; NAB 3,070; Westpac 1,974; Commonwealth Bank 1,178; Suncorp 1,000; Bendigo Bank 285; KPMG 230; Bank of Queensland 200; Australian Unity 195; Bankwest 160. Most announcements: Commonwealth Bank 11; NAB 8; Westpac 7; ANZ 7.",
+   "text": "Which employers in banks, insurers, finance and professional services cut the most jobs? January 2025 to December 2026: 56 announcements, 22 with a job figure, adding up to 11,792 jobs. Employers by total jobs in announced cuts: ANZ 3,500; NAB 3,070; Westpac 1,974; Commonwealth Bank 1,178; Suncorp 1,000; Bendigo Bank 285; KPMG 230; Bank of Queensland 200; Australian Unity 195; Bankwest 160. Most announcements: Commonwealth Bank 11; NAB 8; Westpac 7; ANZ 7.",
    "industry": "finance"
   },
   {
    "id": "t:Restructure",
    "kind": "round-up",
    "title": "Theme: Restructure",
-   "text": "Which job cuts are linked to restructure? Counting announcements whose coverage mentions it, January 2025 to December 2026: 59 announcements, 26 with a job figure, adding up to 14,249 jobs. Largest: ANZ 3,500 (August 2025); NAB 2,500 (October 2026); Westpac 1,500 (May 2025); David Jones 1,500 (November 2026); Canva 1,000 (November 2026); Qantas 850 (November 2026); Telstra 550 (July 2025); Santos 400 (February 2026). Employers: NAB, ANZ, AMP, Deloitte, Qantas, David Jones, Canva, ING Australia, EnergyAustralia, Macquarie, BHP, Westpac, Commonwealth Bank, Nine, NBN Co, Bendigo Bank, Atlassian, Santos, Telstra, Myer, University of Technology Sydney, Victorian Public Service.",
+   "text": "Which job cuts are linked to restructure? Counting announcements whose coverage mentions it, January 2025 to December 2026: 58 announcements, 26 with a job figure, adding up to 14,249 jobs. Largest: ANZ 3,500 (August 2025); NAB 2,500 (October 2026); Westpac 1,500 (May 2025); David Jones 1,500 (November 2026); Canva 1,000 (November 2026); Qantas 850 (November 2026); Telstra 550 (July 2025); Santos 400 (February 2026). Employers: NAB, ANZ, AMP, Deloitte, Qantas, David Jones, Canva, ING Australia, EnergyAustralia, Macquarie, BHP, Westpac, Commonwealth Bank, Nine, NBN Co, Bendigo Bank, Atlassian, Santos, Telstra, Myer, University of Technology Sydney, Victorian Public Service.",
    "theme": "Restructure"
   },
   {
@@ -3699,16 +3688,8 @@
    "id": "m:2025-06",
    "kind": "round-up",
    "title": "June 2025 in review",
-   "text": "Job cuts announced in June 2025: 7 announcements, 2 with a job figure, adding up to 550 jobs. Largest: Qantas 500 (June 2025); ABC 50 (June 2025). By industry: Transport, construction & logistics 500; Technology, telecom & media 50. Also reported, without a figure: Victorian Public Service, Macquarie, Macquarie University, Network Ten, Origin Energy.",
+   "text": "Job cuts announced in June 2025: 6 announcements, 2 with a job figure, adding up to 550 jobs. Largest: Qantas 500 (June 2025); ABC 50 (June 2025). By industry: Transport, construction & logistics 500; Technology, telecom & media 50. Also reported, without a figure: Victorian Public Service, Macquarie University, Network Ten, Origin Energy.",
    "month": "2025-06"
-  },
-  {
-   "id": "c:Macquarie",
-   "kind": "round-up",
-   "title": "Macquarie: every announcement",
-   "text": "Macquarie, all announcements from January 2025 to December 2026: 2 announcements, none with a job figure. By month: June 2025: no figure; October 2026: no figure. Industry: banks, insurers, finance and professional services.",
-   "company": "Macquarie",
-   "industry": "finance"
   },
   {
    "id": "c:ABC",
@@ -3996,7 +3977,7 @@
    "id": "m:2026-04",
    "kind": "round-up",
    "title": "April 2026 in review",
-   "text": "Job cuts announced in April 2026: 15 announcements, 2 with a job figure, adding up to 120 jobs. Largest: Commonwealth Bank 100 (April 2026); Nine 20 (April 2026). By industry: Finance, insurance & professional services 100; Technology, telecom & media 20. Also reported, without a figure: Foxtel, Santos, Australian Public Service, Bendigo Bank, Optus, Whyalla Steelworks, Meta, Westpac, Newcastle Permanent, Bankwest, Finder, Home Affairs, Telstra.",
+   "text": "Job cuts announced in April 2026: 15 announcements, 2 with a job figure, adding up to 120 jobs. Largest: Commonwealth Bank 100 (April 2026); Nine 20 (April 2026). By industry: Finance, insurance & professional services 100; Technology, telecom & media 20. Also reported, without a figure: Foxtel, Santos, Australian Public Service, Bendigo Bank, Optus, GFG Alliance, Meta, Westpac, Newcastle Permanent, Bankwest, Finder, Home Affairs, Telstra.",
    "month": "2026-04"
   },
   {
@@ -4083,7 +4064,7 @@
    "id": "o:all",
    "kind": "round-up",
    "title": "All announced cuts: totals",
-   "text": "Total job cuts announced across Australia, January 2025 to December 2026: 228 announcements, 86 with a job figure, adding up to 32,312 jobs. Many announcements give no number, so the true total is higher. Industries ranked by jobs in announced cuts: Finance, insurance & professional services 11,792; Mining, energy & resources 5,808; Retail, hospitality & gaming 4,730; Other / unclassified 3,265; Technology, telecom & media 2,721; Public sector & education 1,966; Transport, construction & logistics 1,480; Manufacturing & food processing 550. Largest single announcements: ANZ 3,500 (August 2025); NAB 2,500 (October 2026); MA Services Group 1,700 (December 2025); Westpac 1,500 (May 2025); Tomago Aluminium 1,500 (October 2025); David Jones 1,500 (November 2026); Canva 1,000 (November 2026); Suncorp 1,000 (November 2026)."
+   "text": "Total job cuts announced across Australia, January 2025 to December 2026: 227 announcements, 86 with a job figure, adding up to 32,312 jobs. Many announcements give no number, so the true total is higher. Industries ranked by jobs in announced cuts: Finance, insurance & professional services 11,792; Mining, energy & resources 5,808; Retail, hospitality & gaming 4,730; Other / unclassified 3,265; Technology, telecom & media 2,721; Public sector & education 1,966; Transport, construction & logistics 1,480; Manufacturing & food processing 550. Largest single announcements: ANZ 3,500 (August 2025); NAB 2,500 (October 2026); MA Services Group 1,700 (December 2025); Westpac 1,500 (May 2025); Tomago Aluminium 1,500 (October 2025); David Jones 1,500 (November 2026); Canva 1,000 (November 2026); Suncorp 1,000 (November 2026)."
   },
   {
    "id": "o:companies",

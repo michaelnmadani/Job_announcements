@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:14:20+00:00",
+ "updated": "2026-12-24T10:57:22+00:00",
  "industries": {
   "finance": "Finance, insurance & professional services",
   "resources": "Mining, energy & resources",
@@ -15,9 +15,9 @@
  "relevant_article_count": 908,
  "events": [
   {
-   "id": "6b0c1192d2",
+   "id": "309905abaa",
    "signature": "0b802c259336",
-   "company": "Whyalla Steelworks",
+   "company": "GFG Alliance",
    "tracked": true,
    "industry": "manufacturing",
    "date": "2025-01-15",
@@ -1042,44 +1042,12 @@
    ]
   },
   {
-   "id": "2e4eefedfe",
-   "signature": "e626582a67cc",
-   "company": "Macquarie",
-   "tracked": true,
-   "industry": "finance",
-   "date": "2025-06-03",
-   "month": "2025-06",
-   "last_reported": "2025-06-03",
-   "jobs": null,
-   "jobs_note": "not reported",
-   "states": [],
-   "themes": [
-    "Restructure"
-   ],
-   "summary": "1 report from Times Higher Education; no job figure in headlines. Key headlines: Academic jobs on the line in Macquarie restructure",
-   "summary_method": "headline digest",
-   "links": {
-    "website": "https://www.macquarie.com",
-    "asx": "https://www.asx.com.au/markets/company/MQG",
-    "linkedin": "https://www.linkedin.com/company/macquariegroup"
-   },
-   "sources": [
-    {
-     "title": "Academic jobs on the line in Macquarie restructure",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTjhqNjdrc1hUcVJtMUNIVHdIM2FwUTY0aEhId29GenJRVmlYR0hlU1RmVmhoOUZiNWtJbm5YeExtczRnVEE0M0YwaTFsenc5eE5fSHZfNXg0LTBsM29OQTZRM1hYQ0FlcDRVdVdnTEhoRXRiLUNRd21pTV9IcnJSRm03Qmo5SV9teFE?oc=5",
-     "publisher": "Times Higher Education",
-     "type": "trade",
-     "date": "2025-06-03"
-    }
-   ]
-  },
-  {
    "id": "fa0d6c692f",
-   "signature": "757ac2d2eecf",
+   "signature": "d65ac18f5554",
    "company": "Macquarie University",
    "tracked": true,
    "industry": "public",
-   "date": "2025-06-09",
+   "date": "2025-06-03",
    "month": "2025-06",
    "last_reported": "2025-06-12",
    "jobs": null,
@@ -1088,12 +1056,19 @@
    "themes": [
     "Restructure"
    ],
-   "summary": "2 reports from HR Leader, The Guardian; no job figure in headlines. Key headlines: ‘My heart just sank’: Macquarie University plans ‘savage’ job cuts | Proposed Macquarie University restructure will ‘hollow out’ humanities, academics say",
+   "summary": "3 reports from Times Higher Education, HR Leader, The Guardian; no job figure in headlines. Key headlines: Academic jobs on the line in Macquarie restructure | ‘My heart just sank’: Macquarie University plans ‘savage’ job cuts | Proposed Macquarie University restructure will ‘hollow out’ humanities, academics say",
    "summary_method": "headline digest",
    "links": {
     "website": "https://www.mq.edu.au"
    },
    "sources": [
+    {
+     "title": "Academic jobs on the line in Macquarie restructure",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTjhqNjdrc1hUcVJtMUNIVHdIM2FwUTY0aEhId29GenJRVmlYR0hlU1RmVmhoOUZiNWtJbm5YeExtczRnVEE0M0YwaTFsenc5eE5fSHZfNXg0LTBsM29OQTZRM1hYQ0FlcDRVdVdnTEhoRXRiLUNRd21pTV9IcnJSRm03Qmo5SV9teFE?oc=5",
+     "publisher": "Times Higher Education",
+     "type": "trade",
+     "date": "2025-06-03"
+    },
     {
      "title": "‘My heart just sank’: Macquarie University plans ‘savage’ job cuts",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdVJlMko5NXk3RldQYXJzS2Fla05QRU9vWVJaQ2cyaC1Ec0wwbnBmWDNaZGZGSFBlNzhlNC1IWmpLQlN0bU56MUtFS1BGaEVBNEFjMmlDV3BucXhIZF9EZ2FFV0VGRXVyaGQycTFHbXRSX3hVZnFhMDVuemF0QUZ5Z1Z2QmtxX0x6Y0dYd3NKQkF0R1llTllMcXI4S0N0M2RiYkdrZQ?oc=5",
@@ -5627,9 +5602,9 @@
    ]
   },
   {
-   "id": "010fa195d3",
+   "id": "b02d7c1f25",
    "signature": "34a2cc44a381",
-   "company": "Whyalla Steelworks",
+   "company": "GFG Alliance",
    "tracked": true,
    "industry": "manufacturing",
    "date": "2026-04-16",

@@ -1,8 +1,16 @@
 {
- "_comment": "Headlines by the local model that a person has turned down, for example because they read badly. The model tries again; if it has nothing else, the paper prints an outlet's own headline.",
+ "_comment": "Headlines by the local model that a person has turned down, for example because they read badly. The model tries again; if it has nothing else, the paper prints an outlet's own headline. Summaries listed here are left off.",
  "headlines": [
   "Salesforce unconfirmed Sydney redundancies from 31 January",
   "Bunnings to cut about 230 tech jobs and handover to TCS",
-  "Services Australia move affects David Jones staff not Bunnings workers"
+  "Services Australia move affects David Jones staff not Bunnings workers",
+  "Amelia in ANU redundancy pool with two colleagues",
+  "Macquarie University plans 'savage' job cuts, restructure 'hollow out' humanities",
+  "Accenture cuts workforce by 10pc for staff unable to adapt to AI roles"
+ ],
+ "standfirsts": [
+  "The bank also scrapped LMI for big tech workers and readvertised local roles in India.",
+  "The company also plans to sell assets and shift toward an export-led future.",
+  "The job cuts are part of a drive to slash jobs and product ranges."
  ]
 }

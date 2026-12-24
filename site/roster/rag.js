@@ -157,7 +157,7 @@ const DENIES = /\b(?:no|without|lacks?|lacking)\b(?:\s+[\w-]+){0,4}\s+(?:figures
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'], MONTH = new RegExp(`\\b(${MONTHS.join('|')})\\b(?: (20\\d\\d))?`, 'g');
 export function verify(answer, hits, names, question = '') {
   const parts = answer.replace(/\[(\d+(?:\s*,\s*\d+)+)\]/g, (_, l) => l.split(/\s*,\s*/).map(n => `[${n}]`).join('')).replace(/\s+/g, ' ').trim()
-    .match(/[^.!?]+(?:[.!?](?=\d)[^.!?]+)*[.!?]*(?:\s*\[\d+\])*[.]?\s*/g) || [];
+    .match(/[^.!?]+(?:[.!?](?=[a-z\d])[^.!?]+)*[.!?]*(?:\s*\[\d+\])*[.]?\s*/g) || [];
   return parts.map(p => p.trim()).filter(p => /\w/.test(p)).map(text => {
     if (text.startsWith(NOTHING.slice(0, -1))) return { text, ok: true, cites: [], none: true };
     const cites = [...new Set([...text.matchAll(/\[(\d+)\]/g)].map(m => +m[1]))].filter(n => hits[n - 1]), why = [], bare = text.replace(/\s*\[\d+\]/g, '');

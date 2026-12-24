@@ -21,6 +21,10 @@ JOBS = re.compile(r"\b(jobs?|roles?|positions?|staff|workers?|employees|people|p
 GLOBAL = {c["name"] for c in load_json(CONFIG / "companies.json")["companies"] if c.get("global")}
 WORLD = re.compile(r"\b(global(ly)?|world-?wide|across the world|around the world)\b", re.I)
 SPIKED = load_json(CONFIG / "spiked.json")["headlines"]
+LEFT_OFF = load_json(CONFIG / "spiked.json")["standfirsts"]
+CLAIM = re.compile(r"\b(claim(s|ed)?|alleg\w+|accus\w+|union says|says union)\b", re.I)
+COMMON = {"with", "from", "that", "this", "have", "more", "amid", "after", "over", "into", "jobs", "roles", "staff", "workers", "cuts", "australia", "australian"}
+SOURCED = re.compile(r"\b(claim\w*|alleg\w+|accus\w+|says?|said|according|union|reports?|reported\w*|critics|staff say)\b", re.I)
 VERSION = 1                         # raise this to have every headline written again
 MIN_REPORTS = 3                     # fewer different reports than this and there is nothing to add in a second sentence
 SYSTEM = """You are a careful sub-editor on an Australian newspaper that covers jobs. You are given press headlines that all report on one employer. Write one new headline{also}.
@@ -94,6 +98,25 @@ def count(text, e, titles, names):
     return []
 
 
+def claimed(text, titles):
+    """Is something a report marks as a claim printed as a fact?"""
+    if SOURCED.search(text):
+        return []
+    stems = lambda x: {w.lower()[:6] for w in tokens(x) if len(w) > 3 and w.lower() not in COMMON}
+    plain = set().union(*(stems(t) for t in titles if not CLAIM.search(t)), set())
+    for t in titles:
+        if CLAIM.search(t):
+            own = stems(text) & stems(t) - plain        # words only the claim supplies
+            if len(own) >= 2:
+                return [f"\"{' '.join(sorted(own))}\" is only a claim in the reports; say who claims it"]
+    return []
+
+
+def lead_in(s, e, titles, names, extra):
+    """Everything wrong with a summary."""
+    return check(s, titles, names, None, extra) + count(s, e, titles, names) + claimed(s, titles) + (["an editor left this out"] if any(alike(s, x) for x in LEFT_OFF) else [])
+
+
 def refuse(h, e, names):
     titles, extra = context(e)
     why = check(h, titles, names, e["jobs"], extra)
@@ -132,7 +155,7 @@ def write(url, e, names, end=float("inf")):
         h = out["headline"].strip().rstrip(".")
         why = refuse(h, e, names)
         s = (out.get("standfirst") or "").strip()
-        why2 = check(s, titles, names, None, extra) + count(s, e, titles, names) if s else []
+        why2 = lead_in(s, e, titles, names, extra) if s else []
         tries.append({"headline": h, "refused": why, **({"standfirst": s, "standfirst_refused": why2} if s else {})})
         if not why and head is None:
             head = h
@@ -172,6 +195,9 @@ def run(limit=None, minutes=25):
         if old and old["by"] == "model" and (why := refuse(old["headline"], e, names(e))):
             print(f"withdrawn: {old['headline']} ({'; '.join(why)})")
             del store[key(e)]
+        elif old and old["by"] == "model" and old["standfirst"] and (why := lead_in(old["standfirst"], e, context(e)[0], names(e), context(e)[1])):
+            print(f"summary left off: {old['standfirst']} ({'; '.join(why)})")
+            old["standfirst"] = None
     todo = [e for e in reversed(events) if key(e) not in store][:limit]
     pool = None
     print(f"headlines: {len(events) - len(todo)} up to date, {len(todo)} to write")
