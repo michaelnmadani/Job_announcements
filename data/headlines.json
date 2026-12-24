@@ -142,6 +142,19 @@
    }
   ]
  },
+ "5900d4b89aef": {
+  "company": "Bunnings",
+  "month": "2026-12",
+  "headline": "Bunnings to cut about 230 tech roles and handover to TCS",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Bunnings to cut about 230 tech roles and handover to TCS",
+    "refused": []
+   }
+  ]
+ },
  "bff9ea635eb6": {
   "company": "Foxtel",
   "month": "2026-12",
@@ -246,6 +259,25 @@
     "refused": [
      "it copies a report almost word for word; change the order and say it more simply"
     ]
+   }
+  ]
+ },
+ "b5fd87442baf": {
+  "company": "Services Australia",
+  "month": "2026-11",
+  "headline": "Services Australia move affects David Jones staff not Bunnings workers",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Services Australia move for axed David Jones staff while Bunnings, NAB, Qantas workers ignored",
+    "refused": [
+     "it copies a report almost word for word; change the order and say it more simply"
+    ]
+   },
+   {
+    "headline": "Services Australia move affects David Jones staff not Bunnings workers",
+    "refused": []
    }
   ]
  },
@@ -571,6 +603,28 @@
    }
   ]
  },
+ "c11af931926f": {
+  "company": "Salesforce",
+  "month": "2026-12",
+  "headline": "Salesforce redundancies in Sydney from 31 January are unconfirmed",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "The Aussie Corporate",
+  "tries": [
+   {
+    "headline": "Salesforce redundancies in Sydney from 31 January are unconfirmed",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Salesforce Sydney redundancies from 31 January are unconfirmed",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   }
+  ]
+ },
  "495321ac2024": {
   "company": "Qantas",
   "month": "2026-11",
@@ -836,41 +890,6 @@
    {
     "headline": "Charles Sturt University slashes 100 jobs amid $35m shortfall",
     "refused": []
-   }
-  ]
- },
- "5900d4b89aef": {
-  "company": "Bunnings",
-  "month": "2026-12",
-  "headline": "Bunnings to cut about 230 tech roles and handover to TCS",
-  "standfirst": null,
-  "by": "model",
-  "tries": [
-   {
-    "headline": "Bunnings to cut about 230 tech roles and handover to TCS",
-    "refused": []
-   }
-  ]
- },
- "c11af931926f": {
-  "company": "Salesforce",
-  "month": "2026-12",
-  "headline": "Salesforce redundancies in Sydney from 31 January are unconfirmed",
-  "standfirst": null,
-  "by": "outlet",
-  "outlet": "The Aussie Corporate",
-  "tries": [
-   {
-    "headline": "Salesforce redundancies in Sydney from 31 January are unconfirmed",
-    "refused": [
-     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
-    ]
-   },
-   {
-    "headline": "Salesforce Sydney redundancies from 31 January are unconfirmed",
-    "refused": [
-     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
-    ]
    }
   ]
  }

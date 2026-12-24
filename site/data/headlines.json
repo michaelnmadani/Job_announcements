@@ -1,7 +1,7 @@
 {
  "model": "Qwen 3.5 9B",
- "written": 26,
- "outlet": 202,
+ "written": 27,
+ "outlet": 201,
  "items": {
   "6b0c1192d2": {
    "headline": "At least 300 jobs cut at SA mining operations linked to GFG Alliance",
@@ -1490,11 +1490,11 @@
    "by": "model"
   },
   "8ffaae123b": {
-   "headline": "Centrelink move for axed David Jones staff while Bunnings, NAB, Qantas workers ignored",
+   "company": "Services Australia",
+   "month": "2026-11",
+   "headline": "Services Australia move affects David Jones staff not Bunnings workers",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "Yahoo Finance Australia",
-   "waiting": true
+   "by": "model"
   },
   "a50f8c5fd5": {
    "company": "Fortescue",

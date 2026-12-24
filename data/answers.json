@@ -31,14 +31,6 @@
   "ms": 23324,
   "tries": 1
  },
- "2ea2b7876f0dd3": {
-  "q": "Where are wages rising fastest?",
-  "raw": "Wages are rising fastest in the health care and social assistance industry at 4.9% over the year to the September quarter 2026 [1]. Mining follows at 4.2%, while accommodation and food services and transport, postal and warehousing both grew by 4.1% and 4.0% respectively [1].",
-  "in": 1022,
-  "out": 73,
-  "ms": 112066,
-  "tries": 1
- },
  "a552cac5883dee": {
   "q": "Which cuts have been blamed on artificial intelligence?",
   "raw": "In total, 41 announcements linking job cuts to AI or automation were recorded between January 2025 and December 2026, involving 10,610 jobs [1]. Specific instances include ANZ cutting 3,500 jobs in August 2025 and NAB cutting 2,500 jobs in October 2026 [1]. Other companies mentioned in these reports include Canva with 1,000 cuts, Qantas with 850 cuts, and Telstra with 550 cuts [1].",
@@ -47,12 +39,28 @@
   "ms": 69577,
   "tries": 2
  },
+ "2ea2b7876f0dd3": {
+  "q": "Where are wages rising fastest?",
+  "raw": "Wages are rising fastest in the health care and social assistance industry at 4.9% over the year to the September quarter 2026 [1]. Mining follows at 4.2%, while accommodation and food services and transport, postal and warehousing both grew by 4.1% and 4.0% respectively [1].",
+  "in": 1022,
+  "out": 73,
+  "ms": 112066,
+  "tries": 1
+ },
  "b53653b7fe1d35": {
   "q": "Which industries are hiring?",
   "raw": "Several industries are currently hiring, with Transport, postal and warehousing leading at +6.4% change in filled jobs over the year to the September quarter 2026 [1]. Construction is also adding jobs at +3.5%, followed by Health care and social assistance at +3.4% [1]. Overall, there were 16,264,300 filled jobs in the September quarter 2026, which is up 1.5% over the year [3].",
   "in": 1116,
   "out": 108,
   "ms": 66814,
+  "tries": 2
+ },
+ "b03f89b136f0ab": {
+  "q": "What was announced in June 2026?",
+  "raw": "Nine job cut announcements were made in June 2026, with reported figures totaling 1,312 jobs [1]. The largest single announcement was Barbeques Galore cutting 500 positions, followed by Southern Cross Media (Seven) with 300 and Acenda with 280 [1]. Some companies, including Australian National University, Woolworths, and ANZ, were also reported to have made cuts, though no specific job figures were provided for them [1][2][3].",
+  "in": 939,
+  "out": 110,
+  "ms": 101833,
   "tries": 2
  },
  "968af381641460": {
@@ -78,14 +86,6 @@
   "out": 34,
   "ms": 38315,
   "tries": 1
- },
- "b03f89b136f0ab": {
-  "q": "What was announced in June 2026?",
-  "raw": "Nine job cut announcements were made in June 2026, with reported figures totaling 1,312 jobs [1]. The largest single announcement was Barbeques Galore cutting 500 positions, followed by Southern Cross Media (Seven) with 300 and Acenda with 280 [1]. Some companies, including Australian National University, Woolworths, and ANZ, were also reported to have made cuts, though no specific job figures were provided for them [1][2][3].",
-  "in": 939,
-  "out": 110,
-  "ms": 101833,
-  "tries": 2
  },
  "45bb7e6c34a686": {
   "q": "Who is moving work to India?",
