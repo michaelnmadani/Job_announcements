@@ -1,7 +1,7 @@
 {
  "model": "Qwen 3.5 9B",
- "written": 135,
- "outlet": 90,
+ "written": 133,
+ "outlet": 91,
  "items": {
   "309905abaa": {
    "company": "GFG Alliance",
@@ -1157,13 +1157,12 @@
    "standfirst": "Reports indicate female talent is taking the brunt of the cuts while the company plans to use AI to write news articles.",
    "by": "model"
   },
-  "a656c20c2b": {
-   "company": "NBN Co",
-   "month": "2026-06",
+  "f99a06521a": {
    "headline": "Win set to axe 16 jobs from NBN News",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "AdNews"
+   "outlet": "AdNews",
+   "waiting": true
   },
   "d11349bd6a": {
    "company": "Acenda",
@@ -1434,11 +1433,11 @@
    "outlet": "The Age"
   },
   "0ccb4d06ac": {
-   "company": "David Jones",
-   "month": "2026-11",
-   "headline": "David Jones to cut 1,500 staff as store closures loom",
-   "standfirst": "The retailer plans to axe 60 additional head office roles while closing 19 stores.",
-   "by": "model"
+   "headline": "Troubled Australian retailer David Jones to cut 1,500 jobs, union says",
+   "standfirst": null,
+   "by": "outlet",
+   "outlet": "Reuters",
+   "waiting": true
   },
   "fb429f8338": {
    "company": "Woodside",
@@ -1539,13 +1538,6 @@
    "company": "Suncorp",
    "month": "2026-11",
    "headline": "Suncorp redundancies reach close to 1,000 roles",
-   "standfirst": null,
-   "by": "model"
-  },
-  "8ffaae123b": {
-   "company": "Services Australia",
-   "month": "2026-11",
-   "headline": "Services Australia move for axed David Jones staff while others ignored",
    "standfirst": null,
    "by": "model"
   },

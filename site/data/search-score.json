@@ -42,8 +42,8 @@
   {
    "name": "Both, merged",
    "hit": 0.875,
-   "first": 0.7,
-   "mrr": 0.76,
+   "first": 0.725,
+   "mrr": 0.7725,
    "missed": [
     "Compare job cuts at Qantas and Telstra",
     "What was the biggest single announcement?",
