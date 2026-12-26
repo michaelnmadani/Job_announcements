@@ -36,12 +36,12 @@ def get(url, waits=6):
     raise Refused("Wikimedia kept asking to wait")
 
 
-def api(host="commons.wikimedia.org", **p):
-    for _ in range(6):
+def api(host="commons.wikimedia.org", tries=6, **p):
+    for _ in range(tries):
         out = json.loads(get(f"https://{host}/w/api.php?" + urllib.parse.urlencode({**p, "format": "json", "formatversion": "2"})))
         if "error" not in out:
             return out
-        time.sleep(10)      # search answers "too busy" this way
+        time.sleep(6)       # search answers "too busy" this way
     return {}
 
 
@@ -85,4 +85,4 @@ def category(name, limit=40):
 
 
 def search(words, limit=12):
-    return listing(generator="search", gsrsearch=words + " filetype:bitmap", gsrnamespace="6", gsrlimit=str(limit))
+    return listing(generator="search", gsrsearch=words + " filetype:bitmap", gsrnamespace="6", gsrlimit=str(limit), tries=2)
