@@ -76,6 +76,8 @@ GLOBAL_PUBLISHERS |= {"itnews.com.au", "crn.com.au", "arnnet.com.au", "ia.acs.or
 TAIL = {
     "Macquarie": r"(?! (?:Uni\b|University|Park|Street|Harbour|Island|Fields))",
     "Southern Cross": r"(?! (?:Uni\b|University|Care|Station|School|Cables?|Drive|Travel|Health))",
+    "NBN": r"(?! (?:News|Television|TV))",       # WIN's newsroom in Newcastle, not the broadband network
+    "Centrelink": r"(?! (?:move|help|support|payments?|queues?|claims?|rules?|offices? to help))",       # help for people who lost jobs elsewhere
     "ASX": r"(?=(?:['’]s)? (?:to |cuts|axes|slashes|staff|job|restructur|redundan|lays|sheds|confirms))",
 }
 # "Seven Nike-branded stores close" is a count of shops, not the network.

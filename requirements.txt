@@ -1,1 +1,2 @@
 anthropic>=0.70
+pillow>=11

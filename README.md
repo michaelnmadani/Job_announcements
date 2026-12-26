@@ -103,6 +103,18 @@ Only the Python standard library is needed unless you use the Claude step (`pip 
 
 `local_llm.py` runs the model with llama.cpp in Docker. The weights come from Docker Hub, pinned by digest. Set `LLM_URL` to use a server you already have. Only headlines and answers whose sources changed are written again, within `MODEL_MINUTES` (default 40); the rest wait for the next run.
 
+### Pictures
+
+Every story has a picture. `pipeline/pictures.py` chooses it each day, before the headlines are written:
+
+- **Chosen photos.** `config/pictures.json` lists free-licence photos from Wikimedia Commons for each employer, with a caption and the point to keep in view when cropping. A photo with a `when` pattern runs with stories that use those words; the others take turns.
+- **New employers.** If an employer is not listed, the build uses the photo Wikidata records for it, but only when the match is certain: the same official website, or the exact name of an Australian organisation.
+- **Drawings.** Where there is no photo, `site/roster/art.js` draws one of ten scenes in the section's colour, labelled as an illustration. The local model names the scene for a new employer. No picture is made by an image model.
+
+Only public domain, CC0, CC BY and CC BY-SA photos are used. Each is downloaded once, resized into `site/data/pics/`, and credited beside the picture and on the photo credits page. Requests to Wikimedia carry the address of the published site as a contact, go one at a time, and stop if the server refuses; the paper then prints with the pictures it already has.
+
+To look for more photos, list employers and search words in `data/scout/ask.json` and push it. The "Scout photos" workflow replies with contact sheets in `data/scout/` to choose from.
+
 In the browser, `site/roster/rag.js` does the searching: the question is matched by meaning and by words, the rankings are merged, and the best five passages are shown. It is the same file the daily tests run. Readers can also connect a model on their own computer (Ollama, LM Studio, llama.cpp) to answer any other question.
 
 `site/roster/model/` also holds ONNX Runtime Web (MIT), so the page loads no code from other sites.

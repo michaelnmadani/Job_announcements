@@ -1,5 +1,6 @@
 """Free-licence photos from Wikimedia Commons, fetched the way its robot policy asks: a contact in every
 request, one request at a time, and a pause whenever the server asks for one."""
+import html
 import json
 import re
 import time
@@ -45,8 +46,14 @@ def api(host="commons.wikimedia.org", tries=6, **p):
     return {}
 
 
-def plain(html):
-    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html or "")).strip()
+def plain(text):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", text or ""))).strip()
+
+
+def author(text):
+    """The name alone, without the talk links, time stamps and home towns that often follow it."""
+    text = re.sub(r"\s*\(\s*(?:talk|discuss|contribs)[^)]*\).*|\s+from\s+[A-Z].*|\s*,?\s*\d\d:\d\d,.*", "", text)
+    return re.sub(r"^(?:Photo(?:graph)?(?:ed)? by|The original uploader was|User:)\s*", "", text, flags=re.I).strip(" ,").removesuffix(" .") or "unknown author"
 
 
 def record(page):
@@ -56,10 +63,9 @@ def record(page):
     i = page["imageinfo"][0]
     m = {k: plain(str(v.get("value"))) for k, v in i.get("extmetadata", {}).items()}
     year = re.search(r"\b(19|20)\d\d\b", m.get("DateTimeOriginal", ""))
-    by = re.sub(r"\s*\((?:talk|discuss)[^)]*\)|^(?:Photo(?:graph)? by|The original uploader was)\s+", "", m.get("Artist") or m.get("Credit") or "", flags=re.I)
     lic = m.get("LicenseShortName", "")
     return {"file": page["title"], "w": i["width"], "h": i["height"], "mime": i.get("mime"), "thumb": i.get("thumburl"), "page": i.get("descriptionurl"),
-            "by": by[:80] or "unknown author", "lic": lic, "licurl": (m.get("LicenseUrl") or "").replace("http://", "https://") or None,
+            "by": author(m.get("Artist") or m.get("Credit") or "")[:80], "lic": lic, "licurl": (m.get("LicenseUrl") or "").replace("http://", "https://") or None,
             "free": bool(FREE.match(lic)), "year": int(year.group(0)) if year else None, "about": m.get("ImageDescription", "")[:240]}
 
 

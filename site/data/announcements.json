@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:21:04+00:00",
+ "updated": "2026-12-26T11:44:17+00:00",
  "industries": {
   "finance": "Finance, insurance & professional services",
   "resources": "Mining, energy & resources",
@@ -6705,9 +6705,9 @@
    ]
   },
   {
-   "id": "a656c20c2b",
+   "id": "f99a06521a",
    "signature": "8e9a82711440",
-   "company": "NBN Co",
+   "company": "WIN Network",
    "tracked": true,
    "industry": "tech",
    "date": "2026-06-11",
@@ -6722,7 +6722,7 @@
    "summary": "3 reports from HRD Australia, AdNews, Mediaweek; about 16 jobs reported. Key headlines: Win set to axe 16 jobs from NBN News | Media redundancies mount as WIN Network axes NBN | NBN News restructure confirmed, jobs cut from 29 June",
    "summary_method": "headline digest",
    "links": {
-    "website": "https://www.nbnco.com.au"
+    "website": "https://www.winnetwork.com.au"
    },
    "sources": [
     {
@@ -9277,7 +9277,7 @@
   },
   {
    "id": "0ccb4d06ac",
-   "signature": "61746d349a4a",
+   "signature": "d3d73d637263",
    "company": "David Jones",
    "tracked": true,
    "industry": "retail",
@@ -9296,7 +9296,7 @@
     "Insolvency",
     "Government funding & policy"
    ],
-   "summary": "46 reports from The Age, The Sydney Morning Herald, The Guardian, HRD Australia and others; about 1,500 jobs reported. Key headlines: David Jones to axe more than 1500 staff | David Jones to Cut 1,500 Jobs in Survival Fight, Union Says | Checking out: David Jones cutting 1500 staff",
+   "summary": "47 reports from The Age, The Sydney Morning Herald, The Guardian, HRD Australia and others; about 1,500 jobs reported. Key headlines: David Jones to axe more than 1500 staff | David Jones to Cut 1,500 Jobs in Survival Fight, Union Says | Checking out: David Jones cutting 1500 staff",
    "summary_method": "headline digest",
    "links": {
     "website": "https://www.davidjones.com"
@@ -9565,6 +9565,13 @@
      "title": "Deadline closes for David Jones bids as workers offered government lifeline",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcDRMdEJsbzlCVy1UbjMxUkppcHVFSlF1a2pnMnJiWEJDODdsQ0pMeXd2Sk5pODhZenl6My1paXM4QlNzQ3N3Vml6VHY3NUlsWlFqYU51V00waTdKbXpEaGgwZEN4OW9NSUd1eEUwQXhKc20xYW9YdkpLUmpaX1NMVG5aaTFqamNCVFJvdDRoekIyX0otSTNkTHBiRlpub3pqdE12MDZxdHF0NHhVVWZUNjd1bTdERUFralJNLU1Iel9JQQ?oc=5",
      "publisher": "The Guardian",
+     "type": "news",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "Centrelink move for axed David Jones staff while Bunnings, NAB, Qantas workers ignored",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQWlTQldNbjhvR2o4Q1NZVEtSQktoWFFBQkYxdWpGazJDZi1VUEhicmpjZ1BWMDBNQW80OE1ockZEd1RlNjBNcUgyc2YtcktvYVQtemljVE9ERXdCaGlWTTRVRlZDT3NxZU50ek12dHNMeUFRTnhLRmNWaXhISlI5b0NPZ3lISTBhcWdCcURjbG1IVFBreUNrc2RFOGdzY2tSNUFrTG81STFtLWMxYkhYRlB4U0UxVmZuVi1jcnQ5VFRjNGN0bWpIV2FvRW54QQ?oc=5",
+     "publisher": "Yahoo Finance Australia",
      "type": "news",
      "date": "2026-11-30"
     },
@@ -10250,34 +10257,6 @@
      "publisher": "The Aussie Corporate",
      "type": "trade",
      "date": "2026-11-27"
-    }
-   ]
-  },
-  {
-   "id": "8ffaae123b",
-   "signature": "b7f506da87e8",
-   "company": "Services Australia",
-   "tracked": true,
-   "industry": "public",
-   "date": "2026-11-30",
-   "month": "2026-11",
-   "last_reported": "2026-11-30",
-   "jobs": null,
-   "jobs_note": "not reported",
-   "states": [],
-   "themes": [],
-   "summary": "1 report from Yahoo Finance Australia; no job figure in headlines. Key headlines: Centrelink move for axed David Jones staff while Bunnings, NAB, Qantas workers ignored",
-   "summary_method": "headline digest",
-   "links": {
-    "website": "https://www.servicesaustralia.gov.au"
-   },
-   "sources": [
-    {
-     "title": "Centrelink move for axed David Jones staff while Bunnings, NAB, Qantas workers ignored",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQWlTQldNbjhvR2o4Q1NZVEtSQktoWFFBQkYxdWpGazJDZi1VUEhicmpjZ1BWMDBNQW80OE1ockZEd1RlNjBNcUgyc2YtcktvYVQtemljVE9ERXdCaGlWTTRVRlZDT3NxZU50ek12dHNMeUFRTnhLRmNWaXhISlI5b0NPZ3lISTBhcWdCcURjbG1IVFBreUNrc2RFOGdzY2tSNUFrTG81STFtLWMxYkhYRlB4U0UxVmZuVi1jcnQ5VFRjNGN0bWpIV2FvRW54QQ?oc=5",
-     "publisher": "Yahoo Finance Australia",
-     "type": "news",
-     "date": "2026-11-30"
     }
    ]
   },
