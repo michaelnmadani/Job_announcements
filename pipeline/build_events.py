@@ -195,7 +195,10 @@ def build():
             text = " . ".join(a["title"] for a in cl)
             figs = []
             for a in cl:
-                if comp and comp.get("global"):
+                if comp and comp.get("local_sites") and re.search(comp["local_sites"], a["title"], re.I):
+                    # a multinational's own Australian site: its figure is Australian
+                    figs += [n for n in job_figures(a["title"]) if n <= 15000]
+                elif comp and comp.get("global"):
                     # multinational: only take a figure the headline ties to Australia
                     figs += [n for m in STRICT_AU.finditer(a["title"])
                              for n in [parse_num(m.group(1) or m.group(2))] if n]

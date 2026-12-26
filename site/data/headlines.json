@@ -1,7 +1,7 @@
 {
  "model": "Qwen 3.5 9B",
- "written": 134,
- "outlet": 91,
+ "written": 135,
+ "outlet": 90,
  "items": {
   "309905abaa": {
    "company": "GFG Alliance",
@@ -498,7 +498,7 @@
   "3607696546": {
    "company": "Alcoa",
    "month": "2025-09",
-   "headline": "Alcoa confirms Kwinana refinery closure and 220 job cuts",
+   "headline": "Alcoa confirms closure of Kwinana refinery and axe 220 jobs",
    "standfirst": null,
    "by": "model"
   },
@@ -642,10 +642,9 @@
   "d1a48c6e4a": {
    "company": "Menulog",
    "month": "2025-11",
-   "headline": "Menulog closing in Australia, affecting thousands of delivery drivers and 120 employees",
+   "headline": "Menulog closes in Australia with 120 job cuts",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "The Guardian"
+   "by": "model"
   },
   "878e2c37aa": {
    "company": "CSIRO",

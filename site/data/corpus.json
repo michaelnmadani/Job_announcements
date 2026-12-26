@@ -1,5 +1,5 @@
 {
- "built": "2026-12-25T23:29:23+00:00",
+ "built": "2026-12-26T09:30:52+00:00",
  "reports": 771,
  "collected": 5411,
  "relevant": 907,
@@ -1272,13 +1272,12 @@
    "id": "a:3607696546",
    "kind": "announcement",
    "title": "Alcoa, September 2025",
-   "text": "Alcoa, September 2025. Industry: mining, energy and resources. The number in the headlines is not added to the totals. Themes: Closure. Places named: WA. Reports: \"Alcoa to take $1.35b hit from WA refinery closure, 220 jobs axed\" (Australian Financial Review, 30 September 2025). \"More jobs go as Alcoa confirms closure of Kwinana refinery\" (The West Australian, 29 September 2025).",
+   "text": "Alcoa, September 2025. Industry: mining, energy and resources. About 220 jobs, going by the headlines. Themes: Closure. Places named: WA. Reports: \"Alcoa to take $1.35b hit from WA refinery closure, 220 jobs axed\" (Australian Financial Review, 30 September 2025). \"More jobs go as Alcoa confirms closure of Kwinana refinery\" (The West Australian, 29 September 2025).",
    "event": "3607696546",
    "company": "Alcoa",
    "industry": "resources",
    "month": "2025-09",
-   "jobs": null,
-   "quoted": true
+   "jobs": 220
   },
   {
    "id": "a:6d4ff14fc2",
@@ -1506,13 +1505,12 @@
    "id": "a:d1a48c6e4a",
    "kind": "announcement",
    "title": "Menulog, November 2025",
-   "text": "Menulog, November 2025. Industry: retail, hospitality and gaming. The number in the headlines is not added to the totals. Themes: Closure. Reports: \"Menulog closing in Australia, affecting thousands of delivery drivers and 120 employees\" (The Guardian, 11 November 2025). \"Menulog to close in Australia, 120 jobs to go\" (Nine, 12 November 2025). \"Menulog to shut down after 20 years, 120 jobs cut\" (SmartCompany, 12 November 2025).",
+   "text": "Menulog, November 2025. Industry: retail, hospitality and gaming. About 120 jobs, going by the headlines. Themes: Closure. Reports: \"Menulog closing in Australia, affecting thousands of delivery drivers and 120 employees\" (The Guardian, 11 November 2025). \"Menulog to close in Australia, 120 jobs to go\" (Nine, 12 November 2025). \"Menulog to shut down after 20 years, 120 jobs cut\" (SmartCompany, 12 November 2025).",
    "event": "d1a48c6e4a",
    "company": "Menulog",
    "industry": "retail",
    "month": "2025-11",
-   "jobs": null,
-   "quoted": true
+   "jobs": 120
   },
   {
    "id": "a:878e2c37aa",
@@ -3392,21 +3390,21 @@
    "id": "y:2025",
    "kind": "round-up",
    "title": "2025 in review",
-   "text": "Job cuts announced in 2025: 99 announcements, 36 with a job figure, adding up to 16,513 jobs. Largest single announcements: ANZ 3,500 (August 2025); MA Services Group 1,700 (December 2025); Westpac 1,500 (May 2025); Tomago Aluminium 1,500 (October 2025); NSW Government 950 (July 2025); Mosaic Brands 900 (January 2025). Months ranked by jobs in announced cuts: August 2025 3,500; October 2025 2,256; May 2025 2,113; September 2025 1,955; December 2025 1,700; July 2025 1,545; January 2025 1,390; March 2025 764; November 2025 740; June 2025 550; February 2025 0; April 2025 0. By industry: Finance, insurance & professional services 6,611; Mining, energy & resources 3,020; Other / unclassified 1,805; Retail, hospitality & gaming 1,790; Public sector & education 1,487; Technology, telecom & media 650; Transport, construction & logistics 600; Manufacturing & food processing 550.",
+   "text": "Job cuts announced in 2025: 99 announcements, 38 with a job figure, adding up to 16,853 jobs. Largest single announcements: ANZ 3,500 (August 2025); MA Services Group 1,700 (December 2025); Westpac 1,500 (May 2025); Tomago Aluminium 1,500 (October 2025); NSW Government 950 (July 2025); Mosaic Brands 900 (January 2025). Months ranked by jobs in announced cuts: August 2025 3,500; October 2025 2,256; September 2025 2,175; May 2025 2,113; December 2025 1,700; July 2025 1,545; January 2025 1,390; November 2025 860; March 2025 764; June 2025 550; February 2025 0; April 2025 0. By industry: Finance, insurance & professional services 6,611; Mining, energy & resources 3,240; Retail, hospitality & gaming 1,910; Other / unclassified 1,805; Public sector & education 1,487; Technology, telecom & media 650; Transport, construction & logistics 600; Manufacturing & food processing 550.",
    "year": "2025"
   },
   {
    "id": "i:retail",
    "kind": "round-up",
    "title": "Retail, hospitality & gaming: totals",
-   "text": "Which employers in retail, hospitality and gaming cut the most jobs? January 2025 to December 2026: 21 announcements, 10 with a job figure, adding up to 4,730 jobs. Employers by total jobs in announced cuts: David Jones 1,500; Mosaic Brands 900; Jeanswest 600; Barbeques Galore 500; Bunnings 350; Cue 350; Crown Resorts 200; Wesfarmers 190; Nike store franchisee 100; Myer 40. Most announcements: Woolworths 4; Crown Resorts 2; Bunnings 2; Wesfarmers 1.",
+   "text": "Which employers in retail, hospitality and gaming cut the most jobs? January 2025 to December 2026: 21 announcements, 11 with a job figure, adding up to 4,850 jobs. Employers by total jobs in announced cuts: David Jones 1,500; Mosaic Brands 900; Jeanswest 600; Barbeques Galore 500; Bunnings 350; Cue 350; Crown Resorts 200; Wesfarmers 190; Menulog 120; Nike store franchisee 100. Most announcements: Woolworths 4; Crown Resorts 2; Bunnings 2; Wesfarmers 1.",
    "industry": "retail"
   },
   {
    "id": "t:Closure",
    "kind": "round-up",
    "title": "Theme: Closure",
-   "text": "Which job cuts are linked to a closure of stores, sites or the whole business? Counting announcements whose coverage mentions it, January 2025 to December 2026: 25 announcements, 16 with a job figure, adding up to 11,954 jobs. Largest: ANZ 3,500 (August 2025); Tomago Aluminium 1,500 (October 2025); David Jones 1,500 (November 2026); Suncorp 1,000 (November 2026); Mosaic Brands 900 (January 2025); BHP 750 (September 2025); Jeanswest 600 (March 2025); Qantas 500 (June 2025). Employers: Cue, Woolworths, Suncorp, Tarac, David Jones, Barbeques Galore, Envato, NAB, Lactalis, Menulog, Westpac, Tomago Aluminium, BHP, Qantas, Nike store franchisee, Alcoa, ANZ, Bega, Australian National University, Jeanswest, Mosaic Brands, Wesfarmers.",
+   "text": "Which job cuts are linked to a closure of stores, sites or the whole business? Counting announcements whose coverage mentions it, January 2025 to December 2026: 25 announcements, 18 with a job figure, adding up to 12,294 jobs. Largest: ANZ 3,500 (August 2025); Tomago Aluminium 1,500 (October 2025); David Jones 1,500 (November 2026); Suncorp 1,000 (November 2026); Mosaic Brands 900 (January 2025); BHP 750 (September 2025); Jeanswest 600 (March 2025); Qantas 500 (June 2025). Employers: Cue, Woolworths, Suncorp, Tarac, David Jones, Barbeques Galore, Envato, NAB, Lactalis, Menulog, Westpac, Tomago Aluminium, BHP, Qantas, Nike store franchisee, Alcoa, ANZ, Bega, Australian National University, Jeanswest, Mosaic Brands, Wesfarmers.",
    "theme": "Closure"
   },
   {
@@ -3501,7 +3499,7 @@
    "id": "i:resources",
    "kind": "round-up",
    "title": "Mining, energy & resources: totals",
-   "text": "Which employers in mining, energy and resources cut the most jobs? January 2025 to December 2026: 29 announcements, 13 with a job figure, adding up to 5,508 jobs. Employers by total jobs in announced cuts: Tomago Aluminium 1,500; BHP 1,150; Rio Tinto 1,080; Woodside 500; Santos 400; AGL 300; EnergyAustralia 250; Tahmoor Coal 238; Fortescue 90. Most announcements: Rio Tinto 6; BHP 5; Santos 3; Fortescue 2.",
+   "text": "Which employers in mining, energy and resources cut the most jobs? January 2025 to December 2026: 29 announcements, 14 with a job figure, adding up to 5,728 jobs. Employers by total jobs in announced cuts: Tomago Aluminium 1,500; BHP 1,150; Rio Tinto 1,080; Woodside 500; Santos 400; AGL 300; EnergyAustralia 250; Tahmoor Coal 238; Alcoa 220; Fortescue 90. Most announcements: Rio Tinto 6; BHP 5; Santos 3; Fortescue 2.",
    "industry": "resources"
   },
   {
@@ -3776,7 +3774,7 @@
    "id": "m:2025-09",
    "kind": "round-up",
    "title": "September 2025 in review",
-   "text": "Job cuts announced in September 2025: 15 announcements, 7 with a job figure, adding up to 1,955 jobs. Largest: BHP 750 (September 2025); NAB 400 (September 2025); Bank of Queensland 200 (September 2025); Westpac 200 (September 2025); University of Technology Sydney 160 (September 2025); Bendigo Bank 145 (September 2025). By industry: Finance, insurance & professional services 945; Mining, energy & resources 750; Public sector & education 160; Retail, hospitality & gaming 100. Also reported, without a figure: Lion, NSW Government, Australian National University, Rio Tinto, Flinders University, Accenture, Endeavour Group, Alcoa.",
+   "text": "Job cuts announced in September 2025: 15 announcements, 8 with a job figure, adding up to 2,175 jobs. Largest: BHP 750 (September 2025); NAB 400 (September 2025); Alcoa 220 (September 2025); Bank of Queensland 200 (September 2025); Westpac 200 (September 2025); University of Technology Sydney 160 (September 2025). By industry: Mining, energy & resources 970; Finance, insurance & professional services 945; Public sector & education 160; Retail, hospitality & gaming 100. Also reported, without a figure: Lion, NSW Government, Australian National University, Rio Tinto, Flinders University, Accenture, Endeavour Group.",
    "month": "2025-09"
   },
   {
@@ -3859,7 +3857,7 @@
    "id": "m:2025-11",
    "kind": "round-up",
    "title": "November 2025 in review",
-   "text": "Job cuts announced in November 2025: 9 announcements, 5 with a job figure, adding up to 740 jobs. Largest: CSIRO 350 (November 2025); Rio Tinto 180 (November 2025); EnergyAustralia 100 (November 2025); Culture Amp 60 (November 2025); Nine 50 (November 2025). By industry: Public sector & education 350; Mining, energy & resources 280; Other / unclassified 60; Technology, telecom & media 50. Also reported, without a figure: South32, Menulog, Australian Public Service, University of Technology Sydney.",
+   "text": "Job cuts announced in November 2025: 9 announcements, 6 with a job figure, adding up to 860 jobs. Largest: CSIRO 350 (November 2025); Rio Tinto 180 (November 2025); Menulog 120 (November 2025); EnergyAustralia 100 (November 2025); Culture Amp 60 (November 2025); Nine 50 (November 2025). By industry: Public sector & education 350; Mining, energy & resources 280; Retail, hospitality & gaming 120; Other / unclassified 60; Technology, telecom & media 50. Also reported, without a figure: South32, Australian Public Service, University of Technology Sydney.",
    "month": "2025-11"
   },
   {
@@ -4036,7 +4034,7 @@
    "id": "o:all",
    "kind": "round-up",
    "title": "All announced cuts: totals",
-   "text": "Total job cuts announced across Australia, January 2025 to December 2026: 225 announcements, 85 with a job figure, adding up to 32,012 jobs. Many announcements give no number, so the true total is higher. Industries ranked by jobs in announced cuts: Finance, insurance & professional services 11,792; Mining, energy & resources 5,508; Retail, hospitality & gaming 4,730; Other / unclassified 3,265; Technology, telecom & media 2,721; Public sector & education 1,966; Transport, construction & logistics 1,480; Manufacturing & food processing 550. Largest single announcements: ANZ 3,500 (August 2025); NAB 2,500 (October 2026); MA Services Group 1,700 (December 2025); Westpac 1,500 (May 2025); Tomago Aluminium 1,500 (October 2025); David Jones 1,500 (November 2026); Canva 1,000 (November 2026); Suncorp 1,000 (November 2026)."
+   "text": "Total job cuts announced across Australia, January 2025 to December 2026: 225 announcements, 87 with a job figure, adding up to 32,352 jobs. Many announcements give no number, so the true total is higher. Industries ranked by jobs in announced cuts: Finance, insurance & professional services 11,792; Mining, energy & resources 5,728; Retail, hospitality & gaming 4,850; Other / unclassified 3,265; Technology, telecom & media 2,721; Public sector & education 1,966; Transport, construction & logistics 1,480; Manufacturing & food processing 550. Largest single announcements: ANZ 3,500 (August 2025); NAB 2,500 (October 2026); MA Services Group 1,700 (December 2025); Westpac 1,500 (May 2025); Tomago Aluminium 1,500 (October 2025); David Jones 1,500 (November 2026); Canva 1,000 (November 2026); Suncorp 1,000 (November 2026)."
   },
   {
    "id": "o:companies",

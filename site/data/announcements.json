@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:29:23+00:00",
+ "updated": "2026-12-26T09:30:52+00:00",
  "industries": {
   "finance": "Finance, insurance & professional services",
   "resources": "Mining, energy & resources",
@@ -2919,15 +2919,15 @@
    "date": "2025-09-29",
    "month": "2025-09",
    "last_reported": "2025-09-30",
-   "jobs": null,
-   "jobs_note": "not reported",
+   "jobs": 220,
+   "jobs_note": "figure from headlines",
    "states": [
     "WA"
    ],
    "themes": [
     "Closure"
    ],
-   "summary": "2 reports from The West Australian, Australian Financial Review; no job figure in headlines. Key headlines: Alcoa to take $1.35b hit from WA refinery closure, 220 jobs axed | More jobs go as Alcoa confirms closure of Kwinana refinery",
+   "summary": "2 reports from The West Australian, Australian Financial Review; about 220 jobs reported. Key headlines: Alcoa to take $1.35b hit from WA refinery closure, 220 jobs axed | More jobs go as Alcoa confirms closure of Kwinana refinery",
    "summary_method": "headline digest",
    "links": {
     "website": "https://www.alcoa.com",
@@ -3699,13 +3699,13 @@
    "date": "2025-11-11",
    "month": "2025-11",
    "last_reported": "2025-11-12",
-   "jobs": null,
-   "jobs_note": "thousands",
+   "jobs": 120,
+   "jobs_note": "figure from headlines",
    "states": [],
    "themes": [
     "Closure"
    ],
-   "summary": "3 reports from The Guardian, Nine, SmartCompany; thousands of jobs reported. Key headlines: Menulog closing in Australia, affecting thousands of delivery drivers and 120 employees | Menulog to close in Australia, 120 jobs to go | Menulog to shut down after 20 years, 120 jobs cut",
+   "summary": "3 reports from The Guardian, Nine, SmartCompany; about 120 jobs reported. Key headlines: Menulog closing in Australia, affecting thousands of delivery drivers and 120 employees | Menulog to close in Australia, 120 jobs to go | Menulog to shut down after 20 years, 120 jobs cut",
    "summary_method": "headline digest",
    "links": {
     "website": "https://www.menulog.com.au"

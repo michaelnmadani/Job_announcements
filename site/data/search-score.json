@@ -41,11 +41,12 @@
   },
   {
    "name": "Both, merged",
-   "hit": 0.9,
+   "hit": 0.875,
    "first": 0.7,
-   "mrr": 0.7683333333333333,
+   "mrr": 0.76,
    "missed": [
     "Compare job cuts at Qantas and Telstra",
+    "What was the biggest single announcement?",
     "Which retailers collapsed into administration?",
     "What were the largest cuts in 2025?",
     "Which month this year was worst for job cuts?"
@@ -53,11 +54,12 @@
   },
   {
    "name": "Both + filters",
-   "hit": 0.925,
+   "hit": 0.9,
    "first": 0.725,
-   "mrr": 0.7945833333333333,
+   "mrr": 0.7883333333333333,
    "missed": [
     "Compare job cuts at Qantas and Telstra",
+    "What was the biggest single announcement?",
     "Which retailers collapsed into administration?",
     "What were the largest cuts in 2025?"
    ]

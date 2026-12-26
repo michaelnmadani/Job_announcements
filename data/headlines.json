@@ -3010,47 +3010,6 @@
    }
   ]
  },
- "6233ff07e303": {
-  "company": "Menulog",
-  "month": "2025-11",
-  "headline": "Menulog closing in Australia, affecting thousands of delivery drivers and 120 employees",
-  "standfirst": null,
-  "by": "outlet",
-  "outlet": "The Guardian",
-  "tries": [
-   {
-    "headline": "Menulog closing in Australia, affecting thousands of delivery drivers and 120 employees",
-    "refused": [
-     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb",
-     "that number is worldwide; say \"worldwide\" or leave it out"
-    ],
-    "standfirst": "The shutdown follows 20 years of operation and will result in 120 job cuts.",
-    "standfirst_refused": [
-     "the reports do not support the word \"operation\"",
-     "that number is worldwide; say \"worldwide\" or leave it out"
-    ]
-   },
-   {
-    "headline": "Menulog to close in Australia, 120 jobs cut",
-    "refused": [
-     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb",
-     "that number is worldwide; say \"worldwide\" or leave it out"
-    ],
-    "standfirst": "The shutdown affects thousands of delivery workers and ends the company's local operations after 20 years.",
-    "standfirst_refused": [
-     "the reports do not support the words \"ends\", \"local\", \"operations\""
-    ]
-   },
-   {
-    "headline": "Menulog to close in Australia affecting 120 employees",
-    "refused": [
-     "that number is worldwide; say \"worldwide\" or leave it out"
-    ],
-    "standfirst": "The move impacts thousands of delivery drivers as the company shuts down its Australian business.",
-    "standfirst_refused": []
-   }
-  ]
- },
  "c663e19b829c": {
   "company": "Nine",
   "month": "2025-11",
@@ -3399,19 +3358,6 @@
     "refused": [],
     "standfirst": "Seven Nike-branded stores close in Sydney after the franchisee collapses.",
     "standfirst_refused": []
-   }
-  ]
- },
- "6cdfcb52f2bc": {
-  "company": "Alcoa",
-  "month": "2025-09",
-  "headline": "Alcoa confirms Kwinana refinery closure and 220 job cuts",
-  "standfirst": null,
-  "by": "model",
-  "tries": [
-   {
-    "headline": "Alcoa confirms Kwinana refinery closure and 220 job cuts",
-    "refused": []
    }
   ]
  },
@@ -4881,6 +4827,52 @@
     "standfirst_refused": [
      "the reports do not support the word \"operation\""
     ]
+   }
+  ]
+ },
+ "49ccd55b7c44": {
+  "company": "Menulog",
+  "month": "2025-11",
+  "headline": "Menulog closes in Australia with 120 job cuts",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Menulog closing in Australia, affecting thousands of delivery drivers and 120 employees",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "The company is shutting down after 20 years, with reports stating 120 jobs will be cut.",
+    "standfirst_refused": [
+     "the reports do not support the word \"stating\""
+    ]
+   },
+   {
+    "headline": "Menulog closes in Australia with 120 job cuts",
+    "refused": [],
+    "standfirst": "The shutdown affects thousands of delivery drivers following the company's 20-year operation in the country.",
+    "standfirst_refused": [
+     "the reports do not support the words \"operation\", \"country\""
+    ]
+   }
+  ]
+ },
+ "26cda1ec9259": {
+  "company": "Alcoa",
+  "month": "2025-09",
+  "headline": "Alcoa confirms closure of Kwinana refinery and axe 220 jobs",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Alcoa to take $1.35b hit from WA refinery closure, 220 jobs axed",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ]
+   },
+   {
+    "headline": "Alcoa confirms closure of Kwinana refinery and axe 220 jobs",
+    "refused": []
    }
   ]
  }
