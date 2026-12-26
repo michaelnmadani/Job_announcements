@@ -52,7 +52,7 @@
   {"name": "Telstra","aliases": [],"industry": "tech","links": {"website": "https://www.telstra.com.au","asx": "https://www.asx.com.au/markets/company/TLS","linkedin": "https://www.linkedin.com/company/telstra"}},
   {"name": "Optus","aliases": [],"industry": "tech","links": {"website": "https://www.optus.com.au","linkedin": "https://www.linkedin.com/company/optus"}},
   {"name": "TPG Telecom","aliases": ["TPG","Vodafone Australia"],"industry": "tech","links": {"website": "https://www.tpgtelecom.com.au","asx": "https://www.asx.com.au/markets/company/TPG"}},
-  {"name": "WIN Network","aliases": ["NBN News","NBN Television"],"industry": "tech","links": {"website": "https://www.winnetwork.com.au"}},
+  {"name": "WIN Network","aliases": ["NBN News","NBN Television"],"industry": "tech","links": {"website": "https://www.wintv.com.au"}},
   {"name": "NBN Co","aliases": ["NBN"],"industry": "tech","links": {"website": "https://www.nbnco.com.au"}},
   {"name": "Atlassian","aliases": [],"industry": "tech","links": {"website": "https://www.atlassian.com","linkedin": "https://www.linkedin.com/company/atlassian"},"global": true},
   {"name": "Canva","aliases": [],"industry": "tech","links": {"website": "https://www.canva.com","linkedin": "https://www.linkedin.com/company/canva"}},
