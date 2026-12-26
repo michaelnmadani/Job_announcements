@@ -1,7 +1,7 @@
 {
  "model": "Qwen 3.5 9B",
- "sentences": 255,
- "refused": 15,
+ "sentences": 276,
+ "refused": 16,
  "answers": [
   {
    "q": "Which bank has cut the most jobs?",
@@ -834,6 +834,35 @@
    "ms": 109808
   },
   {
+   "q": "Which month this year was worst for job cuts?",
+   "show": false,
+   "say": [
+    {
+     "text": "November 2026 was the worst month for job cuts with 6,239 positions lost [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "This figure was higher than the next worst month, October 2026, which saw 3,190 cuts [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "y:2026",
+    "a:4db116388d",
+    "a:d58550dd5e:1",
+    "a:c8089cd075",
+    "a:951cde16fc:1"
+   ],
+   "in": 1204,
+   "out": 55,
+   "ms": 33207
+  },
+  {
    "q": "Barbeques Galore",
    "show": false,
    "say": [
@@ -953,6 +982,38 @@
    "ms": 84887
   },
   {
+   "q": "government departments shedding public servants",
+   "show": false,
+   "say": [
+    {
+     "text": "No specific job figure was reported for government departments shedding public servants in the provided sources [2][3][4][5].",
+     "cites": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The only source with a total job figure for the broader public sector and education category lists the NSW Government as the employer with the most cuts at 950 jobs [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "i:public",
+    "a:c5896c2831",
+    "a:c74e022999",
+    "a:0e75f031d3",
+    "a:5bc93bca6e"
+   ],
+   "in": 749,
+   "out": 62,
+   "ms": 24440
+  },
+  {
    "q": "Are layoffs linked to mergers?",
    "show": false,
    "say": [
@@ -980,6 +1041,66 @@
    "in": 1261,
    "out": 79,
    "ms": 44245
+  },
+  {
+   "q": "Which employers cut jobs in November 2026?",
+   "show": false,
+   "say": [
+    {
+     "text": "In November 2026, 17 employers announced job cuts, with the largest being David Jones, Canva, and Suncorp each cutting 1,000 jobs [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Specific reports also detail Bunnings cutting about 350 jobs due to offshoring and AI, while Nine and Lendlease announced cuts without providing specific figures [2][3][4].",
+     "cites": [
+      2,
+      3,
+      4
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "m:2026-11",
+    "a:5cb6c3802e",
+    "a:2f244fb690",
+    "a:88144a9a0a",
+    "a:5cb6c3802e:1"
+   ],
+   "in": 1084,
+   "out": 84,
+   "ms": 34751
+  },
+  {
+   "q": "How many people have a job in Australia?",
+   "show": false,
+   "say": [
+    {
+     "text": "Australia had 14,731,100 people employed in November 2026 [3].",
+     "cites": [
+      3
+     ]
+    },
+    {
+     "text": "There were also 16,264,300 filled jobs recorded in the September quarter 2026 [4].",
+     "cites": [
+      4
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "o:all",
+    "o:companies",
+    "s:lf",
+    "s:all",
+    "a:bbbb2970f6"
+   ],
+   "in": 1108,
+   "out": 55,
+   "ms": 31212
   },
   {
    "q": "What did David Jones announce?",
@@ -1040,6 +1161,35 @@
    "ms": 155710
   },
   {
+   "q": "What were the largest cuts in 2026?",
+   "show": false,
+   "say": [
+    {
+     "text": "The largest single job cut announcement in 2026 was NAB with 2,500 jobs in October, followed by David Jones with 1,500 jobs in November [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Other major cuts included Canva and Suncorp with 1,000 jobs each in November, and Rio Tinto with 900 jobs in August [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "y:2026",
+    "m:2026-07",
+    "m:2026-08",
+    "m:2026-03",
+    "m:2026-01"
+   ],
+   "in": 1176,
+   "out": 81,
+   "ms": 36324
+  },
+  {
    "q": "What was announced in December 2026?",
    "show": false,
    "say": [
@@ -1070,6 +1220,43 @@
    "in": 736,
    "out": 91,
    "ms": 95574
+  },
+  {
+   "q": "What was announced in November 2026?",
+   "show": false,
+   "say": [
+    {
+     "text": "In November 2026, there were 17 job cut announcements totaling 6,239 positions, with the largest being 1,500 at David Jones [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Specific company reports included Suncorp cutting close to 1,000 roles and Mirvac reducing over 100 jobs [4][5].",
+     "cites": [
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Additionally, Tarac announced closures with redundancies starting from 30 November, while Nine reported cuts without a specific figure [2][3].",
+     "cites": [
+      2,
+      3
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "m:2026-11",
+    "a:8f00020a74",
+    "a:2f244fb690",
+    "a:fb1454b8e4",
+    "a:3fb55847b2"
+   ],
+   "in": 904,
+   "out": 103,
+   "ms": 14359
   },
   {
    "q": "What was announced in October 2026?",
@@ -1736,6 +1923,35 @@
    "ms": 43861
   },
   {
+   "q": "Which manufacturers have cut the most jobs?",
+   "show": false,
+   "say": [
+    {
+     "text": "GFG Alliance has cut the most jobs in manufacturing and food processing with 300 positions, followed by Kenworth with 250 jobs [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "CSL announced plans to cut up to 3,000 employees globally, though the specific number for Australia was not reported [5].",
+     "cites": [
+      5
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "i:manufacturing",
+    "a:309905abaa",
+    "s:C",
+    "a:8fc2b45f9e",
+    "a:c07179737b"
+   ],
+   "in": 843,
+   "out": 62,
+   "ms": 26563
+  },
+  {
    "q": "Which retailers have cut the most jobs?",
    "show": false,
    "say": [
@@ -1763,6 +1979,65 @@
    "in": 1026,
    "out": 85,
    "ms": 116376
+  },
+  {
+   "q": "Which tech and media companies have cut the most jobs?",
+   "show": false,
+   "say": [
+    {
+     "text": "Canva cut the most jobs with 1,000, followed by Telstra with 859 and Southern Cross Media with 300 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "These figures cover announcements from January 2025 to December 2026 within the technology, telecommunications, and media sectors [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "i:tech",
+    "a:8faabccaa8",
+    "a:3611d0d0f5",
+    "a:7291e01685",
+    "a:493c051014"
+   ],
+   "in": 736,
+   "out": 66,
+   "ms": 24695
+  },
+  {
+   "q": "Which universities and government agencies have cut the most jobs?",
+   "show": false,
+   "say": [
+    {
+     "text": "NSW Government cut the most jobs with 950, followed by CSIRO with 450 and the University of Technology Sydney with 260 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "The University of Melbourne cut about 179 jobs in November 2026 due to cash losses, while Charles Sturt University cut about 100 jobs in October 2026 amid a $35m shortfall [2][3].",
+     "cites": [
+      2,
+      3
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "i:public",
+    "a:082eb73ae4",
+    "a:4095c85c53",
+    "a:418217b72e",
+    "a:f71ce1f82d"
+   ],
+   "in": 747,
+   "out": 91,
+   "ms": 28426
   },
   {
    "q": "Which banks and finance firms have cut the most jobs?",
@@ -1888,6 +2163,29 @@
    "in": 1179,
    "out": 149,
    "ms": 179416
+  },
+  {
+   "q": "Which employers collapsed into administration?",
+   "show": false,
+   "say": [
+    {
+     "text": "Nine employers collapsed into administration between January 2025 and December 2026, including MA Services Group, David Jones, and Mosaic Brands [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 1,
+   "hits": [
+    "t:Insolvency",
+    "a:b318ae5044",
+    "a:2ba9a0a2bf",
+    "s:filled_jobs",
+    "i:public"
+   ],
+   "in": 1004,
+   "out": 84,
+   "ms": 32707
   },
   {
    "q": "Which job cuts are linked to AI?",
