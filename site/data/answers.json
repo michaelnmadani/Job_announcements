@@ -1,7 +1,7 @@
 {
  "model": "Qwen 3.5 9B",
- "sentences": 254,
- "refused": 14,
+ "sentences": 284,
+ "refused": 17,
  "answers": [
   {
    "q": "Which bank has cut the most jobs?",
@@ -646,6 +646,37 @@
    "ms": 49169
   },
   {
+   "q": "Which retailers collapsed into administration?",
+   "show": false,
+   "say": [
+    {
+     "text": "David Jones and Jeanswest collapsed into administration, with David Jones losing about 1,500 jobs in November 2026 and Jeanswest losing about 600 jobs in March 2025 [2][4][5].",
+     "cites": [
+      2,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Other employers linked to insolvency include MA Services Group, Mosaic Brands, Barbeques Galore, General Pants Co, Tahmoor Coal, and a Nike store franchisee [2].",
+     "cites": [
+      2
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "i:retail",
+    "t:Insolvency",
+    "a:6d4ff14fc2",
+    "a:1c9fe7e44b",
+    "a:0ccb4d06ac:3"
+   ],
+   "in": 1300,
+   "out": 92,
+   "ms": 109788
+  },
+  {
    "q": "What did unions say about bank restructures?",
    "show": false,
    "say": [
@@ -726,6 +757,64 @@
    "in": 936,
    "out": 64,
    "ms": 64199
+  },
+  {
+   "q": "Is mining employment growing?",
+   "show": false,
+   "say": [
+    {
+     "text": "Mining employment is growing, with filled jobs in the sector up 3.1% over the year to the September quarter 2026 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "However, specific mining employers like Tomago Aluminium, BHP, and Rio Tinto have announced a total of 5,728 job cuts between January 2025 and December 2026 [3].",
+     "cites": [
+      3
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "s:B",
+    "s:filled_jobs",
+    "i:resources",
+    "s:wages",
+    "a:36f770c346"
+   ],
+   "in": 1225,
+   "out": 80,
+   "ms": 137140
+  },
+  {
+   "q": "What were the largest cuts in 2025?",
+   "show": false,
+   "say": [
+    {
+     "text": "The largest single job cut announcement in 2025 was ANZ with 3,500 positions in August, followed by MA Services Group with 1,700 in December [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Other major cuts included Westpac, Tomago Aluminium, and the NSW Government, each with 1,500 or 950 jobs respectively [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "y:2025",
+    "m:2025-02",
+    "m:2025-04",
+    "m:2025-06",
+    "m:2025-12"
+   ],
+   "in": 988,
+   "out": 78,
+   "ms": 109808
   },
   {
    "q": "Which month this year was worst for job cuts?",
@@ -966,6 +1055,35 @@
    "in": 1087,
    "out": 84,
    "ms": 36764
+  },
+  {
+   "q": "How many people have a job in Australia?",
+   "show": false,
+   "say": [
+    {
+     "text": "Australia had 14,731,100 people employed in November 2026 [3].",
+     "cites": [
+      3
+     ]
+    },
+    {
+     "text": "There were also 16,264,300 filled jobs recorded in the September quarter 2026 [4].",
+     "cites": [
+      4
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "o:all",
+    "o:companies",
+    "s:lf",
+    "s:all",
+    "a:bbbb2970f6"
+   ],
+   "in": 1108,
+   "out": 55,
+   "ms": 89840
   },
   {
    "q": "What did David Jones announce?",
@@ -1427,6 +1545,35 @@
    "ms": 86759
   },
   {
+   "q": "What was announced in November 2025?",
+   "show": false,
+   "say": [
+    {
+     "text": "In November 2025, nine job cut announcements were made, with figures reported for six of them totaling 860 positions [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Three other companies, including South32 and the Australian Public Service, were reported to have cuts but no specific figures were provided [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 1,
+   "hits": [
+    "m:2025-11",
+    "a:878e2c37aa",
+    "a:878e2c37aa:1",
+    "a:d1a48c6e4a",
+    "a:ccec65e84f"
+   ],
+   "in": 1254,
+   "out": 98,
+   "ms": 138055
+  },
+  {
    "q": "What was announced in October 2025?",
    "show": false,
    "say": [
@@ -1461,6 +1608,36 @@
    "in": 965,
    "out": 93,
    "ms": 70045
+  },
+  {
+   "q": "What was announced in September 2025?",
+   "show": false,
+   "say": [
+    {
+     "text": "In September 2025, 15 job cut announcements were made, totaling 2,175 reported positions across industries like mining and finance [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Several other companies, including Rio Tinto and Lion, announced restructuring without providing specific job figures [3][4].",
+     "cites": [
+      3,
+      4
+     ]
+    }
+   ],
+   "refused": 1,
+   "hits": [
+    "m:2025-09",
+    "a:98bdde035d:1",
+    "a:902e892794",
+    "a:8fc2b45f9e",
+    "a:e584304f7f"
+   ],
+   "in": 972,
+   "out": 93,
+   "ms": 123512
   },
   {
    "q": "What was announced in August 2025?",
@@ -1755,6 +1932,35 @@
    "ms": 25450
   },
   {
+   "q": "Which retailers have cut the most jobs?",
+   "show": false,
+   "say": [
+    {
+     "text": "David Jones has cut the most jobs with 1,500 positions, followed by Mosaic Brands with 900 and Jeanswest with 600 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "These figures are part of a total of 4,850 jobs cut across 11 announcements in the retail, hospitality, and gaming sectors between January 2025 and December 2026 [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "i:retail",
+    "a:5eda039738",
+    "a:f18b526d7b",
+    "a:5cb6c3802e",
+    "a:aa88d9cb49"
+   ],
+   "in": 1026,
+   "out": 85,
+   "ms": 116376
+  },
+  {
    "q": "Which tech and media companies have cut the most jobs?",
    "show": false,
    "say": [
@@ -1843,6 +2049,35 @@
    "ms": 33523
   },
   {
+   "q": "Which mining and energy companies have cut the most jobs?",
+   "show": false,
+   "say": [
+    {
+     "text": "Tomago Aluminium has cut the most jobs with 1,500 positions, followed by BHP with 1,150 and Rio Tinto with 1,080 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Other significant cuts include Woodside with 500 jobs and Santos with 400 jobs [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "i:resources",
+    "a:36f770c346",
+    "a:fb429f8338:1",
+    "a:820f5dbbab",
+    "a:74b61935ae"
+   ],
+   "in": 1012,
+   "out": 66,
+   "ms": 97364
+  },
+  {
    "q": "Which transport and construction companies have cut the most jobs?",
    "show": false,
    "say": [
@@ -1877,6 +2112,90 @@
    "in": 705,
    "out": 95,
    "ms": 37960
+  },
+  {
+   "q": "Which employers are closing sites?",
+   "show": false,
+   "say": [
+    {
+     "text": "Cue, Woolworths, Suncorp, Tarac, David Jones, Barbeques Galore, Envato, NAB, Lactalis, Menulog, Westpac, Tomago Aluminium, BHP, Qantas, Nike store franchisee, Alcoa, ANZ, Bega, Australian National University, Jeanswest, Mosaic Brands, Wesfarmers, and others are closing sites [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Specific closures include Menulog closing in Australia with 120 jobs in November 2025 [2], Mosaic Brands shutting Rivers stores in January 2025 [3], and a Nike store franchisee closing seven Sydney stores in September 2025 [5].",
+     "cites": [
+      2,
+      3,
+      5
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "t:Closure",
+    "a:d1a48c6e4a",
+    "a:c7268e3ce8",
+    "a:82da712877",
+    "a:6d4ff14fc2"
+   ],
+   "in": 1179,
+   "out": 149,
+   "ms": 179416
+  },
+  {
+   "q": "Which employers collapsed into administration?",
+   "show": false,
+   "say": [
+    {
+     "text": "According to the summary of insolvency cases, the employers that collapsed into administration or liquidation include MA Services Group, David Jones, Mosaic Brands, Jeanswest, Barbeques Galore, General Pants Co, Tahmoor Coal, a Nike store franchisee, and Dashdot [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 1,
+   "hits": [
+    "t:Insolvency",
+    "a:b318ae5044",
+    "a:2ba9a0a2bf",
+    "s:filled_jobs",
+    "i:public"
+   ],
+   "in": 1018,
+   "out": 107,
+   "ms": 136603
+  },
+  {
+   "q": "Which job cuts are linked to offshoring?",
+   "show": false,
+   "say": [
+    {
+     "text": "Between January 2025 and December 2026, 23 announcements linked to offshoring and outsourcing accounted for a total of 5,190 jobs, with the largest being NAB's 2,500 cuts in October 2026 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Specific examples include Bunnings cutting 350 jobs in November 2026 and Telstra reducing 209 roles in February 2026 [2][3].",
+     "cites": [
+      2,
+      3
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "t:Offshoring & outsourcing",
+    "a:5cb6c3802e",
+    "a:d58550dd5e",
+    "t:Regional impact",
+    "a:d58550dd5e:1"
+   ],
+   "in": 1232,
+   "out": 104,
+   "ms": 169218
   },
   {
    "q": "Which job cuts are linked to AI?",
@@ -1979,6 +2298,93 @@
    "in": 1255,
    "out": 118,
    "ms": 53372
+  },
+  {
+   "q": "How many jobs have been cut in total?",
+   "show": false,
+   "say": [
+    {
+     "text": "A total of 32,352 jobs were cut across 87 announcements that provided a figure between January 2025 and December 2026 [2].",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "text": "The true total is likely higher because many of the 225 announcements did not report a specific number [2].",
+     "cites": [
+      2
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "o:companies",
+    "o:all",
+    "i:manufacturing",
+    "i:transport",
+    "i:public"
+   ],
+   "in": 1111,
+   "out": 64,
+   "ms": 98798
+  },
+  {
+   "q": "Which industry has cut the most jobs?",
+   "show": false,
+   "say": [
+    {
+     "text": "The Finance, insurance & professional services industry has cut the most jobs with 11,792 positions lost [2].",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "text": "This figure is higher than the next largest sector, Mining, energy & resources, which lost 5,728 jobs [2].",
+     "cites": [
+      2
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "o:companies",
+    "o:all",
+    "i:manufacturing",
+    "i:tech",
+    "i:resources"
+   ],
+   "in": 1180,
+   "out": 55,
+   "ms": 75984
+  },
+  {
+   "q": "Which industries are losing jobs?",
+   "show": false,
+   "say": [
+    {
+     "text": "Finance, insurance and professional services lost 11,792 jobs, followed by mining, energy and resources with 5,728 cuts [2].",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "text": "The retail trade industry also saw a decline of 1.2% in filled jobs according to the September quarter 2026 data [5].",
+     "cites": [
+      5
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "o:companies",
+    "o:all",
+    "a:9c1528b177",
+    "a:63ddc8c0e7",
+    "s:filled_jobs"
+   ],
+   "in": 1093,
+   "out": 66,
+   "ms": 68982
   },
   {
    "q": "Where are job vacancies rising?",
