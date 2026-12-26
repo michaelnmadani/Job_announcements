@@ -16,7 +16,7 @@ from common import RAW
 HERE = RAW / "scout"
 SKIP = re.compile(r"logo|icon|\bmaps?\b|\.svg|\.pdf|\.tiff?$|portrait|\bCEO\b|minister|premier|signing|award|graduat|protest|\bteam\b|headshot|screenshot|chart|diagram|coat of arms|banknote|stamp", re.I)
 EACH, ENOUGH, COLS, W, H = 12, 6, 7, 224, 196
-SEARCH_UNTIL = 14 * 60      # seconds
+SEARCH_UNTIL = 18 * 60      # seconds
 
 
 def good(r):

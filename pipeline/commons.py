@@ -85,4 +85,4 @@ def category(name, limit=40):
 
 
 def search(words, limit=12):
-    return listing(generator="search", gsrsearch=words + " filetype:bitmap", gsrnamespace="6", gsrlimit=str(limit), tries=2)
+    return listing(generator="search", gsrsearch=words + " filetype:bitmap", gsrnamespace="6", gsrlimit=str(limit), tries=4)
