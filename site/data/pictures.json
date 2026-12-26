@@ -24,18 +24,6 @@
    "file": "File:Commonwealth Bank on the corner of Ainslie Place and London Circuit.jpg",
    "what": "The Commonwealth Bank on Ainslie Place, Canberra"
   },
-  "52678a63ec": {
-   "id": "52678a63ec",
-   "page": "https://commons.wikimedia.org/wiki/File:Commonwealth_Bank,_Charcoal_Chicken_(24167451727).jpg",
-   "by": "Matthew Paul Argall",
-   "lic": "CC BY 2.0",
-   "licurl": "https://creativecommons.org/licenses/by/2.0",
-   "year": 2017,
-   "focus": "45% 40%",
-   "company": "Commonwealth Bank",
-   "file": "File:Commonwealth Bank, Charcoal Chicken (24167451727).jpg",
-   "what": "The Commonwealth Bank in Monbulk, Victoria"
-  },
   "2c80906263": {
    "id": "2c80906263",
    "page": "https://commons.wikimedia.org/wiki/File:Commonwealth_Bank_of_Australia_(6604908817).jpg",
@@ -287,18 +275,6 @@
    "company": "Glencore",
    "file": "File:Mount Isa Mine in 1962.jpg",
    "what": "The Mount Isa mine and its smelter stacks"
-  },
-  "32fa03f9bb": {
-   "id": "32fa03f9bb",
-   "page": "https://commons.wikimedia.org/wiki/File:Forest_Edge_Recreation_Camp,_October_2026_(9).jpg",
-   "by": "Starfizzure",
-   "lic": "CC BY-SA 4.0",
-   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2026,
-   "focus": "55% 45%",
-   "company": "Alcoa",
-   "file": "File:Forest Edge Recreation Camp, October 2026 (9).jpg",
-   "what": "Alcoa’s Wagerup refinery in Western Australia"
   },
   "20f6be7d9f": {
    "id": "20f6be7d9f",
@@ -1574,18 +1550,6 @@
    "file": "File:Wodonga Westpac branch on High Street.jpg",
    "what": "The Westpac branch in Wodonga, Victoria"
   },
-  "1935ee237c": {
-   "id": "1935ee237c",
-   "page": "https://commons.wikimedia.org/wiki/File:Westpac_Fremantle.jpg",
-   "by": "Sam Wilson (taken with Samsung Galaxy S21 FE 5G )",
-   "lic": "CC BY-SA 4.0",
-   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2024,
-   "focus": "55% 55%",
-   "company": "Westpac",
-   "file": "File:Westpac Fremantle.jpg",
-   "what": "The Westpac branch in Fremantle, Western Australia"
-  },
   "7992f70dec": {
    "id": "7992f70dec",
    "page": "https://commons.wikimedia.org/wiki/File:Microsoft_Store_in_Sydney_2017.jpg",
@@ -1696,6 +1660,18 @@
    "company": "Australian Unity",
    "file": "File:Manchester Unity Building against grey skies, Melbourne.jpg",
    "what": "The Manchester Unity Building, Melbourne, built by a forerunner of Australian Unity"
+  },
+  "32e956bbb0": {
+   "id": "32e956bbb0",
+   "page": "https://commons.wikimedia.org/wiki/File:Alcoa_overland_conveyor_under_construction,_Western_Australia,_October_2020_03.jpg",
+   "by": "Calistemon",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "year": 2020,
+   "focus": "50% 60%",
+   "company": "Alcoa",
+   "file": "File:Alcoa overland conveyor under construction, Western Australia, October 2020 03.jpg",
+   "what": "An Alcoa conveyor being built in Western Australia"
   }
  },
  "stories": {
@@ -1724,15 +1700,15 @@
   "d4f1b085cf": "da0c9deec3",
   "2e911f407b": "b7f3a4ad0a",
   "b8dc4334b0": "f10baa18ad",
-  "fd39193a0d": "52678a63ec",
-  "e7fe803643": "2c80906263",
-  "faeb50dc41": "b7f3a4ad0a",
-  "8579b0f49d": "f10baa18ad",
-  "445fb69113": "52678a63ec",
-  "569f97ad4b": "2c80906263",
-  "2830f24753": "b7f3a4ad0a",
-  "6b29b57da7": "f10baa18ad",
-  "30e065e218": "52678a63ec",
+  "fd39193a0d": "2c80906263",
+  "e7fe803643": "b7f3a4ad0a",
+  "faeb50dc41": "f10baa18ad",
+  "8579b0f49d": "2c80906263",
+  "445fb69113": "b7f3a4ad0a",
+  "569f97ad4b": "f10baa18ad",
+  "2830f24753": "2c80906263",
+  "6b29b57da7": "b7f3a4ad0a",
+  "30e065e218": "f10baa18ad",
   "589343cc9f": "c3adf3763d",
   "f71ce1f82d": "9e15b21913",
   "6156f36d5b": "2b632ac515",
@@ -1761,9 +1737,9 @@
   "98bdde035d": "a7a1e7cc09",
   "83a28c204b": "ce876e6eb8",
   "80bbff7a7b": "1c2eac47e3",
-  "873aa5638c": "1935ee237c",
-  "69c13dfad9": "92e97a636f",
-  "c25324af33": "a7a1e7cc09",
+  "873aa5638c": "92e97a636f",
+  "69c13dfad9": "a7a1e7cc09",
+  "c25324af33": "ce876e6eb8",
   "b9a21afbb1": "adaaee08a1",
   "e34c4a1445": "adaaee08a1",
   "70c8d0e6ee": "adaaee08a1",
@@ -1822,7 +1798,7 @@
   "9cde520369": "1be0f48066",
   "c2f05ecba0": "41892ee64c",
   "b2b4230fd9": "e1c146f514",
-  "3607696546": "32fa03f9bb",
+  "3607696546": "32e956bbb0",
   "6d4ff14fc2": "20d00daadc",
   "30d2e365da": "4440d935eb",
   "4ccda7eea5": "50968185d4",
