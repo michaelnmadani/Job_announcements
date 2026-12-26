@@ -255,5 +255,7 @@ function route() {
   $('#foot').innerHTML = `<div class="ribbon" aria-hidden="true">${STACK.map(k => `<i data-d="${k}"></i>`).join('')}</div><p>Headlines link to the original reports. ${JD.stamp.replace(/^./, c => c.toUpperCase())}. Job figures are the ones most often reported, and many announcements give none. Employment figures: Australian Bureau of Statistics.</p><p>Headlines and answers written by ${esc(H.model)}, an open language model run locally inside the daily build. ${Object.keys(PIX.photos).length ? 'Photos from <a href="#/pictures">Wikimedia Commons</a>.' : 'Illustrations drawn by the daily build.'} <a href="#/how">How this paper is made</a>.</p>`;
   const go = q => { q = q.trim(); if (q) { const h = '#/ask/' + encodeURIComponent(q); if (location.hash === h) ask(q); else location.hash = h; } };
   $('#desk').onsubmit = e => { e.preventDefault(); go($('#q').value); }; $('#q').addEventListener('focus', () => ready().catch(() => { }), { once: true });
+  /* a picture that fails to load is asked for once more */
+  addEventListener('error', e => { const i = e.target; if (i.tagName !== 'IMG' || i.dataset.again) return; i.dataset.again = 1; setTimeout(() => { i.src = i.src.split('?')[0] + '?2'; if (i.srcset) i.srcset = i.srcset.replaceAll('.webp', '.webp?2'); }, 1200); }, true);
   addEventListener('hashchange', () => { route(); scrollTo(0, 0); page.focus({ preventScroll: true }); }); route();
 })();
