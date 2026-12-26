@@ -4860,18 +4860,12 @@
  "26cda1ec9259": {
   "company": "Alcoa",
   "month": "2025-09",
-  "headline": "Alcoa confirms closure of Kwinana refinery and axe 220 jobs",
+  "headline": "Alcoa confirms Kwinana refinery closure and 220 job cuts",
   "standfirst": null,
   "by": "model",
   "tries": [
    {
-    "headline": "Alcoa to take $1.35b hit from WA refinery closure, 220 jobs axed",
-    "refused": [
-     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
-    ]
-   },
-   {
-    "headline": "Alcoa confirms closure of Kwinana refinery and axe 220 jobs",
+    "headline": "Alcoa confirms Kwinana refinery closure and 220 job cuts",
     "refused": []
    }
   ]

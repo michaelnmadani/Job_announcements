@@ -125,6 +125,8 @@ def refuse(h, e, names):
     if copied(h, titles):
         why.append("it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb")
     why += count(h, e, titles, names)
+    if re.search(r"^(?!.*\bto\b).*\band (?:axe|slash|shed|sack|lose|close|lay) ", h):
+        why.append("the verb after \"and\" does not match the first one; write it as 'confirms ... and axes ...'")
     if not JOBS.search(h) and all(JOBS.search(x["title"]) for x in e["sources"]):
         why.append("say what is happening to jobs")
     if any(alike(h, s) for s in SPIKED):
