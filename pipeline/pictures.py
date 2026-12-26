@@ -103,20 +103,25 @@ def words(e):
 
 
 def assign(events, photos):
-    """Which photo runs with which story. A photo tied to certain words runs with stories that use them;
-    the others take turns, so an employer with many stories does not show the same picture each time."""
-    by, turn, out = defaultdict(list), defaultdict(int), {}
+    """Which photo runs with which story. A photo tied to certain words runs with stories that use them. Of the
+    rest, an employer's biggest story gets the first one listed and the others take turns."""
+    pool, mine, out = defaultdict(list), defaultdict(list), {}
     for f in photos.values():
-        by[f["company"]].append(f)
+        pool[f["company"]].append(f)
     for e in sorted(events, key=lambda e: (e["date"], e["id"])):
-        mine = by.get(e["company"], [])
-        fit = [f for f in mine if f.get("when") and re.search(f["when"], words(e), re.I)]
-        open_to_all = [f for f in mine if not f.get("when")]
+        fit = [f for f in pool[e["company"]] if f.get("when") and re.search(f["when"], words(e), re.I)]
         if fit:
             out[e["id"]] = fit[0]["id"]
-        elif open_to_all:
-            out[e["id"]] = open_to_all[turn[e["company"]] % len(open_to_all)]["id"]
-            turn[e["company"]] += 1
+        else:
+            mine[e["company"]].append(e)
+    for company, stories in mine.items():
+        choice = [f["id"] for f in pool[company] if not f.get("when")]
+        if not choice:
+            continue
+        top = max(stories, key=lambda e: (e["jobs"] or 0, len(e["sources"])))
+        turns = choice[1:] + choice[:1]
+        out[top["id"]] = choice[0]
+        out.update({e["id"]: turns[n % len(turns)] for n, e in enumerate(e for e in stories if e is not top)})
     return out
 
 

@@ -107,7 +107,7 @@ Only the Python standard library is needed unless you use the Claude step (`pip 
 
 Every story has a picture. `pipeline/pictures.py` chooses it each day, before the headlines are written:
 
-- **Chosen photos.** `config/pictures.json` lists free-licence photos from Wikimedia Commons for each employer, with a caption and the point to keep in view when cropping. A photo with a `when` pattern runs with stories that use those words; the others take turns.
+- **Chosen photos.** `config/pictures.json` lists free-licence photos from Wikimedia Commons for each employer, with a caption and the point to keep in view when cropping. A photo with a `when` pattern runs with stories that use those words. Of the rest, an employer's biggest story gets the first one listed and the others take turns.
 - **New employers.** If an employer is not listed, the build uses the photo Wikidata records for it, but only when the match is certain: the same official website, or the exact name of an Australian organisation.
 - **Drawings.** Where there is no photo, `site/roster/art.js` draws one of ten scenes in the section's colour, labelled as an illustration. The local model names the scene for a new employer. No picture is made by an image model.
 
