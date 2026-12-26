@@ -1,0 +1,1104 @@
+{
+ "Commonwealth Bank": {
+  "category": [
+   "Commonwealth Bank of Australia"
+  ],
+  "search": [
+   "Commonwealth Bank branch Australia",
+   "Commonwealth Bank Place Sydney",
+   "CommBank ATM"
+  ],
+  "file": [
+   "File:CeBIT Signage and Flags-1460 (cropped).jpg"
+  ]
+ },
+ "Westpac": {
+  "category": [
+   "Westpac",
+   "Westpac Place"
+  ],
+  "search": [
+   "Westpac branch Australia",
+   "Westpac Place Sydney"
+  ],
+  "file": [
+   "File:Westpac Place 2.jpg",
+   "File:Westpac Sydney.jpg"
+  ]
+ },
+ "ANZ": {
+  "category": [
+   "Australia and New Zealand Banking Group"
+  ],
+  "search": [
+   "ANZ bank branch Australia",
+   "ANZ Centre Docklands"
+  ],
+  "file": [
+   "File:Docklands View with Bolte Bridge & ANZ Headquarter Building (cropped).jpg"
+  ]
+ },
+ "NAB": {
+  "category": [
+   "National Australia Bank"
+  ],
+  "search": [
+   "National Australia Bank branch",
+   "NAB Docklands Melbourne building"
+  ],
+  "file": [
+   "File:NAB building in Melbourne.jpg"
+  ]
+ },
+ "Bankwest": {
+  "category": [
+   "BankWest"
+  ],
+  "search": [
+   "Bankwest branch",
+   "Bankwest Place Perth"
+  ],
+  "file": []
+ },
+ "Bendigo Bank": {
+  "category": [],
+  "search": [
+   "Bendigo Bank branch",
+   "Bendigo Centre bank"
+  ],
+  "file": []
+ },
+ "Bank of Queensland": {
+  "category": [],
+  "search": [
+   "Bank of Queensland branch"
+  ],
+  "file": []
+ },
+ "HSBC Australia": {
+  "category": [],
+  "search": [
+   "HSBC Sydney",
+   "HSBC branch Australia"
+  ],
+  "file": []
+ },
+ "ING Australia": {
+  "category": [],
+  "search": [
+   "ING Sydney building",
+   "ING Direct Australia"
+  ],
+  "file": []
+ },
+ "Macquarie": {
+  "category": [
+   "Macquarie Group"
+  ],
+  "search": [
+   "Macquarie Bank building Sydney",
+   "Macquarie Group Shelley Street"
+  ],
+  "file": [
+   "File:1 Elizabeth Sydney foto 1 (cropped).jpg"
+  ]
+ },
+ "AMP": {
+  "category": [
+   "AMP Limited",
+   "AMP Building, Sydney"
+  ],
+  "search": [
+   "AMP Building Circular Quay",
+   "AMP Centre Sydney"
+  ],
+  "file": [
+   "File:AMP building 002.jpg"
+  ]
+ },
+ "Suncorp": {
+  "category": [],
+  "search": [
+   "Suncorp building Brisbane",
+   "Suncorp bank branch"
+  ],
+  "file": []
+ },
+ "People First Bank": {
+  "category": [],
+  "search": [
+   "Heritage Bank Toowoomba",
+   "People's Choice Credit Union"
+  ],
+  "file": []
+ },
+ "Newcastle Permanent": {
+  "category": [],
+  "search": [
+   "Newcastle Permanent Building Society"
+  ],
+  "file": []
+ },
+ "Australian Unity": {
+  "category": [],
+  "search": [
+   "Australian Unity building Melbourne"
+  ],
+  "file": []
+ },
+ "KPMG": {
+  "category": [],
+  "search": [
+   "KPMG Australia building",
+   "KPMG Barangaroo",
+   "KPMG Melbourne"
+  ],
+  "file": []
+ },
+ "EY": {
+  "category": [],
+  "search": [
+   "Ernst Young building Sydney",
+   "EY Centre Sydney",
+   "EY Perth"
+  ],
+  "file": []
+ },
+ "PwC": {
+  "category": [],
+  "search": [
+   "PwC Barangaroo",
+   "PricewaterhouseCoopers Melbourne Freshwater Place"
+  ],
+  "file": []
+ },
+ "Deloitte": {
+  "category": [],
+  "search": [
+   "Deloitte Australia building",
+   "Deloitte Brisbane"
+  ],
+  "file": []
+ },
+ "Accenture": {
+  "category": [],
+  "search": [
+   "Accenture building Australia",
+   "Accenture office sign"
+  ],
+  "file": []
+ },
+ "Rio Tinto": {
+  "category": [],
+  "search": [
+   "Rio Tinto Pilbara train",
+   "Rio Tinto haul truck Australia",
+   "Rio Tinto Perth"
+  ],
+  "file": []
+ },
+ "BHP": {
+  "category": [
+   "BHP Group",
+   "Olympic Dam mine"
+  ],
+  "search": [
+   "BHP Billiton Pilbara",
+   "BHP iron ore train",
+   "BHP Olympic Dam",
+   "BHP Brookfield Place Perth"
+  ],
+  "file": [
+   "File:Port Hedland, Western Australia.jpg",
+   "File:OlympicDamMainShafts.JPG"
+  ]
+ },
+ "Fortescue": {
+  "category": [],
+  "search": [
+   "Fortescue Metals Group train",
+   "Fortescue Port Hedland"
+  ],
+  "file": [
+   "File:FMG-Port2016-022.jpg"
+  ]
+ },
+ "Santos": {
+  "category": [],
+  "search": [
+   "Santos building Adelaide",
+   "Santos Moomba gas plant",
+   "Santos Port Bonython"
+  ],
+  "file": []
+ },
+ "Glencore": {
+  "category": [
+   "Mount Isa Mines"
+  ],
+  "search": [
+   "Glencore mine Australia",
+   "Mount Isa Mines"
+  ],
+  "file": [
+   "File:Mt isa mines qld.jpg"
+  ]
+ },
+ "Alcoa": {
+  "category": [],
+  "search": [
+   "Alcoa Kwinana refinery",
+   "Alcoa Pinjarra",
+   "Alcoa Wagerup"
+  ],
+  "file": []
+ },
+ "Tomago Aluminium": {
+  "category": [],
+  "search": [
+   "Tomago Aluminium smelter"
+  ],
+  "file": []
+ },
+ "AGL": {
+  "category": [
+   "Loy Yang Power Station",
+   "Bayswater Power Station"
+  ],
+  "search": [
+   "Loy Yang power station",
+   "AGL Bayswater power station",
+   "AGL building Sydney"
+  ],
+  "file": [
+   "File:Loy Yang A and B power station.jpg",
+   "File:Bayswater Power Station.jpg"
+  ]
+ },
+ "Origin Energy": {
+  "category": [
+   "Origin Energy",
+   "Eraring Power Station"
+  ],
+  "search": [
+   "Origin Energy Eraring power station"
+  ],
+  "file": [
+   "File:CSIRO ScienceImage 9227 Eraring Power Station.jpg"
+  ]
+ },
+ "Chevron": {
+  "category": [],
+  "search": [
+   "Chevron Barrow Island Gorgon",
+   "Chevron Perth building"
+  ],
+  "file": [
+   "File:Gorgon Barrow Island.png"
+  ]
+ },
+ "South32": {
+  "category": [],
+  "search": [
+   "South32 Worsley alumina",
+   "GEMCO Groote Eylandt mine"
+  ],
+  "file": []
+ },
+ "EnergyAustralia": {
+  "category": [
+   "Yallourn Power Station"
+  ],
+  "search": [
+   "Yallourn power station",
+   "EnergyAustralia Mount Piper"
+  ],
+  "file": [
+   "File:Yallourn-w-power-station-australia.jpg"
+  ]
+ },
+ "Tahmoor Coal": {
+  "category": [],
+  "search": [
+   "Tahmoor Colliery"
+  ],
+  "file": [
+   "File:Tahmoor Colliery Entrance.jpg"
+  ]
+ },
+ "Woodside": {
+  "category": [
+   "Woodside Energy"
+  ],
+  "search": [
+   "Woodside Perth building",
+   "Woodside Karratha gas plant",
+   "Mia Yellagonga"
+  ],
+  "file": [
+   "File:Methanier aspher LNGRIVERS.jpg"
+  ]
+ },
+ "GFG Alliance": {
+  "category": [
+   "InfraBuild"
+  ],
+  "search": [
+   "Whyalla steelworks"
+  ],
+  "file": []
+ },
+ "Coca-Cola Europacific Partners": {
+  "category": [],
+  "search": [
+   "Coca-Cola truck Australia",
+   "Coca-Cola Amatil"
+  ],
+  "file": []
+ },
+ "Bega": {
+  "category": [
+   "Bega Group"
+  ],
+  "search": [
+   "Bega Cheese factory",
+   "Bega Cheese Heritage Centre"
+  ],
+  "file": []
+ },
+ "CSL": {
+  "category": [
+   "CSL Limited"
+  ],
+  "search": [
+   "CSL Limited Parkville",
+   "CSL Behring Broadmeadows"
+  ],
+  "file": []
+ },
+ "Lion": {
+  "category": [
+   "Lion (Australasian company)",
+   "Castlemaine Perkins"
+  ],
+  "search": [
+   "Tooheys brewery Lidcombe",
+   "XXXX brewery Milton",
+   "Lion Nathan"
+  ],
+  "file": [
+   "File:Castlemaine Perkins Brewery.jpg"
+  ]
+ },
+ "Kenworth": {
+  "category": [
+   "Kenworth"
+  ],
+  "search": [
+   "Kenworth truck Australia",
+   "Kenworth Bayswater"
+  ],
+  "file": [
+   "File:KW K104 badge.jpg"
+  ]
+ },
+ "Lactalis": {
+  "category": [],
+  "search": [
+   "Pauls milk factory South Brisbane",
+   "Parmalat South Brisbane"
+  ],
+  "file": []
+ },
+ "Tarac": {
+  "category": [],
+  "search": [
+   "Tarac Nuriootpa"
+  ],
+  "file": []
+ },
+ "Art Gallery": {
+  "category": [
+   "Art Gallery of New South Wales"
+  ],
+  "search": [
+   "Art Gallery of New South Wales building"
+  ],
+  "file": [
+   "File:NSWAG.jpg"
+  ]
+ },
+ "Culture Amp": {
+  "category": [],
+  "search": [
+   "Culture Amp"
+  ],
+  "file": []
+ },
+ "Envato": {
+  "category": [],
+  "search": [
+   "Envato office Melbourne"
+  ],
+  "file": []
+ },
+ "Finder": {
+  "category": [],
+  "search": [
+   "finder.com.au"
+  ],
+  "file": []
+ },
+ "LinkedIn": {
+  "category": [],
+  "search": [
+   "LinkedIn building",
+   "LinkedIn office Sydney"
+  ],
+  "file": []
+ },
+ "CIT": {
+  "category": [],
+  "search": [
+   "Canberra Institute of Technology"
+  ],
+  "file": []
+ },
+ "Mirvac": {
+  "category": [],
+  "search": [
+   "Mirvac construction Sydney",
+   "Mirvac building"
+  ],
+  "file": []
+ },
+ "General Pants Co": {
+  "category": [],
+  "search": [
+   "General Pants Co store"
+  ],
+  "file": [
+   "File:General Pants Co., Karrinyup Shopping Centre.jpg"
+  ]
+ },
+ "Australian National University": {
+  "category": [
+   "Australian National University"
+  ],
+  "search": [
+   "Australian National University campus",
+   "ANU Kambri",
+   "ANU Chancelry"
+  ],
+  "file": [
+   "File:University House ANU Canberra (2948649223).jpg"
+  ]
+ },
+ "University of Wollongong": {
+  "category": [
+   "University of Wollongong"
+  ],
+  "search": [
+   "University of Wollongong campus"
+  ],
+  "file": [
+   "File:UOW Smart Infrastructure Facility.jpg"
+  ]
+ },
+ "University of Technology Sydney": {
+  "category": [
+   "University of Technology, Sydney",
+   "UTS Tower"
+  ],
+  "search": [
+   "UTS Tower Broadway",
+   "UTS Central building",
+   "University of Technology Sydney Chau Chak Wing"
+  ],
+  "file": [
+   "File:Ultimo UTS Tower.JPG",
+   "File:UTS Tower-Left side view.jpg"
+  ]
+ },
+ "University of Tasmania": {
+  "category": [
+   "University of Tasmania"
+  ],
+  "search": [
+   "University of Tasmania Sandy Bay",
+   "University of Tasmania Hobart building"
+  ],
+  "file": [
+   "File:UniTas-Centenary Building.jpg"
+  ]
+ },
+ "Macquarie University": {
+  "category": [
+   "Macquarie University"
+  ],
+  "search": [
+   "Macquarie University campus library"
+  ],
+  "file": [
+   "File:Macquarie University New Library 2011.jpg"
+  ]
+ },
+ "Flinders University": {
+  "category": [
+   "Flinders University"
+  ],
+  "search": [
+   "Flinders University Bedford Park"
+  ],
+  "file": [
+   "File:Flinders from hill.jpg"
+  ]
+ },
+ "La Trobe University": {
+  "category": [
+   "La Trobe University"
+  ],
+  "search": [
+   "La Trobe University Bundoora"
+  ],
+  "file": [
+   "File:La Trobe University.jpg"
+  ]
+ },
+ "Charles Sturt University": {
+  "category": [
+   "Charles Sturt University"
+  ],
+  "search": [
+   "Charles Sturt University campus"
+  ],
+  "file": [
+   "File:CSU South Wagga Campus - Kay Hull Veterinary Teaching Hospital 1.jpg"
+  ]
+ },
+ "University of Melbourne": {
+  "category": [
+   "University of Melbourne"
+  ],
+  "search": [
+   "University of Melbourne Old Arts",
+   "University of Melbourne campus"
+  ],
+  "file": [
+   "File:Trinity college university of melbourne.jpg"
+  ]
+ },
+ "CSIRO": {
+  "category": [
+   "Commonwealth Scientific and Industrial Research Organisation",
+   "Parkes Observatory"
+  ],
+  "search": [
+   "CSIRO Black Mountain",
+   "CSIRO Synergy building",
+   "CSIRO Parkes telescope",
+   "CSIRO building"
+  ],
+  "file": [
+   "File:CSIRO - Black Mountain Site.jpg",
+   "File:Parkes.arp.750pix.jpg"
+  ]
+ },
+ "Victorian Public Service": {
+  "category": [],
+  "search": [
+   "Treasury Place Melbourne",
+   "1 Treasury Place"
+  ],
+  "file": []
+ },
+ "NSW Government": {
+  "category": [
+   "Government of New South Wales"
+  ],
+  "search": [
+   "52 Martin Place Sydney",
+   "McKell Building Sydney",
+   "Transport for NSW"
+  ],
+  "file": [
+   "File:Sydney Trains K set K89 + K66 at Strathfield.jpg"
+  ]
+ },
+ "Australian Public Service": {
+  "category": [],
+  "search": [
+   "Treasury Building Canberra",
+   "John Gorton Building",
+   "Parliamentary Triangle Canberra offices"
+  ],
+  "file": []
+ },
+ "Home Affairs": {
+  "category": [
+   "Australian Border Force"
+  ],
+  "search": [
+   "Department of Home Affairs Canberra",
+   "Australian Border Force"
+  ],
+  "file": []
+ },
+ "Services Australia": {
+  "category": [
+   "Services Australia",
+   "Centrelink"
+  ],
+  "search": [
+   "Services Australia Centrelink office",
+   "Medicare office Australia"
+  ],
+  "file": []
+ },
+ "Wesfarmers": {
+  "category": [
+   "Wesfarmers"
+  ],
+  "search": [
+   "Wesfarmers Perth",
+   "Brookfield Place Tower 2 Perth"
+  ],
+  "file": []
+ },
+ "Mosaic Brands": {
+  "category": [
+   "Mosaic Brands"
+  ],
+  "search": [
+   "Noni B store",
+   "Rivers store Australia",
+   "Millers Fashion store"
+  ],
+  "file": []
+ },
+ "Woolworths": {
+  "category": [],
+  "search": [
+   "Woolworths supermarket Australia",
+   "Woolworths supermarket exterior",
+   "Woolworths Bella Vista"
+  ],
+  "file": []
+ },
+ "Jeanswest": {
+  "category": [],
+  "search": [
+   "Jeanswest store"
+  ],
+  "file": []
+ },
+ "Endeavour Group": {
+  "category": [
+   "Dan Murphy's",
+   "BWS"
+  ],
+  "search": [
+   "Dan Murphy's store",
+   "BWS store"
+  ],
+  "file": []
+ },
+ "Nike store franchisee": {
+  "category": [],
+  "search": [
+   "Nike store Sydney",
+   "Nike store Australia"
+  ],
+  "file": []
+ },
+ "Target": {
+  "category": [
+   "Target Australia"
+  ],
+  "search": [
+   "Target Australia store",
+   "Target Geelong"
+  ],
+  "file": [
+   "File:Target Rockhampton2.jpg"
+  ]
+ },
+ "Kmart": {
+  "category": [
+   "Kmart Australia"
+  ],
+  "search": [
+   "Kmart Australia store"
+  ],
+  "file": []
+ },
+ "Menulog": {
+  "category": [],
+  "search": [
+   "Menulog",
+   "Menulog delivery"
+  ],
+  "file": []
+ },
+ "Myer": {
+  "category": [
+   "Myer"
+  ],
+  "search": [
+   "Myer Melbourne Bourke Street",
+   "Myer Sydney City"
+  ],
+  "file": [
+   "File:Myer Flagship Store Atrium 201708.jpg"
+  ]
+ },
+ "Crown Resorts": {
+  "category": [
+   "Crown Casino",
+   "Crown Sydney"
+  ],
+  "search": [
+   "Crown Melbourne casino",
+   "Crown Sydney Barangaroo",
+   "Crown Perth"
+  ],
+  "file": [
+   "File:Crown Casino complex.jpg",
+   "File:AUS Sydney, Central Business District, Darling Harbour 046.jpg"
+  ]
+ },
+ "Barbeques Galore": {
+  "category": [],
+  "search": [
+   "Barbeques Galore"
+  ],
+  "file": []
+ },
+ "David Jones": {
+  "category": [],
+  "search": [
+   "David Jones Elizabeth Street",
+   "David Jones Bourke Street",
+   "David Jones store Perth"
+  ],
+  "file": []
+ },
+ "Bunnings": {
+  "category": [
+   "Bunnings Warehouse"
+  ],
+  "search": [
+   "Bunnings Warehouse"
+  ],
+  "file": [
+   "File:Bunnings 2005 SeanMcClean.jpg"
+  ]
+ },
+ "Coles": {
+  "category": [
+   "Coles Supermarkets"
+  ],
+  "search": [
+   "Coles supermarket Australia",
+   "Coles supermarket exterior"
+  ],
+  "file": [
+   "File:Coles exterior.png"
+  ]
+ },
+ "Cue": {
+  "category": [],
+  "search": [
+   "Cue clothing store Australia",
+   "Queen Victoria Building shops"
+  ],
+  "file": []
+ },
+ "Australian Community Media": {
+  "category": [],
+  "search": [
+   "The Canberra Times building",
+   "Illawarra Mercury building",
+   "Newcastle Herald"
+  ],
+  "file": []
+ },
+ "Salesforce": {
+  "category": [
+   "Salesforce Tower (Sydney)"
+  ],
+  "search": [
+   "Salesforce Tower Sydney"
+  ],
+  "file": [
+   "File:Salesforce Tower Sydney Photomontage.jpg"
+  ]
+ },
+ "Canva": {
+  "category": [
+   "Canva"
+  ],
+  "search": [
+   "Canva Sydney",
+   "Canva office Surry Hills"
+  ],
+  "file": []
+ },
+ "Foxtel": {
+  "category": [
+   "Foxtel"
+  ],
+  "search": [
+   "Foxtel North Ryde",
+   "Foxtel van"
+  ],
+  "file": [
+   "File:Foxtel Melbourne headquarters.jpg"
+  ]
+ },
+ "Microsoft": {
+  "category": [],
+  "search": [
+   "Microsoft Australia North Ryde",
+   "Microsoft office Sydney"
+  ],
+  "file": []
+ },
+ "ABC": {
+  "category": [
+   "Australian Broadcasting Corporation"
+  ],
+  "search": [
+   "ABC Ultimo Centre",
+   "ABC Southbank Melbourne"
+  ],
+  "file": [
+   "File:ABC Sydney.jpg"
+  ]
+ },
+ "Network Ten": {
+  "category": [
+   "Network 10"
+  ],
+  "search": [
+   "Network Ten Pyrmont",
+   "Network Ten building"
+  ],
+  "file": []
+ },
+ "REA Group": {
+  "category": [],
+  "search": [
+   "REA Group Richmond",
+   "realestate.com.au sign"
+  ],
+  "file": []
+ },
+ "Telstra": {
+  "category": [
+   "Telstra",
+   "Black Mountain Tower"
+  ],
+  "search": [
+   "Telstra Tower",
+   "Telstra store",
+   "Telstra Corporate Centre Melbourne",
+   "Telstra payphone"
+  ],
+  "file": [
+   "File:Telstracorporatecentre.JPG",
+   "File:Telstra Tower 2009.jpg"
+  ]
+ },
+ "WiseTech Global": {
+  "category": [],
+  "search": [
+   "WiseTech Global Alexandria"
+  ],
+  "file": []
+ },
+ "Amazon": {
+  "category": [],
+  "search": [
+   "Amazon Australia fulfilment centre",
+   "Amazon Sydney"
+  ],
+  "file": []
+ },
+ "Optus": {
+  "category": [
+   "Optus"
+  ],
+  "search": [
+   "Optus store",
+   "Optus Centre Macquarie Park"
+  ],
+  "file": [
+   "File:Optus Melbourne.jpg"
+  ]
+ },
+ "Nine": {
+  "category": [
+   "Nine Network"
+  ],
+  "search": [
+   "Nine Network 1 Denison Street",
+   "Nine Network Willoughby",
+   "Channel Nine helicopter"
+  ],
+  "file": [
+   "File:Nine Plaza, Perth - Studio.jpg"
+  ]
+ },
+ "Block": {
+  "category": [],
+  "search": [
+   "Afterpay",
+   "Square reader payment Australia"
+  ],
+  "file": []
+ },
+ "Atlassian": {
+  "category": [
+   "Atlassian"
+  ],
+  "search": [
+   "Atlassian Central Sydney",
+   "Atlassian office Sydney"
+  ],
+  "file": []
+ },
+ "Meta": {
+  "category": [],
+  "search": [
+   "Facebook Sydney",
+   "Meta Platforms sign"
+  ],
+  "file": []
+ },
+ "Southern Cross Media (Seven)": {
+  "category": [
+   "Seven Network"
+  ],
+  "search": [
+   "Seven Network Martin Place",
+   "Seven Network building",
+   "Channel Seven Eveleigh"
+  ],
+  "file": [
+   "File:Channel7Epping1.JPG"
+  ]
+ },
+ "NBN Co": {
+  "category": [],
+  "search": [
+   "NBN Co",
+   "nbn node cabinet",
+   "NBN fixed wireless tower"
+  ],
+  "file": []
+ },
+ "Xero": {
+  "category": [],
+  "search": [
+   "Xero office Melbourne",
+   "Xero Wellington"
+  ],
+  "file": []
+ },
+ "News Corp": {
+  "category": [
+   "News Corp Australia"
+  ],
+  "search": [
+   "News Corp Australia Holt Street",
+   "Herald and Weekly Times"
+  ],
+  "file": []
+ },
+ "Downer": {
+  "category": [],
+  "search": [
+   "Downer EDI train Maryborough",
+   "Downer Maryborough"
+  ],
+  "file": []
+ },
+ "Transurban": {
+  "category": [
+   "CityLink"
+  ],
+  "search": [
+   "CityLink Melbourne",
+   "Transurban"
+  ],
+  "file": []
+ },
+ "Qantas": {
+  "category": [
+   "Qantas",
+   "Jetstar Asia Airways"
+  ],
+  "search": [
+   "Qantas Boeing 737 VH",
+   "Qantas A380 Sydney",
+   "Qantas tail Sydney Airport",
+   "Jetstar Asia A320"
+  ],
+  "file": [
+   "File:QANTAS A380 VH-OQF 4974.jpg",
+   "File:Singapore Changi Airport, Terminal 1, Jetstar Asia Airways, Dec 05.JPG"
+  ]
+ },
+ "Aurizon": {
+  "category": [
+   "Aurizon"
+  ],
+  "search": [
+   "Aurizon locomotive"
+  ],
+  "file": []
+ },
+ "Virgin Australia": {
+  "category": [
+   "Virgin Australia"
+  ],
+  "search": [
+   "Virgin Australia 737"
+  ],
+  "file": [
+   "File:Virgin Australia (VH-YFC) Boeing 737-81D at Sydney Airport.jpg"
+  ]
+ },
+ "Uber": {
+  "category": [],
+  "search": [
+   "Uber sign Australia airport",
+   "Uber Eats Australia"
+  ],
+  "file": []
+ },
+ "Lendlease": {
+  "category": [
+   "Lendlease Group"
+  ],
+  "search": [
+   "Lendlease Barangaroo construction",
+   "Lendlease crane"
+  ],
+  "file": [
+   "File:Barangaroo Tower 3.jpg"
+  ]
+ },
+ "DHL's Tasman Cargo Airlines": {
+  "category": [
+   "Tasman Cargo Airlines"
+  ],
+  "search": [
+   "Tasman Cargo Airlines"
+  ],
+  "file": [
+   "File:VH-TCA NZAA 8721 (9222824524) (3).jpg"
+  ]
+ }
+}
