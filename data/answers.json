@@ -583,6 +583,14 @@
   "ms": 32707,
   "tries": 1
  },
+ "c8fc36a5732b34": {
+  "q": "Which job cuts are linked to offshoring?",
+  "raw": "Between January 2025 and December 2026, there were 23 announcements linked to offshoring and outsourcing totaling 5,190 jobs, with the largest being NAB's 2,500 cuts in October 2026 [1]. Specific examples include Bunnings cutting about 350 jobs in November 2026 and Telstra reducing 209 roles in February 2026 [2][3].",
+  "in": 1195,
+  "out": 103,
+  "ms": 108905,
+  "tries": 1
+ },
  "f87558e06c72bc": {
   "q": "Which job cuts are linked to AI?",
   "raw": "Between January 2025 and December 2026, 41 announcements linked to AI or automation resulted in 10,610 job cuts, with the largest being ANZ cutting 3,500 jobs in August 2025 [1]. Specific examples include WiseTech Global cutting 2,000 jobs in February 2026, Atlassian cutting 1,600 jobs in March 2026, and Block cutting 4,000 jobs in February 2026 [2][3][5]. While NAB cut 2,500 jobs in October 2026, the company's boss stated these were not linked to AI [4].",
@@ -597,6 +605,38 @@
   "in": 959,
   "out": 151,
   "ms": 49968,
+  "tries": 1
+ },
+ "6ee51ecfa5ad57": {
+  "q": "Which job cuts followed a merger?",
+  "raw": "Nine announced 50 job cuts linked to a merger in November 2025 [1]. Southern Cross Media (Seven) cut 300 jobs in June 2026 following a merger [1].",
+  "in": 1040,
+  "out": 47,
+  "ms": 86218,
+  "tries": 1
+ },
+ "deba6a6ef6d769": {
+  "q": "How many jobs have been cut in total?",
+  "raw": "A total of 32,352 jobs were cut across 87 announcements that provided a figure between January 2025 and December 2026 [2]. The true total is likely higher because many of the 224 total announcements did not report a specific number [2].",
+  "in": 1111,
+  "out": 65,
+  "ms": 95846,
+  "tries": 1
+ },
+ "de679d15cd10c7": {
+  "q": "Which industry has cut the most jobs?",
+  "raw": "The Finance, insurance & professional services industry has cut the most jobs with 11,792 positions lost [2]. This figure is higher than the next largest sector, Mining, energy & resources, which accounted for 5,728 cuts [2].",
+  "in": 1179,
+  "out": 56,
+  "ms": 55429,
+  "tries": 1
+ },
+ "c7d9118bc7e1f3": {
+  "q": "Which industries are losing jobs?",
+  "raw": "Industries losing jobs include Administrative and support services, Manufacturing, Agriculture, forestry and fishing, Information media and telecommunications, and Retail trade [5]. No specific job figures were reported for these shrinking sectors in the provided sources [5].",
+  "in": 1093,
+  "out": 48,
+  "ms": 41459,
   "tries": 1
  },
  "72ceff325c674f": {

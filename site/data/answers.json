@@ -1,6 +1,6 @@
 {
  "model": "Qwen 3.5 9B",
- "sentences": 276,
+ "sentences": 286,
  "refused": 16,
  "answers": [
   {
@@ -2188,6 +2188,36 @@
    "ms": 32707
   },
   {
+   "q": "Which job cuts are linked to offshoring?",
+   "show": false,
+   "say": [
+    {
+     "text": "Between January 2025 and December 2026, there were 23 announcements linked to offshoring and outsourcing totaling 5,190 jobs, with the largest being NAB's 2,500 cuts in October 2026 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Specific examples include Bunnings cutting about 350 jobs in November 2026 and Telstra reducing 209 roles in February 2026 [2][3].",
+     "cites": [
+      2,
+      3
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "t:Offshoring & outsourcing",
+    "a:5cb6c3802e",
+    "a:d58550dd5e",
+    "t:Regional impact",
+    "a:5cb6c3802e:1"
+   ],
+   "in": 1195,
+   "out": 103,
+   "ms": 108905
+  },
+  {
    "q": "Which job cuts are linked to AI?",
    "show": false,
    "say": [
@@ -2252,6 +2282,122 @@
    "in": 959,
    "out": 151,
    "ms": 49968
+  },
+  {
+   "q": "Which job cuts followed a merger?",
+   "show": false,
+   "say": [
+    {
+     "text": "Nine announced 50 job cuts linked to a merger in November 2025 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Southern Cross Media (Seven) cut 300 jobs in June 2026 following a merger [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "t:Merger & acquisition",
+    "a:2d8e884549:1",
+    "m:2026-07",
+    "a:5d12601dda",
+    "m:2025-04"
+   ],
+   "in": 1040,
+   "out": 47,
+   "ms": 86218
+  },
+  {
+   "q": "How many jobs have been cut in total?",
+   "show": false,
+   "say": [
+    {
+     "text": "A total of 32,352 jobs were cut across 87 announcements that provided a figure between January 2025 and December 2026 [2].",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "text": "The true total is likely higher because many of the 224 total announcements did not report a specific number [2].",
+     "cites": [
+      2
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "o:companies",
+    "o:all",
+    "i:manufacturing",
+    "i:transport",
+    "i:public"
+   ],
+   "in": 1111,
+   "out": 65,
+   "ms": 95846
+  },
+  {
+   "q": "Which industry has cut the most jobs?",
+   "show": false,
+   "say": [
+    {
+     "text": "The Finance, insurance & professional services industry has cut the most jobs with 11,792 positions lost [2].",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "text": "This figure is higher than the next largest sector, Mining, energy & resources, which accounted for 5,728 cuts [2].",
+     "cites": [
+      2
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "o:companies",
+    "o:all",
+    "i:manufacturing",
+    "i:tech",
+    "i:resources"
+   ],
+   "in": 1179,
+   "out": 56,
+   "ms": 55429
+  },
+  {
+   "q": "Which industries are losing jobs?",
+   "show": false,
+   "say": [
+    {
+     "text": "Industries losing jobs include Administrative and support services, Manufacturing, Agriculture, forestry and fishing, Information media and telecommunications, and Retail trade [5].",
+     "cites": [
+      5
+     ]
+    },
+    {
+     "text": "No specific job figures were reported for these shrinking sectors in the provided sources [5].",
+     "cites": [
+      5
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "o:companies",
+    "o:all",
+    "a:9c1528b177",
+    "a:63ddc8c0e7",
+    "s:filled_jobs"
+   ],
+   "in": 1093,
+   "out": 48,
+   "ms": 41459
   },
   {
    "q": "Where are job vacancies rising?",
