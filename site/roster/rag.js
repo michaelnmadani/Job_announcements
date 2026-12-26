@@ -181,6 +181,20 @@ export function verify(answer, hits, names, question = '') {
         || c.text.split(/[;.](?=\s|$)|", "/).some(cl => figures(cl).has(n) && who.some(w => aliases(w[1]).some(a => flat(cl).includes(a)))) || (figures(c.text.split(': ')[1] || '').has(n) && !c.company));
       if (!near) { why.push(`the source does not give ${n.toLocaleString('en-AU')} to ${who.map(w => w[0]).join(' or ')}`); break; }
     }
+    // "200 at both Alcoa and Westpac" has to be true of each of them.
+    const pair = bare.match(/(\d[\d,]*)[^\d.;]*?\b(?:both|each of)\b([^.;\d]*)/);
+    if (pair) {
+      const n = parseFloat(pair[1].replace(/,/g, '')), part = flat(pair[2]);
+      const off = who.filter(w => part.includes(flat(w[0])) && !src.some(c => (c.company === w[1] && figures(c.text).has(n))
+        || c.text.split(/[;.](?=\s|$)|", "/).some(cl => figures(cl).has(n) && aliases(w[1]).some(a => flat(cl).includes(a)))));
+      if (n >= 5 && off.length) why.push(`the source does not give ${pair[1]} to ${off.map(w => w[0]).join(' or ')}`);
+    }
+    // "The largest was A, followed by B with 120 and C with 180" is not in order.
+    const order = bare.match(/\bfollowed by\b(.*?)(?=\b(?:total|part of|out of|adding|between|while|compared)|$)/i);
+    if (order) {
+      const seq = [...order[1].matchAll(/(?<![\d.,])\d[\d,]*(?:\.\d+)?/g)].map(m => m[0].replace(/,$/, '')).filter(x => !/^(?:19|20)\d\d$/.test(x)).map(x => parseFloat(x.replace(/,/g, '')));
+      if (seq.some((n, i) => i && n > seq[i - 1])) why.push('the figures after "followed by" are not in order');
+    }
     const share = bare.match(/\b(?:primarily|mainly|mostly|largely|chiefly|predominantly|majority|nearly all|almost all|half)\b/i);
     if (share && !low.includes(share[0].toLowerCase())) why.push(`"${share[0].toLowerCase()}" is not in the source`);
     const wide = cuts.find(n => src.some(c => c.world && who.some(w => w[1] === c.company) && figures(c.text).has(n)) && !src.some(c => !c.world && figures(c.text).has(n)));
