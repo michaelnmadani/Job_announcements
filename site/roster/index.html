@@ -10,20 +10,20 @@
 <link rel="stylesheet" href="paper.css">
 </head>
 <body>
-<div class="strip"><span id="today"></span><span><a href="../">Control room</a><a href="../designs/">All layouts</a><a href="#/how">How this paper is made</a></span></div>
-<header class="mast">
+<div class="strip band"><span id="today"></span><span><a href="../">Control room</a><a href="../designs/">All layouts</a><a href="#/how">How this paper is made</a></span></div>
+<header class="mast band">
   <div class="ear" id="earL"></div>
   <a class="name" href="#/">The Daily Roster</a>
   <div class="ear r" id="earR"></div>
 </header>
-<nav class="sections" id="sections" aria-label="Sections"></nav>
-<form class="desk" id="desk" role="search">
+<nav class="sections band" id="sections" aria-label="Sections"></nav>
+<form class="desk band" id="desk" role="search">
   <label for="q">Ask the paper</label>
   <div class="field"><input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Which bank has cut the most jobs?"><button>Search</button></div>
   <div class="tries" id="tries"></div>
 </form>
 <main id="page" tabindex="-1"><p class="wait">Going to press…</p></main>
-<footer id="foot"></footer>
+<footer class="band" id="foot"></footer>
 <noscript><p class="wait">This page needs JavaScript to lay out the paper.</p></noscript>
 <script src="../designs/core.js"></script>
 <script type="module" src="paper.js"></script>
