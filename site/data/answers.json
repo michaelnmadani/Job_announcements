@@ -1,6 +1,6 @@
 {
  "model": "Qwen 3.5 9B",
- "sentences": 241,
+ "sentences": 255,
  "refused": 15,
  "answers": [
   {
@@ -216,6 +216,74 @@
    "ms": 48671
   },
   {
+   "q": "What was announced in June 2026?",
+   "show": true,
+   "say": [
+    {
+     "text": "In June 2026, nine job cut announcements were made, with six of them specifying a total of 1,312 jobs lost [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Specific cuts included 500 at Barbeques Galore, 300 at Southern Cross Media, 280 at Acenda, 176 at Commonwealth Bank, 40 at Dashdot, and 16 at WIN Network [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "No specific job figures were reported for Australian National University, Woolworths, or ANZ, though reasons such as cost cutting and restructuring were cited [1][2][5].",
+     "cites": [
+      1,
+      2,
+      5
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "m:2026-06",
+    "a:102298830c",
+    "a:f99a06521a",
+    "a:6c01e6d1a8",
+    "a:4864b332ca"
+   ],
+   "in": 825,
+   "out": 127,
+   "ms": 58024
+  },
+  {
+   "q": "Which universities are cutting staff?",
+   "show": true,
+   "say": [
+    {
+     "text": "The University of Technology Sydney, University of Melbourne, Charles Sturt University, Flinders University, and Australian National University are cutting staff [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "The University of Melbourne is cutting about 179 jobs while the University of Technology Sydney has made six announcements regarding cuts [1][4][5].",
+     "cites": [
+      1,
+      4,
+      5
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "i:public",
+    "a:fdac4e59d8",
+    "a:0759e1c3c9",
+    "a:082eb73ae4",
+    "a:7e9d59aa87"
+   ],
+   "in": 782,
+   "out": 61,
+   "ms": 44215
+  },
+  {
    "q": "Compare job cuts at Qantas and Telstra",
    "show": true,
    "say": [
@@ -265,6 +333,128 @@
    "in": 1085,
    "out": 34,
    "ms": 38315
+  },
+  {
+   "q": "Who is moving work to India?",
+   "show": true,
+   "say": [
+    {
+     "text": "NAB is moving work to India and Vietnam, with a reported cut of 400 jobs in September 2025 [3].",
+     "cites": [
+      3
+     ]
+    },
+    {
+     "text": "Qantas is also shifting roles to India, involving a cut of 850 jobs in November 2026 [5].",
+     "cites": [
+      5
+     ]
+    },
+    {
+     "text": "Telstra is moving some jobs to India as part of a February 2026 restructuring that includes cutting 209 roles [2].",
+     "cites": [
+      2
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "t:Offshoring & outsourcing",
+    "a:d58550dd5e",
+    "a:e584304f7f",
+    "a:dbeebf4750",
+    "a:650651e0d1"
+   ],
+   "in": 1364,
+   "out": 89,
+   "ms": 73961
+  },
+  {
+   "q": "What was the biggest single announcement?",
+   "show": false,
+   "say": [
+    {
+     "text": "The biggest single announcement was ANZ cutting 3,500 jobs in August 2025 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Other major cuts included NAB with 2,500 jobs in October 2026 and MA Services Group with 1,700 jobs in December 2025 [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "o:all",
+    "o:companies",
+    "c:Salesforce",
+    "c:Network Ten",
+    "c:Bega"
+   ],
+   "in": 946,
+   "out": 69,
+   "ms": 52221
+  },
+  {
+   "q": "Total job cuts announced so far",
+   "show": false,
+   "say": [
+    {
+     "text": "Total job cuts announced across Australia from January 2025 to December 2026 are 32,352 jobs based on 87 announcements that included a figure, though the true total is higher as many announcements gave no number [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "The largest single announcements include ANZ with 3,500 cuts in August 2025 and NAB with 2,500 cuts in October 2026 [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "o:all",
+    "o:companies",
+    "m:2025-02",
+    "m:2025-04",
+    "i:other"
+   ],
+   "in": 1028,
+   "out": 99,
+   "ms": 43509
+  },
+  {
+   "q": "Rank employers by jobs cut",
+   "show": false,
+   "say": [
+    {
+     "text": "The top employers by total job cuts from January 2025 to December 2026 are ANZ with 3,500, NAB with 3,070, and Westpac with 1,974 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Other major cutters include MA Services Group (1,700), Tomago Aluminium (1,500), David Jones (1,500), Qantas (1,350), Commonwealth Bank (1,178), BHP (1,150), Rio Tinto (1,080), Canva (1,000), Suncorp (1,000), NSW Government (950), Mosaic Brands (900), and Telstra (859) [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "o:companies",
+    "o:all",
+    "y:2026",
+    "y:2025",
+    "i:other"
+   ],
+   "in": 1663,
+   "out": 172,
+   "ms": 102043
   },
   {
    "q": "What did ANZ announce in August 2025?",

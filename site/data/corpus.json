@@ -1,9 +1,9 @@
 {
- "built": "2026-12-26T11:45:36+00:00",
+ "built": "2026-12-26T11:49:15+00:00",
  "reports": 771,
  "collected": 5416,
  "relevant": 908,
- "announcements": 225,
+ "announcements": 224,
  "first": "2025-01",
  "last": "2026-12",
  "employers": {
@@ -349,9 +349,10 @@
    "Channel Seven",
    "Seven"
   ],
-  "NBN Co": [
-   "NBN Co",
-   "NBN"
+  "WIN Network": [
+   "WIN Network",
+   "NBN News",
+   "NBN Television"
   ],
   "Acenda": [
    "Acenda"
@@ -443,10 +444,6 @@
   "Suncorp": [
    "Suncorp",
    "AAMI"
-  ],
-  "Services Australia": [
-   "Services Australia",
-   "Centrelink"
   ],
   "Acenda Life": [
    "Acenda Life"
@@ -2372,12 +2369,12 @@
    "jobs": 300
   },
   {
-   "id": "a:a656c20c2b",
+   "id": "a:f99a06521a",
    "kind": "announcement",
-   "title": "NBN Co, June 2026",
-   "text": "NBN Co, June 2026. Industry: technology, telecommunications and media. About 16 jobs, going by the headlines. Themes: Restructure. Reports: \"Win set to axe 16 jobs from NBN News\" (AdNews, 12 June 2026). \"Media redundancies mount as WIN Network axes NBN\" (HRD Australia, 11 June 2026). \"NBN News restructure confirmed, jobs cut from 29 June\" (Mediaweek, 17 June 2026).",
-   "event": "a656c20c2b",
-   "company": "NBN Co",
+   "title": "WIN Network, June 2026",
+   "text": "WIN Network, June 2026. Industry: technology, telecommunications and media. About 16 jobs, going by the headlines. Themes: Restructure. Reports: \"Win set to axe 16 jobs from NBN News\" (AdNews, 12 June 2026). \"Media redundancies mount as WIN Network axes NBN\" (HRD Australia, 11 June 2026). \"NBN News restructure confirmed, jobs cut from 29 June\" (Mediaweek, 17 June 2026).",
+   "event": "f99a06521a",
+   "company": "WIN Network",
    "industry": "tech",
    "month": "2026-06",
    "jobs": 16
@@ -3177,17 +3174,6 @@
    "jobs": 1000
   },
   {
-   "id": "a:8ffaae123b",
-   "kind": "announcement",
-   "title": "Services Australia, November 2026",
-   "text": "Services Australia, November 2026. Industry: government, public sector, universities and education. The headlines give no job figure. Reports: \"Centrelink move for axed David Jones staff while Bunnings, NAB, Qantas workers ignored\" (Yahoo Finance Australia, 30 November 2026).",
-   "event": "8ffaae123b",
-   "company": "Services Australia",
-   "industry": "public",
-   "month": "2026-11",
-   "jobs": null
-  },
-  {
    "id": "a:a50f8c5fd5",
    "kind": "announcement",
    "title": "Fortescue, December 2026",
@@ -3411,7 +3397,7 @@
    "id": "i:tech",
    "kind": "round-up",
    "title": "Technology, telecom & media: totals",
-   "text": "Which employers in technology, telecommunications and media cut the most jobs? January 2025 to December 2026: 45 announcements, 14 with a job figure, adding up to 2,721 jobs. Employers by total jobs in announced cuts: Canva 1,000; Telstra 859; Southern Cross Media (Seven) 300; Optus 200; Nine 100; Acenda Life 100; ABC 96; News Corp 50; NBN Co 16. Most announcements: Canva 5; Telstra 4; WiseTech Global 4; Nine 4.",
+   "text": "Which employers in technology, telecommunications and media cut the most jobs? January 2025 to December 2026: 45 announcements, 14 with a job figure, adding up to 2,721 jobs. Employers by total jobs in announced cuts: Canva 1,000; Telstra 859; Southern Cross Media (Seven) 300; Optus 200; Nine 100; Acenda Life 100; ABC 96; News Corp 50; WIN Network 16. Most announcements: Canva 5; Telstra 4; WiseTech Global 4; Nine 4.",
    "industry": "tech"
   },
   {
@@ -3433,7 +3419,7 @@
    "id": "i:public",
    "kind": "round-up",
    "title": "Public sector & education: totals",
-   "text": "Which employers in government, public sector, universities and education cut the most jobs? January 2025 to December 2026: 36 announcements, 8 with a job figure, adding up to 1,966 jobs. Employers by total jobs in announced cuts: NSW Government 950; CSIRO 450; University of Technology Sydney 260; University of Melbourne 179; Charles Sturt University 100; Flinders University 27. Most announcements: University of Technology Sydney 6; Australian National University 5; NSW Government 4; CSIRO 4.",
+   "text": "Which employers in government, public sector, universities and education cut the most jobs? January 2025 to December 2026: 35 announcements, 8 with a job figure, adding up to 1,966 jobs. Employers by total jobs in announced cuts: NSW Government 950; CSIRO 450; University of Technology Sydney 260; University of Melbourne 179; Charles Sturt University 100; Flinders University 27. Most announcements: University of Technology Sydney 6; Australian National University 5; NSW Government 4; CSIRO 4.",
    "industry": "public"
   },
   {
@@ -3484,7 +3470,7 @@
    "id": "t:Restructure",
    "kind": "round-up",
    "title": "Theme: Restructure",
-   "text": "Which job cuts are linked to restructure? Counting announcements whose coverage mentions it, January 2025 to December 2026: 58 announcements, 26 with a job figure, adding up to 14,249 jobs. Largest: ANZ 3,500 (August 2025); NAB 2,500 (October 2026); Westpac 1,500 (May 2025); David Jones 1,500 (November 2026); Canva 1,000 (November 2026); Qantas 850 (November 2026); Telstra 550 (July 2025); Santos 400 (February 2026). Employers: NAB, ANZ, AMP, Deloitte, Qantas, David Jones, Canva, ING Australia, EnergyAustralia, Macquarie, BHP, Westpac, Commonwealth Bank, Nine, NBN Co, Bendigo Bank, Atlassian, Santos, Telstra, Myer, University of Technology Sydney, Victorian Public Service.",
+   "text": "Which job cuts are linked to restructure? Counting announcements whose coverage mentions it, January 2025 to December 2026: 58 announcements, 26 with a job figure, adding up to 14,249 jobs. Largest: ANZ 3,500 (August 2025); NAB 2,500 (October 2026); Westpac 1,500 (May 2025); David Jones 1,500 (November 2026); Canva 1,000 (November 2026); Qantas 850 (November 2026); Telstra 550 (July 2025); Santos 400 (February 2026). Employers: NAB, ANZ, AMP, Deloitte, Qantas, David Jones, Canva, ING Australia, EnergyAustralia, Macquarie, BHP, Westpac, Commonwealth Bank, Nine, WIN Network, Bendigo Bank, Atlassian, Santos, Telstra, Myer, University of Technology Sydney, Victorian Public Service.",
    "theme": "Restructure"
   },
   {
@@ -3918,7 +3904,7 @@
    "id": "y:2026",
    "kind": "round-up",
    "title": "2026 in review",
-   "text": "Job cuts announced in 2026: 126 announcements, 49 with a job figure, adding up to 15,499 jobs. Largest single announcements: NAB 2,500 (October 2026); David Jones 1,500 (November 2026); Canva 1,000 (November 2026); Suncorp 1,000 (November 2026); Rio Tinto 900 (August 2026); Qantas 850 (November 2026). Months ranked by jobs in announced cuts: November 2026 6,239; October 2026 3,190; June 2026 1,312; February 2026 1,209; August 2026 990; March 2026 808; December 2026 480; September 2026 416; May 2026 395; January 2026 240; April 2026 120; July 2026 100. By industry: Finance, insurance & professional services 5,181; Retail, hospitality & gaming 2,940; Mining, energy & resources 2,488; Technology, telecom & media 2,071; Other / unclassified 1,460; Transport, construction & logistics 880; Public sector & education 479.",
+   "text": "Job cuts announced in 2026: 125 announcements, 49 with a job figure, adding up to 15,499 jobs. Largest single announcements: NAB 2,500 (October 2026); David Jones 1,500 (November 2026); Canva 1,000 (November 2026); Suncorp 1,000 (November 2026); Rio Tinto 900 (August 2026); Qantas 850 (November 2026). Months ranked by jobs in announced cuts: November 2026 6,239; October 2026 3,190; June 2026 1,312; February 2026 1,209; August 2026 990; March 2026 808; December 2026 480; September 2026 416; May 2026 395; January 2026 240; April 2026 120; July 2026 100. By industry: Finance, insurance & professional services 5,181; Retail, hospitality & gaming 2,940; Mining, energy & resources 2,488; Technology, telecom & media 2,071; Other / unclassified 1,460; Transport, construction & logistics 880; Public sector & education 479.",
    "year": "2026"
   },
   {
@@ -3961,7 +3947,7 @@
    "id": "m:2026-06",
    "kind": "round-up",
    "title": "June 2026 in review",
-   "text": "Job cuts announced in June 2026: 9 announcements, 6 with a job figure, adding up to 1,312 jobs. Largest: Barbeques Galore 500 (June 2026); Southern Cross Media (Seven) 300 (June 2026); Acenda 280 (June 2026); Commonwealth Bank 176 (June 2026); Dashdot 40 (June 2026); NBN Co 16 (June 2026). By industry: Retail, hospitality & gaming 500; Other / unclassified 320; Technology, telecom & media 316; Finance, insurance & professional services 176. Also reported, without a figure: Australian National University, Woolworths, ANZ.",
+   "text": "Job cuts announced in June 2026: 9 announcements, 6 with a job figure, adding up to 1,312 jobs. Largest: Barbeques Galore 500 (June 2026); Southern Cross Media (Seven) 300 (June 2026); Acenda 280 (June 2026); Commonwealth Bank 176 (June 2026); Dashdot 40 (June 2026); WIN Network 16 (June 2026). By industry: Retail, hospitality & gaming 500; Other / unclassified 320; Technology, telecom & media 316; Finance, insurance & professional services 176. Also reported, without a figure: Australian National University, Woolworths, ANZ.",
    "month": "2026-06"
   },
   {
@@ -4012,7 +3998,7 @@
    "id": "m:2026-11",
    "kind": "round-up",
    "title": "November 2026 in review",
-   "text": "Job cuts announced in November 2026: 18 announcements, 11 with a job figure, adding up to 6,239 jobs. Largest: David Jones 1,500 (November 2026); Canva 1,000 (November 2026); Suncorp 1,000 (November 2026); Qantas 850 (November 2026); Woodside 500 (November 2026); General Pants Co 500 (November 2026). By industry: Retail, hospitality & gaming 1,850; Finance, insurance & professional services 1,230; Technology, telecom & media 1,000; Transport, construction & logistics 850; Other / unclassified 630. Also reported, without a figure: Bendigo Bank, Commonwealth Bank, Lendlease, Nine, Coles, Deloitte, Services Australia.",
+   "text": "Job cuts announced in November 2026: 17 announcements, 11 with a job figure, adding up to 6,239 jobs. Largest: David Jones 1,500 (November 2026); Canva 1,000 (November 2026); Suncorp 1,000 (November 2026); Qantas 850 (November 2026); Woodside 500 (November 2026); General Pants Co 500 (November 2026). By industry: Retail, hospitality & gaming 1,850; Finance, insurance & professional services 1,230; Technology, telecom & media 1,000; Transport, construction & logistics 850; Other / unclassified 630. Also reported, without a figure: Bendigo Bank, Commonwealth Bank, Lendlease, Nine, Coles, Deloitte.",
    "month": "2026-11"
   },
   {
@@ -4034,7 +4020,7 @@
    "id": "o:all",
    "kind": "round-up",
    "title": "All announced cuts: totals",
-   "text": "Total job cuts announced across Australia, January 2025 to December 2026: 225 announcements, 87 with a job figure, adding up to 32,352 jobs. Many announcements give no number, so the true total is higher. Industries ranked by jobs in announced cuts: Finance, insurance & professional services 11,792; Mining, energy & resources 5,728; Retail, hospitality & gaming 4,850; Other / unclassified 3,265; Technology, telecom & media 2,721; Public sector & education 1,966; Transport, construction & logistics 1,480; Manufacturing & food processing 550. Largest single announcements: ANZ 3,500 (August 2025); NAB 2,500 (October 2026); MA Services Group 1,700 (December 2025); Westpac 1,500 (May 2025); Tomago Aluminium 1,500 (October 2025); David Jones 1,500 (November 2026); Canva 1,000 (November 2026); Suncorp 1,000 (November 2026)."
+   "text": "Total job cuts announced across Australia, January 2025 to December 2026: 224 announcements, 87 with a job figure, adding up to 32,352 jobs. Many announcements give no number, so the true total is higher. Industries ranked by jobs in announced cuts: Finance, insurance & professional services 11,792; Mining, energy & resources 5,728; Retail, hospitality & gaming 4,850; Other / unclassified 3,265; Technology, telecom & media 2,721; Public sector & education 1,966; Transport, construction & logistics 1,480; Manufacturing & food processing 550. Largest single announcements: ANZ 3,500 (August 2025); NAB 2,500 (October 2026); MA Services Group 1,700 (December 2025); Westpac 1,500 (May 2025); Tomago Aluminium 1,500 (October 2025); David Jones 1,500 (November 2026); Canva 1,000 (November 2026); Suncorp 1,000 (November 2026)."
   },
   {
    "id": "o:companies",

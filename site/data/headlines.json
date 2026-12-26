@@ -1,7 +1,7 @@
 {
  "model": "Qwen 3.5 9B",
- "written": 133,
- "outlet": 91,
+ "written": 134,
+ "outlet": 90,
  "items": {
   "309905abaa": {
    "company": "GFG Alliance",
@@ -1158,11 +1158,12 @@
    "by": "model"
   },
   "f99a06521a": {
+   "company": "WIN Network",
+   "month": "2026-06",
    "headline": "Win set to axe 16 jobs from NBN News",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "AdNews",
-   "waiting": true
+   "outlet": "AdNews"
   },
   "d11349bd6a": {
    "company": "Acenda",
@@ -1433,11 +1434,11 @@
    "outlet": "The Age"
   },
   "0ccb4d06ac": {
-   "headline": "Troubled Australian retailer David Jones to cut 1,500 jobs, union says",
-   "standfirst": null,
-   "by": "outlet",
-   "outlet": "Reuters",
-   "waiting": true
+   "company": "David Jones",
+   "month": "2026-11",
+   "headline": "David Jones plans to cut 1500 staff as store closures loom",
+   "standfirst": "The retailer also plans to close 19 stores and cut an additional 60 head office roles.",
+   "by": "model"
   },
   "fb429f8338": {
    "company": "Woodside",

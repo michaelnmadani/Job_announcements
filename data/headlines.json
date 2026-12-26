@@ -625,21 +625,6 @@
    }
   ]
  },
- "223cf51caa33": {
-  "company": "David Jones",
-  "month": "2026-11",
-  "headline": "David Jones to cut 1,500 staff as store closures loom",
-  "standfirst": "The retailer plans to axe 60 additional head office roles while closing 19 stores.",
-  "by": "model",
-  "tries": [
-   {
-    "headline": "David Jones to cut 1,500 staff as store closures loom",
-    "refused": [],
-    "standfirst": "The retailer plans to axe 60 additional head office roles while closing 19 stores.",
-    "standfirst_refused": []
-   }
-  ]
- },
  "cb3af5dc3608": {
   "company": "Canva",
   "month": "2026-11",
@@ -863,25 +848,6 @@
    },
    {
     "headline": "Bunnings cuts about 230 tech jobs with handover to TCS",
-    "refused": []
-   }
-  ]
- },
- "b5fd87442baf": {
-  "company": "Services Australia",
-  "month": "2026-11",
-  "headline": "Services Australia move for axed David Jones staff while others ignored",
-  "standfirst": null,
-  "by": "model",
-  "tries": [
-   {
-    "headline": "Services Australia move for axed David Jones staff while Bunnings, NAB, Qantas workers ignored",
-    "refused": [
-     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
-    ]
-   },
-   {
-    "headline": "Services Australia move for axed David Jones staff while others ignored",
     "refused": []
    }
   ]
@@ -1517,34 +1483,6 @@
     "headline": "Southern Cross Media to axe up to 300 jobs amid TV ad slump",
     "refused": [],
     "standfirst": "Reports indicate female talent is taking the brunt of the cuts while the company plans to use AI to write news articles.",
-    "standfirst_refused": []
-   }
-  ]
- },
- "52c79630008f": {
-  "company": "NBN Co",
-  "month": "2026-06",
-  "headline": "Win set to axe 16 jobs from NBN News",
-  "standfirst": null,
-  "by": "outlet",
-  "outlet": "AdNews",
-  "tries": [
-   {
-    "headline": "NBN Co to axe 16 jobs from NBN News",
-    "refused": [
-     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
-    ],
-    "standfirst": "The redundancies are part of a confirmed restructure with cuts taking effect from 29 June.",
-    "standfirst_refused": [
-     "the reports do not support the words \"taking\", \"effect\""
-    ]
-   },
-   {
-    "headline": "NBN Co to axe 16 jobs from NBN News",
-    "refused": [
-     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
-    ],
-    "standfirst": "The redundancies are part of a confirmed restructure affecting the NBN News team.",
     "standfirst_refused": []
    }
   ]
@@ -4867,6 +4805,67 @@
    {
     "headline": "Alcoa confirms Kwinana refinery closure and 220 job cuts",
     "refused": []
+   }
+  ]
+ },
+ "d88543a5793b": {
+  "company": "David Jones",
+  "month": "2026-11",
+  "headline": "David Jones plans to cut 1500 staff as store closures loom",
+  "standfirst": "The retailer also plans to close 19 stores and cut an additional 60 head office roles.",
+  "by": "model",
+  "tries": [
+   {
+    "headline": "David Jones to cut 1,500 staff before Christmas",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "The retailer also plans to close 19 stores and cut an additional 60 head office roles.",
+    "standfirst_refused": []
+   },
+   {
+    "headline": "David Jones to cut 1,500 jobs before Christmas",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "The retailer also plans to close 19 stores as bidders circle the business.",
+    "standfirst_refused": []
+   },
+   {
+    "headline": "David Jones plans to cut 1500 staff as store closures loom",
+    "refused": [],
+    "standfirst": "Reports indicate the retailer may axe up to 1680 employees including head office roles while closing nineteen stores.",
+    "standfirst_refused": [
+     "the reports do not support the word \"nineteen\""
+    ]
+   }
+  ]
+ },
+ "8b407567b555": {
+  "company": "WIN Network",
+  "month": "2026-06",
+  "headline": "Win set to axe 16 jobs from NBN News",
+  "standfirst": null,
+  "by": "outlet",
+  "outlet": "AdNews",
+  "tries": [
+   {
+    "headline": "WIN Network to axe 16 jobs from NBN News",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "The redundancies are part of a confirmed restructure with cuts taking effect from 29 June.",
+    "standfirst_refused": [
+     "the reports do not support the words \"taking\", \"effect\""
+    ]
+   },
+   {
+    "headline": "WIN Network to axe 16 jobs from NBN News",
+    "refused": [
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "The redundancies are part of a confirmed restructure with cuts set from 29 June.",
+    "standfirst_refused": []
    }
   ]
  }
