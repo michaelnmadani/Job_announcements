@@ -1,6 +1,6 @@
 {
  "model": "Qwen 3.5 9B",
- "sentences": 242,
+ "sentences": 254,
  "refused": 14,
  "answers": [
   {
@@ -353,6 +353,93 @@
    "ms": 93381
   },
   {
+   "q": "What was the biggest single announcement?",
+   "show": false,
+   "say": [
+    {
+     "text": "The biggest single announcement was ANZ cutting 3,500 jobs in August 2025 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "NAB followed with 2,500 cuts in October 2026, and MA Services Group announced 1,700 cuts in December 2025 [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "o:all",
+    "o:companies",
+    "c:Salesforce",
+    "c:Network Ten",
+    "c:Bega"
+   ],
+   "in": 946,
+   "out": 67,
+   "ms": 50830
+  },
+  {
+   "q": "Total job cuts announced so far",
+   "show": false,
+   "say": [
+    {
+     "text": "Total job cuts announced across Australia from January 2025 to December 2026 are 32,352 jobs based on 87 announcements that provided figures, though the true total is higher as many announcements gave no number [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "The largest single announcements include ANZ with 3,500 cuts in August 2025 and NAB with 2,500 cuts in October 2026 [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "o:all",
+    "o:companies",
+    "m:2025-02",
+    "m:2025-04",
+    "i:other"
+   ],
+   "in": 1028,
+   "out": 98,
+   "ms": 42496
+  },
+  {
+   "q": "Rank employers by jobs cut",
+   "show": false,
+   "say": [
+    {
+     "text": "The top employers by total job cuts from January 2025 to December 2026 are ANZ with 3,500, NAB with 3,070, and Westpac with 1,974 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Other major cutters include MA Services Group (1,700), Tomago Aluminium (1,500), David Jones (1,500), Qantas (1,350), Commonwealth Bank (1,178), BHP (1,150), Rio Tinto (1,080), Canva (1,000), Suncorp (1,000), NSW Government (950), Mosaic Brands (900), and Telstra (859) [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "o:companies",
+    "o:all",
+    "y:2026",
+    "y:2025",
+    "i:other"
+   ],
+   "in": 1663,
+   "out": 172,
+   "ms": 100057
+  },
+  {
    "q": "What did ANZ announce in August 2025?",
    "show": false,
    "say": [
@@ -412,6 +499,61 @@
    "ms": 230440
   },
   {
+   "q": "Is the fashion chain Cue closing?",
+   "show": false,
+   "say": [
+    {
+     "text": "Yes, the fashion chain Cue is closing, with reports stating that 350 jobs are to go [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "This closure is part of a broader trend of store closures linked to business shutdowns between January 2025 and December 2026 [2].",
+     "cites": [
+      2
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "a:c8089cd075",
+    "t:Closure"
+   ],
+   "in": 592,
+   "out": 58,
+   "ms": 35454
+  },
+  {
+   "q": "What happened to the Nike shops in Sydney?",
+   "show": false,
+   "say": [
+    {
+     "text": "Seven Nike-branded stores in Sydney closed after the franchisee that ran them collapsed, resulting in more than 100 staff losing their jobs [2].",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "text": "This event occurred in September 2025 and involved the termination of over 100 jobs [2].",
+     "cites": [
+      2
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "i:retail",
+    "a:6d4ff14fc2",
+    "a:82da712877",
+    "a:1c9fe7e44b",
+    "a:c8089cd075"
+   ],
+   "in": 1028,
+   "out": 57,
+   "ms": 45574
+  },
+  {
    "q": "Has the CSIRO been losing scientists?",
    "show": false,
    "say": [
@@ -447,6 +589,36 @@
    "in": 1018,
    "out": 110,
    "ms": 116225
+  },
+  {
+   "q": "Which miners have shed workers?",
+   "show": false,
+   "say": [
+    {
+     "text": "Tomago Aluminium, BHP, Rio Tinto, Woodside, Santos, AGL, EnergyAustralia, Tahmoor Coal, and Alcoa have all announced job cuts [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Specific instances include Tahmoor Coal losing about 238 jobs in March 2026 due to insolvency [3] and BHP cutting about 300 jobs in October 2026 for cost cutting [4].",
+     "cites": [
+      3,
+      4
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "i:resources",
+    "a:7255c731c2",
+    "a:a24e2787fc",
+    "a:36f770c346",
+    "a:36f770c346:1"
+   ],
+   "in": 1042,
+   "out": 90,
+   "ms": 59177
   },
   {
    "q": "Tomago smelter future",

@@ -95,6 +95,30 @@
   "ms": 93381,
   "tries": 1
  },
+ "1e3cf7f27877eb": {
+  "q": "What was the biggest single announcement?",
+  "raw": "The biggest single announcement was ANZ cutting 3,500 jobs in August 2025 [1]. NAB followed with 2,500 cuts in October 2026, and MA Services Group announced 1,700 cuts in December 2025 [1].",
+  "in": 946,
+  "out": 67,
+  "ms": 50830,
+  "tries": 1
+ },
+ "a21b2891801017": {
+  "q": "Total job cuts announced so far",
+  "raw": "Total job cuts announced across Australia from January 2025 to December 2026 are 32,352 jobs based on 87 announcements that provided figures, though the true total is higher as many announcements gave no number [1]. The largest single announcements include ANZ with 3,500 cuts in August 2025 and NAB with 2,500 cuts in October 2026 [1].",
+  "in": 1028,
+  "out": 98,
+  "ms": 42496,
+  "tries": 1
+ },
+ "b057552c5162bf": {
+  "q": "Rank employers by jobs cut",
+  "raw": "The top employers by total job cuts from January 2025 to December 2026 are ANZ with 3,500, NAB with 3,070, and Westpac with 1,974 [1]. Other major cutters include MA Services Group (1,700), Tomago Aluminium (1,500), David Jones (1,500), Qantas (1,350), Commonwealth Bank (1,178), BHP (1,150), Rio Tinto (1,080), Canva (1,000), Suncorp (1,000), NSW Government (950), Mosaic Brands (900), and Telstra (859) [1].",
+  "in": 1663,
+  "out": 172,
+  "ms": 100057,
+  "tries": 1
+ },
  "0b672afe9de904": {
   "q": "What did ANZ announce in August 2025?",
   "raw": "ANZ announced plans to cut about 3,500 jobs in August 2025 due to a restructure involving AI and automation [1][2][3][4]. The cuts were primarily located in VIC and SA, with reports also mentioning potential pay cuts and a demand for staff to return to the office [1].",
@@ -111,12 +135,36 @@
   "ms": 230440,
   "tries": 1
  },
+ "238f6e9656747e": {
+  "q": "Is the fashion chain Cue closing?",
+  "raw": "Yes, the fashion chain Cue is closing, with reports stating that 350 jobs are to go [1]. This closure is part of a broader trend of store closures linked to business shutdowns between January 2025 and December 2026 [2].",
+  "in": 592,
+  "out": 58,
+  "ms": 35454,
+  "tries": 1
+ },
+ "9c708ff006c659": {
+  "q": "What happened to the Nike shops in Sydney?",
+  "raw": "Seven Nike-branded stores in Sydney closed after the franchisee that ran them collapsed, resulting in more than 100 staff losing their jobs [2]. This event occurred in September 2025 and involved the termination of over 100 jobs [2].",
+  "in": 1028,
+  "out": 57,
+  "ms": 45574,
+  "tries": 1
+ },
  "a3968518984a9f": {
   "q": "Has the CSIRO been losing scientists?",
   "raw": "Yes, the CSIRO has been losing scientists, with announcements totaling 450 jobs across the period from January 2025 to December 2026 [1]. Specific cuts included about 350 jobs in November 2025 and about 100 jobs in May 2026, driven by themes of cost cutting and rising science costs [3][2]. No specific job figure was reported for January 2026 or March 2026 [4][5].",
   "in": 1018,
   "out": 110,
   "ms": 116225,
+  "tries": 1
+ },
+ "eab230c31f09e6": {
+  "q": "Which miners have shed workers?",
+  "raw": "Tomago Aluminium, BHP, Rio Tinto, Woodside, Santos, AGL, EnergyAustralia, Tahmoor Coal, and Alcoa have all announced job cuts [1]. Specific instances include Tahmoor Coal losing about 238 jobs in March 2026 due to insolvency [3] and BHP cutting about 300 jobs in October 2026 for cost cutting [4].",
+  "in": 1042,
+  "out": 90,
+  "ms": 59177,
   "tries": 1
  },
  "e781c72fa12c07": {
