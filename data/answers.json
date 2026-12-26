@@ -100,23 +100,23 @@
   "raw": "The biggest single announcement was ANZ cutting 3,500 jobs in August 2025 [1]. NAB followed with 2,500 cuts in October 2026, and MA Services Group announced 1,700 cuts in December 2025 [1].",
   "in": 946,
   "out": 67,
-  "ms": 122104,
+  "ms": 50830,
   "tries": 1
  },
  "a21b2891801017": {
   "q": "Total job cuts announced so far",
-  "raw": "A total of 32,352 jobs were cut across 87 announcements between January 2025 and December 2026, though the true total is higher because many announcements did not provide a figure [1]. The largest single announcement was ANZ cutting 3,500 jobs in August 2025 [1].",
+  "raw": "Total job cuts announced across Australia from January 2025 to December 2026 are 32,352 jobs based on 87 announcements that provided figures, though the true total is higher as many announcements gave no number [1]. The largest single announcements include ANZ with 3,500 cuts in August 2025 and NAB with 2,500 cuts in October 2026 [1].",
   "in": 1028,
-  "out": 76,
-  "ms": 98725,
+  "out": 98,
+  "ms": 42496,
   "tries": 1
  },
  "b057552c5162bf": {
   "q": "Rank employers by jobs cut",
-  "raw": "The top employers by total job cuts from January 2025 to December 2026 are ANZ with 3,500, NAB with 3,070, and Westpac with 1,974 [1]. Other significant cutters include MA Services Group with 1,700, Tomago Aluminium with 1,500, and David Jones with 1,500 [1].",
+  "raw": "The top employers by total job cuts from January 2025 to December 2026 are ANZ with 3,500, NAB with 3,070, and Westpac with 1,974 [1]. Other major cutters include MA Services Group (1,700), Tomago Aluminium (1,500), David Jones (1,500), Qantas (1,350), Commonwealth Bank (1,178), BHP (1,150), Rio Tinto (1,080), Canva (1,000), Suncorp (1,000), NSW Government (950), Mosaic Brands (900), and Telstra (859) [1].",
   "in": 1663,
-  "out": 96,
-  "ms": 156246,
+  "out": 172,
+  "ms": 100057,
   "tries": 1
  },
  "0b672afe9de904": {
@@ -137,18 +137,18 @@
  },
  "238f6e9656747e": {
   "q": "Is the fashion chain Cue closing?",
-  "raw": "Yes, the fashion chain Cue is closing, with reports stating that 350 jobs will be lost [1]. This closure is part of a broader trend of store closures linked to job cuts reported between January 2025 and December 2026 [2].",
+  "raw": "Yes, the fashion chain Cue is closing, with reports stating that 350 jobs are to go [1]. This closure is part of a broader trend of store closures linked to business shutdowns between January 2025 and December 2026 [2].",
   "in": 592,
   "out": 58,
-  "ms": 83271,
+  "ms": 35454,
   "tries": 1
  },
  "9c708ff006c659": {
   "q": "What happened to the Nike shops in Sydney?",
-  "raw": "Seven Nike-branded stores in Sydney closed after the franchisee that ran them collapsed, resulting in more than 100 staff losing their jobs [2]. This event occurred in September 2025 and involved the termination of over 100 positions [2].",
+  "raw": "Seven Nike-branded stores in Sydney closed after the franchisee that ran them collapsed, resulting in more than 100 staff losing their jobs [2]. This event occurred in September 2025 and involved the termination of over 100 jobs [2].",
   "in": 1028,
   "out": 57,
-  "ms": 86236,
+  "ms": 45574,
   "tries": 1
  },
  "a3968518984a9f": {
@@ -175,6 +175,14 @@
   "ms": 49169,
   "tries": 1
  },
+ "24c9845233fe60": {
+  "q": "Which retailers collapsed into administration?",
+  "raw": "David Jones entered administration in November 2026, and the Nike store franchisee collapsed in September 2025 [5][3]. Other employers linked to insolvency include Mosaic Brands, Jeanswest, Barbeques Galore, General Pants Co, Tahmoor Coal, and MA Services Group [2].",
+  "in": 1300,
+  "out": 68,
+  "ms": 111201,
+  "tries": 1
+ },
  "335c77a545e6c4": {
   "q": "What did unions say about bank restructures?",
   "raw": "The unions described bank restructures as \"horrendous\" and \"totally unacceptable\" while calling for better support for displaced workers [2][4]. They also criticized the pay deals associated with the cuts as \"negligible\" [3].",
@@ -197,6 +205,22 @@
   "in": 936,
   "out": 64,
   "ms": 64199,
+  "tries": 1
+ },
+ "6f1697ad0265cc": {
+  "q": "Is mining employment growing?",
+  "raw": "Mining employment is growing, with filled jobs in the sector up 3.1% over the year to the September quarter 2026 [1]. This growth places mining fourth among industries with the highest increase in filled jobs during that period [2].",
+  "in": 1225,
+  "out": 53,
+  "ms": 100838,
+  "tries": 1
+ },
+ "93fe15fd332cd7": {
+  "q": "What were the largest cuts in 2025?",
+  "raw": "The largest single job cut announcement in 2025 was ANZ with 3,500 positions in August 2025 [1]. Other major cuts included MA Services Group with 1,700 jobs in December 2025 and Westpac with 1,500 jobs in May 2025 [1].",
+  "in": 988,
+  "out": 77,
+  "ms": 90328,
   "tries": 1
  },
  "f87b41a64e5bc6": {
