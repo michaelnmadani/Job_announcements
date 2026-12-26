@@ -1588,6 +1588,18 @@
    "what": "Power lines at Bell Bay, Tasmania, home of the Liberty smelter",
    "when": "Bell Bay"
   },
+  "32e956bbb0": {
+   "id": "32e956bbb0",
+   "page": "https://commons.wikimedia.org/wiki/File:Alcoa_overland_conveyor_under_construction,_Western_Australia,_October_2020_03.jpg",
+   "by": "Calistemon",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "year": 2020,
+   "focus": "50% 60%",
+   "company": "Alcoa",
+   "file": "File:Alcoa overland conveyor under construction, Western Australia, October 2020 03.jpg",
+   "what": "An Alcoa conveyor being built in Western Australia"
+  },
   "e2d3f30e22": {
    "id": "e2d3f30e22",
    "page": "https://commons.wikimedia.org/wiki/File:Groote_eylandt.jpg",
@@ -1660,18 +1672,6 @@
    "company": "Australian Unity",
    "file": "File:Manchester Unity Building against grey skies, Melbourne.jpg",
    "what": "The Manchester Unity Building, Melbourne, built by a forerunner of Australian Unity"
-  },
-  "32e956bbb0": {
-   "id": "32e956bbb0",
-   "page": "https://commons.wikimedia.org/wiki/File:Alcoa_overland_conveyor_under_construction,_Western_Australia,_October_2020_03.jpg",
-   "by": "Calistemon",
-   "lic": "CC BY-SA 4.0",
-   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "year": 2020,
-   "focus": "50% 60%",
-   "company": "Alcoa",
-   "file": "File:Alcoa overland conveyor under construction, Western Australia, October 2020 03.jpg",
-   "what": "An Alcoa conveyor being built in Western Australia"
   }
  },
  "stories": {
