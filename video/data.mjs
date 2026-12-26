@@ -18,7 +18,7 @@ const row = ([i, s]) => ({ i, id: corpus.chunks[i].id, title: corpus.chunks[i].t
 const list = Array.isArray(arts) ? arts : Object.values(arts.articles || arts);
 const real = ann.events.flatMap(e => e.sources.map(s => ({ t: s.title, p: s.publisher, d: s.date }))).filter(s => s.t.length > 34 && s.t.length < 74 && !/\s(a|an|the|th|of|and|for|to|in)$/i.test(s.t));
 const show = 'Bunnings', ev = ann.events.find(e => e.company === show && e.month === '2026-11'), h = heads.items[ev.id], c = corpus.chunks.find(x => x.event === ev.id), ci = corpus.chunks.indexOf(c);
-const pix = read('site/data/pictures.json'), free = Object.values(pix.photos), pic = f => ({ src: `../site/data/pics/${f.id}-l.webp`, by: f.by, lic: f.lic.replace('-', '\u2011'), what: f.what, year: f.year, focus: f.focus, company: f.company });
+const pix = read('site/data/pictures.json'), free = Object.values(pix.photos), pic = f => ({ src: `../site/data/pics/${f.id}-l.webp`, by: f.by, lic: f.lic.replace('-', '\u2011').replaceAll(' ', '\u00a0'), what: f.what, year: f.year, focus: f.focus, company: f.company });
 const drawn = Object.keys(pix.scenes).find(c => c === 'Canva') || Object.keys(pix.scenes)[0];
 const kinds = {}; corpus.chunks.forEach(x => kinds[x.kind] = (kinds[x.kind] || 0) + 1);
 const terms = [...new Set((c.title + ' ' + c.text).toLowerCase().match(/[a-z]{4,}/g))].map(w => [w, words(w)[0]]).filter(([, s]) => s && index.df.has(s)).map(([w, s]) => [w, index.df.get(s)]);
