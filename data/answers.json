@@ -295,6 +295,14 @@
   "ms": 36764,
   "tries": 1
  },
+ "37c0e3542a6f53": {
+  "q": "How many people have a job in Australia?",
+  "raw": "Australia had 14,731,100 people employed in November 2026 [3]. There were also 16,264,300 filled jobs recorded in the September quarter 2026 [4].",
+  "in": 1108,
+  "out": 55,
+  "ms": 62593,
+  "tries": 1
+ },
  "86fe99a92ef62a": {
   "q": "What did David Jones announce?",
   "raw": "David Jones announced it would cut approximately 1,500 jobs in a survival fight [1]. Specific reports indicated that 1,689 roles were at risk with staff owed $11 million, and nearly 1,700 staff were handed redundancy notices [2].",
@@ -415,12 +423,28 @@
   "ms": 86759,
   "tries": 1
  },
+ "be5c7defc5bccb": {
+  "q": "What was announced in November 2025?",
+  "raw": "In November 2025, nine job cut announcements were made, totaling 860 reported positions across various industries [1]. The largest single cut was at CSIRO with 350 jobs, followed by Rio Tinto with 180 and Menulog with 120 [1]. Other companies including EnergyAustralia, Culture Amp, and Nine also announced reductions during this period [1].",
+  "in": 1254,
+  "out": 86,
+  "ms": 73386,
+  "tries": 1
+ },
  "a039d8e7aef61b": {
   "q": "What was announced in October 2025?",
   "raw": "In October 2025, 16 job cut announcements were made, with 6 of them specifying a total of 2,256 jobs [1]. Specific figures included 1,500 cuts at Tomago Aluminium, 300 at AGL, and 250 at Kenworth [1]. Other companies like Qantas and NAB reported closures or restructuring without providing specific job numbers [2][4].",
   "in": 965,
   "out": 93,
   "ms": 70045,
+  "tries": 1
+ },
+ "a81295013c1c65": {
+  "q": "What was announced in September 2025?",
+  "raw": "In September 2025, 15 job cut announcements were made, with 8 of them specifying a total of 2,175 jobs lost [1]. Major cuts included 750 at BHP, 400 at NAB, and 200 each at Alcoa, Bank of Queensland, and Westpac [1]. Several other companies, including Lion and Rio Tinto, announced restructuring or executive changes without reporting specific job figures [3][4].",
+  "in": 972,
+  "out": 103,
+  "ms": 60139,
   "tries": 1
  },
  "165bc084ff53df": {
@@ -495,6 +519,14 @@
   "ms": 25450,
   "tries": 1
  },
+ "55595ded705037": {
+  "q": "Which retailers have cut the most jobs?",
+  "raw": "David Jones has cut the most jobs with 1,500 positions, followed by Mosaic Brands with 900 and Jeanswest with 600 [1]. These figures are part of a total of 4,850 jobs cut across 11 announcements in the retail, hospitality, and gaming sectors from January 2025 to December 2026 [1].",
+  "in": 1026,
+  "out": 85,
+  "ms": 60504,
+  "tries": 1
+ },
  "d88a581a762949": {
   "q": "Which tech and media companies have cut the most jobs?",
   "raw": "Canva cut the most jobs with 1,000 positions, followed by Telstra with 859 and Southern Cross Media with 300 [1]. These figures cover announcements from January 2025 to December 2026 within the technology, telecommunications, and media sectors [1].",
@@ -517,6 +549,14 @@
   "in": 888,
   "out": 71,
   "ms": 33523,
+  "tries": 1
+ },
+ "56a69de0bc55d9": {
+  "q": "Which mining and energy companies have cut the most jobs?",
+  "raw": "According to the summary of announcements from January 2025 to December 2026, Tomago Aluminium cut the most jobs with 1,500, followed by BHP with 1,150 and Rio Tinto with 1,080 [1]. Specific recent reports also note BHP cutting about 300 jobs in October 2026 and Woodside cutting about 500 jobs in November 2026 [2][3].",
+  "in": 1012,
+  "out": 105,
+  "ms": 66390,
   "tries": 1
  },
  "6c4778e67bd0eb": {
