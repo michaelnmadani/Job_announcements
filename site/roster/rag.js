@@ -280,8 +280,8 @@ export function verify(answer, hits, names, question = '') {
       if (off.length && rx.test(question)) why.push(`the source does not link ${off.map(w => w[0]).join(' or ')} with ${land}`);
     }
     // 'Which retailers …?' wants retailers: a list that slips in a mine or a hospital is refused.
-    const kind = /^\s*(?:who|which|what)\b/i.test(question) && who.length > 1 && GROUP.find(([rx]) => question.search(rx) >= 0);
-    if (kind && names.field && !names.some(([alias]) => ` ${question.replace(/[^\w&' -]/g, ' ')} `.includes(` ${alias} `))) { const off = who.filter(([, c]) => names.field.has(c) && !kind[2](c, names.field.get(c))); if (off.length) why.push(`${off.map(w => w[0]).join(', ')} ${off.length > 1 ? 'are' : 'is'} not among the ${kind[1]}`); }
+    const kinds = /^\s*(?:who|which|what)\b/i.test(question) && who.length > 1 ? GROUP.filter(([rx]) => question.search(rx) >= 0) : [];
+    if (kinds.length && names.field && !names.some(([alias]) => ` ${question.replace(/[^\w&' -]/g, ' ')} `.includes(` ${alias} `))) { const off = who.filter(([, c]) => names.field.has(c) && !kinds.some(k => k[2](c, names.field.get(c)))); if (off.length) why.push(`${off.map(w => w[0]).join(', ')} ${off.length > 1 ? 'are' : 'is'} not among the ${kinds.map(k => k[1]).join(' or ')}`); }
     const cuts = [...figures(bare)].filter(n => n >= 5 && !(n >= 1990 && n <= 2040) && new RegExp(`(?<![\\d.,])${n.toLocaleString('en-AU').replace('.', '\\.')}\\s+(?:\\w+\\s+){0,3}?(?:jobs?|roles?|staff|positions?|workers|people|employees|layoffs|redundancies)\\b`).test(bare));
     if (who.length && cuts.length && !why.length) for (const n of cuts) {
       const near = src.some(c => (c.company && who.some(w => w[1] === c.company) && figures(c.text).has(n))

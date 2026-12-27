@@ -22,6 +22,7 @@ const shut = sum('Which retailers collapsed into administration?', corpus, names
 is(shut && shut.hits.every(h => by(h).industry === 'retail' && by(h).themes.includes('Insolvency')), 'every retailer listed is a retailer with a collapse on record');
 const mix = made('round-up', { title: 'Theme: Insolvency', text: 'Employers: David Jones, Jeanswest, Tahmoor Coal, Healthscope.' });
 is(!said('David Jones, Jeanswest, Tahmoor Coal and Healthscope collapsed [1].', [mix], 'Which retailers collapsed into administration?'), 'a mine is not a retailer');
+is(said('The Tasmanian Government and the University of Wollongong cut jobs [1].', [made('round-up', { text: 'Employers: Tasmanian Government, University of Wollongong.' })], 'Which universities and government agencies cut jobs?'), 'a question about two kinds of employer accepts both');
 is(sum('Which retailers owe workers money?', corpus, names) === null, 'a list is not given for a question with a condition the records cannot check');
 const rout = made('announcement', { company: 'Bankwest', title: 'Bankwest, April 2026', text: 'Bankwest, April 2026. The headlines give no job figure. Reports: "More jobs axed as Bankwest rout continues" (Nine).' });
 is(!said('Bankwest cut more jobs because of its financial struggles [1].', [rout], 'What was announced in April 2026?'), 'trouble that the source does not mention is refused');
