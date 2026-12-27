@@ -177,6 +177,36 @@
    }
   ]
  },
+ "ea398ade465b52": {
+  "q": "Which universities are cutting staff?",
+  "raw": "Several universities are cutting staff, including the University of Melbourne which announced cuts to about 179 jobs in November 2026 [3], and the University of Tasmania which flagged staff cuts in May 2025 [2]. The University of Technology Sydney also made announcements regarding job risks due to a $100m restructure in July 2025 [5], while the Australian National University reported ruthless cost-cutting in June 2026 without a specific job figure [4].",
+  "in": 808,
+  "out": 107,
+  "ms": 17044,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "i:public",
+    "sha": "59984ececd9c0296058d069992aaa454facf9ba2"
+   },
+   {
+    "id": "a:0759e1c3c9",
+    "sha": "e0eed25b80181d8c095bab3e77269dba8c981ae5"
+   },
+   {
+    "id": "a:082eb73ae4",
+    "sha": "baa25759be6979b5a575f1844527b6c8b52e87ce"
+   },
+   {
+    "id": "a:fdac4e59d8",
+    "sha": "88989583397b7dcb62c93249e1bafe4572b144b6"
+   },
+   {
+    "id": "a:7e9d59aa87",
+    "sha": "8bbe79d53f6c1d06a05f1f6c573100372334ba7c"
+   }
+  ]
+ },
  "0e283aec84daec": {
   "q": "Compare job cuts at Qantas and Telstra",
   "raw": "Qantas announced a total of 850 job cuts in November 2026, while Telstra reported a total of 1,300 job cuts across multiple announcements since January 2025 [1][2]. Both companies cited an AI-driven overhaul as the reason for their respective reductions [4][3].",
@@ -200,6 +230,36 @@
    {
     "id": "a:650651e0d1",
     "sha": "ce548ae8cc425295f2c47d901da7927a91180ed6"
+   }
+  ]
+ },
+ "e7fcb25f5e0212": {
+  "q": "Who is moving work to India?",
+  "raw": "NAB, Qantas, Telstra, ANZ, Bunnings, Bank of Queensland, Westpac, ALDI, Acenda, Woolworths, Visy, Officeworks, Deloitte, Bendigo Bank, News Corp, Coles, Commonwealth Bank, PwC, Newcastle Permanent, Crown Resorts, Fortescue, Origin Energy, and Coca-Cola Europacific Partners are moving work to India [1]. Specific reports mention Coles moving several hundred jobs in August 2026 [3], Officeworks moving support office work in November 2026 [2], and Visy moving work in December 2026 [4].",
+  "in": 1001,
+  "out": 142,
+  "ms": 35063,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "t:Offshoring & outsourcing",
+    "sha": "4feda2109d459dd9d587e2fc1462ca6afd7277be"
+   },
+   {
+    "id": "a:e2301a29a3",
+    "sha": "9c624cc7d873b003d81a2ee279edb1e30a91a957"
+   },
+   {
+    "id": "a:ea7d190896",
+    "sha": "bc5655a5fbcb0000a232739d2a43af71cb987b51"
+   },
+   {
+    "id": "a:b7a0992508",
+    "sha": "a9471a046c1d9c857022de5e0bb8695e071198d2"
+   },
+   {
+    "id": "a:d4cd436683",
+    "sha": "c5d4695b868b2a0fe426a4a00196fb673ebde101"
    }
   ]
  },
@@ -315,6 +375,36 @@
    }
   ]
  },
+ "d8168aa06a7319": {
+  "q": "Is the fashion chain Cue closing?",
+  "raw": "Yes, the fashion chain Cue is closing as its stores are set to shut down in December 2026 [2]. This collapse involves about 350 jobs in the retail, hospitality, and gaming industries [2].",
+  "in": 907,
+  "out": 48,
+  "ms": 7685,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "c:Cue",
+    "sha": "f4c42216604365fd149b74468c28aacbce176324"
+   },
+   {
+    "id": "a:c8089cd075",
+    "sha": "f198dd99110568160decd03c59bfdd423a84415f"
+   },
+   {
+    "id": "a:fbedfd6298",
+    "sha": "a9da3e4b1591eef62c77ac5346ae0b3e9142cc89"
+   },
+   {
+    "id": "a:20a231fbe1",
+    "sha": "073b1a46d6d6387af9ca27ac8727388bae914c2e"
+   },
+   {
+    "id": "t:Closure",
+    "sha": "8d9bffeff67fd554335c821ad394f5ad8926bf08"
+   }
+  ]
+ },
  "6818efd773532a": {
   "q": "What happened to the Nike shops in Sydney?",
   "raw": "Seven Nike-branded stores in Sydney closed after the franchisee that ran them collapsed, resulting in more than 100 staff losing their jobs [1]. This event occurred in September 2025 and affected the retail industry in NSW [1].",
@@ -367,6 +457,36 @@
    }
   ]
  },
+ "93ea45a8cfb6e5": {
+  "q": "Which miners have shed workers?",
+  "raw": "BHP, Mount Gibson Iron, Santos, AGL, Yancoal, EnergyAustralia, Tahmoor Coal, Alcoa, Rio Tinto, and Mineral Resources have all announced job cuts [1]. Specific figures reported include 1,150 cuts by BHP, 450 by Mount Gibson Iron, and 238 by Tahmoor Coal [1][3].",
+  "in": 997,
+  "out": 82,
+  "ms": 49009,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "i:resources",
+    "sha": "08652c8258120f162d6363dae053f379ff97a54a"
+   },
+   {
+    "id": "a:a6c15bf613",
+    "sha": "a323541b20a8f9af1bb66a60ae89b2e22014dd16"
+   },
+   {
+    "id": "a:a24e2787fc",
+    "sha": "9a3e0c40f6fc58bb934833e7d8277e899f4a24b2"
+   },
+   {
+    "id": "a:7255c731c2",
+    "sha": "b8730f47c465b17a9a00ceee9b952b3348d392a9"
+   },
+   {
+    "id": "a:36f770c346",
+    "sha": "d0fc7d8b6047264aaa45cf3b6fbf9badb6adf5bb"
+   }
+  ]
+ },
  "371c6be1c52521": {
   "q": "Tomago smelter future",
   "raw": "Tomago Aluminium announced that 1,500 jobs were at risk in October 2025 but have since been saved [1]. A $2.5 billion deal announced in August 2026 keeps the smelter open [1].",
@@ -378,6 +498,36 @@
    {
     "id": "a:a7d9048a5e",
     "sha": "1db3397f4b286e3e4462acd6a5ccc755a726bbd9"
+   }
+  ]
+ },
+ "fc5d379946f2b8": {
+  "q": "Which retailers collapsed into administration?",
+  "raw": "David Jones, Mosaic Brands, Jeanswest, Barbeques Galore, Cue, Tahmoor Coal, Liberty Bell Bay, Ferrari Formalwear, General Pants Co, OzCar, Dashdot, Raptis, TasFoods, Zone RV, Nike store franchisee, XL Express, and Healthscope collapsed into administration [3]. Specific instances include General Pants Co entering administration in November 2026 with 500 jobs at risk [2], and the Nike store franchisee collapsing in September 2025 affecting more than 100 staff [4].",
+  "in": 1220,
+  "out": 121,
+  "ms": 36512,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "i:retail",
+    "sha": "4995e0a7bfa97dc2f76d0aa16912984befd04964"
+   },
+   {
+    "id": "a:2ba9a0a2bf",
+    "sha": "055b75b0d5f19917e64cfdb4e24f6e43001e770f"
+   },
+   {
+    "id": "t:Insolvency",
+    "sha": "2abaf54691bbfd2a5416dddd309466e5edbb0d24"
+   },
+   {
+    "id": "a:6d4ff14fc2",
+    "sha": "4556af8c26aeee303102ca1dba014a253b05bf2f"
+   },
+   {
+    "id": "a:37e062b74e",
+    "sha": "f6222be55dd410d2d0f00d618d67e9712a506c3c"
    }
   ]
  },
@@ -498,6 +648,298 @@
    {
     "id": "s:vacancies",
     "sha": "5a4f8769d5981141d4362352e55b607a85515f86"
+   }
+  ]
+ },
+ "79c2b03c84415e": {
+  "q": "Is the fashion chain Cue closing?",
+  "raw": "Yes, the fashion chain Cue is closing with about 350 jobs to go as all stores shut down in January 2027 [2]. This collapse was reported in December 2026 following the company's entry into administration in September 2026 [4].",
+  "in": 914,
+  "out": 61,
+  "ms": 25848,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "c:Cue",
+    "sha": "f4c42216604365fd149b74468c28aacbce176324"
+   },
+   {
+    "id": "a:c8089cd075",
+    "sha": "3624c2aa745657a045827cfebe29c228d16d0f9b"
+   },
+   {
+    "id": "a:fbedfd6298",
+    "sha": "a9da3e4b1591eef62c77ac5346ae0b3e9142cc89"
+   },
+   {
+    "id": "a:20a231fbe1",
+    "sha": "073b1a46d6d6387af9ca27ac8727388bae914c2e"
+   },
+   {
+    "id": "t:Closure",
+    "sha": "8d9bffeff67fd554335c821ad394f5ad8926bf08"
+   }
+  ]
+ },
+ "a14978d478fd46": {
+  "q": "What were the largest cuts in 2025?",
+  "raw": "The largest single job cut announcement in 2025 was ANZ with 3,500 positions in September 2025 [1]. Other major cuts included MA Services Group with 1,700 jobs in December 2025 and Westpac with 1,500 jobs in May 2025 [1].",
+  "in": 1180,
+  "out": 77,
+  "ms": 69247,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "y:2025",
+    "sha": "927b8f65501bbdbd8e5fe3bcfa219a0da733de19"
+   },
+   {
+    "id": "m:2025-06",
+    "sha": "b9cfd2f0d18e084d2a97c91b252f94ce7b772d8c"
+   },
+   {
+    "id": "m:2025-04",
+    "sha": "5a0042fa4420dc96da74d0d0eb4563ace2db4614"
+   },
+   {
+    "id": "m:2025-02",
+    "sha": "22351820e4be9fd8f0b235eec80fe08dca317165"
+   },
+   {
+    "id": "m:2025-05",
+    "sha": "3cdf219696bd64bb9b81f90014383f1cd9e1e12d"
+   }
+  ]
+ },
+ "c55160669561fb": {
+  "q": "Which month this year was worst for job cuts?",
+  "raw": "November 2026 was the worst month for job cuts with 3,930 positions lost [1]. This figure was followed closely by October 2026, which saw 3,830 cuts [1].",
+  "in": 1301,
+  "out": 51,
+  "ms": 25611,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "y:2026",
+    "sha": "c52225e0b8e9032e7ae8d2171b893dd73c47fb22"
+   },
+   {
+    "id": "a:4db116388d",
+    "sha": "074aaef8db214dab4fe912dc702f44b366491bf4"
+   },
+   {
+    "id": "a:b55e2d0cc9:8",
+    "sha": "d951054f208233c31d27546c85a3dff196d8c033"
+   },
+   {
+    "id": "a:f18b526d7b",
+    "sha": "f88145f43b1ac66408adba728b2f32e878667029"
+   },
+   {
+    "id": "m:2026-01",
+    "sha": "de6d93164d95ec1e838c10c119840830cc175f06"
+   }
+  ]
+ },
+ "2d77b743506ef3": {
+  "q": "Barbeques Galore",
+  "raw": "Barbeques Galore announced approximately 500 job cuts in June 2026 after a rescue deal failed [2]. Earlier reports from February 2026 noted jobs were at risk but no specific figure was confirmed at that time [3].",
+  "in": 680,
+  "out": 55,
+  "ms": 16600,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Barbeques Galore",
+    "sha": "d3c1cae3e4c1ddefa061d903b91d42ff2e68c01b"
+   },
+   {
+    "id": "a:e398d438d7",
+    "sha": "fbfdaf1dbd5b716aa0906382e3840477e10c19e3"
+   },
+   {
+    "id": "a:4f72fe0aa0",
+    "sha": "40c11bed5a34efdd477e8c9249157d9b8f18f8f4"
+   }
+  ]
+ },
+ "633f5b5e8ce227": {
+  "q": "Did Canva lay people off because of AI?",
+  "raw": "No figure was reported for Australian job cuts, and the employer stated that AI is not the reason for the layoffs [4][5].",
+  "in": 930,
+  "out": 28,
+  "ms": 15948,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Canva",
+    "sha": "f782b57cf1911cdec4b58480861629e51bcabbba"
+   },
+   {
+    "id": "a:c9e30e60a5",
+    "sha": "d789ab6ecf1ae7a6d6917b4ccb593171bc1eba07"
+   },
+   {
+    "id": "a:d344720c8b",
+    "sha": "7deba5d962f471db4dd9ee4671d9dc4729b936dc"
+   },
+   {
+    "id": "a:ea0d0e04f3:3",
+    "sha": "5c7d0172cca230b921973cc95aab619a1340a40d"
+   },
+   {
+    "id": "a:ea0d0e04f3:1",
+    "sha": "0a138ea0c709a3eaa9aecce9252ba19a4ae623dc"
+   }
+  ]
+ },
+ "c0cabdad0c0091": {
+  "q": "Telstra cuts and artificial intelligence",
+  "raw": "Telstra has not stated that artificial intelligence is the reason for its job cuts, even though headlines linking the cuts to AI have appeared in reports from May 2026 and February 2026 [2][3][4]. The company announced approximately 550 cuts in July 2025 and about 650 cuts in February 2026, with one report specifying that 209 of those roles were from an AI joint venture [2][4].",
+  "in": 1002,
+  "out": 104,
+  "ms": 17991,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "c:Telstra",
+    "sha": "f1178420839afcb57a29c9e4f01be0b38c1532d1"
+   },
+   {
+    "id": "a:09b0ebdde9",
+    "sha": "6651e2d2937702fa0a4302fc126e6f33beb0266b"
+   },
+   {
+    "id": "a:7291e01685",
+    "sha": "4a53e4d4570df20299e4ab61f7667f991b6b4a2f"
+   },
+   {
+    "id": "a:d58550dd5e",
+    "sha": "c635b51bc248d890e332a20a20a6a723d5f463ae"
+   },
+   {
+    "id": "a:d58550dd5e:1",
+    "sha": "78b3da6e586ba97492452e203e8062d3d3cd1340"
+   }
+  ]
+ },
+ "a090c356f7c798": {
+  "q": "airline pilots losing their jobs",
+  "raw": "Transport, construction, and logistics employers announced a total of 1,150 job cuts since January 2025, with Qantas accounting for 850 of those positions [4]. Specific reports indicate that Qantas cut 850 jobs in an AI overhaul in November 2026, while Tasman Cargo Airlines reported cutting 30 pilot jobs in December 2026 [5][2]. No specific job figures were reported for Virgin Australia's corporate staff cuts in May 2026 [3].",
+  "in": 974,
+  "out": 114,
+  "ms": 27419,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "a:669e9d5024",
+    "sha": "180e0e17ee116cf57969424bd86c8121bdcd26a8"
+   },
+   {
+    "id": "a:c039648ce8",
+    "sha": "fb921f1a16e0c55bf372ac13d6ef42f6667bbd21"
+   },
+   {
+    "id": "a:dec03b42ab",
+    "sha": "034408fd981befeb7c5640e675a0b4ad39e7afad"
+   },
+   {
+    "id": "i:transport",
+    "sha": "8bb640dcc7a0b2b9678c895c8cb0bd8bc7e48773"
+   },
+   {
+    "id": "a:650651e0d1",
+    "sha": "ce548ae8cc425295f2c47d901da7927a91180ed6"
+   }
+  ]
+ },
+ "787a82d37949e9": {
+  "q": "What is the FSU saying about Bendigo Bank?",
+  "raw": "The FSU stated that Bendigo Bank's new partnership would offshore critical roles that communities depend on [2]. Additionally, the FSU reported on job cuts affecting Customer Care and Operations staff and provided information on redundancy and retrenchment rights [3].",
+  "in": 1049,
+  "out": 51,
+  "ms": 21573,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Bendigo Bank",
+    "sha": "286d784766511d112a95ffc022322bbaf1df00fa"
+   },
+   {
+    "id": "a:c96066c70c",
+    "sha": "5054c62d73448ad16f832531e5ce03b8c92ae6be"
+   },
+   {
+    "id": "a:4413e511b3",
+    "sha": "dfd0a0b752dceb27dd488609ebefa166641bbed6"
+   },
+   {
+    "id": "a:9875e61ea1",
+    "sha": "dca87c719bff19461f70093c4110f3f8c61eb59f"
+   },
+   {
+    "id": "a:70b40992e8",
+    "sha": "e98e79bda63896d0745ddd05a58358649c5fb1ac"
+   }
+  ]
+ },
+ "bf86947d597856": {
+  "q": "government departments shedding public servants",
+  "raw": "The Tasmanian Government announced 1,700 job cuts, followed by the Victorian Public Service with 1,350 and the WA Government with 1,000 [1]. Other government entities like the NSW Government and CSIRO also reported reductions of 950 and 350 jobs respectively [1].",
+  "in": 929,
+  "out": 71,
+  "ms": 23448,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "i:public",
+    "sha": "59984ececd9c0296058d069992aaa454facf9ba2"
+   },
+   {
+    "id": "a:8260a240cf",
+    "sha": "02dd9a378979d6913dc9f3aa9d0c99069279d498"
+   },
+   {
+    "id": "a:c5896c2831",
+    "sha": "233a3eef427091fe5d37047c13d94437af893de1"
+   },
+   {
+    "id": "a:76552e2b80",
+    "sha": "7b534e4d5f4d124a246b1f3f64a099336c5e96f5"
+   },
+   {
+    "id": "a:0e75f031d3",
+    "sha": "c1f767f276fe8f094b85466f52f37d535f9a5205"
+   }
+  ]
+ },
+ "593db80e67a1c2": {
+  "q": "Are layoffs linked to mergers?",
+  "raw": "Yes, 184 jobs were cut in six announcements linked to mergers or takeovers since January 2025, with the largest being 134 roles at the University of Technology Sydney [1]. Specific examples include Southern Cross Media cutting up to 300 jobs after the Seven West merger in June 2026 [5] and Acenda facing cuts as workers demanded answers on a merger restructure in March 2026 [2].",
+  "in": 1047,
+  "out": 99,
+  "ms": 30879,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "t:Merger & acquisition",
+    "sha": "17728142bf4c58c93f70e1e5de46eccba85224ff"
+   },
+   {
+    "id": "a:a03f60c5f7",
+    "sha": "1e50d419d7fcde09cdee708ec12b2a2d2668f7e5"
+   },
+   {
+    "id": "a:ea0d0e04f3:3",
+    "sha": "5c7d0172cca230b921973cc95aab619a1340a40d"
+   },
+   {
+    "id": "a:b55e2d0cc9:10",
+    "sha": "89ad84cc7fbea445660b0986a224b775462612f1"
+   },
+   {
+    "id": "a:2d8e884549",
+    "sha": "0579bdc8954c87652bd858e432435d697b828371"
    }
   ]
  }
