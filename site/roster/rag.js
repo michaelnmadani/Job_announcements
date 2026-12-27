@@ -302,6 +302,9 @@ export function verify(answer, hits, names, question = '') {
       const seq = [...order[1].matchAll(/(?<![\d.,])\d[\d,]*(?:\.\d+)?/g)].map(m => m[0].replace(/,$/, '')).filter(x => !/^(?:19|20)\d\d$/.test(x)).map(x => parseFloat(x.replace(/,/g, '')));
       if (seq.some((n, i) => i && n > seq[i - 1])) why.push('the figures after "followed by" are not in order');
     }
+    // Trouble or wrongdoing is never the paper's own guess: the source has to use the word.
+    const claim = [...bare.matchAll(/\b(struggl|troubl|distress|insolven|bankrupt|scandal|fraud|illegal|unlawful|misconduct|corrupt|sham\b|crisis|loss-making|mismanag|negligen|breach)\w*/gi)].filter(m => !low.replace(flat(question), ' ').includes(m[1].toLowerCase()));
+    if (claim.length) why.push(`"${claim.map(m => m[0].toLowerCase()).join('", "')}" is not in the source`);
     const share = bare.match(/\b(?:primarily|mainly|mostly|largely|chiefly|predominantly|majority|nearly all|almost all|half)\b/i);
     if (share && !low.includes(share[0].toLowerCase())) why.push(`"${share[0].toLowerCase()}" is not in the source`);
     // A number the reports call at risk, denied, dropped or unconfirmed has to be printed that way.
