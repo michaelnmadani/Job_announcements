@@ -942,5 +942,151 @@
     "sha": "0579bdc8954c87652bd858e432435d697b828371"
    }
   ]
+ },
+ "bad4051a2fc32b": {
+  "q": "Which employers cut jobs in November 2026?",
+  "raw": "In November 2026, 22 employers announced job cuts, with the largest being David Jones (1,749 jobs), Qantas (850 jobs), and Bunnings (350 jobs) [1]. Other companies reported cuts or job risks included Komatsu, KPMG, Peter Warren Automotive, General Pants Co, Canva, Woodside, Officeworks, Deakin University, Mirvac, Bendigo Bank, Capgemini, Lendlease, Nine, Tarac, Deloitte, and Suncorp [1]. No specific job figures were reported for Nine, Lendlease, or several other organizations in the available records [4][5].",
+  "in": 1094,
+  "out": 147,
+  "ms": 40952,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "m:2026-11",
+    "sha": "dc57e64c11cfd8377aecd86bfac0bb7e7d1feff0"
+   },
+   {
+    "id": "a:5cb6c3802e",
+    "sha": "9d6ae469c30f8b6ca886b6b17c7cbfb1fb6af05c"
+   },
+   {
+    "id": "a:5cb6c3802e:1",
+    "sha": "8c2f67779e9d9a25d3816686920bb75091623afe"
+   },
+   {
+    "id": "a:2f244fb690",
+    "sha": "84bfeeea6654f273f693c3bd1ea41e74d4280ae8"
+   },
+   {
+    "id": "a:88144a9a0a",
+    "sha": "c516e22e066c0a826801028de9175173e2bcedc4"
+   }
+  ]
+ },
+ "939ba540af345f": {
+  "q": "What did David Jones announce?",
+  "raw": "David Jones announced cuts of about 1,749 jobs in November 2026, which included 1,689 store staff and 60 head office roles [2]. The company also reported two store closures in December 2025 in NSW, though no specific job figure was given for that announcement [4].",
+  "in": 855,
+  "out": 72,
+  "ms": 24748,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:David Jones",
+    "sha": "66dcc2ef8004547e97f1dfcbd94440126e00d74c"
+   },
+   {
+    "id": "a:0ccb4d06ac:7",
+    "sha": "6d3c8db9154467eccf498aa40fa13fba72d4e1d6"
+   },
+   {
+    "id": "a:0ccb4d06ac:3",
+    "sha": "e64dc60de4f7c5ba65a2fa35182e38b3dd0ebe1e"
+   },
+   {
+    "id": "a:1699a2704b",
+    "sha": "1928c1dcd3f2385a21f3bdc95abba17ae4bd6a1f"
+   }
+  ]
+ },
+ "11624324fee6c9": {
+  "q": "newsroom job losses at Nine",
+  "raw": "Nine announced a total of 100 job cuts across its technology, telecommunications, and media industry since January 2025, with specific rounds reported in November 2025, April 2026, and July 2026 [1]. These cuts were driven by restructuring efforts to merge TV silos, streamline news operations, and address AI disruption affecting metro mastheads [2][3][4]. A further round of cuts was flagged in November 2026, though no specific figure was reported for that announcement [5].",
+  "in": 1180,
+  "out": 117,
+  "ms": 36892,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Nine",
+    "sha": "2a7ebc5ba33f30454ca94338d6fa1b05611c1d24"
+   },
+   {
+    "id": "a:ccec65e84f",
+    "sha": "e1a3f7b756e496b381bf8939a99abe27a3037cbe"
+   },
+   {
+    "id": "a:0114fc5444",
+    "sha": "098f4b198a9874e114b1b66a607e2cd5c37065a8"
+   },
+   {
+    "id": "a:53d1246353",
+    "sha": "381b13ee83f1997ed038a35247ae3c5a78f825cb"
+   },
+   {
+    "id": "a:2f244fb690",
+    "sha": "84bfeeea6654f273f693c3bd1ea41e74d4280ae8"
+   }
+  ]
+ },
+ "1a44d81a0da836": {
+  "q": "What were the largest cuts in 2026?",
+  "raw": "The largest single job cut announcement in 2026 was NAB with 2,500 jobs in October [1]. Other major cuts included David Jones with 1,749 jobs in November and the Tasmanian Government with 1,700 jobs in May [1].",
+  "in": 1311,
+  "out": 64,
+  "ms": 28355,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "y:2026",
+    "sha": "c52225e0b8e9032e7ae8d2171b893dd73c47fb22"
+   },
+   {
+    "id": "m:2026-01",
+    "sha": "de6d93164d95ec1e838c10c119840830cc175f06"
+   },
+   {
+    "id": "m:2026-02",
+    "sha": "19332d8f723bb5a07a99cebfd0b72a07b9dd1200"
+   },
+   {
+    "id": "m:2026-12",
+    "sha": "4d855944d21d8a062b82dcf00c274752b94ecc96"
+   },
+   {
+    "id": "m:2026-09",
+    "sha": "e3ad10c3c402ce2ac7b81fe70ea01a0207528597"
+   }
+  ]
+ },
+ "8a930cb4af2b37": {
+  "q": "What was announced in December 2026?",
+  "raw": "In December 2026, 17 job cut announcements were made, totaling 1,350 reported positions with the largest being 1,000 at the WA Government and 350 at Cue [1]. Other companies including Fortescue, AMP, NBN Co, Visy, Foxtel, Salesforce, Woolworths, Acenda, Bunnings, Accenture, Ferrari Formalwear, University of Wollongong, Tasman Cargo Airlines, and ALDI were also reported to have cuts without specific figures [1].",
+  "in": 721,
+  "out": 118,
+  "ms": 29669,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "m:2026-12",
+    "sha": "4d855944d21d8a062b82dcf00c274752b94ecc96"
+   },
+   {
+    "id": "a:067e1f397f",
+    "sha": "23e3d7186220a10986c448a01d2508c3bf308b8e"
+   },
+   {
+    "id": "a:9859f4b451",
+    "sha": "c2374bd2ccecd3fada7f683bac48079d1d9ae3fa"
+   },
+   {
+    "id": "a:18e81e8eeb",
+    "sha": "8243925d5cb19fb11b1c9ac2c71d6bcd694ccbba"
+   },
+   {
+    "id": "a:a50f8c5fd5",
+    "sha": "eb8cd7aa522b3a59f63e733f059dfc71569ba4c9"
+   }
+  ]
  }
 }
