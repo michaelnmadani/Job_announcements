@@ -30,5 +30,237 @@
   "out": 58,
   "ms": 52787,
   "tries": 1
+ },
+ "b4e1e076f79ddb": {
+  "q": "Which bank has cut the most jobs?",
+  "raw": "ANZ has cut the most jobs with 3,900 positions announced since January 2025 [1]. Bendigo Bank also reported cuts of about 145 jobs in September 2025 and up to 140 jobs in September 2026 [3][2].",
+  "in": 950,
+  "out": 67,
+  "ms": 33371,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "i:finance",
+    "sha": "ab61b8cca91bb34de0cf8a265f6d9588a5332a12"
+   },
+   {
+    "id": "a:4413e511b3",
+    "sha": "dfd0a0b752dceb27dd488609ebefa166641bbed6"
+   },
+   {
+    "id": "a:9875e61ea1",
+    "sha": "dca87c719bff19461f70093c4110f3f8c61eb59f"
+   },
+   {
+    "id": "a:70b40992e8",
+    "sha": "e98e79bda63896d0745ddd05a58358649c5fb1ac"
+   },
+   {
+    "id": "a:909cacbb44",
+    "sha": "1a6e260bc03cabd44f028d025eda8574dcf384dc"
+   }
+  ]
+ },
+ "99242fcb082044": {
+  "q": "What is happening at Westpac?",
+  "raw": "Westpac has announced a total of 2,274 job cuts across various months since January 2025 [1]. The largest single round involved about 1,500 jobs in May 2025, while other cuts included about 200 jobs in September 2025 and about 250 jobs in October 2026 [1]. Some announcements, such as the one in March 2026, did not report a specific job figure [4].",
+  "in": 1152,
+  "out": 109,
+  "ms": 43657,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Westpac",
+    "sha": "e94a366bc038073d3d152f2c84def8111168221a"
+   },
+   {
+    "id": "a:ea8dbb1465",
+    "sha": "3ed3b89b97c8183461a23fd912b3a9ea645d7ed7"
+   },
+   {
+    "id": "a:ea8dbb1465:1",
+    "sha": "0ad830413f95cafa0b1b4606ffc8517b72ff6d7f"
+   },
+   {
+    "id": "a:80bbff7a7b",
+    "sha": "472e5482c94ff31e807bfd173d946ce5391544f7"
+   },
+   {
+    "id": "a:98bdde035d",
+    "sha": "848a2dbd705753a9ba947c3ce8ad6226336c68c1"
+   }
+  ]
+ },
+ "606a6dc97e95b5": {
+  "q": "Why is Bunnings letting tech people go?",
+  "raw": "Bunnings is cutting approximately 350 tech jobs as part of an offshoring strategy to move technology roles to India and the Philippines [2]. This decision is driven by an AI-driven push to outsource work to teams at TCS in those locations [2].",
+  "in": 760,
+  "out": 57,
+  "ms": 26884,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Bunnings",
+    "sha": "3b6ae9e4107caa29c54b8f8a509cad171d7f5fe4"
+   },
+   {
+    "id": "a:5cb6c3802e",
+    "sha": "9d6ae469c30f8b6ca886b6b17c7cbfb1fb6af05c"
+   },
+   {
+    "id": "a:2e1e3a39a5",
+    "sha": "86eabaf68ecfe0ceedad7e05915ca366056ee6bc"
+   },
+   {
+    "id": "a:5cb6c3802e:1",
+    "sha": "8c2f67779e9d9a25d3816686920bb75091623afe"
+   }
+  ]
+ },
+ "26cc0da86ee6af": {
+  "q": "Which cuts have been blamed on artificial intelligence?",
+  "raw": "Between January 2025 and the present, 29 announcements linked to AI and automation account for a total of 3,016 jobs, with the largest single cut being 850 positions at Qantas in November 2026 [1]. While WiseTech Global cited AI as the reason for cutting 2,000 jobs worldwide in February 2026, the Australian share of these cuts was not reported [2]. Other major cuts, such as those at NAB and Telstra, were initially linked to AI in headlines but were later clarified by the employers as not being caused by it [3][5].",
+  "in": 1464,
+  "out": 136,
+  "ms": 56064,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "t:AI & automation",
+    "sha": "71772a9121540a2c33c7d41e15176e45686ce3f0"
+   },
+   {
+    "id": "a:0004d43fd8:1",
+    "sha": "675f51c7a0f04a8f1f4395055ebde30176fdb6e9"
+   },
+   {
+    "id": "a:b55e2d0cc9:8",
+    "sha": "d951054f208233c31d27546c85a3dff196d8c033"
+   },
+   {
+    "id": "a:5ea06e81a5",
+    "sha": "f02c2b1435da63726c3a6049728f079ffff81c80"
+   },
+   {
+    "id": "a:09b0ebdde9",
+    "sha": "6651e2d2937702fa0a4302fc126e6f33beb0266b"
+   }
+  ]
+ },
+ "700288c7c05245": {
+  "q": "What was announced in June 2026?",
+  "raw": "In June 2026, there were 17 job cut announcements totaling 2,204 jobs across various industries [1]. Specific reports included Barbeques Galore cutting 500 jobs, Southern Cross Media (Seven) reducing 300 positions, and WIN Network eliminating about 16 roles [1][2]. Some companies like Woolworths and Lion reported cuts without providing exact figures [1][5].",
+  "in": 998,
+  "out": 92,
+  "ms": 15392,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "m:2026-06",
+    "sha": "54347a0035eb48e111ea3dcc621d49dfd9ee4057"
+   },
+   {
+    "id": "a:f99a06521a",
+    "sha": "a7896108ec2bb202740b971e7aac8300b25df1b4"
+   },
+   {
+    "id": "a:2d8e884549:1",
+    "sha": "852d1d827e87d61637babdfbc2ec09231ef68ac7"
+   },
+   {
+    "id": "a:d60acad152",
+    "sha": "c2028bf5106c01848ea2a99f0fd6b8195fb3df94"
+   },
+   {
+    "id": "a:4864b332ca",
+    "sha": "b1b876da0b06dec9e7a9807ff0f932fd7b6f539f"
+   }
+  ]
+ },
+ "ea398ade465b52": {
+  "q": "Which universities are cutting staff?",
+  "raw": "The University of Melbourne is cutting about 179 jobs [3], while the University of Technology Sydney has made six announcements regarding cuts [1]. The University of Tasmania is also cutting staff due to declining enrolments, though no specific job figure was reported [2].",
+  "in": 808,
+  "out": 55,
+  "ms": 28904,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "i:public",
+    "sha": "59984ececd9c0296058d069992aaa454facf9ba2"
+   },
+   {
+    "id": "a:0759e1c3c9",
+    "sha": "e0eed25b80181d8c095bab3e77269dba8c981ae5"
+   },
+   {
+    "id": "a:082eb73ae4",
+    "sha": "baa25759be6979b5a575f1844527b6c8b52e87ce"
+   },
+   {
+    "id": "a:fdac4e59d8",
+    "sha": "88989583397b7dcb62c93249e1bafe4572b144b6"
+   },
+   {
+    "id": "a:7e9d59aa87",
+    "sha": "8bbe79d53f6c1d06a05f1f6c573100372334ba7c"
+   }
+  ]
+ },
+ "0e283aec84daec": {
+  "q": "Compare job cuts at Qantas and Telstra",
+  "raw": "Qantas announced about 850 job cuts in November 2026, while Telstra reported about 1,300 cuts across multiple announcements since January 2025 [1][2][4]. Both companies cited AI-driven overhauls and outsourcing deals as reasons for the reductions [4][3].",
+  "in": 952,
+  "out": 69,
+  "ms": 34562,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Qantas",
+    "sha": "adf16817d4ad01e8956159469b597de1c33abcb1"
+   },
+   {
+    "id": "c:Telstra",
+    "sha": "f1178420839afcb57a29c9e4f01be0b38c1532d1"
+   },
+   {
+    "id": "a:09b0ebdde9",
+    "sha": "6651e2d2937702fa0a4302fc126e6f33beb0266b"
+   },
+   {
+    "id": "a:650651e0d1",
+    "sha": "ce548ae8cc425295f2c47d901da7927a91180ed6"
+   }
+  ]
+ },
+ "e7fcb25f5e0212": {
+  "q": "Who is moving work to India?",
+  "raw": "NAB, Qantas, Telstra, ANZ, Bunnings, Bank of Queensland, Westpac, ALDI, Acenda, Woolworths, Visy, Officeworks, Deloitte, Bendigo Bank, News Corp, Coles, Commonwealth Bank, PwC, Newcastle Permanent, Crown Resorts, Fortescue, Origin Energy, and Coca-Cola Europacific Partners are moving work to India [1]. Specific reports mention Coles moving several hundred jobs in August 2026 [3], Officeworks moving support office work in November 2026 [2], and Visy moving work in December 2026 [4].",
+  "in": 1001,
+  "out": 142,
+  "ms": 48054,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "t:Offshoring & outsourcing",
+    "sha": "4feda2109d459dd9d587e2fc1462ca6afd7277be"
+   },
+   {
+    "id": "a:e2301a29a3",
+    "sha": "9c624cc7d873b003d81a2ee279edb1e30a91a957"
+   },
+   {
+    "id": "a:ea7d190896",
+    "sha": "bc5655a5fbcb0000a232739d2a43af71cb987b51"
+   },
+   {
+    "id": "a:b7a0992508",
+    "sha": "a9471a046c1d9c857022de5e0bb8695e071198d2"
+   },
+   {
+    "id": "a:d4cd436683",
+    "sha": "c5d4695b868b2a0fe426a4a00196fb673ebde101"
+   }
+  ]
  }
 }
