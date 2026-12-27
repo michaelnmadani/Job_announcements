@@ -1688,5 +1688,455 @@
     "sha": "0a9c6a99f7d1adc294fe950559f311508ba147a5"
    }
   ]
+ },
+ "bae496831f9ba7": {
+  "q": "Which tech and media companies have cut the most jobs?",
+  "raw": "According to the available data, Telstra has cut the most jobs in the technology, telecommunications, and media sector with 1,300 positions announced since January 2025 [1]. Other major cutters in this industry include Southern Cross Media (Seven) with 300 jobs and Optus and Envato, each with 200 jobs [1]. No specific Australian job figures were reported for Microsoft's global cuts of 4,800 jobs in July 2026 [5].",
+  "in": 824,
+  "out": 109,
+  "ms": 60825,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "i:tech",
+    "sha": "351565746fa3a3b160b3fff460eacccbf382f2ed"
+   },
+   {
+    "id": "a:48f02c5f9a",
+    "sha": "cb6248ef0ed14bdf3dfbda4cb837afce7c397260"
+   },
+   {
+    "id": "c:oOh!media",
+    "sha": "a06429d81d66f3176995eba68346e7a8d6a465dd"
+   },
+   {
+    "id": "a:3611d0d0f5",
+    "sha": "b0eb6ca4c64b3a7f5b58b5854c66a4a214f97f02"
+   },
+   {
+    "id": "a:d36e7a934a",
+    "sha": "e97219fa22be754f2d9b5c32c08fd5b5bf7c323b"
+   }
+  ]
+ },
+ "e2b4b2f0f6617f": {
+  "q": "Which banks and finance firms have cut the most jobs?",
+  "raw": "ANZ has cut the most jobs with 3,900, followed by NAB with 3,070 and Westpac with 2,274 [1]. Bendigo Bank is also reported to be cutting up to 140 jobs in September 2026 [2].",
+  "in": 900,
+  "out": 66,
+  "ms": 22409,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "i:finance",
+    "sha": "ab61b8cca91bb34de0cf8a265f6d9588a5332a12"
+   },
+   {
+    "id": "a:4413e511b3",
+    "sha": "dfd0a0b752dceb27dd488609ebefa166641bbed6"
+   },
+   {
+    "id": "a:fd39193a0d",
+    "sha": "bf461a740e60d963501eaf5b87c02d471e682499"
+   },
+   {
+    "id": "a:909cacbb44",
+    "sha": "1a6e260bc03cabd44f028d025eda8574dcf384dc"
+   },
+   {
+    "id": "a:70b40992e8",
+    "sha": "e98e79bda63896d0745ddd05a58358649c5fb1ac"
+   }
+  ]
+ },
+ "8634726bdbc916": {
+  "q": "Which mining and energy companies have cut the most jobs?",
+  "raw": "BHP has cut the most jobs with 1,150 positions announced since January 2025, followed by Mount Gibson Iron with 450 and Santos with 400 [1]. Other significant cutters include AGL and Yancoal, each with 300 jobs, and EnergyAustralia with 250 [1].",
+  "in": 934,
+  "out": 76,
+  "ms": 23749,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "i:resources",
+    "sha": "08652c8258120f162d6363dae053f379ff97a54a"
+   },
+   {
+    "id": "a:36f770c346",
+    "sha": "d0fc7d8b6047264aaa45cf3b6fbf9badb6adf5bb"
+   },
+   {
+    "id": "a:a6c15bf613",
+    "sha": "a323541b20a8f9af1bb66a60ae89b2e22014dd16"
+   },
+   {
+    "id": "a:36f770c346:1",
+    "sha": "8cc33835968e5ceab30b5f04b3ed88ecb9f7361c"
+   },
+   {
+    "id": "a:820f5dbbab",
+    "sha": "d5e20029fc6190fd002e2adff1b6dce88d25e246"
+   }
+  ]
+ },
+ "4cda3f1f43a7d3": {
+  "q": "Which transport and construction companies have cut the most jobs?",
+  "raw": "According to the aggregate data for transport, construction, and logistics since January 2025, Qantas cut the most jobs with 850, followed by XL Express with 200 and Downer with 100 [1]. Downer made the most individual announcements in this category with six separate reports [1].",
+  "in": 698,
+  "out": 70,
+  "ms": 11698,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "i:transport",
+    "sha": "8bb640dcc7a0b2b9678c895c8cb0bd8bc7e48773"
+   },
+   {
+    "id": "a:9c1528b177",
+    "sha": "2baa4807b0e19f38f45300e11acb993ed6505184"
+   },
+   {
+    "id": "a:8171a560bd",
+    "sha": "ef3b2afc04c4b974a6a08935c001ed53bae60641"
+   },
+   {
+    "id": "a:88144a9a0a",
+    "sha": "c516e22e066c0a826801028de9175173e2bcedc4"
+   },
+   {
+    "id": "a:b696ee1696",
+    "sha": "5fce51f79d317be0da2a04f639364509c1371567"
+   }
+  ]
+ },
+ "bc4b0f9e626735": {
+  "q": "Which health employers have cut the most jobs?",
+  "raw": "Annecto has cut the most jobs with 900 positions, followed by Montu with 50 jobs [1]. These figures come from announcements made in August 2025 and March 2026 respectively [3][2].",
+  "in": 718,
+  "out": 54,
+  "ms": 16769,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "i:health",
+    "sha": "951d0ac8c4fda6a29a9bfbe0d7e06c73ad12227c"
+   },
+   {
+    "id": "a:5fdf2238a9",
+    "sha": "3d8d11bfefdaa882decc7743a59032f74ab4bd72"
+   },
+   {
+    "id": "a:4d3556aa8a",
+    "sha": "7e1b3d8276cbb624b5d27e285e3cdad0ec216534"
+   },
+   {
+    "id": "s:Q",
+    "sha": "baa3b4d7dc0939fd0470941afbc53ab9ed1a55e5"
+   },
+   {
+    "id": "a:470cbe8012",
+    "sha": "46660f85aa5aa38bd1b356d2fa89ad27db4c84b8"
+   }
+  ]
+ },
+ "0750a9b1c5ffcf": {
+  "q": "Which employers are closing sites?",
+  "raw": "There are 41 announcements linked to the closure of stores, sites, or whole businesses since January 2025, totaling 9,005 jobs [1]. The largest closures include David Jones with 1,749 jobs in November 2026 and Mosaic Brands with 900 jobs in January 2025 [1]. Other employers closing sites include BHP, Jeanswest, Whyalla Steelworks, Barbeques Galore, and Mount Gibson Iron [1].",
+  "in": 1314,
+  "out": 108,
+  "ms": 18391,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "t:Closure",
+    "sha": "8d9bffeff67fd554335c821ad394f5ad8926bf08"
+   },
+   {
+    "id": "a:c7268e3ce8",
+    "sha": "f8c10d593c910ed1ff6ef30c1975e584b70bf715"
+   },
+   {
+    "id": "a:d1a48c6e4a",
+    "sha": "b39a3f7ff54b60428cfb8f2a2a1761d424f7bb08"
+   },
+   {
+    "id": "a:074cfd4bc7",
+    "sha": "a71cc1a61d27152cdec7f6c83d0962b7d2a3df40"
+   },
+   {
+    "id": "a:0ccb4d06ac:8",
+    "sha": "e05411a3c1fa2b960c04ef4af79dab65a8491c4a"
+   }
+  ]
+ },
+ "9aa804f873f5d9": {
+  "q": "Which employers collapsed into administration?",
+  "raw": "Between January 2025 and the reported dates, 20 announcements linked to insolvency were recorded, with the largest cuts involving David Jones [1]. Other employers that collapsed into administration include MA Services Group, Mosaic Brands, Jeanswest, Barbeques Galore, Cue, Tahmoor Coal, Liberty Bell Bay, Ferrari Formalwear, General Pants Co, OzCar, Dashdot, Raptis, TasFoods, Zone RV, Nike store franchisee, XL Express, and Healthscope [1]. Some of these, such as General Pants Co and TasFoods, had job figures described as \"at risk\" rather than confirmed cuts [2][4].",
+  "in": 1120,
+  "out": 140,
+  "ms": 31094,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "t:Insolvency",
+    "sha": "2abaf54691bbfd2a5416dddd309466e5edbb0d24"
+   },
+   {
+    "id": "a:2ba9a0a2bf",
+    "sha": "055b75b0d5f19917e64cfdb4e24f6e43001e770f"
+   },
+   {
+    "id": "a:b318ae5044",
+    "sha": "73285b00c820f3b77b955db6c91e54b31ffbe2a5"
+   },
+   {
+    "id": "a:87beb52164",
+    "sha": "a873f1866d1a40e6b5090c55805dd3f1255f8731"
+   },
+   {
+    "id": "a:37e062b74e",
+    "sha": "f6222be55dd410d2d0f00d618d67e9712a506c3c"
+   }
+  ]
+ },
+ "e4856b4e8b1854": {
+  "q": "Which job cuts are linked to offshoring?",
+  "raw": "Since January 2025, 36 announcements linked to offshoring and outsourcing have been recorded, with 15 of them specifying a total of 6,301 jobs [1]. The largest single cut in this category is NAB's 2,500 jobs announced in October 2026 [1]. Specific examples include Bunnings cutting 350 jobs in November 2026 and Deloitte cutting 170 jobs in October 2026 [4][2].",
+  "in": 1274,
+  "out": 114,
+  "ms": 35175,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "t:Offshoring & outsourcing",
+    "sha": "4feda2109d459dd9d587e2fc1462ca6afd7277be"
+   },
+   {
+    "id": "a:3909038390",
+    "sha": "52e38179f7e43d65c6b57eb0f74b0cf10cb48aec"
+   },
+   {
+    "id": "a:b55e2d0cc9:8",
+    "sha": "d951054f208233c31d27546c85a3dff196d8c033"
+   },
+   {
+    "id": "a:5cb6c3802e",
+    "sha": "9d6ae469c30f8b6ca886b6b17c7cbfb1fb6af05c"
+   },
+   {
+    "id": "t:Regional impact",
+    "sha": "5dd387f9a3f1c59d8592c3b3819bc209d91503b3"
+   }
+  ]
+ },
+ "69356abaa485d0": {
+  "q": "Which job cuts are linked to AI?",
+  "raw": "From January 2025, there are 29 announcements linked to AI or automation totaling 3,016 jobs, with the largest being Qantas cutting 850 jobs in November 2026 [1]. Specific companies identified in these reports include Bunnings, Kmart, WiseTech Global, Nine, Microsoft, Telstra, Atlassian, Meta, Bendigo Bank, Envato, Block, Culture Amp, Amazon, Accenture, Canva, and Bank of Queensland [1]. Although headlines for NAB's October 2026 cuts of about 2,500 jobs link them to AI, the employer states they are not about AI [2]. Additionally, Telstra's July 2025 announcement of about 550 jobs is also explicitly stated by the employer as not being a result of AI [5].",
+  "in": 1537,
+  "out": 182,
+  "ms": 31563,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "t:AI & automation",
+    "sha": "71772a9121540a2c33c7d41e15176e45686ce3f0"
+   },
+   {
+    "id": "a:b55e2d0cc9:8",
+    "sha": "d951054f208233c31d27546c85a3dff196d8c033"
+   },
+   {
+    "id": "a:b55e2d0cc9:5",
+    "sha": "0b8f17975c30544d52ffb15c0effbb9f236779f1"
+   },
+   {
+    "id": "a:5ea06e81a5",
+    "sha": "f02c2b1435da63726c3a6049728f079ffff81c80"
+   },
+   {
+    "id": "a:09b0ebdde9",
+    "sha": "6651e2d2937702fa0a4302fc126e6f33beb0266b"
+   }
+  ]
+ },
+ "99baba204555d7": {
+  "q": "Where have unions fought job cuts?",
+  "raw": "Unions have fought job cuts at ANZ, NAB, David Jones, Westpac, Qantas, BHP, Commonwealth Bank, AMP, Bendigo Bank, CIT, Acenda, WiseTech Global, and the University of Technology Sydney [1]. Specific instances include ANZ cuts at Suncorp Bank divisions in January 2026 [5] and Qantas cuts linked to a shift of roles to India in November 2026 [3].",
+  "in": 1027,
+  "out": 97,
+  "ms": 30347,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "t:Union response",
+    "sha": "7cafba84a56a921c9147e55c6b8239b377c30439"
+   },
+   {
+    "id": "a:a03f60c5f7",
+    "sha": "1e50d419d7fcde09cdee708ec12b2a2d2668f7e5"
+   },
+   {
+    "id": "a:650651e0d1:1",
+    "sha": "8e671f307ce5e2605a619dc3466ad1fcdf2b0005"
+   },
+   {
+    "id": "a:80bbff7a7b",
+    "sha": "472e5482c94ff31e807bfd173d946ce5391544f7"
+   },
+   {
+    "id": "a:0421fd1047",
+    "sha": "ad3f3ac20c5089856ba4e7c641549f03770bf899"
+   }
+  ]
+ },
+ "11c46239b77084": {
+  "q": "Which job cuts followed a merger?",
+  "raw": "There were 6 announcements of job cuts linked to a merger or takeover since January 2025, with a total of 184 jobs reported [1]. The largest cut involved 134 jobs at the University of Technology Sydney in September 2025, while Nine announced 50 cuts in November 2025 [1].",
+  "in": 926,
+  "out": 76,
+  "ms": 25713,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "t:Merger & acquisition",
+    "sha": "17728142bf4c58c93f70e1e5de46eccba85224ff"
+   },
+   {
+    "id": "a:a03f60c5f7",
+    "sha": "1e50d419d7fcde09cdee708ec12b2a2d2668f7e5"
+   },
+   {
+    "id": "a:b55e2d0cc9:8",
+    "sha": "d951054f208233c31d27546c85a3dff196d8c033"
+   },
+   {
+    "id": "o:kept",
+    "sha": "337036a13e9f1398a41b9a17cf19ea52e093a2bb"
+   },
+   {
+    "id": "a:d6f6737343:1",
+    "sha": "57bb7bfdaa0eec45c6a7c07d02e52b102e893a94"
+   }
+  ]
+ },
+ "775b13bd6abc97": {
+  "q": "Which job cuts were reversed?",
+  "raw": "No job cuts were reversed in the total counts because all reported reversals were excluded from the figures [3]. Specific instances include Commonwealth Bank dropping a plan in August 2025 [5], Deakin University cancelling 130 planned cuts in June 2026 [3], and Qantas having its cuts denied in August 2026 [3].",
+  "in": 1272,
+  "out": 78,
+  "ms": 30776,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "o:companies",
+    "sha": "4c2ad5c596334832c2722233465ecfa88f66e572"
+   },
+   {
+    "id": "o:all",
+    "sha": "1a1c810964d5339770c05a366f029b25525f45e6"
+   },
+   {
+    "id": "o:kept",
+    "sha": "337036a13e9f1398a41b9a17cf19ea52e093a2bb"
+   },
+   {
+    "id": "i:other",
+    "sha": "f42b74729a59429afa16e9ca147ae3210786921c"
+   },
+   {
+    "id": "a:faeb50dc41",
+    "sha": "f1a71f0116222feb46aa372217b409d23a21c368"
+   }
+  ]
+ },
+ "fa6e23d76dd4ee": {
+  "q": "Which jobs are at risk?",
+  "raw": "The records do not answer that.",
+  "in": 1028,
+  "out": 8,
+  "ms": 15366,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "o:all",
+    "sha": "1a1c810964d5339770c05a366f029b25525f45e6"
+   },
+   {
+    "id": "o:companies",
+    "sha": "4c2ad5c596334832c2722233465ecfa88f66e572"
+   },
+   {
+    "id": "a:87beb52164",
+    "sha": "a873f1866d1a40e6b5090c55805dd3f1255f8731"
+   },
+   {
+    "id": "a:76c1013e5c",
+    "sha": "d06d0ffc29515072aeaa9948cc8ac2cfbd1536c0"
+   },
+   {
+    "id": "a:7f1a6c8bb3",
+    "sha": "ac16dd6a308014a43379d19abb6b2b51dec69633"
+   }
+  ]
+ },
+ "aa9db45c62760c": {
+  "q": "Which industry has cut the most jobs?",
+  "raw": "The Finance, insurance & professional services industry has cut the most jobs with 12,629 positions lost since January 2025 [2]. This figure is higher than the next largest sector, Public sector & education, which lost 6,682 jobs [2].",
+  "in": 1120,
+  "out": 61,
+  "ms": 24822,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "o:companies",
+    "sha": "4c2ad5c596334832c2722233465ecfa88f66e572"
+   },
+   {
+    "id": "o:all",
+    "sha": "1a1c810964d5339770c05a366f029b25525f45e6"
+   },
+   {
+    "id": "i:other",
+    "sha": "f42b74729a59429afa16e9ca147ae3210786921c"
+   },
+   {
+    "id": "i:transport",
+    "sha": "8bb640dcc7a0b2b9678c895c8cb0bd8bc7e48773"
+   },
+   {
+    "id": "i:resources",
+    "sha": "08652c8258120f162d6363dae053f379ff97a54a"
+   }
+  ]
+ },
+ "126a43b50ab2e5": {
+  "q": "Which industries are losing jobs?",
+  "raw": "Australia's job cuts since January 2025 are concentrated in Finance, insurance & professional services with 12,629 roles lost, followed by Public sector & education with 6,682 and Retail, hospitality & gaming with 5,789 [2]. Specific company examples include ANZ cutting 3,900 jobs and NAB cutting 3,070, while separate reports note about 78 jobs lost at SunRice and about 70 at QCoal [3][5].",
+  "in": 992,
+  "out": 113,
+  "ms": 25470,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "o:companies",
+    "sha": "4c2ad5c596334832c2722233465ecfa88f66e572"
+   },
+   {
+    "id": "o:all",
+    "sha": "1a1c810964d5339770c05a366f029b25525f45e6"
+   },
+   {
+    "id": "a:7d1e32e5b4",
+    "sha": "96fcb437365f0fcfbe6bb54a5c44bfe4faed9427"
+   },
+   {
+    "id": "a:63ddc8c0e7",
+    "sha": "ececfe07e8a811ba24235154fd6283609c9b49d2"
+   },
+   {
+    "id": "a:92033f3384",
+    "sha": "547f5e7afd4486684162d61eefd4ea9133d696bd"
+   }
+  ]
  }
 }

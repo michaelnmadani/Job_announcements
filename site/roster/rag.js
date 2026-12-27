@@ -160,7 +160,9 @@ const CAUSE = { 'AI & automation': [/\b(?:(?:linked|due) to|because of|blamed on
 const SECTOR = { finance: 'finance, insurance and professional services', resources: 'mining, energy and resources', tech: 'technology, telecommunications and media', manufacturing: 'manufacturing and food processing', retail: 'retail, hospitality and gaming', public: 'the public sector and education', health: 'health and community services', transport: 'transport, construction and logistics' };
 /* 'Which retailers collapsed?': a list by kind of employer, with or without a theme */
 const GROUP = [[/\bbanks?\b/gi, 'banks', c => /Bank|^(ANZ|NAB|Westpac|HSBC|Macquarie|ING)\b/.test(c)], [/\b(?:universit(?:y|ies)|unis?)\b/gi, 'universities', c => /Universit/.test(c)],
-  ...Object.entries({ ...WHOLE, resources: /\b(?:mining and energy|mining|miners?|resources|energy (?:companies|firms|employers))\b/gi, public: /\b(?:public sector|government (?:agencies|departments))\b/gi }).map(([k, rx]) => [rx, 'employers in ' + SECTOR[k], (c, i) => i === k])];
+  ...Object.entries({ ...WHOLE, resources: /\b(?:mining and energy|mining|miners?|resources|energy (?:companies|firms|employers))\b/gi, tech: /\b(?:tech|technology)(?: and media)?\b/gi, public: /\b(?:public sector|government (?:agencies|departments))\b/gi }).map(([k, rx]) => [rx, 'employers in ' + SECTOR[k], (c, i) => i === k, k])];
+const STATES = [[/\b(?:at risk|in doubt)\b/i, ['at_risk'], 'described as putting jobs at risk, not confirmed as cuts', 'o:risk'],
+  [/\b(?:reversed|called off|dropped|saved|averted|avoided|cancelled|scrapped|abandoned|withdrawn|denied|walked back)\b/i, ['reversed', 'averted', 'denied'], 'later dropped, avoided or denied by the employer', 'o:kept']];
 const ABOUT = { 'AI & automation': 'that reports link to AI', 'Offshoring & outsourcing': 'whose headlines mention offshoring or outsourcing', Insolvency: 'whose headlines report a collapse or insolvency', Closure: 'whose headlines report a closure', 'Merger & acquisition': 'whose headlines mention a merger or takeover', 'Union response': 'whose headlines report a response from a union', 'Government funding & policy': 'whose headlines mention government funding or policy' };
 const longDay = d => { const [y, m, x] = d.split('-'); return `${+x} ${MONTHS[+m - 1]} ${y}`; };
 export function sum(q, corpus, names) {
@@ -169,14 +171,36 @@ export function sum(q, corpus, names) {
   const hits = [], cite = id => { let i = hits.indexOf(id); if (i < 0) i = hits.push(id) - 1; return i + 1; }, has = id => corpus.chunks.some(c => c.id === id), say = [], add = (text, ...ids) => { const cites = [...new Set(ids.filter(Boolean).map(cite))]; say.push({ text: text + cites.map(n => ` [${n}]`).join(''), cites, ok: true }); };
   const what = c => c.jobs ? `${c.company} (${fmt(c.jobs)} jobs, ${longDay(c.date)})` : `${c.company} (${{ at_risk: c.reported ? fmt(c.reported) + ' at risk' : 'jobs at risk', tip: 'one unconfirmed report', worldwide: 'worldwide figure only', follow_up: 'follow-up', reversed: 'plan later dropped', denied: 'denied by the employer', averted: 'jobs later saved' }[c.status] || 'no figure'}, ${longDay(c.date)})`;
   const newest = l => l.slice().sort((a, b) => a.date < b.date ? 1 : a.date > b.date ? -1 : (b.jobs || 0) - (a.jobs || 0));
-  const group = /^\s*(?:who|which|what|list|name)\b/i.test(q) && !counting && !u.employers.length && !u.place && !u.wantsStats && !u.newest && u.themes.length < 2 && !/\b(most|biggest|largest|highest|worst|hardest|top|least|fewest|first)\b/i.test(q) && GROUP.find(([rx]) => q.search(rx) >= 0);
-  if (group && !LANDS.some(([, rx]) => rx.test(q))) {
-    const [rx, kind, isOne] = group, theme = u.themes[0], left = (theme ? THEMES.filter(t => t[0] === theme).reduce((t, [, x]) => t.replace(new RegExp(x.source, 'gi'), ' '), u.rest) : u.rest).replace(rx, ' ');
-    if ((left.toLowerCase().match(/[a-z']+|\d+/g) || []).every(w => SMALL.has(w) || /^(20\d\d|into|under|went|gone|because|due|linked|blamed|this|jobs)$/.test(w))) {
-      const m = new Map(); for (const c of newest(all)) if (isOne(c.company, c.industry) && (!u.month || c.month === u.month) && (!u.year || c.month.startsWith(u.year)) && (!u.when || c.date >= u.when.from) && (!theme || (theme === 'AI & automation' ? c.ai === 'linked' : c.themes.includes(theme)))) { const x = m.get(c.company) || { n: 0, id: c.id }; x.n += c.jobs || 0; m.set(c.company, x); }
-      const l = [...m].sort((a, b) => b[1].n - a[1].n), time = u.month ? ` in ${monthName(u.month)}` : u.year ? ` in ${u.year}` : u.when ? ` ${u.when.label}` : ` since ${monthName(corpus.first)}`, more = l.length - 12;
-      if (l.length) {
-        add(`The records hold announcements${time} from ${l.length === 1 ? 'one of the ' : l.length + ' '}${kind}${theme ? ', counting only those ' + ABOUT[theme] : ''}: ${l.slice(0, 12).map(([c, x]) => `${c} (${x.n ? fmt(x.n) + ' jobs' : 'no figure counted'})`).join(', ')}${more > 0 ? ` and ${more} more` : ''}.`, ...l.slice(0, 12).map(([, x]) => x.id));
+  /* 'Which retailers collapsed?', 'Which bank has cut the most jobs?', 'Which jobs are at risk?': lists that code can read
+     straight from the records. A question with a word that code does not understand goes to the search instead. */
+  const ranks = /\b(most|biggest|largest|highest|worst|hardest|top|rank)\b/i.test(q), state = STATES.find(([rx]) => rx.test(q)), whole = GROUP.filter(([rx]) => q.search(rx) >= 0), kinds = whole.some(g => g[3]) ? whole.filter(g => g[3]) : whole;
+  const anyone = /\b(who|employers?|compan(?:y|ies)|organisations?|businesses|firms?)\b/i.test(q);
+  if (/^\s*(?:who|which|what|list|name|rank)\b/i.test(q) && !counting && !u.employers.length && !u.place && !u.wantsStats && !u.newest && u.themes.length < 2 && !LANDS.some(([, rx]) => rx.test(q)) && !/\b(least|fewest|first|industr\w+|sectors?|months?|years?)\b/i.test(q.replace(/\b(this|last) (year|month)\b/gi, ''))
+    && (state ? !ranks && !u.themes.length : ranks ? (kinds.length || anyone) && !u.themes.length && !/^\s*what\b|\bannouncements?\b/i.test(q) : kinds.length)) {
+    const theme = u.themes[0], strip = (t, rx) => t.replace(new RegExp(rx.source, 'gi'), ' '); let left = u.rest;
+    if (theme) left = THEMES.filter(t => t[0] === theme).reduce((t, [, x]) => strip(t, x), left);
+    for (const g of whole) { left = strip(left, g[0]); if (g[3]) left = strip(left, FIELDS.find(f => f[0] === g[3])[1]); }
+    if (state) left = strip(left, state[0]);
+    if ((left.toLowerCase().match(/[a-z']+|\d+/g) || []).every(w => SMALL.has(w) || /^(20\d\d|into|under|went|gone|because|due|linked|blamed|this|jobs|biggest|largest|highest|worst|hardest|hit|top|rank|firms?|organisations?|agenc(?:y|ies)|departments?|then|later|planned|plans?|still|currently)$/.test(w))) {
+      const time = u.month ? ` in ${monthName(u.month)}` : u.year ? ` in ${u.year}` : u.when ? ` ${u.when.label}` : ` since ${monthName(corpus.first)}`, kind = kinds.length ? kinds.map(k => k[1]).join(' and ') : 'employers';
+      const evs = newest(all).filter(c => (!kinds.length || kinds.some(k => k[2](c.company, c.industry))) && (!u.month || c.month === u.month) && (!u.year || c.month.startsWith(u.year)) && (!u.when || c.date >= u.when.from) && (!theme || (theme === 'AI & automation' ? c.ai === 'linked' : c.themes.includes(theme))) && (!state || state[1].includes(c.status)));
+      if (state && evs.length) {
+        const n = evs.reduce((t, c) => t + (c.reported || 0), 0), sorted = evs.slice().sort((a, b) => (b.reported || 0) - (a.reported || 0)), own = !kinds.length && has(state[3]) ? state[3] : null;
+        add(`${s(evs.length, 'announcement')}${kinds.length ? ` at ${kind}` : ''}${time} ${evs.length === 1 ? 'was' : 'were'} ${state[2]}, so ${evs.length === 1 ? 'it is' : 'none is'} not counted in the total${n ? `. The figures given come to ${fmt(n)} jobs` : ''}.`.replace('none is not', 'none is'), own || sorted[0].id);
+        add(`${sorted.slice(0, 12).map(what).join('; ')}${sorted.length > 12 ? `; and ${sorted.length - 12} more` : ''}.`, own, ...sorted.slice(0, 6).map(c => c.id));
+        return { say, hits, u, list: true };
+      }
+      const m = new Map(); for (const c of evs) { const x = m.get(c.company) || { n: 0, id: c.id, top: 0 }; x.n += c.jobs || 0; if ((c.jobs || 0) > x.top) { x.top = c.jobs; x.id = c.id; } m.set(c.company, x); }
+      const l = [...m].sort((a, b) => b[1].n - a[1].n), fig = l.filter(([, x]) => x.n), id = ([c, x]) => theme || u.month || u.year || u.when || !has('c:' + c) ? x.id : 'c:' + c;
+      if (!state && ranks && fig.length) {
+        const [first, ...next] = fig, tie = next.filter(([, x]) => x.n === first[1].n);
+        add(`${[first, ...tie].map(([c]) => the(c)).join(' and ').replace(/^t/, 'T')}, with ${fmt(first[1].n)} jobs${tie.length ? ' each' : ''}${time}, adding up the announcements that gave a figure.`, ...[first, ...tie].map(id));
+        const rest = next.slice(tie.length, tie.length + 5); if (rest.length) add(`Next ${rest.length === 1 ? 'is' : 'are'} ${rest.map(([c, x]) => `${the(c)} (${fmt(x.n)})`).join(', ').replace(/, ([^,]*\([^)]*\))$/, ' and $1')}.`, ...rest.map(id));
+        if (l.length > fig.length) add(`${l.length - fig.length === 1 ? `One more of the ${kind}` : `Another ${l.length - fig.length} ${kind}`} had cuts or plans reported without a figure that could be counted.`, l[fig.length][1].id);
+        return { say, hits, u };
+      }
+      if (!state && !ranks && l.length) {
+        add(`The records hold announcements${time} from ${l.length === 1 ? 'one of the ' : l.length + ' '}${kind}${theme ? ', counting only those ' + ABOUT[theme] : ''}: ${l.slice(0, 12).map(([c, x]) => `${c} (${x.n ? fmt(x.n) + ' jobs' : 'no figure counted'})`).join(', ')}${l.length > 12 ? ` and ${l.length - 12} more` : ''}.`, ...l.slice(0, 12).map(([, x]) => x.id));
         return { say, hits, u, list: true };
       }
     }
@@ -301,6 +325,12 @@ export function verify(answer, hits, names, question = '') {
     if (order) {
       const seq = [...order[1].matchAll(/(?<![\d.,])\d[\d,]*(?:\.\d+)?/g)].map(m => m[0].replace(/,$/, '')).filter(x => !/^(?:19|20)\d\d$/.test(x)).map(x => parseFloat(x.replace(/,/g, '')));
       if (seq.some((n, i) => i && n > seq[i - 1])) why.push('the figures after "followed by" are not in order');
+      // … and nobody may be skipped: B has to come straight after A in the ranking that is cited.
+      const put = w => bare.indexOf(w[0]), at = bare.search(/\bfollowed by\b/i), a = who.filter(w => put(w) < at).sort((x, y) => put(y) - put(x))[0], b = who.filter(w => put(w) > at).sort((x, y) => put(x) - put(y))[0];
+      if (a && b) for (const c of src.filter(c => c.kind !== 'announcement')) for (const part of c.text.split(/[:.] /)) {
+        const row = part.split('; ').map(x => x.match(/^(.+?),? (?:about )?(\d[\d,]*)\b/)).filter(Boolean).map(x => [flat(x[1]), parseFloat(x[2].replace(/,/g, ''))]), i = row.findIndex(x => aliases(a[1]).includes(x[0])), j = row.findIndex(x => aliases(b[1]).includes(x[0]));
+        if (i >= 0 && j > i + 1 && row[i + 1][1] > row[j][1]) { why.push(`"followed by" leaves out ${row.slice(i + 1, j).filter(x => x[1] > row[j][1]).map(x => x[0]).join(', ')}`); break; }
+      }
     }
     // Trouble or wrongdoing is never the paper's own guess: the source has to use the word.
     const claim = [...bare.matchAll(/\b(struggl|troubl|distress|insolven|bankrupt|scandal|fraud|illegal|unlawful|misconduct|corrupt|sham\b|crisis|loss-making|mismanag|negligen|breach)\w*/gi)].filter(m => !low.replace(flat(question), ' ').includes(m[1].toLowerCase()));

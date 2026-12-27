@@ -27,6 +27,13 @@ is(sum('Which retailers owe workers money?', corpus, names) === null, 'a list is
 const rout = made('announcement', { company: 'Bankwest', title: 'Bankwest, April 2026', text: 'Bankwest, April 2026. The headlines give no job figure. Reports: "More jobs axed as Bankwest rout continues" (Nine).' });
 is(!said('Bankwest cut more jobs because of its financial struggles [1].', [rout], 'What was announced in April 2026?'), 'trouble that the source does not mention is refused');
 is(said('Bankwest axed more jobs in April 2026 [1].', [rout], 'What was announced in April 2026?'), 'the plain fact is accepted');
+const top = sum('Which health employers have cut the most jobs?', corpus, names), sums = new Map();
+for (const c of corpus.chunks) if (c.kind === 'announcement' && c.id === 'a:' + c.event && c.industry === 'health') sums.set(c.company, (sums.get(c.company) || 0) + (c.jobs || 0));
+is(top && [...sums].sort((a, b) => b[1] - a[1]).slice(0, 3).filter(x => x[1]).every(([c, n]) => top.say.some(x => x.text.includes(c) && x.text.includes(n.toLocaleString('en-AU')))), 'a ranking holds the biggest three with their totals');
+const rank = made('round-up', { text: 'Employers by total jobs in announced cuts: Annecto 900; St John WA 90; Montu 50.' });
+is(!said('Annecto has cut the most jobs with 900 positions, followed by Montu with 50 jobs [1].', [rank], 'Who cut the most?'), '"followed by" may not skip anyone');
+is(said('Annecto has cut the most jobs with 900 positions, followed by St John WA with 90 jobs [1].', [rank], 'Who cut the most?'), 'the right order is accepted');
+is(/^\d+ announcements/.test(sum('Which jobs are at risk?', corpus, names).say[0].text) && !by(sum('Which jobs are at risk?', corpus, names).hits[1]).jobs, 'jobs at risk are listed and never counted');
 // totals are the sum of the records
 const all = corpus.chunks.filter(c => c.kind === 'announcement' && c.id === 'a:' + c.event), total = all.reduce((a, c) => a + (c.jobs || 0), 0).toLocaleString('en-AU');
 is(sum('How many jobs have been cut in total?', corpus, names).say[0].text.startsWith(total + ' jobs'), 'the total is the sum of the records');
