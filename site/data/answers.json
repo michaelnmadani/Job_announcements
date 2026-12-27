@@ -1,6 +1,6 @@
 {
  "model": "Qwen 3.5 9B",
- "sentences": 46,
+ "sentences": 54,
  "refused": 3,
  "answers": [
   {
@@ -388,6 +388,35 @@
    "ms": 31253
   },
   {
+   "q": "Is the fashion chain Cue closing?",
+   "show": false,
+   "say": [
+    {
+     "text": "Yes, the fashion chain Cue is closing, with reports stating that all stores will shut down in January 2027 [2].",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "text": "This closure involves approximately 350 jobs in the retail, hospitality, and gaming industries [2].",
+     "cites": [
+      2
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "c:Cue",
+    "a:c8089cd075",
+    "a:fbedfd6298",
+    "a:20a231fbe1",
+    "t:Closure"
+   ],
+   "in": 914,
+   "out": 50,
+   "ms": 78360
+  },
+  {
    "q": "What happened to the Nike shops in Sydney?",
    "show": false,
    "say": [
@@ -584,6 +613,91 @@
    "in": 1072,
    "out": 93,
    "ms": 29695
+  },
+  {
+   "q": "What were the largest cuts in 2025?",
+   "show": false,
+   "say": [
+    {
+     "text": "The largest single job cut announcement in 2025 was ANZ with 3,500 positions in September, followed by MA Services Group with 1,700 in December and Westpac with 1,500 in May [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Other significant cuts included the Victorian Public Service losing 1,000 jobs in December and the NSW Government cutting 950 roles in July [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "y:2025",
+    "m:2025-06",
+    "m:2025-04",
+    "m:2025-02",
+    "m:2025-05"
+   ],
+   "in": 1180,
+   "out": 89,
+   "ms": 105348
+  },
+  {
+   "q": "Which month this year was worst for job cuts?",
+   "show": false,
+   "say": [
+    {
+     "text": "November 2026 was the worst month for job cuts with 3,930 positions lost [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "This figure was followed closely by October 2026, which saw 3,830 cuts [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "y:2026",
+    "a:4db116388d",
+    "a:b55e2d0cc9:8",
+    "a:f18b526d7b",
+    "m:2026-01"
+   ],
+   "in": 1301,
+   "out": 51,
+   "ms": 107411
+  },
+  {
+   "q": "Barbeques Galore",
+   "show": false,
+   "say": [
+    {
+     "text": "Barbeques Galore announced approximately 500 job cuts in June 2026 after a rescue deal failed and 62 stores were set to close [2].",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "text": "Earlier reports from February 2026 noted jobs were at risk due to the company entering receivership, but no specific figure was confirmed at that time [3].",
+     "cites": [
+      3
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "c:Barbeques Galore",
+    "a:e398d438d7",
+    "a:4f72fe0aa0"
+   ],
+   "in": 680,
+   "out": 72,
+   "ms": 65377
   },
   {
    "q": "Which industries have the slowest wage growth?",

@@ -177,36 +177,6 @@
    }
   ]
  },
- "ea398ade465b52": {
-  "q": "Which universities are cutting staff?",
-  "raw": "Several universities are cutting staff, including the University of Melbourne which announced cuts to about 179 jobs in November 2026 [3], and the University of Tasmania which flagged staff cuts in May 2025 [2]. The University of Technology Sydney also made announcements regarding job risks due to a $100m restructure in July 2025 [5], while the Australian National University reported ruthless cost-cutting in June 2026 without a specific job figure [4].",
-  "in": 808,
-  "out": 107,
-  "ms": 17044,
-  "tries": 2,
-  "hits": [
-   {
-    "id": "i:public",
-    "sha": "59984ececd9c0296058d069992aaa454facf9ba2"
-   },
-   {
-    "id": "a:0759e1c3c9",
-    "sha": "e0eed25b80181d8c095bab3e77269dba8c981ae5"
-   },
-   {
-    "id": "a:082eb73ae4",
-    "sha": "baa25759be6979b5a575f1844527b6c8b52e87ce"
-   },
-   {
-    "id": "a:fdac4e59d8",
-    "sha": "88989583397b7dcb62c93249e1bafe4572b144b6"
-   },
-   {
-    "id": "a:7e9d59aa87",
-    "sha": "8bbe79d53f6c1d06a05f1f6c573100372334ba7c"
-   }
-  ]
- },
  "0e283aec84daec": {
   "q": "Compare job cuts at Qantas and Telstra",
   "raw": "Qantas announced a total of 850 job cuts in November 2026, while Telstra reported a total of 1,300 job cuts across multiple announcements since January 2025 [1][2]. Both companies cited an AI-driven overhaul as the reason for their respective reductions [4][3].",
@@ -230,36 +200,6 @@
    {
     "id": "a:650651e0d1",
     "sha": "ce548ae8cc425295f2c47d901da7927a91180ed6"
-   }
-  ]
- },
- "e7fcb25f5e0212": {
-  "q": "Who is moving work to India?",
-  "raw": "NAB, Qantas, Telstra, ANZ, Bunnings, Bank of Queensland, Westpac, ALDI, Acenda, Woolworths, Visy, Officeworks, Deloitte, Bendigo Bank, News Corp, Coles, Commonwealth Bank, PwC, Newcastle Permanent, Crown Resorts, Fortescue, Origin Energy, and Coca-Cola Europacific Partners are moving work to India [1]. Specific reports mention Coles moving several hundred jobs in August 2026 [3], Officeworks moving support office work in November 2026 [2], and Visy moving work in December 2026 [4].",
-  "in": 1001,
-  "out": 142,
-  "ms": 35063,
-  "tries": 1,
-  "hits": [
-   {
-    "id": "t:Offshoring & outsourcing",
-    "sha": "4feda2109d459dd9d587e2fc1462ca6afd7277be"
-   },
-   {
-    "id": "a:e2301a29a3",
-    "sha": "9c624cc7d873b003d81a2ee279edb1e30a91a957"
-   },
-   {
-    "id": "a:ea7d190896",
-    "sha": "bc5655a5fbcb0000a232739d2a43af71cb987b51"
-   },
-   {
-    "id": "a:b7a0992508",
-    "sha": "a9471a046c1d9c857022de5e0bb8695e071198d2"
-   },
-   {
-    "id": "a:d4cd436683",
-    "sha": "c5d4695b868b2a0fe426a4a00196fb673ebde101"
    }
   ]
  },
@@ -375,36 +315,6 @@
    }
   ]
  },
- "d8168aa06a7319": {
-  "q": "Is the fashion chain Cue closing?",
-  "raw": "Yes, the fashion chain Cue is closing as its stores are set to shut down in December 2026 [2]. This collapse involves about 350 jobs in the retail, hospitality, and gaming industries [2].",
-  "in": 907,
-  "out": 48,
-  "ms": 7685,
-  "tries": 2,
-  "hits": [
-   {
-    "id": "c:Cue",
-    "sha": "f4c42216604365fd149b74468c28aacbce176324"
-   },
-   {
-    "id": "a:c8089cd075",
-    "sha": "f198dd99110568160decd03c59bfdd423a84415f"
-   },
-   {
-    "id": "a:fbedfd6298",
-    "sha": "a9da3e4b1591eef62c77ac5346ae0b3e9142cc89"
-   },
-   {
-    "id": "a:20a231fbe1",
-    "sha": "073b1a46d6d6387af9ca27ac8727388bae914c2e"
-   },
-   {
-    "id": "t:Closure",
-    "sha": "8d9bffeff67fd554335c821ad394f5ad8926bf08"
-   }
-  ]
- },
  "6818efd773532a": {
   "q": "What happened to the Nike shops in Sydney?",
   "raw": "Seven Nike-branded stores in Sydney closed after the franchisee that ran them collapsed, resulting in more than 100 staff losing their jobs [1]. This event occurred in September 2025 and affected the retail industry in NSW [1].",
@@ -457,36 +367,6 @@
    }
   ]
  },
- "93ea45a8cfb6e5": {
-  "q": "Which miners have shed workers?",
-  "raw": "BHP, Mount Gibson Iron, Santos, AGL, Yancoal, EnergyAustralia, Tahmoor Coal, Alcoa, Rio Tinto, and Mineral Resources have all announced job cuts [1]. Specific figures reported include 1,150 cuts by BHP, 450 by Mount Gibson Iron, and 238 by Tahmoor Coal [1][3].",
-  "in": 997,
-  "out": 82,
-  "ms": 49009,
-  "tries": 1,
-  "hits": [
-   {
-    "id": "i:resources",
-    "sha": "08652c8258120f162d6363dae053f379ff97a54a"
-   },
-   {
-    "id": "a:a6c15bf613",
-    "sha": "a323541b20a8f9af1bb66a60ae89b2e22014dd16"
-   },
-   {
-    "id": "a:a24e2787fc",
-    "sha": "9a3e0c40f6fc58bb934833e7d8277e899f4a24b2"
-   },
-   {
-    "id": "a:7255c731c2",
-    "sha": "b8730f47c465b17a9a00ceee9b952b3348d392a9"
-   },
-   {
-    "id": "a:36f770c346",
-    "sha": "d0fc7d8b6047264aaa45cf3b6fbf9badb6adf5bb"
-   }
-  ]
- },
  "371c6be1c52521": {
   "q": "Tomago smelter future",
   "raw": "Tomago Aluminium announced that 1,500 jobs were at risk in October 2025 but have since been saved [1]. A $2.5 billion deal announced in August 2026 keeps the smelter open [1].",
@@ -498,36 +378,6 @@
    {
     "id": "a:a7d9048a5e",
     "sha": "1db3397f4b286e3e4462acd6a5ccc755a726bbd9"
-   }
-  ]
- },
- "fc5d379946f2b8": {
-  "q": "Which retailers collapsed into administration?",
-  "raw": "David Jones, Mosaic Brands, Jeanswest, Barbeques Galore, Cue, Tahmoor Coal, Liberty Bell Bay, Ferrari Formalwear, General Pants Co, OzCar, Dashdot, Raptis, TasFoods, Zone RV, Nike store franchisee, XL Express, and Healthscope collapsed into administration [3]. Specific instances include General Pants Co entering administration in November 2026 with 500 jobs at risk [2], and the Nike store franchisee collapsing in September 2025 affecting more than 100 staff [4].",
-  "in": 1220,
-  "out": 121,
-  "ms": 36512,
-  "tries": 1,
-  "hits": [
-   {
-    "id": "i:retail",
-    "sha": "4995e0a7bfa97dc2f76d0aa16912984befd04964"
-   },
-   {
-    "id": "a:2ba9a0a2bf",
-    "sha": "055b75b0d5f19917e64cfdb4e24f6e43001e770f"
-   },
-   {
-    "id": "t:Insolvency",
-    "sha": "2abaf54691bbfd2a5416dddd309466e5edbb0d24"
-   },
-   {
-    "id": "a:6d4ff14fc2",
-    "sha": "4556af8c26aeee303102ca1dba014a253b05bf2f"
-   },
-   {
-    "id": "a:37e062b74e",
-    "sha": "f6222be55dd410d2d0f00d618d67e9712a506c3c"
    }
   ]
  },
@@ -760,6 +610,156 @@
    {
     "id": "a:4f72fe0aa0",
     "sha": "40c11bed5a34efdd477e8c9249157d9b8f18f8f4"
+   }
+  ]
+ },
+ "ea398ade465b52": {
+  "q": "Which universities are cutting staff?",
+  "raw": "Several universities are cutting staff, including the University of Melbourne which announced cuts to about 179 jobs in November 2026 [3], and the University of Tasmania which flagged staff cuts in May 2025 [2]. The University of Technology Sydney also made announcements regarding job risks due to a $100m restructure in July 2025 [5], while the Australian National University reported ruthless cost-cutting in June 2026 without a specific job figure [4].",
+  "in": 808,
+  "out": 107,
+  "ms": 17044,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "i:public",
+    "sha": "59984ececd9c0296058d069992aaa454facf9ba2"
+   },
+   {
+    "id": "a:0759e1c3c9",
+    "sha": "e0eed25b80181d8c095bab3e77269dba8c981ae5"
+   },
+   {
+    "id": "a:082eb73ae4",
+    "sha": "baa25759be6979b5a575f1844527b6c8b52e87ce"
+   },
+   {
+    "id": "a:fdac4e59d8",
+    "sha": "88989583397b7dcb62c93249e1bafe4572b144b6"
+   },
+   {
+    "id": "a:7e9d59aa87",
+    "sha": "8bbe79d53f6c1d06a05f1f6c573100372334ba7c"
+   }
+  ]
+ },
+ "e7fcb25f5e0212": {
+  "q": "Who is moving work to India?",
+  "raw": "NAB, Qantas, Telstra, ANZ, Bunnings, Bank of Queensland, Westpac, ALDI, Acenda, Woolworths, Visy, Officeworks, Deloitte, Bendigo Bank, News Corp, Coles, Commonwealth Bank, PwC, Newcastle Permanent, Crown Resorts, Fortescue, Origin Energy, and Coca-Cola Europacific Partners are moving work to India [1]. Specific reports mention Coles moving several hundred jobs in August 2026 [3], Officeworks moving support office work in November 2026 [2], and Visy moving work in December 2026 [4].",
+  "in": 1001,
+  "out": 142,
+  "ms": 35063,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "t:Offshoring & outsourcing",
+    "sha": "4feda2109d459dd9d587e2fc1462ca6afd7277be"
+   },
+   {
+    "id": "a:e2301a29a3",
+    "sha": "9c624cc7d873b003d81a2ee279edb1e30a91a957"
+   },
+   {
+    "id": "a:ea7d190896",
+    "sha": "bc5655a5fbcb0000a232739d2a43af71cb987b51"
+   },
+   {
+    "id": "a:b7a0992508",
+    "sha": "a9471a046c1d9c857022de5e0bb8695e071198d2"
+   },
+   {
+    "id": "a:d4cd436683",
+    "sha": "c5d4695b868b2a0fe426a4a00196fb673ebde101"
+   }
+  ]
+ },
+ "d8168aa06a7319": {
+  "q": "Is the fashion chain Cue closing?",
+  "raw": "Yes, the fashion chain Cue is closing as its stores are set to shut down in December 2026 [2]. This collapse involves about 350 jobs in the retail, hospitality, and gaming industries [2].",
+  "in": 907,
+  "out": 48,
+  "ms": 7685,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "c:Cue",
+    "sha": "f4c42216604365fd149b74468c28aacbce176324"
+   },
+   {
+    "id": "a:c8089cd075",
+    "sha": "f198dd99110568160decd03c59bfdd423a84415f"
+   },
+   {
+    "id": "a:fbedfd6298",
+    "sha": "a9da3e4b1591eef62c77ac5346ae0b3e9142cc89"
+   },
+   {
+    "id": "a:20a231fbe1",
+    "sha": "073b1a46d6d6387af9ca27ac8727388bae914c2e"
+   },
+   {
+    "id": "t:Closure",
+    "sha": "8d9bffeff67fd554335c821ad394f5ad8926bf08"
+   }
+  ]
+ },
+ "93ea45a8cfb6e5": {
+  "q": "Which miners have shed workers?",
+  "raw": "BHP, Mount Gibson Iron, Santos, AGL, Yancoal, EnergyAustralia, Tahmoor Coal, Alcoa, Rio Tinto, and Mineral Resources have all announced job cuts [1]. Specific figures reported include 1,150 cuts by BHP, 450 by Mount Gibson Iron, and 238 by Tahmoor Coal [1][3].",
+  "in": 997,
+  "out": 82,
+  "ms": 49009,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "i:resources",
+    "sha": "08652c8258120f162d6363dae053f379ff97a54a"
+   },
+   {
+    "id": "a:a6c15bf613",
+    "sha": "a323541b20a8f9af1bb66a60ae89b2e22014dd16"
+   },
+   {
+    "id": "a:a24e2787fc",
+    "sha": "9a3e0c40f6fc58bb934833e7d8277e899f4a24b2"
+   },
+   {
+    "id": "a:7255c731c2",
+    "sha": "b8730f47c465b17a9a00ceee9b952b3348d392a9"
+   },
+   {
+    "id": "a:36f770c346",
+    "sha": "d0fc7d8b6047264aaa45cf3b6fbf9badb6adf5bb"
+   }
+  ]
+ },
+ "fc5d379946f2b8": {
+  "q": "Which retailers collapsed into administration?",
+  "raw": "David Jones, Mosaic Brands, Jeanswest, Barbeques Galore, Cue, Tahmoor Coal, Liberty Bell Bay, Ferrari Formalwear, General Pants Co, OzCar, Dashdot, Raptis, TasFoods, Zone RV, Nike store franchisee, XL Express, and Healthscope collapsed into administration [3]. Specific instances include General Pants Co entering administration in November 2026 with 500 jobs at risk [2], and the Nike store franchisee collapsing in September 2025 affecting more than 100 staff [4].",
+  "in": 1220,
+  "out": 121,
+  "ms": 36512,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "i:retail",
+    "sha": "4995e0a7bfa97dc2f76d0aa16912984befd04964"
+   },
+   {
+    "id": "a:2ba9a0a2bf",
+    "sha": "055b75b0d5f19917e64cfdb4e24f6e43001e770f"
+   },
+   {
+    "id": "t:Insolvency",
+    "sha": "2abaf54691bbfd2a5416dddd309466e5edbb0d24"
+   },
+   {
+    "id": "a:6d4ff14fc2",
+    "sha": "4556af8c26aeee303102ca1dba014a253b05bf2f"
+   },
+   {
+    "id": "a:37e062b74e",
+    "sha": "f6222be55dd410d2d0f00d618d67e9712a506c3c"
    }
   ]
  },
