@@ -1688,5 +1688,185 @@
     "sha": "0a9c6a99f7d1adc294fe950559f311508ba147a5"
    }
   ]
+ },
+ "bae496831f9ba7": {
+  "q": "Which tech and media companies have cut the most jobs?",
+  "raw": "According to the industry round-up, Telstra has cut the most jobs with 1,300 positions since January 2025 [1]. Southern Cross Media (Seven) follows with 300 cuts, while Optus and Envato each announced 200 job reductions [1].",
+  "in": 824,
+  "out": 64,
+  "ms": 11522,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "i:tech",
+    "sha": "351565746fa3a3b160b3fff460eacccbf382f2ed"
+   },
+   {
+    "id": "a:48f02c5f9a",
+    "sha": "cb6248ef0ed14bdf3dfbda4cb837afce7c397260"
+   },
+   {
+    "id": "c:oOh!media",
+    "sha": "a06429d81d66f3176995eba68346e7a8d6a465dd"
+   },
+   {
+    "id": "a:3611d0d0f5",
+    "sha": "b0eb6ca4c64b3a7f5b58b5854c66a4a214f97f02"
+   },
+   {
+    "id": "a:d36e7a934a",
+    "sha": "e97219fa22be754f2d9b5c32c08fd5b5bf7c323b"
+   }
+  ]
+ },
+ "e2b4b2f0f6617f": {
+  "q": "Which banks and finance firms have cut the most jobs?",
+  "raw": "ANZ has cut the most jobs with 3,900, followed by NAB with 3,070 and Westpac with 2,274 [1]. Bendigo Bank is also reported to be cutting up to 140 jobs in September 2026 [2].",
+  "in": 900,
+  "out": 66,
+  "ms": 49096,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "i:finance",
+    "sha": "ab61b8cca91bb34de0cf8a265f6d9588a5332a12"
+   },
+   {
+    "id": "a:4413e511b3",
+    "sha": "dfd0a0b752dceb27dd488609ebefa166641bbed6"
+   },
+   {
+    "id": "a:fd39193a0d",
+    "sha": "bf461a740e60d963501eaf5b87c02d471e682499"
+   },
+   {
+    "id": "a:909cacbb44",
+    "sha": "1a6e260bc03cabd44f028d025eda8574dcf384dc"
+   },
+   {
+    "id": "a:70b40992e8",
+    "sha": "e98e79bda63896d0745ddd05a58358649c5fb1ac"
+   }
+  ]
+ },
+ "8634726bdbc916": {
+  "q": "Which mining and energy companies have cut the most jobs?",
+  "raw": "BHP has cut the most jobs with 1,150 positions announced since January 2025, followed by Mount Gibson Iron with 450 and Santos with 400 [1]. Other significant cutters include AGL and Yancoal, each with 300 jobs, and EnergyAustralia with 250 [1].",
+  "in": 934,
+  "out": 76,
+  "ms": 52371,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "i:resources",
+    "sha": "08652c8258120f162d6363dae053f379ff97a54a"
+   },
+   {
+    "id": "a:36f770c346",
+    "sha": "d0fc7d8b6047264aaa45cf3b6fbf9badb6adf5bb"
+   },
+   {
+    "id": "a:a6c15bf613",
+    "sha": "a323541b20a8f9af1bb66a60ae89b2e22014dd16"
+   },
+   {
+    "id": "a:36f770c346:1",
+    "sha": "8cc33835968e5ceab30b5f04b3ed88ecb9f7361c"
+   },
+   {
+    "id": "a:820f5dbbab",
+    "sha": "d5e20029fc6190fd002e2adff1b6dce88d25e246"
+   }
+  ]
+ },
+ "4cda3f1f43a7d3": {
+  "q": "Which transport and construction companies have cut the most jobs?",
+  "raw": "Qantas has cut the most jobs in this sector with 850 positions announced since January 2025 [1]. Downer follows with 100 job cuts reported in May 2025 [1][5], while XL Express accounted for 200 cuts [1]. No specific job figures were reported for Transurban, Aurizon, or Lendlease [2][3][4].",
+  "in": 698,
+  "out": 88,
+  "ms": 44358,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "i:transport",
+    "sha": "8bb640dcc7a0b2b9678c895c8cb0bd8bc7e48773"
+   },
+   {
+    "id": "a:9c1528b177",
+    "sha": "2baa4807b0e19f38f45300e11acb993ed6505184"
+   },
+   {
+    "id": "a:8171a560bd",
+    "sha": "ef3b2afc04c4b974a6a08935c001ed53bae60641"
+   },
+   {
+    "id": "a:88144a9a0a",
+    "sha": "c516e22e066c0a826801028de9175173e2bcedc4"
+   },
+   {
+    "id": "a:b696ee1696",
+    "sha": "5fce51f79d317be0da2a04f639364509c1371567"
+   }
+  ]
+ },
+ "bc4b0f9e626735": {
+  "q": "Which health employers have cut the most jobs?",
+  "raw": "Annecto cut the most jobs with 900 positions, followed by Montu with 50 and St John WA with 90 [1]. These figures are based on announcements made since January 2025 where specific job numbers were reported [1].",
+  "in": 718,
+  "out": 57,
+  "ms": 10416,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "i:health",
+    "sha": "951d0ac8c4fda6a29a9bfbe0d7e06c73ad12227c"
+   },
+   {
+    "id": "a:5fdf2238a9",
+    "sha": "3d8d11bfefdaa882decc7743a59032f74ab4bd72"
+   },
+   {
+    "id": "a:4d3556aa8a",
+    "sha": "7e1b3d8276cbb624b5d27e285e3cdad0ec216534"
+   },
+   {
+    "id": "s:Q",
+    "sha": "baa3b4d7dc0939fd0470941afbc53ab9ed1a55e5"
+   },
+   {
+    "id": "a:470cbe8012",
+    "sha": "46660f85aa5aa38bd1b356d2fa89ad27db4c84b8"
+   }
+  ]
+ },
+ "0750a9b1c5ffcf": {
+  "q": "Which employers are closing sites?",
+  "raw": "Employers closing sites include David Jones, Mosaic Brands, Menulog, Lincraft, and Whyalla Steelworks, with specific job figures reported for David Jones (1,749), Mosaic Brands (900), Menulog (120), and Lincraft (300) [1][2][3][4][5]. Other named employers undergoing closures or site reductions in the records are Cue, Ferrari Formalwear, Woolworths, Suncorp, Tarac, Komatsu, Fantastic Furniture, Liberty Bell Bay, Yancoal, Mineral Resources, Lactalis, Dicky Bill, AKD, Menulog, Tomago Aluminium, and Barbeques Galore [1].",
+  "in": 1314,
+  "out": 152,
+  "ms": 81403,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "t:Closure",
+    "sha": "8d9bffeff67fd554335c821ad394f5ad8926bf08"
+   },
+   {
+    "id": "a:c7268e3ce8",
+    "sha": "f8c10d593c910ed1ff6ef30c1975e584b70bf715"
+   },
+   {
+    "id": "a:d1a48c6e4a",
+    "sha": "b39a3f7ff54b60428cfb8f2a2a1761d424f7bb08"
+   },
+   {
+    "id": "a:074cfd4bc7",
+    "sha": "a71cc1a61d27152cdec7f6c83d0962b7d2a3df40"
+   },
+   {
+    "id": "a:0ccb4d06ac:8",
+    "sha": "e05411a3c1fa2b960c04ef4af79dab65a8491c4a"
+   }
+  ]
  }
 }

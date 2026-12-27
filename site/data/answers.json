@@ -1,7 +1,7 @@
 {
  "model": "Qwen 3.5 9B",
- "sentences": 140,
- "refused": 11,
+ "sentences": 153,
+ "refused": 12,
  "answers": [
   {
    "q": "Which bank has cut the most jobs?",
@@ -1817,6 +1817,187 @@
    "in": 1030,
    "out": 71,
    "ms": 25363
+  },
+  {
+   "q": "Which tech and media companies have cut the most jobs?",
+   "show": false,
+   "say": [
+    {
+     "text": "According to the industry round-up, Telstra has cut the most jobs with 1,300 positions since January 2025 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Southern Cross Media (Seven) follows with 300 cuts, while Optus and Envato each announced 200 job reductions [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "i:tech",
+    "a:48f02c5f9a",
+    "c:oOh!media",
+    "a:3611d0d0f5",
+    "a:d36e7a934a"
+   ],
+   "in": 824,
+   "out": 64,
+   "ms": 11522
+  },
+  {
+   "q": "Which banks and finance firms have cut the most jobs?",
+   "show": false,
+   "say": [
+    {
+     "text": "ANZ has cut the most jobs with 3,900, followed by NAB with 3,070 and Westpac with 2,274 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Bendigo Bank is also reported to be cutting up to 140 jobs in September 2026 [2].",
+     "cites": [
+      2
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "i:finance",
+    "a:4413e511b3",
+    "a:fd39193a0d",
+    "a:909cacbb44",
+    "a:70b40992e8"
+   ],
+   "in": 900,
+   "out": 66,
+   "ms": 49096
+  },
+  {
+   "q": "Which mining and energy companies have cut the most jobs?",
+   "show": false,
+   "say": [
+    {
+     "text": "BHP has cut the most jobs with 1,150 positions announced since January 2025, followed by Mount Gibson Iron with 450 and Santos with 400 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Other significant cutters include AGL and Yancoal, each with 300 jobs, and EnergyAustralia with 250 [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "i:resources",
+    "a:36f770c346",
+    "a:a6c15bf613",
+    "a:36f770c346:1",
+    "a:820f5dbbab"
+   ],
+   "in": 934,
+   "out": 76,
+   "ms": 52371
+  },
+  {
+   "q": "Which transport and construction companies have cut the most jobs?",
+   "show": false,
+   "say": [
+    {
+     "text": "Qantas has cut the most jobs in this sector with 850 positions announced since January 2025 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Downer follows with 100 job cuts reported in May 2025 [1][5], while XL Express accounted for 200 cuts [1].",
+     "cites": [
+      1,
+      5
+     ]
+    },
+    {
+     "text": "No specific job figures were reported for Transurban, Aurizon, or Lendlease [2][3][4].",
+     "cites": [
+      2,
+      3,
+      4
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "i:transport",
+    "a:9c1528b177",
+    "a:8171a560bd",
+    "a:88144a9a0a",
+    "a:b696ee1696"
+   ],
+   "in": 698,
+   "out": 88,
+   "ms": 44358
+  },
+  {
+   "q": "Which health employers have cut the most jobs?",
+   "show": false,
+   "say": [
+    {
+     "text": "These figures are based on announcements made since January 2025 where specific job numbers were reported [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 1,
+   "hits": [
+    "i:health",
+    "a:5fdf2238a9",
+    "a:4d3556aa8a",
+    "s:Q",
+    "a:470cbe8012"
+   ],
+   "in": 718,
+   "out": 57,
+   "ms": 10416
+  },
+  {
+   "q": "Which employers are closing sites?",
+   "show": false,
+   "say": [
+    {
+     "text": "Employers closing sites include David Jones, Mosaic Brands, Menulog, Lincraft, and Whyalla Steelworks, with specific job figures reported for David Jones (1,749), Mosaic Brands (900), Menulog (120), and Lincraft (300) [1][2][3][4][5].",
+     "cites": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Other named employers undergoing closures or site reductions in the records are Cue, Ferrari Formalwear, Woolworths, Suncorp, Tarac, Komatsu, Fantastic Furniture, Liberty Bell Bay, Yancoal, Mineral Resources, Lactalis, Dicky Bill, AKD, Menulog, Tomago Aluminium, and Barbeques Galore [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "t:Closure",
+    "a:c7268e3ce8",
+    "a:d1a48c6e4a",
+    "a:074cfd4bc7",
+    "a:0ccb4d06ac:8"
+   ],
+   "in": 1314,
+   "out": 152,
+   "ms": 81403
   },
   {
    "q": "Which industries have the slowest wage growth?",
