@@ -31,6 +31,36 @@
   "ms": 52787,
   "tries": 1
  },
+ "b4e1e076f79ddb": {
+  "q": "Which bank has cut the most jobs?",
+  "raw": "ANZ has cut the most jobs with 3,900 positions announced since January 2025 [1]. Bendigo Bank also reported cuts of about 145 jobs in September 2025 and up to 140 jobs in September 2026 [3][2]. No figure was reported for the November 2026 cuts at Bendigo Bank [4].",
+  "in": 950,
+  "out": 87,
+  "ms": 35629,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "i:finance",
+    "sha": "ab61b8cca91bb34de0cf8a265f6d9588a5332a12"
+   },
+   {
+    "id": "a:4413e511b3",
+    "sha": "dfd0a0b752dceb27dd488609ebefa166641bbed6"
+   },
+   {
+    "id": "a:9875e61ea1",
+    "sha": "dca87c719bff19461f70093c4110f3f8c61eb59f"
+   },
+   {
+    "id": "a:70b40992e8",
+    "sha": "e98e79bda63896d0745ddd05a58358649c5fb1ac"
+   },
+   {
+    "id": "a:909cacbb44",
+    "sha": "1a6e260bc03cabd44f028d025eda8574dcf384dc"
+   }
+  ]
+ },
  "99242fcb082044": {
   "q": "What is happening at Westpac?",
   "raw": "Westpac has announced a total of 2,274 job cuts across various months since January 2025 [1]. The largest single round involved about 1,500 jobs in May 2025, while other cuts included about 200 jobs in September 2025 and about 190 jobs in February 2025 [1]. No specific job figure was reported for announcements in March 2026 or May 2026 [1].",
@@ -200,6 +230,36 @@
    {
     "id": "c:Officeworks",
     "sha": "2506ff433f27937cf7191a200b23febf392701b0"
+   }
+  ]
+ },
+ "1ad519597078a9": {
+  "q": "Rank employers by jobs cut",
+  "raw": "Since January 2025, ANZ cut the most jobs with 3,900, followed by NAB with 3,070 and Westpac with 2,274 [1]. The largest single announcement was ANZ cutting 3,500 jobs in September 2025, while NAB's 2,500 cuts were announced in October 2026 [2].",
+  "in": 1500,
+  "out": 93,
+  "ms": 34536,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "o:companies",
+    "sha": "4c2ad5c596334832c2722233465ecfa88f66e572"
+   },
+   {
+    "id": "o:all",
+    "sha": "1a1c810964d5339770c05a366f029b25525f45e6"
+   },
+   {
+    "id": "a:b55e2d0cc9:8",
+    "sha": "d951054f208233c31d27546c85a3dff196d8c033"
+   },
+   {
+    "id": "y:2025",
+    "sha": "927b8f65501bbdbd8e5fe3bcfa219a0da733de19"
+   },
+   {
+    "id": "i:other",
+    "sha": "f42b74729a59429afa16e9ca147ae3210786921c"
    }
   ]
  },
@@ -1539,6 +1599,246 @@
    }
   ]
  },
+ "12a3aeb25094c8": {
+  "q": "Which universities and government agencies have cut the most jobs?",
+  "raw": "The Tasmanian Government cut the most jobs with 1,700, followed by the Victorian Public Service with 1,350 and the WA Government with 1,000 [1]. Among universities, the University of Wollongong had 272 cuts and the University of Melbourne had 179 cuts [1].",
+  "in": 802,
+  "out": 75,
+  "ms": 24078,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "i:public",
+    "sha": "59984ececd9c0296058d069992aaa454facf9ba2"
+   },
+   {
+    "id": "a:4095c85c53",
+    "sha": "203adcfc64d1fd4f7de45bf32f0017da10739084"
+   },
+   {
+    "id": "a:c2f05ecba0",
+    "sha": "a810fac2b6cdc421cb47852c241218c62d85083e"
+   },
+   {
+    "id": "a:082eb73ae4",
+    "sha": "baa25759be6979b5a575f1844527b6c8b52e87ce"
+   },
+   {
+    "id": "a:f71ce1f82d",
+    "sha": "15ddf2ffd2a46cf3ea8c7cbd2330bc9035279fe2"
+   }
+  ]
+ },
+ "86fc944020b1ee": {
+  "q": "Which manufacturers have cut the most jobs?",
+  "raw": "Based on the sources provided, Whyalla Steelworks cut the most jobs with 600 positions announced, followed by GFG Alliance with 350 cuts [1]. The total number of confirmed job cuts in manufacturing and food processing since January 2025 is 2,961 [1].",
+  "in": 861,
+  "out": 66,
+  "ms": 11529,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "i:manufacturing",
+    "sha": "a2b18e847025f1c13273f884744af526c5f26c3a"
+   },
+   {
+    "id": "a:787537ebb5",
+    "sha": "e90dd67b6be1581a3afd568fb9f3e99a522bc37f"
+   },
+   {
+    "id": "a:87beb52164",
+    "sha": "a873f1866d1a40e6b5090c55805dd3f1255f8731"
+   },
+   {
+    "id": "a:7ab4204203",
+    "sha": "12b9fb7a0a5db0f281be3b3ffa64a0e23560a2a7"
+   },
+   {
+    "id": "a:c07179737b",
+    "sha": "43cec02d2515f67e537ce1a63fb1cc88b71b67f0"
+   }
+  ]
+ },
+ "566c6ddb5f4d18": {
+  "q": "Which retailers have cut the most jobs?",
+  "raw": "David Jones has cut the most jobs with 1,749 positions lost, followed by Mosaic Brands with 900 cuts [1]. Other significant reductions include Jeanswest with 600 jobs, Barbeques Galore with 500, and Cue and Bunnings each with 350 [1].",
+  "in": 1030,
+  "out": 71,
+  "ms": 25363,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "i:retail",
+    "sha": "4995e0a7bfa97dc2f76d0aa16912984befd04964"
+   },
+   {
+    "id": "a:f18b526d7b",
+    "sha": "f88145f43b1ac66408adba728b2f32e878667029"
+   },
+   {
+    "id": "a:5cb6c3802e",
+    "sha": "9d6ae469c30f8b6ca886b6b17c7cbfb1fb6af05c"
+   },
+   {
+    "id": "a:5cb6c3802e:1",
+    "sha": "8c2f67779e9d9a25d3816686920bb75091623afe"
+   },
+   {
+    "id": "a:ba37ea8177",
+    "sha": "0a9c6a99f7d1adc294fe950559f311508ba147a5"
+   }
+  ]
+ },
+ "bae496831f9ba7": {
+  "q": "Which tech and media companies have cut the most jobs?",
+  "raw": "According to the available data, Telstra has cut the most jobs in the technology, telecommunications, and media sector with 1,300 positions announced since January 2025 [1]. Other major cutters in this industry include Southern Cross Media (Seven) with 300 jobs and Optus and Envato, each with 200 jobs [1]. No specific Australian job figures were reported for Microsoft's global cuts of 4,800 jobs in July 2026 [5].",
+  "in": 824,
+  "out": 109,
+  "ms": 60825,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "i:tech",
+    "sha": "351565746fa3a3b160b3fff460eacccbf382f2ed"
+   },
+   {
+    "id": "a:48f02c5f9a",
+    "sha": "cb6248ef0ed14bdf3dfbda4cb837afce7c397260"
+   },
+   {
+    "id": "c:oOh!media",
+    "sha": "a06429d81d66f3176995eba68346e7a8d6a465dd"
+   },
+   {
+    "id": "a:3611d0d0f5",
+    "sha": "b0eb6ca4c64b3a7f5b58b5854c66a4a214f97f02"
+   },
+   {
+    "id": "a:d36e7a934a",
+    "sha": "e97219fa22be754f2d9b5c32c08fd5b5bf7c323b"
+   }
+  ]
+ },
+ "e2b4b2f0f6617f": {
+  "q": "Which banks and finance firms have cut the most jobs?",
+  "raw": "ANZ has cut the most jobs with 3,900, followed by NAB with 3,070 and Westpac with 2,274 [1]. Bendigo Bank is also reported to be cutting up to 140 jobs in September 2026 [2].",
+  "in": 900,
+  "out": 66,
+  "ms": 22409,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "i:finance",
+    "sha": "ab61b8cca91bb34de0cf8a265f6d9588a5332a12"
+   },
+   {
+    "id": "a:4413e511b3",
+    "sha": "dfd0a0b752dceb27dd488609ebefa166641bbed6"
+   },
+   {
+    "id": "a:fd39193a0d",
+    "sha": "bf461a740e60d963501eaf5b87c02d471e682499"
+   },
+   {
+    "id": "a:909cacbb44",
+    "sha": "1a6e260bc03cabd44f028d025eda8574dcf384dc"
+   },
+   {
+    "id": "a:70b40992e8",
+    "sha": "e98e79bda63896d0745ddd05a58358649c5fb1ac"
+   }
+  ]
+ },
+ "8634726bdbc916": {
+  "q": "Which mining and energy companies have cut the most jobs?",
+  "raw": "BHP has cut the most jobs with 1,150 positions announced since January 2025, followed by Mount Gibson Iron with 450 and Santos with 400 [1]. Other significant cutters include AGL and Yancoal, each with 300 jobs, and EnergyAustralia with 250 [1].",
+  "in": 934,
+  "out": 76,
+  "ms": 23749,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "i:resources",
+    "sha": "08652c8258120f162d6363dae053f379ff97a54a"
+   },
+   {
+    "id": "a:36f770c346",
+    "sha": "d0fc7d8b6047264aaa45cf3b6fbf9badb6adf5bb"
+   },
+   {
+    "id": "a:a6c15bf613",
+    "sha": "a323541b20a8f9af1bb66a60ae89b2e22014dd16"
+   },
+   {
+    "id": "a:36f770c346:1",
+    "sha": "8cc33835968e5ceab30b5f04b3ed88ecb9f7361c"
+   },
+   {
+    "id": "a:820f5dbbab",
+    "sha": "d5e20029fc6190fd002e2adff1b6dce88d25e246"
+   }
+  ]
+ },
+ "4cda3f1f43a7d3": {
+  "q": "Which transport and construction companies have cut the most jobs?",
+  "raw": "According to the aggregate data for transport, construction, and logistics since January 2025, Qantas cut the most jobs with 850, followed by XL Express with 200 and Downer with 100 [1]. Downer made the most individual announcements in this category with six separate reports [1].",
+  "in": 698,
+  "out": 70,
+  "ms": 11698,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "i:transport",
+    "sha": "8bb640dcc7a0b2b9678c895c8cb0bd8bc7e48773"
+   },
+   {
+    "id": "a:9c1528b177",
+    "sha": "2baa4807b0e19f38f45300e11acb993ed6505184"
+   },
+   {
+    "id": "a:8171a560bd",
+    "sha": "ef3b2afc04c4b974a6a08935c001ed53bae60641"
+   },
+   {
+    "id": "a:88144a9a0a",
+    "sha": "c516e22e066c0a826801028de9175173e2bcedc4"
+   },
+   {
+    "id": "a:b696ee1696",
+    "sha": "5fce51f79d317be0da2a04f639364509c1371567"
+   }
+  ]
+ },
+ "bc4b0f9e626735": {
+  "q": "Which health employers have cut the most jobs?",
+  "raw": "Annecto has cut the most jobs with 900 positions, followed by Montu with 50 jobs [1]. These figures come from announcements made in August 2025 and March 2026 respectively [3][2].",
+  "in": 718,
+  "out": 54,
+  "ms": 16769,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "i:health",
+    "sha": "951d0ac8c4fda6a29a9bfbe0d7e06c73ad12227c"
+   },
+   {
+    "id": "a:5fdf2238a9",
+    "sha": "3d8d11bfefdaa882decc7743a59032f74ab4bd72"
+   },
+   {
+    "id": "a:4d3556aa8a",
+    "sha": "7e1b3d8276cbb624b5d27e285e3cdad0ec216534"
+   },
+   {
+    "id": "s:Q",
+    "sha": "baa3b4d7dc0939fd0470941afbc53ab9ed1a55e5"
+   },
+   {
+    "id": "a:470cbe8012",
+    "sha": "46660f85aa5aa38bd1b356d2fa89ad27db4c84b8"
+   }
+  ]
+ },
  "0750a9b1c5ffcf": {
   "q": "Which employers are closing sites?",
   "raw": "There are 41 announcements linked to the closure of stores, sites, or whole businesses since January 2025, totaling 9,005 jobs [1]. The largest closures include David Jones with 1,749 jobs in November 2026 and Mosaic Brands with 900 jobs in January 2025 [1]. Other employers closing sites include BHP, Jeanswest, Whyalla Steelworks, Barbeques Galore, and Mount Gibson Iron [1].",
@@ -1719,6 +2019,66 @@
    }
   ]
  },
+ "775b13bd6abc97": {
+  "q": "Which job cuts were reversed?",
+  "raw": "No job cuts were reversed in the total counts because all reported reversals were excluded from the figures [3]. Specific instances include Commonwealth Bank dropping a plan in August 2025 [5], Deakin University cancelling 130 planned cuts in June 2026 [3], and Qantas having its cuts denied in August 2026 [3].",
+  "in": 1272,
+  "out": 78,
+  "ms": 30776,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "o:companies",
+    "sha": "4c2ad5c596334832c2722233465ecfa88f66e572"
+   },
+   {
+    "id": "o:all",
+    "sha": "1a1c810964d5339770c05a366f029b25525f45e6"
+   },
+   {
+    "id": "o:kept",
+    "sha": "337036a13e9f1398a41b9a17cf19ea52e093a2bb"
+   },
+   {
+    "id": "i:other",
+    "sha": "f42b74729a59429afa16e9ca147ae3210786921c"
+   },
+   {
+    "id": "a:faeb50dc41",
+    "sha": "f1a71f0116222feb46aa372217b409d23a21c368"
+   }
+  ]
+ },
+ "fa6e23d76dd4ee": {
+  "q": "Which jobs are at risk?",
+  "raw": "The records do not answer that.",
+  "in": 1028,
+  "out": 8,
+  "ms": 15366,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "o:all",
+    "sha": "1a1c810964d5339770c05a366f029b25525f45e6"
+   },
+   {
+    "id": "o:companies",
+    "sha": "4c2ad5c596334832c2722233465ecfa88f66e572"
+   },
+   {
+    "id": "a:87beb52164",
+    "sha": "a873f1866d1a40e6b5090c55805dd3f1255f8731"
+   },
+   {
+    "id": "a:76c1013e5c",
+    "sha": "d06d0ffc29515072aeaa9948cc8ac2cfbd1536c0"
+   },
+   {
+    "id": "a:7f1a6c8bb3",
+    "sha": "ac16dd6a308014a43379d19abb6b2b51dec69633"
+   }
+  ]
+ },
  "aa9db45c62760c": {
   "q": "Which industry has cut the most jobs?",
   "raw": "The Finance, insurance & professional services industry has cut the most jobs with 12,629 positions lost since January 2025 [2]. This figure is higher than the next largest sector, Public sector & education, which lost 6,682 jobs [2].",
@@ -1776,6 +2136,1566 @@
    {
     "id": "a:92033f3384",
     "sha": "547f5e7afd4486684162d61eefd4ea9133d696bd"
+   }
+  ]
+ },
+ "a40c33b94bcdfe": {
+  "q": "Where are job vacancies rising?",
+  "raw": "Job vacancies are rising fastest in the mining industry, which saw a +27.9% increase over the year to the September quarter 2026 [1]. Other services also experienced a significant rise in vacancies of +26.6% during the same period [1].",
+  "in": 1119,
+  "out": 59,
+  "ms": 24439,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "s:vacancies",
+    "sha": "5a4f8769d5981141d4362352e55b607a85515f86"
+   },
+   {
+    "id": "s:wages",
+    "sha": "bead0173cc4bdbd7dec37bef74d3430b13954838"
+   },
+   {
+    "id": "s:filled_jobs",
+    "sha": "bc91fd592a27e1a62df221e2e6ec1bc513611ff0"
+   },
+   {
+    "id": "s:all",
+    "sha": "445b7b5742ec4143e95f6711e6b06185fec29990"
+   },
+   {
+    "id": "s:S",
+    "sha": "4cfe6479506bce30b75d48d0fd612e162862ae9f"
+   }
+  ]
+ },
+ "f15e5de5498ab5": {
+  "q": "What is happening at NAB?",
+  "raw": "Since January 2025, NAB has made six announcements totaling 3,070 job cuts across its banking and finance sectors [1]. The largest single announcement occurred in October 2026, where about 2,500 jobs were cut, with the employer stating these changes were not driven by AI despite media speculation [2]. The bank later agreed to no forced redundancies before Christmas and moved some of these cuts to 2027 [3].",
+  "in": 1019,
+  "out": 101,
+  "ms": 18084,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "c:NAB",
+    "sha": "c3d6b8fda46c9120bfe5a45425903b2affd2e284"
+   },
+   {
+    "id": "a:b55e2d0cc9:6",
+    "sha": "82689d4e6568220d8b8eab68ae4a3bfc4912e364"
+   },
+   {
+    "id": "a:b55e2d0cc9:7",
+    "sha": "496015d7df52013a0fa4dec89fee38b38fa70f7a"
+   },
+   {
+    "id": "a:0dca2f0cae",
+    "sha": "23ea134369536ccd42ffb292c690ae351e786cda"
+   },
+   {
+    "id": "a:67455fe822",
+    "sha": "91f62433b5d4819ae6fc6d02cb03d49425364ca6"
+   }
+  ]
+ },
+ "42131d0a1eac7b": {
+  "q": "What is happening at Commonwealth Bank?",
+  "raw": "Commonwealth Bank has announced a total of 1,075 job cuts across various months since January 2025 [1]. These reductions include about 164 jobs in March 2025, about 105 jobs in May 2025, and about 100 jobs in April 2026, with a plan for 45 jobs in July 2025 later being dropped [1][2][3][4][5].",
+  "in": 1090,
+  "out": 105,
+  "ms": 32751,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Commonwealth Bank",
+    "sha": "46f7ec013c134b3b3e9074e46af6cbacae825d11"
+   },
+   {
+    "id": "a:fd39193a0d",
+    "sha": "bf461a740e60d963501eaf5b87c02d471e682499"
+   },
+   {
+    "id": "a:b8dc4334b0",
+    "sha": "50a7bb2e2c105752f87407ad3395bf460d6dacb9"
+   },
+   {
+    "id": "a:445fb69113",
+    "sha": "127a5591873c529228b995c6a2a7fc0b82d8ce97"
+   },
+   {
+    "id": "a:e7fe803643",
+    "sha": "7805ecfe96cd23969bdebc614e117edbe7cb6825"
+   }
+  ]
+ },
+ "4e2adb77c89131": {
+  "q": "What is happening at ANZ?",
+  "raw": "ANZ is implementing job cuts across its banking and finance sectors, with a major round of approximately 3,500 positions announced in September 2025 [3]. A follow-up restructuring of about 400 roles occurred in September 2026, attributed to offshoring and technology changes [5].",
+  "in": 1277,
+  "out": 69,
+  "ms": 32933,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:ANZ",
+    "sha": "aedbd840342aed277310cd1e06c11818d7619c1a"
+   },
+   {
+    "id": "a:76619f3c64",
+    "sha": "c2e6d51e0a3eb113bae7a15843a9b984cf4a2292"
+   },
+   {
+    "id": "a:e57b7ec04b:1",
+    "sha": "b25ccd388cc79d0ce0b06584fc2496f007caccbf"
+   },
+   {
+    "id": "a:e57b7ec04b",
+    "sha": "63d2d1dae00fd05d1115e9a27a40836d1f8dd1e1"
+   },
+   {
+    "id": "a:5d12601dda",
+    "sha": "afd3e3a40ec4df488012ba41c0f38672f1af8760"
+   }
+  ]
+ },
+ "eea17c1eedec73": {
+  "q": "What is happening at David Jones?",
+  "raw": "David Jones entered administration in November 2026, resulting in about 1,749 job cuts across retail, hospitality, and gaming industries [1][2][3]. Approximately 1,689 store staff and 60 head office roles were given notice, with reports indicating the company is closing additional stores in states such as South Australia and Western Australia [2][3].",
+  "in": 856,
+  "out": 82,
+  "ms": 14484,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "c:David Jones",
+    "sha": "66dcc2ef8004547e97f1dfcbd94440126e00d74c"
+   },
+   {
+    "id": "a:0ccb4d06ac:7",
+    "sha": "6d3c8db9154467eccf498aa40fa13fba72d4e1d6"
+   },
+   {
+    "id": "a:0ccb4d06ac:3",
+    "sha": "e64dc60de4f7c5ba65a2fa35182e38b3dd0ebe1e"
+   },
+   {
+    "id": "a:1699a2704b",
+    "sha": "1928c1dcd3f2385a21f3bdc95abba17ae4bd6a1f"
+   }
+  ]
+ },
+ "a90f692a3c1f7c": {
+  "q": "What is happening at Canva?",
+  "raw": "Canva announced job cuts in November 2026 involving 1,271 roles worldwide, though the specific number of Australian positions was not reported [2]. Earlier reports from March 2026 and April 2025 regarding job losses were denied by the employer or lacked specific figures [4][5].",
+  "in": 1050,
+  "out": 69,
+  "ms": 26027,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Canva",
+    "sha": "f782b57cf1911cdec4b58480861629e51bcabbba"
+   },
+   {
+    "id": "a:ea0d0e04f3:1",
+    "sha": "0a138ea0c709a3eaa9aecce9252ba19a4ae623dc"
+   },
+   {
+    "id": "a:ea0d0e04f3:2",
+    "sha": "10173280ad4a28b6202a805a8a9fa5e15bd5c7a3"
+   },
+   {
+    "id": "a:c9e30e60a5",
+    "sha": "d789ab6ecf1ae7a6d6917b4ccb593171bc1eba07"
+   },
+   {
+    "id": "a:d344720c8b",
+    "sha": "7deba5d962f471db4dd9ee4671d9dc4729b936dc"
+   }
+  ]
+ },
+ "b4c54af88a675f": {
+  "q": "What is happening at BHP?",
+  "raw": "BHP has announced a total of 1,150 job cuts across mining, energy, and resources since January 2025 [1]. The largest single announcement occurred in September 2025, where about 750 jobs were cut in Queensland due to coal royalties [2]. Additional cuts of about 300 jobs were reported in Western Australia in October 2026 [4].",
+  "in": 1125,
+  "out": 88,
+  "ms": 31832,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "c:BHP",
+    "sha": "0456e0bb6a5dc3ce9b554d657712b1a4086cd384"
+   },
+   {
+    "id": "a:b9a21afbb1",
+    "sha": "80dafaad65fbf8f6ae99c76e12a7cc6246688f34"
+   },
+   {
+    "id": "a:70c8d0e6ee",
+    "sha": "095ebcfba93721aa4c3db606a86f3af1c1a011a8"
+   },
+   {
+    "id": "a:36f770c346",
+    "sha": "d0fc7d8b6047264aaa45cf3b6fbf9badb6adf5bb"
+   },
+   {
+    "id": "a:36f770c346:1",
+    "sha": "8cc33835968e5ceab30b5f04b3ed88ecb9f7361c"
+   }
+  ]
+ },
+ "726650e373a84f": {
+  "q": "What is happening at Qantas?",
+  "raw": "Qantas is cutting approximately 850 Australian jobs as part of an AI-driven overhaul that involves outsourcing work to India [4]. These cuts were announced in November 2026 and are attributed to a technology outsourcing deal with Accenture [4]. Earlier announcements in December 2025 and February 2026 did not report specific job figures [2][3].",
+  "in": 1094,
+  "out": 80,
+  "ms": 29555,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Qantas",
+    "sha": "adf16817d4ad01e8956159469b597de1c33abcb1"
+   },
+   {
+    "id": "a:5b743d6e8f",
+    "sha": "62145edaccbdba424df68f92300cf95aee0a5967"
+   },
+   {
+    "id": "a:2d129b61cb",
+    "sha": "0374eafd6b7b97dea64088d15162a1afcb7785a1"
+   },
+   {
+    "id": "a:650651e0d1",
+    "sha": "ce548ae8cc425295f2c47d901da7927a91180ed6"
+   },
+   {
+    "id": "a:650651e0d1:1",
+    "sha": "8e671f307ce5e2605a619dc3466ad1fcdf2b0005"
+   }
+  ]
+ },
+ "d1b7827111f81d": {
+  "q": "What is happening at KPMG?",
+  "raw": "KPMG is cutting approximately 630 jobs across its banking, insurance, finance, and professional services sectors since January 2025 [1]. About 400 of these positions were announced in July 2026 due to a data scandal, followed by an additional 230 cuts in November 2026 as major clients like ANZ and Lendlease reduced their use of the firm [2][3].",
+  "in": 1281,
+  "out": 94,
+  "ms": 33625,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "c:KPMG",
+    "sha": "b0d7195b7bc94b601dbaae6a7e58931330e77763"
+   },
+   {
+    "id": "a:951cde16fc:2",
+    "sha": "03085303875cf347a3a10fdb0477377827935ce8"
+   },
+   {
+    "id": "a:aa9073bf85:1",
+    "sha": "7bb92947c8cf33802fad00923b2215e5c94b35b0"
+   },
+   {
+    "id": "a:951cde16fc:1",
+    "sha": "25e82467c0759447b7a20d748d954069c3697fcf"
+   },
+   {
+    "id": "a:aa9073bf85:2",
+    "sha": "92d1b35bd3b0bafafdf46479c96a0989b8684022"
+   }
+  ]
+ },
+ "5ba5e9721d12ba": {
+  "q": "What is happening at Rio Tinto?",
+  "raw": "Rio Tinto announced approximately 180 job cuts in November 2025 affecting its Queensland refinery [5]. Other months in 2025 saw reports of executive reductions and speculation about middle management changes, though no specific job figures were reported for those periods [2][3][4]. An unconfirmed report from August 2026 mentioned 900 jobs, but this was not verified [1].",
+  "in": 750,
+  "out": 89,
+  "ms": 23843,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Rio Tinto",
+    "sha": "d923ff5a57fa0757c07e7caf0b85790b954afdb2"
+   },
+   {
+    "id": "a:eafb038121",
+    "sha": "bbaf3cef47060a7d12dae25ae365d52e739a7b08"
+   },
+   {
+    "id": "a:fe2aae1f84",
+    "sha": "6ee69569e92537a9aedc4b82ec96c0c0e3e81daa"
+   },
+   {
+    "id": "a:902e892794",
+    "sha": "b8c45a184934815eff5b1981349acf01436adae8"
+   },
+   {
+    "id": "a:4f8912af7e",
+    "sha": "51fbffaf733d3061d265dc9e80ea551e994a2355"
+   }
+  ]
+ },
+ "15af6a0d018278": {
+  "q": "What is happening at the University of Technology Sydney?",
+  "raw": "Since January 2025, University of Technology Sydney has made six announcements totaling 134 jobs, with a significant cluster of about 134 jobs reported in September 2025 [1]. A plan announced in November 2025 was later dropped and added nothing to the totals [3].",
+  "in": 699,
+  "out": 68,
+  "ms": 11937,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "c:University of Technology Sydney",
+    "sha": "b5b8bff4e8617b6f52b0b7586beb33902158f68d"
+   },
+   {
+    "id": "a:88b6997862",
+    "sha": "ef807f19bf2c2c5c74aa7954601a85fd74d8ef4a"
+   },
+   {
+    "id": "a:75eeb298ae",
+    "sha": "1a12280d0fc2c30066dd53b2ee9813627b18a743"
+   },
+   {
+    "id": "a:5b94b7b670",
+    "sha": "519716e78317019a39198a9817e93aaaccf58486"
+   },
+   {
+    "id": "a:7e9d59aa87",
+    "sha": "8bbe79d53f6c1d06a05f1f6c573100372334ba7c"
+   }
+  ]
+ },
+ "b9ca2d7fb9405b": {
+  "q": "What is happening at Atlassian?",
+  "raw": "Atlassian has made several announcements regarding job cuts and restructuring since January 2025, but no specific Australian job figures were reported in these updates [1]. The company cited a pivot to AI as the reason for cutting 1,600 worldwide jobs in March 2026, which included hundreds of Australian roles [3].",
+  "in": 933,
+  "out": 71,
+  "ms": 23893,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Atlassian",
+    "sha": "25f7a7445e5acf0ffb2bd608bb560af8d3e9215e"
+   },
+   {
+    "id": "a:1d936638be",
+    "sha": "27bbe214edf72d2e52a4508d88e077c9b44cb745"
+   },
+   {
+    "id": "a:5ea06e81a5",
+    "sha": "f02c2b1435da63726c3a6049728f079ffff81c80"
+   },
+   {
+    "id": "a:5ea06e81a5:2",
+    "sha": "c367881f2ccd55bb7b3260be7cbd7edd59b533a6"
+   },
+   {
+    "id": "a:027916311e",
+    "sha": "f7e720eb47a47fc595fed115771493ad076f2649"
+   }
+  ]
+ },
+ "b1c07c8f4d5076": {
+  "q": "What is happening at Bendigo Bank?",
+  "raw": "Since January 2025, Bendigo Bank has made five announcements totaling 285 job cuts across the banks and finance industry [1]. These reductions include about 145 roles in September 2025, an unknown number in April 2026 linked to technology deals, and about 140 jobs in September 2026 due to outsourcing [3][2][4]. No specific job figures were reported for the December 2025, April 2026, or November 2026 announcements [1][2][5].",
+  "in": 1046,
+  "out": 125,
+  "ms": 21036,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "c:Bendigo Bank",
+    "sha": "286d784766511d112a95ffc022322bbaf1df00fa"
+   },
+   {
+    "id": "a:c96066c70c",
+    "sha": "5054c62d73448ad16f832531e5ce03b8c92ae6be"
+   },
+   {
+    "id": "a:9875e61ea1",
+    "sha": "dca87c719bff19461f70093c4110f3f8c61eb59f"
+   },
+   {
+    "id": "a:4413e511b3",
+    "sha": "dfd0a0b752dceb27dd488609ebefa166641bbed6"
+   },
+   {
+    "id": "a:70b40992e8",
+    "sha": "e98e79bda63896d0745ddd05a58358649c5fb1ac"
+   }
+  ]
+ },
+ "2ee835342953aa": {
+  "q": "What is happening at the Australian National University?",
+  "raw": "The Australian National University has announced five job cuts since January 2025, but no specific job figures were reported in any of the sources [1]. These announcements occurred in February 2025, July 2025, and June 2026, affecting the government, public sector, universities, and education industries [1]. Reports indicate that while some staff were placed in redundancy pools, the university later ruled out further forced redundancies after reaching a milestone in August 2025 [5].",
+  "in": 721,
+  "out": 109,
+  "ms": 26231,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Australian National University",
+    "sha": "8977188539c89122857554737868f08d610da6f9"
+   },
+   {
+    "id": "a:a7cf421f75",
+    "sha": "6a9daedfb00cae852b0928ac264d0a2a96381e3f"
+   },
+   {
+    "id": "a:fdac4e59d8",
+    "sha": "88989583397b7dcb62c93249e1bafe4572b144b6"
+   },
+   {
+    "id": "a:418217b72e",
+    "sha": "392490ce2a22c51aa3b10ea9b704f8e2c23108dd"
+   },
+   {
+    "id": "a:c6f18f1681",
+    "sha": "c3bf159478ebc5ac0f6bbdc94c7280e97574518e"
+   }
+  ]
+ },
+ "be368cf85bb8f8": {
+  "q": "What is happening at Telstra?",
+  "raw": "Telstra has announced a total of 1,300 job cuts across four announcements since January 2025 [1]. These cuts include about 550 roles in July 2025 attributed to an enterprise business overhaul rather than AI, and about 650 roles in February 2026 [2][5]. Additional cuts of about 100 jobs were reported in May 2026, while April 2026 saw no specific figure reported [3][4].",
+  "in": 833,
+  "out": 110,
+  "ms": 28279,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Telstra",
+    "sha": "f1178420839afcb57a29c9e4f01be0b38c1532d1"
+   },
+   {
+    "id": "a:09b0ebdde9",
+    "sha": "6651e2d2937702fa0a4302fc126e6f33beb0266b"
+   },
+   {
+    "id": "a:7291e01685",
+    "sha": "4a53e4d4570df20299e4ab61f7667f991b6b4a2f"
+   },
+   {
+    "id": "a:199cfc734b",
+    "sha": "a723f3ef774e16e487802268a0eabe9eb4f4a629"
+   },
+   {
+    "id": "a:d58550dd5e:1",
+    "sha": "78b3da6e586ba97492452e203e8062d3d3cd1340"
+   }
+  ]
+ },
+ "62afd4dd1a3c05": {
+  "q": "What is happening at WiseTech Global?",
+  "raw": "WiseTech Global is implementing job cuts driven by an AI transition, with a specific announcement in February 2026 to slash 2,000 worldwide jobs [3]. Earlier reports from July 2025 and August 2026 mentioned further efficiency pushes and potential additional losses but did not provide specific Australian job figures [1][2][5].",
+  "in": 952,
+  "out": 78,
+  "ms": 24486,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:WiseTech Global",
+    "sha": "1523f7da8491672c6461cbac659fb42a1e1ea463"
+   },
+   {
+    "id": "a:6b87369075",
+    "sha": "8dd6c9a5e47e855a95c1e5f8883cbff4bb145bd3"
+   },
+   {
+    "id": "a:0004d43fd8",
+    "sha": "f0618335c1cfe8e799fbf7487a3f5d7e9bd973e3"
+   },
+   {
+    "id": "a:0004d43fd8:1",
+    "sha": "675f51c7a0f04a8f1f4395055ebde30176fdb6e9"
+   },
+   {
+    "id": "a:b82cb26ac8",
+    "sha": "5c961ac4879dee295b0aaca2d16dda5a08606b29"
+   }
+  ]
+ },
+ "19cbfbf269b260": {
+  "q": "What is happening at Nine?",
+  "raw": "Since January 2025, Nine has announced a total of 100 job cuts across the technology, telecommunications, and media industries [1]. These reductions include approximately 50 roles in November 2025, 20 roles in April 2026, and 30 roles in July 2026 [1][2][3]. A further round of cuts was flagged in November 2026, though no specific figure was reported for that announcement [4].",
+  "in": 1180,
+  "out": 107,
+  "ms": 18605,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "c:Nine",
+    "sha": "2a7ebc5ba33f30454ca94338d6fa1b05611c1d24"
+   },
+   {
+    "id": "a:0114fc5444",
+    "sha": "098f4b198a9874e114b1b66a607e2cd5c37065a8"
+   },
+   {
+    "id": "a:53d1246353",
+    "sha": "381b13ee83f1997ed038a35247ae3c5a78f825cb"
+   },
+   {
+    "id": "a:2f244fb690",
+    "sha": "84bfeeea6654f273f693c3bd1ea41e74d4280ae8"
+   },
+   {
+    "id": "a:ccec65e84f",
+    "sha": "e1a3f7b756e496b381bf8939a99abe27a3037cbe"
+   }
+  ]
+ },
+ "735ba986c5806c": {
+  "q": "What is happening at CSIRO?",
+  "raw": "CSIRO announced up to 350 job cuts in November 2025 affecting the government, public sector, universities, and education industries [2]. Later reports in May and June 2026 confirmed nearly 100 redundancies despite a funding boost, with no new jobs added to the total count [5].",
+  "in": 1009,
+  "out": 70,
+  "ms": 24265,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:CSIRO",
+    "sha": "5bb929c541c4174bcc134691689c1e9f821b0af6"
+   },
+   {
+    "id": "a:878e2c37aa",
+    "sha": "3875c15b101c10a593d10878ac0d4116b821a1e2"
+   },
+   {
+    "id": "a:878e2c37aa:1",
+    "sha": "78414f5cc4d6c8e50ec843c5803318291a339413"
+   },
+   {
+    "id": "a:a055ac6e80",
+    "sha": "cd8d4eff8bff5343d42bd6a30464d03c58f61ce7"
+   },
+   {
+    "id": "a:d6f6737343",
+    "sha": "68c976288469b56e941ff4a5c9d3e539aa3d8c5e"
+   }
+  ]
+ },
+ "8c8b4420b1d692": {
+  "q": "What is happening at the University of Wollongong?",
+  "raw": "The University of Wollongong has announced plans to cut approximately 272 jobs across government, public sector, and education industries since January 2025 [1]. Specific reports include about 92 jobs in January 2025 due to course closures [2] and up to 180 more jobs in March 2025 amid student visa changes [3]. A further announcement in December 2026 mentioned additional cuts but did not provide a specific job figure [4].",
+  "in": 656,
+  "out": 107,
+  "ms": 25355,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:University of Wollongong",
+    "sha": "a563808b96aa93d92b923f22fe50f97874377eb2"
+   },
+   {
+    "id": "a:f3148cc351",
+    "sha": "f71ae5d89447e77aded3d2eccf7fbcd965293a1a"
+   },
+   {
+    "id": "a:589343cc9f",
+    "sha": "a8dcaef87aa1e61eeb11a2beb444ca09fd2e6866"
+   },
+   {
+    "id": "a:f71ce1f82d",
+    "sha": "15ddf2ffd2a46cf3ea8c7cbd2330bc9035279fe2"
+   }
+  ]
+ },
+ "94277c286a0180": {
+  "q": "What is happening at Woolworths?",
+  "raw": "Woolworths has made three announcements since January 2025, but none of them reported a specific job figure [1]. Reports indicate plans to cut office roles and offshore hundreds of corporate jobs in June 2026, with a separate unconfirmed report in December 2026 regarding finance roles moving to India [2][3][4].",
+  "in": 738,
+  "out": 76,
+  "ms": 20927,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Woolworths",
+    "sha": "c9974c9a4b82620d4eccc329a5d771f600622fb2"
+   },
+   {
+    "id": "a:96e3ccfeaf",
+    "sha": "5fcf9aa4f21288e38347ebf95f0d340ad952a755"
+   },
+   {
+    "id": "a:4864b332ca",
+    "sha": "b1b876da0b06dec9e7a9807ff0f932fd7b6f539f"
+   },
+   {
+    "id": "a:cc23014b47",
+    "sha": "5e83f61f0c5854871716fa38498cfb547c38d860"
+   }
+  ]
+ },
+ "3ce3ae855bbf32": {
+  "q": "What is happening at Foxtel?",
+  "raw": "Foxtel has made three announcements regarding job cuts since January 2025, but no specific job figures were reported in any of them [1]. Reports from April 2025, April 2026, and December 2026 confirm these cuts occurred without stating the exact number of positions affected [2][3][4].",
+  "in": 545,
+  "out": 75,
+  "ms": 18342,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Foxtel",
+    "sha": "f03fa7595b56f336ea10a32d91e787b6d4e07616"
+   },
+   {
+    "id": "a:e78a0840de",
+    "sha": "32a3a0173f605aecc83e1c354e7325087793373b"
+   },
+   {
+    "id": "a:d6d87574e4",
+    "sha": "81dbfb5fe581feb7d7abe913494c3abee0a639ed"
+   },
+   {
+    "id": "a:9859f4b451",
+    "sha": "c2374bd2ccecd3fada7f683bac48079d1d9ae3fa"
+   }
+  ]
+ },
+ "372d923bf0d841": {
+  "q": "What is happening at Fortescue?",
+  "raw": "Fortescue has announced approximately 90 job cuts in May 2025 affecting green hydrogen roles in Perth and Gladstone [3]. The company also reported a shift of mine safety roles to India in August 2025 without a specific job figure [4]. A later announcement in December 2026 regarding a potential job slash in the Pilbara did not include a reported number [2].",
+  "in": 624,
+  "out": 86,
+  "ms": 21089,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Fortescue",
+    "sha": "a7cd6158d03bcebf1b81759de6efcae9f8a909b2"
+   },
+   {
+    "id": "a:a50f8c5fd5",
+    "sha": "eb8cd7aa522b3a59f63e733f059dfc71569ba4c9"
+   },
+   {
+    "id": "a:1fb08e939b",
+    "sha": "16adbee3a95aeb88ef1bd085c9af9583483eda97"
+   },
+   {
+    "id": "a:78ea2e5d86",
+    "sha": "e419b096c14f4db35f5e5939c45e8ff32f9ae373"
+   }
+  ]
+ },
+ "2ce2a2207c434d": {
+  "q": "What is happening at the Victorian Public Service?",
+  "raw": "The Victorian Public Service has announced a total of 1,350 job cuts across three announcements since January 2025 [1]. These cuts include about 350 jobs in August 2025 and about 1,000 jobs in December 2025, affecting the government, public sector, universities, and education industries [1][2][4]. No specific job figure was reported for the June 2025 announcement [3].",
+  "in": 752,
+  "out": 101,
+  "ms": 25475,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Victorian Public Service",
+    "sha": "d0727faebf8f4174e1e6119413cb51c58a39cd6c"
+   },
+   {
+    "id": "a:76552e2b80",
+    "sha": "7b534e4d5f4d124a246b1f3f64a099336c5e96f5"
+   },
+   {
+    "id": "a:c5896c2831",
+    "sha": "233a3eef427091fe5d37047c13d94437af893de1"
+   },
+   {
+    "id": "a:0e75f031d3",
+    "sha": "c1f767f276fe8f094b85466f52f37d535f9a5205"
+   }
+  ]
+ },
+ "6f2e2eff853ae8": {
+  "q": "What is happening at Santos?",
+  "raw": "Santos has announced approximately 400 job cuts in February 2026, while also noting that jobs were at risk in July 2025 and April 2026 [1][3][2][4]. These changes involve the mining, energy, and resources industries, with specific reports citing a review of the Port Bonython site and a shift toward an export-led future [2][3].",
+  "in": 704,
+  "out": 89,
+  "ms": 22686,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Santos",
+    "sha": "a6906d1b2c17cbbdc6ba4ed6faf0fc68d120219b"
+   },
+   {
+    "id": "a:7f1a6c8bb3",
+    "sha": "ac16dd6a308014a43379d19abb6b2b51dec69633"
+   },
+   {
+    "id": "a:397de948bb",
+    "sha": "16e8c444af02fbb00a3c5a8c5f972d13b42fe0e6"
+   },
+   {
+    "id": "a:76c1013e5c",
+    "sha": "d06d0ffc29515072aeaa9948cc8ac2cfbd1536c0"
+   }
+  ]
+ },
+ "b9499c48375e3f": {
+  "q": "What is happening at the NSW Government?",
+  "raw": "The NSW Government announced plans to cut about 950 jobs in July 2025 within the public sector, universities, and education industries [4]. No specific job figures were reported for announcements in August 2025 or May 2026, though reports from those months mentioned redundancy deadlines and staff mobility issues [2][3].",
+  "in": 765,
+  "out": 74,
+  "ms": 21129,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:NSW Government",
+    "sha": "b68dcdfdcd9387da20b5360f4bbbea3db5500f63"
+   },
+   {
+    "id": "a:ddffb2d7ed",
+    "sha": "248ff40e0d86108ad822c2fc443e04d8fa7cde3b"
+   },
+   {
+    "id": "a:c000250595",
+    "sha": "905d059b672816ff63fb645f7207351bdbaf4d14"
+   },
+   {
+    "id": "a:5ee735f3e1",
+    "sha": "d7ecd8e917a0559fff7f19ca923b2aaa0afc1019"
+   }
+  ]
+ },
+ "fe328dbaf0a56b": {
+  "q": "What is happening at Bank of Queensland?",
+  "raw": "Bank of Queensland has announced a total of 248 job cuts across three announcements since January 2025 [1]. These reductions include about 200 jobs in September, no specific figure in October, and about 48 jobs in December, primarily due to offshoring, cost-cutting, and outsourcing [1][2][3][4].",
+  "in": 661,
+  "out": 77,
+  "ms": 20750,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "c:Bank of Queensland",
+    "sha": "8a8e11368147b71bf8f1c5a5974fc388b1b6e2a7"
+   },
+   {
+    "id": "a:8ae402deda",
+    "sha": "a5beb8fbcf96a35c8d613068795ca98bc30033e5"
+   },
+   {
+    "id": "a:b76532c173",
+    "sha": "b210444782ae321702b6b87db6d9a8ede3b67a34"
+   },
+   {
+    "id": "a:ca6e680d77",
+    "sha": "bedbb61eaef86e61fbd01cdd2903d5b7368392c5"
+   }
+  ]
+ },
+ "6e65e9e35d11e5": {
+  "q": "What is happening at the Australian Public Service?",
+  "raw": "No specific job figures were reported for the Australian Public Service in announcements from November 2025, April 2026, or December 2026 [1][2][3][4]. While headlines indicate that jobs are at risk or that redundancies are hitting three departments, no confirmed cut numbers were provided [2][3].",
+  "in": 557,
+  "out": 73,
+  "ms": 18189,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Australian Public Service",
+    "sha": "cc8967e0c762e763f1485c679d71dfa939d2e64f"
+   },
+   {
+    "id": "a:5bc93bca6e",
+    "sha": "ce2e078880fdf04867b85957dfd27bfb723cf9f3"
+   },
+   {
+    "id": "a:c74e022999",
+    "sha": "ae704655c3dc41cb94abb0962b97ab00ad80d2bb"
+   },
+   {
+    "id": "a:ab19cc6c6a",
+    "sha": "9ce99298e866bb2627b7e42de1ea666cc36e804f"
+   }
+  ]
+ },
+ "4078ed3c6d1afa": {
+  "q": "What is happening at Acenda?",
+  "raw": "Acenda has announced a total of 280 job cuts across its banking, insurance, finance, and professional services sectors since January 2025 [1]. About 280 positions were cut in June 2026 following reports that staff entitlements were stripped [2], while an unconfirmed report in December 2026 mentioned 100 redundancies related to a merger with Resolution Life [4].",
+  "in": 683,
+  "out": 91,
+  "ms": 23145,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Acenda",
+    "sha": "ac4655df88845a0b6345c8fef347ab334c178f06"
+   },
+   {
+    "id": "a:d11349bd6a",
+    "sha": "03f8ac9ee50c90f30ee5ad34ff5a450c0e74ca4d"
+   },
+   {
+    "id": "a:a03f60c5f7",
+    "sha": "1e50d419d7fcde09cdee708ec12b2a2d2668f7e5"
+   },
+   {
+    "id": "a:4179ba5f43",
+    "sha": "23f459593062f282e3328b4c6e23760e76410180"
+   }
+  ]
+ },
+ "3a42b993b71847": {
+  "q": "What is happening at Deakin University?",
+  "raw": "Deakin University cancelled a planned restructure that would have cut 130 jobs in June 2026 and later offered voluntary redundancies in November 2026 [3][4]. No final job figure was reported for the November voluntary redundancies [1][2].",
+  "in": 849,
+  "out": 60,
+  "ms": 20860,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Deakin University",
+    "sha": "a7f4a3d898ab8eaae222684730f076ad8e7e2963"
+   },
+   {
+    "id": "a:a4ed6f02e9",
+    "sha": "c360458afac3c12a8ea07ae31c8fb73c54b236ee"
+   },
+   {
+    "id": "a:8913bf81f6:1",
+    "sha": "a1f5897b05274b395494675b2604ab4e4dd7086e"
+   },
+   {
+    "id": "a:8913bf81f6",
+    "sha": "5d5b673d54f7a5f0f5b4551c5c848cabaec782a3"
+   }
+  ]
+ },
+ "a1c5a4e146be97": {
+  "q": "What is happening at Whyalla Steelworks?",
+  "raw": "About 600 jobs were cut at Whyalla Steelworks in September 2026 due to the closure of the blast furnace [4]. A follow-up announcement in October 2026 covered the same event without adding new job figures [2].",
+  "in": 879,
+  "out": 55,
+  "ms": 20358,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Whyalla Steelworks",
+    "sha": "fd15dfaa81f489d6a86b8dc5e4a3848c8670a559"
+   },
+   {
+    "id": "a:afbaea4764",
+    "sha": "ded385236b5e41c3e5f9fe2bc20bff355f385505"
+   },
+   {
+    "id": "a:499b489ce3:1",
+    "sha": "c2e76d00f189fd47604b1f0f10fe3f9504efb03c"
+   },
+   {
+    "id": "a:499b489ce3",
+    "sha": "7931729419bd3083b7768d7b1f08ff4fc8fdcf8d"
+   }
+  ]
+ },
+ "2b4d382e1d5d0c": {
+  "q": "What is happening at Cue?",
+  "raw": "Cue is facing a collapse with about 350 jobs to go as all stores are set to close in January 2027 [2]. This follows earlier reports in September 2026 where jobs were described as at risk after the company entered administration [4].",
+  "in": 635,
+  "out": 59,
+  "ms": 17005,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Cue",
+    "sha": "f4c42216604365fd149b74468c28aacbce176324"
+   },
+   {
+    "id": "a:c8089cd075",
+    "sha": "3624c2aa745657a045827cfebe29c228d16d0f9b"
+   },
+   {
+    "id": "a:fbedfd6298",
+    "sha": "a9da3e4b1591eef62c77ac5346ae0b3e9142cc89"
+   },
+   {
+    "id": "a:20a231fbe1",
+    "sha": "073b1a46d6d6387af9ca27ac8727388bae914c2e"
+   }
+  ]
+ },
+ "82e44cdd24af7e": {
+  "q": "What is happening at Bunnings?",
+  "raw": "Bunnings has announced cuts of about 350 jobs in November 2026, which are attributed to the offshoring of technology roles to India and the Philippines [2]. A follow-up report in December 2026 confirmed that the handover to TCS was starting with about 230 roles going [3]. No additional jobs were added to this count in subsequent coverage [3].",
+  "in": 758,
+  "out": 87,
+  "ms": 15783,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "c:Bunnings",
+    "sha": "3b6ae9e4107caa29c54b8f8a509cad171d7f5fe4"
+   },
+   {
+    "id": "a:5cb6c3802e",
+    "sha": "9d6ae469c30f8b6ca886b6b17c7cbfb1fb6af05c"
+   },
+   {
+    "id": "a:2e1e3a39a5",
+    "sha": "86eabaf68ecfe0ceedad7e05915ca366056ee6bc"
+   },
+   {
+    "id": "a:5cb6c3802e:1",
+    "sha": "8c2f67779e9d9a25d3816686920bb75091623afe"
+   }
+  ]
+ },
+ "a5d2d84168ad3b": {
+  "q": "What is happening at Mosaic Brands?",
+  "raw": "Mosaic Brands announced the closure of its Rivers, Millers, and Noni B stores, resulting in approximately 900 job cuts in January 2025 [3]. A further announcement in April 2025 stated that all 136 Rivers clothing stores would shut down Australia-wide, though no specific job figure was reported for that month [2].",
+  "in": 623,
+  "out": 78,
+  "ms": 21115,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Mosaic Brands",
+    "sha": "b1fe1348ec4654e95815d1eb777631099f8cf516"
+   },
+   {
+    "id": "a:e50fa2cf8b",
+    "sha": "9d08962351c35fb1eed154893e685a1053457692"
+   },
+   {
+    "id": "a:c7268e3ce8",
+    "sha": "f8c10d593c910ed1ff6ef30c1975e584b70bf715"
+   }
+  ]
+ },
+ "9dd7f8038bf5c7": {
+  "q": "What is happening at People First Bank?",
+  "raw": "People First Bank announced cuts of about 100 jobs in February 2025 and closed 18 branches [3]. The bank also reported further changes in January 2026, though no specific job figure was given for that month [2].",
+  "in": 483,
+  "out": 56,
+  "ms": 15133,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:People First Bank",
+    "sha": "66770a831c458f9d120966ed1a74fe7afa3687c4"
+   },
+   {
+    "id": "a:bbbb2970f6",
+    "sha": "2abbbbce394eb4503b87be9e2955774942f54108"
+   },
+   {
+    "id": "a:909cacbb44",
+    "sha": "1a6e260bc03cabd44f028d025eda8574dcf384dc"
+   }
+  ]
+ },
+ "8f626f46dd75ab": {
+  "q": "What is happening at Salesforce?",
+  "raw": "Salesforce has made two announcements since January 2025, but none of them reported a specific job figure [1]. While headlines in February 2025 suggested global job cuts hit the Australian market, no numbers were provided [2]. A later unconfirmed report from December 2026 mentioned potential redundancies in Sydney starting 31 January, but this was not verified by anyone else [3].",
+  "in": 450,
+  "out": 87,
+  "ms": 20512,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Salesforce",
+    "sha": "7bca1b8e6bb1b4025161550e03a73f7f6b4d0165"
+   },
+   {
+    "id": "a:63ddc8c0e7",
+    "sha": "ececfe07e8a811ba24235154fd6283609c9b49d2"
+   },
+   {
+    "id": "a:df3a20b467",
+    "sha": "ed757652ba2ca339c02d173cdd1b3d11e127f211"
+   }
+  ]
+ },
+ "cc5561ea953187": {
+  "q": "What is happening at AMP?",
+  "raw": "No job figure has been reported for AMP announcements since January 2025 [1]. In February 2025, the company announced an offshoring decision citing cheaper labour costs [3], and in December 2026 it announced a restructure [2].",
+  "in": 444,
+  "out": 59,
+  "ms": 10249,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "c:AMP",
+    "sha": "442cb6105b85ed1a3abaeafcfaec88486146edd9"
+   },
+   {
+    "id": "a:067e1f397f",
+    "sha": "23e3d7186220a10986c448a01d2508c3bf308b8e"
+   },
+   {
+    "id": "a:748b93d8ae",
+    "sha": "29d0a5dbcf00583358731dab7b27aeebfbabf211"
+   }
+  ]
+ },
+ "a974f6c34d3004": {
+  "q": "What is happening at Scyne?",
+  "raw": "Scyne has made two announcements since January 2025, but no specific job figures were reported in any of them [1]. The company, which operates in banks, insurers, finance, and professional services, has faced redundancies in its Infrastructure and Transformation teams in Canberra in both April 2025 and October 2026 [2][3].",
+  "in": 476,
+  "out": 77,
+  "ms": 18452,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Scyne",
+    "sha": "1434acd07c5c6c5d52ddf7c7874ab2f600e0f6f4"
+   },
+   {
+    "id": "a:0e9dddfef7",
+    "sha": "7fa8c81b197d33d6a2e5525c1ac604b7946c774e"
+   },
+   {
+    "id": "a:dbd94bf6bd",
+    "sha": "9efa2810e64f3c6c1366cf29cec5a3aa75c66349"
+   }
+  ]
+ },
+ "e4e0077bd2ec56": {
+  "q": "What is happening at Bega?",
+  "raw": "Bega is announcing job cuts in its manufacturing and food processing industry, with reports stating \"hundreds\" of jobs are facing cuts in May 2025 [3]. Later in July 2025, headlines indicated the company would shut peanut processing plants in Queensland, though no specific job figure was reported [2].",
+  "in": 503,
+  "out": 68,
+  "ms": 16929,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Bega",
+    "sha": "8a42e9243cd80b5a4aa91719adc17ab8807e3019"
+   },
+   {
+    "id": "a:8598bdb9e7",
+    "sha": "e337c6d27bd3a7a75afb0f48636c775619dccf87"
+   },
+   {
+    "id": "a:a1b5b8521a",
+    "sha": "49beb6e9e5005e6cefebb5b12f969b33b92daff1"
+   }
+  ]
+ },
+ "b2a5fce3dbdd29": {
+  "q": "What is happening at Microsoft?",
+  "raw": "In May 2025, Microsoft announced organization-wide cuts affecting around 3% of its workforce without reporting a specific job figure [3]. Later, in July 2026, the company cut 4,800 jobs worldwide as it revamps Xbox, though the Australian share was not reported [2].",
+  "in": 573,
+  "out": 68,
+  "ms": 11892,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "c:Microsoft",
+    "sha": "5912c68c8b5dcf9c1ff0abb523b16c555e48a24c"
+   },
+   {
+    "id": "a:d36e7a934a",
+    "sha": "e97219fa22be754f2d9b5c32c08fd5b5bf7c323b"
+   },
+   {
+    "id": "a:b5993a8cf0",
+    "sha": "ea5a91c6bd7eaf85bff9f5bd3121d2c1d63331e7"
+   }
+  ]
+ },
+ "044c84f94085ee": {
+  "q": "What is happening at the University of Tasmania?",
+  "raw": "The University of Tasmania is confirming job cuts and restructuring amid humanities restructures and falling enrolments [2][3]. No specific job figures were reported in the announcements for May or July 2025 [1][2][3].",
+  "in": 485,
+  "out": 49,
+  "ms": 13259,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:University of Tasmania",
+    "sha": "3c250e519d8febfa5b6a19665f19093950360974"
+   },
+   {
+    "id": "a:c84b7abbd3",
+    "sha": "d50244574ba1081ebd0c81960027dc75d9422e7e"
+   },
+   {
+    "id": "a:0759e1c3c9",
+    "sha": "e0eed25b80181d8c095bab3e77269dba8c981ae5"
+   }
+  ]
+ },
+ "a6a3e0286c4c49": {
+  "q": "What is happening at Bankwest?",
+  "raw": "Bankwest announced job cuts totaling about 58 positions in May 2025 [3]. A subsequent announcement in April 2026 reported more jobs being axed but did not provide a specific figure [2].",
+  "in": 483,
+  "out": 48,
+  "ms": 17018,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Bankwest",
+    "sha": "96aa84fb2ca7a6f493038babc43cd08e15fb857c"
+   },
+   {
+    "id": "a:778e22f1e5",
+    "sha": "fa37a3daba760db8b8199feaa43de448e13cfab4"
+   },
+   {
+    "id": "a:0704889b73",
+    "sha": "cae5ae45bc3f6a27026a541f15a45ce4c3a53710"
+   }
+  ]
+ },
+ "778b8b5059537d": {
+  "q": "What is happening at the ABC?",
+  "raw": "The ABC is facing job cuts in its technology, telecommunications, and media sectors, with about 40 roles affected in June 2025 [2] and approximately 46 production roles cut in September 2026 [3]. These changes include the axing of the Q+A program and restructuring within the Innovation division [2].",
+  "in": 556,
+  "out": 72,
+  "ms": 18319,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:ABC",
+    "sha": "e06381230e8bfa2539f2ac0f51007869555babc9"
+   },
+   {
+    "id": "a:716d4ced25",
+    "sha": "4096ab44d74419fe834dc5ff5a970fe559ed1e54"
+   },
+   {
+    "id": "a:493c051014",
+    "sha": "63ada2b62f96d6f1bc9045a81dfd5d337bbed629"
+   }
+  ]
+ },
+ "53cabb8831aed3": {
+  "q": "What is happening at Network Ten?",
+  "raw": "Network Ten has made two announcements regarding job cuts since January 2025, but no specific job figures were reported in either case [1]. These events occurred in the technology, telecommunications, and media industry, with reports noting moves in Adelaide in June 2025 and January 2026 [2][3].",
+  "in": 446,
+  "out": 69,
+  "ms": 16915,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Network Ten",
+    "sha": "c2ddfdb191c420db9d069e018ca3b1af0e2e538e"
+   },
+   {
+    "id": "a:91d6f7341a",
+    "sha": "3687fa6b192acf818173e9ef6de76ae5c06eee01"
+   },
+   {
+    "id": "a:036ed0e13e",
+    "sha": "6b7fd4a6fdbfaddc0ef0056cabf890302317d8a6"
+   }
+  ]
+ },
+ "5718ec50bd9c9e": {
+  "q": "What is happening at the NSW Department of Customer Service?",
+  "raw": "The NSW Department of Customer Service has announced a total of 120 job cuts across the government, public sector, universities, and education industries since January 2025 [1]. Approximately 40 positions were slated for removal in July 2025, followed by about 80 roles in August 2026 [2][3].",
+  "in": 508,
+  "out": 76,
+  "ms": 19703,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:NSW Department of Customer Service",
+    "sha": "bf5e568b75f771c24135918e1b7bb8e75e6fb232"
+   },
+   {
+    "id": "a:6a94b7c9c6",
+    "sha": "0bf1976558e7bc1b87533ed26e8b90488c6b8fec"
+   },
+   {
+    "id": "a:ef073af7b2",
+    "sha": "426da50d6f95a538083c68841e779ef15bc52b69"
+   }
+  ]
+ },
+ "1e247c7e9d32f8": {
+  "q": "What is happening at Glencore?",
+  "raw": "Glencore has made two announcements since January 2025, but none of them reported a specific job figure [1]. In July 2025, jobs were described as being at risk rather than confirmed cuts, and in December 2025, headlines indicated axe swings on nickel mine jobs at Murrin Murrin without providing a number [2][3].",
+  "in": 454,
+  "out": 81,
+  "ms": 21424,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Glencore",
+    "sha": "623e07b8a606a678a5bf34d9e4221a36b754d37b"
+   },
+   {
+    "id": "a:1867e75991",
+    "sha": "80ced5d66b2f8766b75861f847ef7ed6c627f516"
+   },
+   {
+    "id": "a:4ccd470fa4",
+    "sha": "a356a70e7a33db76a4b60e6d018e61db224b91c0"
+   }
+  ]
+ },
+ "165e53f6865d45": {
+  "q": "What is happening at Flinders University?",
+  "raw": "Flinders University reported approximately 27 jobs being cut in October 2025 [3]. Earlier in September 2025, positions were described as being at risk due to a proposed restructure, though these were not yet confirmed as cuts [2].",
+  "in": 487,
+  "out": 56,
+  "ms": 14621,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Flinders University",
+    "sha": "9f66745bec4cf1cacd67cb66c001b6bd7b318862"
+   },
+   {
+    "id": "a:c2f05ecba0",
+    "sha": "a810fac2b6cdc421cb47852c241218c62d85083e"
+   },
+   {
+    "id": "a:9cde520369",
+    "sha": "6dc2dafdd109abf8eae8d0e4b861227176b68842"
+   }
+  ]
+ },
+ "4a7a96f3159ee9": {
+  "q": "What is happening at Accenture?",
+  "raw": "Accenture has made two announcements since January 2025, but no specific job figures were reported in any of them [1]. While reports from September 2025 mentioned workforce cuts of 10pc and staff unable to adapt to AI roles, these did not include exact numbers [2]. A December 2026 newsletter suggested future redundancies in February, but this remains unconfirmed and adds nothing to the totals [3].",
+  "in": 508,
+  "out": 93,
+  "ms": 21684,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Accenture",
+    "sha": "ed82462d2d4978e9e6be1b4329c349e97bcd808a"
+   },
+   {
+    "id": "a:65eb220c6c",
+    "sha": "0599399b7872c75b1b391078877ca915ecba141e"
+   },
+   {
+    "id": "a:695a7b183a",
+    "sha": "f0a194c57ce04f518f2b8bb20c367e22d6959e18"
+   }
+  ]
+ },
+ "2eaecabc51f378": {
+  "q": "What is happening at South32?",
+  "raw": "South32 has made two announcements regarding job cuts since January 2025, but no specific job figures were reported in either case [1]. These events include sackings at the Perth headquarters in November 2025 and potential redundancies at GEMCO in October 2026 due to flooding impacts and high costs [2][3].",
+  "in": 457,
+  "out": 75,
+  "ms": 17630,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:South32",
+    "sha": "718896ecef0e8c34b86abd3c19d29f29c5f0442d"
+   },
+   {
+    "id": "a:a963a37216",
+    "sha": "2a66dc45e1b276d668c759fe964b8a8a9d140561"
+   },
+   {
+    "id": "a:a944709805",
+    "sha": "720f76edad80b243e0e37c953a953a11d71c54f6"
+   }
+  ]
+ },
+ "022b929ea6de42": {
+  "q": "What is happening at Culture Amp?",
+  "raw": "Culture Amp is cutting approximately 130 jobs across its technology, telecommunications, and media sectors [1]. These reductions include about 60 positions in November 2025 due to an AI focus [3] and about 70 positions in June 2026 as part of a third round of layoffs [2].",
+  "in": 494,
+  "out": 70,
+  "ms": 16940,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Culture Amp",
+    "sha": "d1c988794b5bd02a5bfb03ce09b97fbcb506c587"
+   },
+   {
+    "id": "a:a4e5516903",
+    "sha": "0ad4a898dbb0d2480d560620abaa0cde7c9c3396"
+   },
+   {
+    "id": "a:946b4a2920",
+    "sha": "8fd79226c5926ebc03de9b3e4c903a97d26098ac"
+   }
+  ]
+ },
+ "2c37e289eba6ad": {
+  "q": "What is happening at EnergyAustralia?",
+  "raw": "EnergyAustralia is undertaking job cuts totaling 250 positions across the mining, energy, and resources industries [1]. These reductions include approximately 100 roles at the Melbourne office in November 2025 and about 150 roles in October 2026 due to a cost-driven restructure [3][2].",
+  "in": 536,
+  "out": 71,
+  "ms": 18161,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:EnergyAustralia",
+    "sha": "f2d7dcb5c14cfafad7c32145a2ed72feeaeafc90"
+   },
+   {
+    "id": "a:c11e92a31c",
+    "sha": "58d087b84a163aef091315d2b209d2ef3d80f1d3"
+   },
+   {
+    "id": "a:f5b6826af5",
+    "sha": "b68aa8ce4d030f5395a76ebf59bc2fddcf0c6caa"
+   }
+  ]
+ },
+ "aec1fbba1d889c": {
+  "q": "What is happening at Barbeques Galore?",
+  "raw": "Barbeques Galore is facing about 500 job cuts after a rescue deal failed in June 2026, with reports citing the closure of 62 stores [2]. Earlier in February 2026, the company entered receivership, but no specific job figures were reported at that time [3].",
+  "in": 685,
+  "out": 69,
+  "ms": 19681,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Barbeques Galore",
+    "sha": "d3c1cae3e4c1ddefa061d903b91d42ff2e68c01b"
+   },
+   {
+    "id": "a:e398d438d7",
+    "sha": "fbfdaf1dbd5b716aa0906382e3840477e10c19e3"
+   },
+   {
+    "id": "a:4f72fe0aa0",
+    "sha": "40c11bed5a34efdd477e8c9249157d9b8f18f8f4"
+   }
+  ]
+ },
+ "33a1db66161a89": {
+  "q": "What is happening at Crown Resorts?",
+  "raw": "Crown Resorts announced approximately 200 job cuts in March 2026 due to challenging economic conditions [3]. No specific job figure was reported for February 2026, though headlines suggested roles in IT and finance might be moved offshore [2]. These cuts affect the retail, hospitality, and gaming industries, with locations including VIC [3].",
+  "in": 472,
+  "out": 75,
+  "ms": 17803,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Crown Resorts",
+    "sha": "0249001da4e5363fa3a17e8e251553137d1fa154"
+   },
+   {
+    "id": "a:3321a320b9",
+    "sha": "3f9a3def248108e536af3913f86aecf20f4bc99a"
+   },
+   {
+    "id": "a:a4770e558d",
+    "sha": "5f98348c429af0a33d82db250c3e1e177880e22e"
+   }
+  ]
+ },
+ "4eb0a39fa48ff4": {
+  "q": "What is happening at Optus?",
+  "raw": "Optus is making about 200 job cuts in February 2026 [2]. The company is also cutting communication roles in April 2026 as NBN Co alumni move in [3]. No specific job figure was reported for the April announcement [3].",
+  "in": 490,
+  "out": 59,
+  "ms": 15702,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Optus",
+    "sha": "fccd819d23401b50d64597288515114f9d43f580"
+   },
+   {
+    "id": "a:4db116388d",
+    "sha": "074aaef8db214dab4fe912dc702f44b366491bf4"
+   },
+   {
+    "id": "a:07eaff0bf1",
+    "sha": "17991e0eaf433c1b1f900bc16dd2ae9f3f2786e3"
+   }
+  ]
+ },
+ "5d0c876230867e": {
+  "q": "What is happening at oOh!media?",
+  "raw": "About 82 jobs were cut at oOh!media in May 2026 as the company slashed costs [3]. This follows an earlier report in April 2026 stating that jobs were axed after the retail media arm closed down [2].",
+  "in": 468,
+  "out": 56,
+  "ms": 9935,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "c:oOh!media",
+    "sha": "a06429d81d66f3176995eba68346e7a8d6a465dd"
+   },
+   {
+    "id": "a:4fff2cb7fd",
+    "sha": "eb66da4c37893c196d8cd27ff03025b03139d9ce"
+   },
+   {
+    "id": "a:48f02c5f9a",
+    "sha": "cb6248ef0ed14bdf3dfbda4cb837afce7c397260"
+   }
+  ]
+ },
+ "f4c58673e28753": {
+  "q": "What is happening at Liberty Bell Bay?",
+  "raw": "Liberty Bell Bay is closing its only manganese smelter in Tasmania, resulting in approximately 217 job cuts [3]. This sudden closure occurred in July 2026 after the facility entered liquidation [3]. Earlier reports in April 2026 indicated workers were told to take leave without pay or be sacked [2].",
+  "in": 604,
+  "out": 71,
+  "ms": 18736,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Liberty Bell Bay",
+    "sha": "56101294ca5916513e4edf5072492b4ce99799cb"
+   },
+   {
+    "id": "a:b02d7c1f25",
+    "sha": "d77c217d8fdb89d8f9b81e96545100ccf50cda6b"
+   },
+   {
+    "id": "a:cdc11a4548",
+    "sha": "f26956118a29a391b4a49051d414476f35feef9e"
+   }
+  ]
+ },
+ "a66603602a2eb7": {
+  "q": "What is happening at Yancoal?",
+  "raw": "Yancoal has announced a total of 300 job cuts across its mining and energy operations since January 2025 [1]. These reductions include about 300 positions at the Hunter mine closure in June 2026 and a production cut at the Collie mine in April 2026, though no specific figure was reported for the latter [3][2].",
+  "in": 472,
+  "out": 83,
+  "ms": 18889,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Yancoal",
+    "sha": "cb6dc491735fa2f0511d7bb55a915508e6dd13e5"
+   },
+   {
+    "id": "a:a6c15bf613",
+    "sha": "a323541b20a8f9af1bb66a60ae89b2e22014dd16"
+   },
+   {
+    "id": "a:43e715014b",
+    "sha": "17d58561acd7614f310a5746f02339ab949576a6"
+   }
+  ]
+ },
+ "13b422f5a4f686": {
+  "q": "What is happening at G8 Education?",
+  "raw": "G8 Education reported closing 40 childcare centres in April 2026 due to slumping occupancy [3]. A separate unconfirmed report from June 2026 mentioned mass redundancies across its childcare business, but no specific job figure was added to the totals [2].",
+  "in": 455,
+  "out": 60,
+  "ms": 15004,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:G8 Education",
+    "sha": "3efc9ea9971c865945614a95f87cc255c55a5b21"
+   },
+   {
+    "id": "a:8789b3417e",
+    "sha": "e8e905ebf5a2b9555958e1afeee9f3b449513207"
+   },
+   {
+    "id": "a:d5b088222c",
+    "sha": "69ddd789c81f140215c86b05e2403cc34e733b10"
+   }
+  ]
+ },
+ "de4b8d2265863a": {
+  "q": "What is happening at PwC?",
+  "raw": "PwC has announced about 7 job cuts in November 2026 affecting its Data and AI team [2]. The firm also sent more roles to a Manila hub in May 2026, though no specific job figure was reported for that announcement [3].",
+  "in": 477,
+  "out": 58,
+  "ms": 14537,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:PwC",
+    "sha": "4881aa7295a14c3cacdefa697649dad59e14c576"
+   },
+   {
+    "id": "a:f4e19fb692",
+    "sha": "e0e2fc2b9c12d39a4fb5c6686b389509d931b4f8"
+   },
+   {
+    "id": "a:4de50f35f3",
+    "sha": "4aa9f0a645f6ebef4063ff7be5c2fde6b7cebf7d"
+   }
+  ]
+ },
+ "6d3d1b86b2b123": {
+  "q": "What is happening at Officeworks?",
+  "raw": "Officeworks announced hundreds of job cuts in May 2026 and later reported an unconfirmed plan to move 70% of support office work to India and the Philippines in November 2026 [3][2]. No exact job figures were reported for these announcements, and the industry sectors affected include retail, hospitality, and gaming [1][2][3].",
+  "in": 537,
+  "out": 80,
+  "ms": 19103,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Officeworks",
+    "sha": "2506ff433f27937cf7191a200b23febf392701b0"
+   },
+   {
+    "id": "a:e2301a29a3",
+    "sha": "9c624cc7d873b003d81a2ee279edb1e30a91a957"
+   },
+   {
+    "id": "a:d4cd436683",
+    "sha": "c5d4695b868b2a0fe426a4a00196fb673ebde101"
+   }
+  ]
+ },
+ "dd924d1308e35b": {
+  "q": "What is happening at Zoos Victoria?",
+  "raw": "Zoos Victoria announced plans to cut up to 70 jobs in June 2026, affecting roles in conservation and wildlife [2]. A subsequent report in August 2026 described these positions as being at risk, though no final confirmation of the cuts was reported [3].",
+  "in": 533,
+  "out": 61,
+  "ms": 15859,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Zoos Victoria",
+    "sha": "ef6685ec2d731b254067d3e2f73a88913741a9b2"
+   },
+   {
+    "id": "a:96f2c3f86a",
+    "sha": "ba88b62b3cc870dc42427056864bf4b50649cdd2"
+   },
+   {
+    "id": "a:d37308e5d1",
+    "sha": "2ae6ac1e3a6d7dd367062b922cde9e400b048670"
+   }
+  ]
+ },
+ "e88048128a6601": {
+  "q": "What is happening at SunRice?",
+  "raw": "SunRice has announced approximately 78 job cuts in August 2026, which the company attributes to the Commonwealth water policy [3]. Earlier in July 2026, the company had indicated that jobs were at risk in its manufacturing and food processing industry, though these were not yet confirmed as cuts [2].",
+  "in": 470,
+  "out": 69,
+  "ms": 16125,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:SunRice",
+    "sha": "0368eaf21e9d0f24d46276a920cebb1d9bb47e52"
+   },
+   {
+    "id": "a:7ab4204203",
+    "sha": "12b9fb7a0a5db0f281be3b3ffa64a0e23560a2a7"
+   },
+   {
+    "id": "a:7d1e32e5b4",
+    "sha": "96fcb437365f0fcfbe6bb54a5c44bfe4faed9427"
+   }
+  ]
+ },
+ "ffd51f30bd7c09": {
+  "q": "What is happening at Deloitte?",
+  "raw": "Deloitte is making job cuts in its banking, insurance, finance, and professional services sectors, with confirmed redundancies totaling 170 jobs in October 2026 [2]. A separate unconfirmed report from November 2026 suggests an additional 100 jobs may be cut, though this figure has not been verified [3].",
+  "in": 567,
+  "out": 75,
+  "ms": 18059,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Deloitte",
+    "sha": "8851a5dc046f894f4019c7603283ab3f54d05275"
+   },
+   {
+    "id": "a:3909038390",
+    "sha": "52e38179f7e43d65c6b57eb0f74b0cf10cb48aec"
+   },
+   {
+    "id": "a:2ad33b74e3",
+    "sha": "a7018e84554dbca435e4b31ced125bc93e596fad"
    }
   ]
  }
