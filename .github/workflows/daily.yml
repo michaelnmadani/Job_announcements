@@ -43,9 +43,9 @@ jobs:
         with:
           path: ~/.cache/jobs-paper/*.gguf
           key: qwen3.5-9b-q4-03b74727a860
-      - name: Test how headlines are read       # stops a code change that misreads job figures; a daily run only warns
+      - name: Test how headlines are read and questions answered       # stops a code change that gets facts wrong; a daily run only warns
         continue-on-error: ${{ github.event_name != 'push' }}
-        run: python pipeline/check_headlines.py
+        run: python pipeline/check_headlines.py && node tests/answers.mjs
       - name: Collect and process
         id: run
         continue-on-error: true

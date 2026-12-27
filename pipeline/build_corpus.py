@@ -9,6 +9,7 @@ Three kinds of passage:
 
 A passage is kept under about 200 words so the embedding model reads all of it.
 """
+import re
 from collections import Counter, defaultdict
 from datetime import date
 
@@ -30,6 +31,12 @@ ASKED = {"AI & automation": "or blamed on artificial intelligence (AI) and autom
 
 def month(m):
     return f"{MON[int(m[5:7]) - 1]} {m[:4]}"
+
+
+def dated(title, on):
+    """'next month' in a headline gets the month in square brackets, so that nobody reads it as the month of the report."""
+    y, m = int(on[:4]), int(on[5:7])
+    return re.sub(r"\bnext month\b(?! \[)", lambda x: f"{x[0]} [{month(f'{y + m // 12}-{m % 12 + 1:02}')}]", title, flags=re.I)
 
 
 def day(d):
@@ -136,7 +143,7 @@ def build():
         reps = {}
         for s in e["sources"]:
             reps.setdefault(s["title"].strip().lower(), {**s, "pubs": []})["pubs"].append(s["publisher"])
-        lines = [f"\"{s['title']}\" ({add(list(dict.fromkeys(s['pubs']))[:3])}, {day(s['date'])})."
+        lines = [f"\"{dated(s['title'], s['date'])}\" ({add(list(dict.fromkeys(s['pubs']))[:3])}, {day(s['date'])})."
                  for s in sorted(reps.values(), key=lambda s: (-len(job_figures(s["title"])), s["date"]))]
         parts, cur = [], []
         for ln in lines:

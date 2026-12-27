@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import * as ort from '../site/roster/model/ort.wasm.bundle.min.mjs';
-import { Embedder, Index, search, prompt, verify, sum, the, RULES, NOTHING, TOP, SCALE } from '../site/roster/rag.js';
+import { Embedder, Index, search, prompt, verify as check, sum, the, RULES, NOTHING, TOP, SCALE } from '../site/roster/rag.js';
 
 const ROOT = path.resolve(import.meta.dirname, '..'), at = (...p) => path.join(ROOT, ...p), read = f => JSON.parse(fs.readFileSync(f, 'utf8'));
 const save = (f, o) => fs.writeFileSync(f, JSON.stringify(o, null, 1) + '\n');
@@ -29,6 +29,9 @@ if (want('index')) {
 }
 const index = new Index(corpus, new Int8Array(fs.readFileSync(VEC)));
 const { questions: qs, fresh } = read(at('config/questions.json'));
+// a sentence that a person has turned down is refused like one that fails a check
+const { answers: SPIKED = [] } = read(at('config/spiked.json')), bare = t => t.replace(/\s*\[\d+\]/g, '').trim();
+const verify = (...a) => check(...a).map(x => SPIKED.includes(bare(x.text)) ? { ...x, ok: false, why: 'an editor left this out' } : x);
 const holds = (w, c) => w.startsWith('a:') ? c.kind === 'announcement' && (([co, m]) => c.company === co && (!m || c.month === m))(w.slice(2).split('|')) : c.id === w;
 
 if (want('score')) {

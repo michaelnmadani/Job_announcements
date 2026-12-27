@@ -65,7 +65,7 @@ sends events that are new or have new coverage. The first run sends the whole hi
 
 `config/corrections.json` has the last word on any story. Each entry names a story `id`, a `date`, what to `set` (for example `jobs`, `status`, `ai`, `date`), and a `reader` line that is printed in the Corrections column and on the story. `"drop": true` removes a story. An entry without an `id` is only printed. Readers report errors through GitHub issues.
 
-`tests/headlines.json` holds headlines that were once misread, with the right reading. `python pipeline/check_headlines.py` checks them, and a push that breaks one is not published. Add a line when you find a new one.
+`tests/headlines.json` holds headlines that were once misread, with the right reading. `python pipeline/check_headlines.py` checks them, and a push that breaks one is not published. Add a line when you find a new one. `node tests/answers.mjs` does the same for the search desk: what code answers by itself, and what the checker refuses. A sentence in a written answer that is wrong can be left out by adding it to `answers` in `config/spiked.json`.
 
 ## When it runs
 

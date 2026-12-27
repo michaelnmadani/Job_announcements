@@ -1,5 +1,5 @@
 {
- "_comment": "Headlines by the local model that a person has turned down, for example because they read badly. The model tries again; if it has nothing else, the paper prints an outlet's own headline. Summaries listed here are left off.",
+ "_comment": "Headlines by the local model that a person has turned down, for example because they read badly. The model tries again; if it has nothing else, the paper prints an outlet's own headline. Summaries listed here are left off. Sentences listed under answers are left out of the search desk's written answers.",
  "headlines": [
   "Salesforce unconfirmed Sydney redundancies from 31 January",
   "Bunnings to cut about 230 tech jobs and handover to TCS",
@@ -28,5 +28,8 @@
   "The bank says the 3,500 cuts are a last resort needed under new CEO Nuno Matos.",
   "The bank is outsourcing roles to India and Vietnam as part of a restructuring of its business division.",
   "The fashion chain collapses as a Christmas blow for the retailer."
+ ],
+ "answers": [
+  "Yes, the fashion chain Cue is closing as its stores are set to shut down in December 2026."
  ]
 }

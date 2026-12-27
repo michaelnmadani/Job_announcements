@@ -49,6 +49,7 @@ export class Index {
     this.df = new Map(); this.tf.forEach(m => m.forEach((_, w) => this.df.set(w, (this.df.get(w) || 0) + 1)));
     this.names = Object.entries(corpus.employers).flatMap(([c, as]) => as.map(a => [a, c])).sort((a, b) => b[0].length - a[0].length);
     this.names.counted = figured(corpus.chunks);
+    this.names.field = new Map(corpus.chunks.filter(c => c.kind === 'announcement').map(c => [c.company, c.industry]));
   }
   bm25(q, i) {
     let s = 0; const N = this.chunks.length;
@@ -73,6 +74,9 @@ const THEMES = [['AI & automation', /\b(AI|A\.I\.|artificial intelligence|automa
   ['Insolvency', /\b(insolven\w*|administration|liquidat\w*|receivership|collaps\w*|went (?:bust|broke|under))\b/i], ['Closure', /\b(clos(?:e|ed|es|ing|ures?)|shut\w*)\b/i],
   ['Merger & acquisition', /\b(merg\w*|takeovers?|acqui\w*)\b/i], ['Union response', /\b(unions?|strikes?)\b/i], ['Government funding & policy', /\b(funding cuts?|budget cuts?|government policy)\b/i]];
 const PLACES = [['NSW', /\b(NSW|New South Wales|Sydney|Newcastle|Wollongong)\b/], ['VIC', /\b(Vic|VIC|Victorian?|Melbourne|Geelong)\b/], ['QLD', /\b(Qld|QLD|Queensland|Brisbane|Gold Coast)\b/i], ['SA', /\b(SA|South Australian?|Adelaide)\b/], ['WA', /\b(WA|Western Australian?|Perth|Pilbara)\b/], ['TAS', /\b(Tas|TAS|Tasmanian?|Hobart|Launceston)\b/], ['NT', /\b(NT|Northern Territory|Darwin)\b/], ['ACT', /\b(ACT|Canberra)\b/]];
+/* countries that work is moved to; a report counts when it names one */
+const LANDS = [['India', /\b(India|Indian|Bengaluru|Bangalore|Hyderabad|Chennai|Mumbai)\b/i], ['the Philippines', /\b(Philippines|Filipino|Manila)\b/i], ['Vietnam', /\b(Vietnam|Vietnamese)\b/i], ['Malaysia', /\bMalaysian?\b/i], ['Sri Lanka', /\bSri Lankan?\b/i], ['Singapore', /\bSingapore\b/i], ['China', /\b(China|Chinese)\b/i], ['New Zealand', /\bNew Zealand\b/i], ['Fiji', /\bFiji\b/i], ['South Africa', /\bSouth Africa\b/i], ['Poland', /\bPoland\b/i]];
+const MOVES = /\b(mov\w+|offshor\w*|outsourc\w*|send\w*|sent|ship\w*|shift\w*|transfer\w*|relocat\w*|jobs?|roles?|work|hir\w+)\b/i;
 /* times that move with the calendar: days back from the paper's date */
 const WHEN = [['today', 0, /\b(?:to-?day|tonight|this morning)\b/i], ['since yesterday', 1, /\byesterday\b/i], ['in the past seven days', 6, /\b(?:(?:this|last|past) (?:week|seven days|7 days)|week)\b/i], ['in the past 30 days', 29, /\b(?:last|past) (?:30|thirty) days\b|\b(?:recent(?:ly)?|lately)\b/i]];
 const NEWEST = /\b(latest|newest|most recent|what['’]?s new|what is new|any news|new(?:s)?)\b/i;
@@ -153,6 +157,11 @@ const SMALL = new Set(`how many much what what's whats which who any is are was 
   australia australian australia's nationally national country companies company employers employer businesses business january february march april may june july august september october november december month year week day days`.split(/\s+/));
 const WHOLE = { finance: /\b(?:finance|financial services|finance (?:sector|industry))\b/gi, resources: /\b(?:mining and energy|resources)\b/gi, tech: /\b(?:tech and media|technology and media)\b/gi, manufacturing: /\bmanufactur(?:ing|ers?)\b/gi, retail: /\bretail(?:ers?)?\b/gi, public: /\bpublic sector\b/gi, health: /\bhealth(?:care)?\b/gi, transport: /\btransport\b/gi };
 const CAUSE = { 'AI & automation': [/\b(?:(?:linked|due) to|because of|blamed on|from|over|to) (?:the )?(?:AI|artificial intelligence|automation)(?: and automation)?\b|\bAI\b/gi, 'linked to AI'] };
+const SECTOR = { finance: 'finance, insurance and professional services', resources: 'mining, energy and resources', tech: 'technology, telecommunications and media', manufacturing: 'manufacturing and food processing', retail: 'retail, hospitality and gaming', public: 'the public sector and education', health: 'health and community services', transport: 'transport, construction and logistics' };
+/* 'Which retailers collapsed?': a list by kind of employer, with or without a theme */
+const GROUP = [[/\bbanks?\b/gi, 'banks', c => /Bank|^(ANZ|NAB|Westpac|HSBC|Macquarie|ING)\b/.test(c)], [/\b(?:universit(?:y|ies)|unis?)\b/gi, 'universities', c => /Universit/.test(c)],
+  ...Object.entries({ ...WHOLE, resources: /\b(?:mining and energy|mining|miners?|resources|energy (?:companies|firms|employers))\b/gi, public: /\b(?:public sector|government (?:agencies|departments))\b/gi }).map(([k, rx]) => [rx, 'employers in ' + SECTOR[k], (c, i) => i === k])];
+const ABOUT = { 'AI & automation': 'that reports link to AI', 'Offshoring & outsourcing': 'whose headlines mention offshoring or outsourcing', Insolvency: 'whose headlines report a collapse or insolvency', Closure: 'whose headlines report a closure', 'Merger & acquisition': 'whose headlines mention a merger or takeover', 'Union response': 'whose headlines report a response from a union', 'Government funding & policy': 'whose headlines mention government funding or policy' };
 const longDay = d => { const [y, m, x] = d.split('-'); return `${+x} ${MONTHS[+m - 1]} ${y}`; };
 export function sum(q, corpus, names) {
   const u = understand(q, corpus, names), counting = COUNT.test(q);
@@ -160,20 +169,43 @@ export function sum(q, corpus, names) {
   const hits = [], cite = id => { let i = hits.indexOf(id); if (i < 0) i = hits.push(id) - 1; return i + 1; }, has = id => corpus.chunks.some(c => c.id === id), say = [], add = (text, ...ids) => { const cites = [...new Set(ids.filter(Boolean).map(cite))]; say.push({ text: text + cites.map(n => ` [${n}]`).join(''), cites, ok: true }); };
   const what = c => c.jobs ? `${c.company} (${fmt(c.jobs)} jobs, ${longDay(c.date)})` : `${c.company} (${{ at_risk: c.reported ? fmt(c.reported) + ' at risk' : 'jobs at risk', tip: 'one unconfirmed report', worldwide: 'worldwide figure only', follow_up: 'follow-up', reversed: 'plan later dropped', denied: 'denied by the employer', averted: 'jobs later saved' }[c.status] || 'no figure'}, ${longDay(c.date)})`;
   const newest = l => l.slice().sort((a, b) => a.date < b.date ? 1 : a.date > b.date ? -1 : (b.jobs || 0) - (a.jobs || 0));
+  const group = /^\s*(?:who|which|what|list|name)\b/i.test(q) && !counting && !u.employers.length && !u.place && !u.wantsStats && !u.newest && u.themes.length < 2 && !/\b(most|biggest|largest|highest|worst|hardest|top|least|fewest|first)\b/i.test(q) && GROUP.find(([rx]) => q.search(rx) >= 0);
+  if (group && !LANDS.some(([, rx]) => rx.test(q))) {
+    const [rx, kind, isOne] = group, theme = u.themes[0], left = (theme ? THEMES.filter(t => t[0] === theme).reduce((t, [, x]) => t.replace(new RegExp(x.source, 'gi'), ' '), u.rest) : u.rest).replace(rx, ' ');
+    if ((left.toLowerCase().match(/[a-z']+|\d+/g) || []).every(w => SMALL.has(w) || /^(20\d\d|into|under|went|gone|because|due|linked|blamed|this|jobs)$/.test(w))) {
+      const m = new Map(); for (const c of newest(all)) if (isOne(c.company, c.industry) && (!u.month || c.month === u.month) && (!u.year || c.month.startsWith(u.year)) && (!u.when || c.date >= u.when.from) && (!theme || (theme === 'AI & automation' ? c.ai === 'linked' : c.themes.includes(theme)))) { const x = m.get(c.company) || { n: 0, id: c.id }; x.n += c.jobs || 0; m.set(c.company, x); }
+      const l = [...m].sort((a, b) => b[1].n - a[1].n), time = u.month ? ` in ${monthName(u.month)}` : u.year ? ` in ${u.year}` : u.when ? ` ${u.when.label}` : ` since ${monthName(corpus.first)}`, more = l.length - 12;
+      if (l.length) {
+        add(`The records hold announcements${time} from ${l.length === 1 ? 'one of the ' : l.length + ' '}${kind}${theme ? ', counting only those ' + ABOUT[theme] : ''}: ${l.slice(0, 12).map(([c, x]) => `${c} (${x.n ? fmt(x.n) + ' jobs' : 'no figure counted'})`).join(', ')}${more > 0 ? ` and ${more} more` : ''}.`, ...l.slice(0, 12).map(([, x]) => x.id));
+        return { say, hits, u, list: true };
+      }
+    }
+  }
+  // 'Who is moving work to India?' is answered from the reports that name India, never from the general offshoring list.
+  const land = LANDS.find(([, rx]) => rx.test(q));
+  if (land && MOVES.test(q) && !u.place) {
+    const evs = newest(all.filter(c => c.themes.includes('Offshoring & outsourcing') && land[1].test(c.text) && (!u.employers.length || u.employers.includes(c.company)) && (!u.month || c.month === u.month) && (!u.year || c.month.startsWith(u.year)) && (!u.industry || c.industry === u.industry)));
+    const mine = [...new Map(evs.slice().reverse().map(c => [c.company, c])).values()].sort((a, b) => a.date < b.date ? 1 : -1), who = u.employers.length ? ' about ' + u.employers.join(' or ') : '';
+    if (!evs.length) { add(`No headline on record${who} says work is moving to ${land[0]}.`, ...(u.employers.length ? u.employers.map(e => has('c:' + e) ? 'c:' + e : (newest(all.filter(c => c.company === e))[0] || {}).id) : ['t:Offshoring & outsourcing'])); return { say, hits, u, list: true }; }
+    add(u.employers.length ? `Headlines${who} mention work moving to ${land[0]} in ${s(evs.length, 'story').replace('storys', 'stories')}: ${evs.map(c => `${u.employers.length > 1 ? c.company + ', ' : ''}${monthName(c.month)}`).join('; ')}.`
+      : `Headlines about ${s(mine.length, 'employer')} mention work moving to ${land[0]}: ${mine.map(c => `${c.company} (${monthName(c.month)})`).join(', ')}.`, ...(u.employers.length ? evs : mine).slice(0, 12).map(c => c.id));
+    add(evs.length === 1 ? 'It may be a plan, a claim by a union or a single unconfirmed report, so read the story.' : 'Some are plans, claims by a union or single unconfirmed reports, so read the story behind each one.', evs[0].id); return { say, hits, u, list: true };
+  }
   const asked = q.match(/^\s*(?:who|which|what)\b.*?\b(\d[\d,]*)\s+(?:jobs?|roles?|staff|workers?|positions?|people|employees)\b/i), figure = asked ? +asked[1].replace(/,/g, '') : 0;      // 'Who cut 850 jobs?'
   if (!figure && !(counting || (u.newest || u.when || u.rolls) && NEWS.test(q)) || u.place || u.wantsStats) return null;
   if (figure) {
     const evs = newest(all.filter(c => c.jobs === figure || c.reported === figure)); if (!evs.length) return null;
     evs.slice(0, 5).forEach(c => add(`${what(c)}.`, c.id)); return { say, hits, u };
   }
-  let rest = u.rest; const cause = Object.keys(CAUSE).find(k => u.themes.includes(k));
+  let rest = u.rest;
+  const cause = Object.keys(CAUSE).find(k => u.themes.includes(k));
   if (cause) rest = rest.replace(CAUSE[cause][0], ' ');
   if (u.themes.length > (cause ? 1 : 0)) return null;
   if (u.industry) { const w = WHOLE[u.industry]; if (counting && !w.test(rest)) return null; rest = rest.replace(w, ' '); if (!counting) rest = rest.replace(new RegExp(FIELDS.find(f => f[0] === u.industry)[1].source, 'gi'), ' '); rest = rest.replace(/\b(?:sector|industry)\b/gi, ' '); }
   if ((rest.toLowerCase().replace(/’/g, "'").match(/[a-z']+|\d+/g) || []).some(w => !SMALL.has(w.replace(/^'|'$/g, '')) && !/^20\d\d$/.test(w))) return null;
   const fits = c => (!u.month || c.month === u.month) && (!u.year || c.month.startsWith(u.year)) && (!u.when || c.date >= u.when.from) && (!u.industry || c.industry === u.industry) && (!cause || c.ai === 'linked');
   const time = u.month ? ` in ${monthName(u.month)}` : u.year ? ` in ${u.year}` : u.when ? (u.when.label === 'today' ? ` today, ${longDay(corpus.today)}` : ` ${u.when.label}`) : ` since ${monthName(corpus.first)}`;
-  const field = u.industry ? ` in ${{ finance: 'finance, insurance and professional services', resources: 'mining, energy and resources', tech: 'technology, telecommunications and media', manufacturing: 'manufacturing and food processing', retail: 'retail, hospitality and gaming', public: 'the public sector and education', health: 'health and community services', transport: 'transport, construction and logistics' }[u.industry]}` : '', why = cause ? ' ' + CAUSE[cause][1] : '';
+  const field = u.industry ? ` in ${SECTOR[u.industry]}` : '', why = cause ? ' ' + CAUSE[cause][1] : '';
   if (!counting) {      // what is new?
     let evs = newest(all.filter(c => fits(c) && (!u.employers.length || u.employers.includes(c.company))));
     if ((u.when || u.rolls) && !evs.length) { add(`Nothing was first reported${time}${field}${why}.`); evs = newest(all.filter(c => (!u.industry || c.industry === u.industry) && (!u.employers.length || u.employers.includes(c.company)))); if (evs[0]) add(`The most recent story is ${what(evs[0])}.`, evs[0].id); return { say, hits, u }; }
@@ -233,13 +265,23 @@ export function verify(answer, hits, names, question = '') {
     if (bad.length) why.push(`${bad.map(n => n.toLocaleString('en-AU')).join(' and ')} is not in the source`);
     const who = []; let rest = bare;
     for (const [alias, name] of names) {
-      const rx = new RegExp(`(?<![\\w-])${alias.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\w-])${/^(Seven|Nine)$/.test(alias) ? '(?! (?:[a-z-]+ ){0,3}(?:announcements|employers|companies|organisations|industries|reports|retailers|banks|universities|months|others|times)\\b)' : ''}`);
+      const rx = new RegExp(`(?<![\\w-])${alias.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\w-])${/^(Seven|Nine)$/.test(alias) ? '(?! (?:[\\w-]+ ){0,3}(?:stores|shops|sites|branches|plants|factories|announcements|employers|companies|organisations|industries|reports|retailers|banks|universities|months|others|times)\\b)' : ''}`);
       if (rx.test(rest)) { who.push([alias, name]); rest = rest.replace(rx, ' '); }
     }
     const aliases = c => names.filter(n => n[1] === c).map(n => flat(n[0]));
     const stray = who.filter(([, c]) => !aliases(c).some(a => low.includes(a))).map(w => w[0]);
     stray.push(...(rest.match(NAME) || []).filter(w => !flat(w).replace(/'s$/, '').split(/\s+/).every(x => low.includes(x.replace(/'s$/, '')))));
     if (stray.length) why.push(`${stray.join(', ')} is not in the source`);
+    // The reader's question may name a place; that is no evidence that any employer is there or moving there.
+    for (const [land, rx] of [...LANDS, ...PLACES.map(([code, x]) => [code, x, code])].filter(l => l[1].test(rest))) {
+      const code = PLACES.some(p => p[0] === land) && land, there = c => rx.test(c.text) || (code && (c.states || []).includes(code));
+      if (!src.some(there)) { if (rx.test(question)) why.push(`${land} is not in the source`); continue; }
+      const off = who.filter(w => !src.some(c => there(c) && (c.company ? c.company === w[1] : c.text.split(/[;.](?=\s|$)|", "/).some(cl => rx.test(cl) && aliases(w[1]).some(a => flat(cl).includes(a))))));
+      if (off.length && rx.test(question)) why.push(`the source does not link ${off.map(w => w[0]).join(' or ')} with ${land}`);
+    }
+    // 'Which retailers …?' wants retailers: a list that slips in a mine or a hospital is refused.
+    const kind = /^\s*(?:who|which|what)\b/i.test(question) && who.length > 1 && GROUP.find(([rx]) => question.search(rx) >= 0);
+    if (kind && names.field && !names.some(([alias]) => ` ${question.replace(/[^\w&' -]/g, ' ')} `.includes(` ${alias} `))) { const off = who.filter(([, c]) => names.field.has(c) && !kind[2](c, names.field.get(c))); if (off.length) why.push(`${off.map(w => w[0]).join(', ')} ${off.length > 1 ? 'are' : 'is'} not among the ${kind[1]}`); }
     const cuts = [...figures(bare)].filter(n => n >= 5 && !(n >= 1990 && n <= 2040) && new RegExp(`(?<![\\d.,])${n.toLocaleString('en-AU').replace('.', '\\.')}\\s+(?:\\w+\\s+){0,3}?(?:jobs?|roles?|staff|positions?|workers|people|employees|layoffs|redundancies)\\b`).test(bare));
     if (who.length && cuts.length && !why.length) for (const n of cuts) {
       const near = src.some(c => (c.company && who.some(w => w[1] === c.company) && figures(c.text).has(n))

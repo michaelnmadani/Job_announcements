@@ -230,7 +230,7 @@ async function ask(q) {
   try { await ready(); } catch { page.innerHTML = '<p class="wait">The records did not load. Check your connection and search again.</p>'; return; }
   if (t !== turn) return;
   const total = sum(q, corpus, index.names);      // a sum, or what is new: code answers from the records
-  if (total) return show(q, { understood: total.u }, { say: total.say, hits: total.hits, code: true });
+  if (total) return show(q, { understood: total.u }, { say: total.say, hits: total.hits, code: true, list: total.list });
   const done = written(q);
   if (done) return show(q, await search(index, null, q, { dense: false }), done);
   show(q, await search(index, null, q, { dense: false }), null, 'wait');
@@ -242,7 +242,7 @@ async function ask(q) {
 function show(q, r, a, state = '', near = []) {
   const cards = a ? a.hits.map(id => byId[id]) : r.hits.map(h => h.chunk), nothing = !a && !state && !r.enough, say = a ? a.say : [], who = r.understood.employers;
   const step = (n, t) => `<li><b>${n}</b><span>${t}</span></li>`, ms = n => { const x = (r.ms || []).find(m => m[0] === n); return x ? `${x[1] < 1 ? '<1' : Math.round(x[1])} ms` : ''; };
-  const trail = a && a.code ? step('Understood', 'Every word of the question matched something the records can count or list.') + step('Answer', 'Added up by code from the announcements, at the moment you asked. No language model was used.')
+  const trail = a && a.code ? step('Understood', 'Every word of the question matched something the records can count or list.') + step('Answer', `${a.list ? 'Listed' : 'Added up'} by code from the announcements, at the moment you asked. No language model was used.`)
     : a ? step('Answer', `${esc(answers.model)} wrote it ahead of time in ${Math.round(a.ms / 1000)} seconds, from the ${plural(cards.length, 'passage')} shown: ${fmt(a.in)} tokens read, ${fmt(a.out)} written.`) + step('Check', `${a.say.length} of ${a.say.length + a.refused} sentences were backed by the source they cite.`)
     : step('Understood', `${r.filters.length ? `Narrowed ${fmt(r.total)} passages to ${fmt(r.pool)} by ${r.filters.map(f => ({ employers: 'employer', when: 'time' })[f] || f).join(' and ')}` : `Searched all ${fmt(r.total)} passages`}.`)
       + step('Search by meaning', state === 'failed' ? 'The search model did not load, so this search used keywords only.' : state ? 'Waiting for the model.' : `${plural(r.dense.length, 'match').replace('matchs', 'matches')}, best score ${r.best.toFixed(2)}. ${ms('embed')} to read the question.`)
@@ -250,7 +250,7 @@ function show(q, r, a, state = '', near = []) {
       + step('Merge', `${r.lists.length} rankings into one, best ${r.hits.length} kept. ${r.lists.includes('scope') ? 'Round-ups of what you asked about got an extra vote. ' : ''}${ms('search')}.`) + step('Answer', 'None written for this question.');
   page.innerHTML = `<div class="ask"><section><h1>${esc(q)}</h1>${chips(r.understood) ? `<p class="read">Read as: ${chips(r.understood)}</p>` : ''}
     <div class="answer" id="ans" aria-live="polite">${a ? cited(a.say) : nothing ? `<p class="none">Nothing in the records is close to that question. The paper covers Australian job cuts since ${esc(monthName(corpus.first))}, plus official figures on jobs, vacancies and pay.</p>` : `<p class="none">${state === 'wait' ? 'These are the closest keyword matches so far. Loading the model that searches by meaning: 38 MB the first time, then kept on this device.' : `No answer has been written for this question. ${cards.length > 1 ? 'These are the records that match it best' : 'This is the record that matches it best'}, with the matching words marked.`}</p>`}</div>
-    ${a ? `<div class="by">${a.code ? 'Added up by code from the records shown. It counts confirmed Australian cuts that came with a figure.' : `Answer written by ${esc(answers.model)} from the ${plural(cards.length, 'passage')} shown.${a.refused ? ` ${plural(a.refused, 'sentence')} the sources did not support ${a.refused === 1 ? 'was' : 'were'} left out.` : ' Every sentence passed the source check.'}`}</div>` : ''}
+    ${a ? `<div class="by">${a.list ? 'Listed by code from the records shown, going by their headlines.' : a.code ? 'Added up by code from the records shown. It counts confirmed Australian cuts that came with a figure.' : `Answer written by ${esc(answers.model)} from the ${plural(cards.length, 'passage')} shown.${a.refused ? ` ${plural(a.refused, 'sentence')} the sources did not support ${a.refused === 1 ? 'was' : 'were'} left out.` : ' Every sentence passed the source check.'}`}</div>` : ''}
     ${who.length ? `<p class="read">${who.slice(0, 3).map(c => `<a href="${firm(c)}">All stories on ${esc(short(c))}</a>`).join(' &nbsp; ')}</p>` : ''}
     ${!a && !nothing && near.length ? `<p class="read">Already answered: ${near.map(x => `<a href="#/ask/${encodeURIComponent(x)}">${esc(x)}</a>`).join(' &nbsp; ')}</p>` : ''}
     <div id="own"></div></section>
