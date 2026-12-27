@@ -31,36 +31,6 @@
   "ms": 52787,
   "tries": 1
  },
- "b4e1e076f79ddb": {
-  "q": "Which bank has cut the most jobs?",
-  "raw": "ANZ has cut the most jobs with 3,900 positions announced since January 2025 [1]. Bendigo Bank also reported cuts of about 145 jobs in September 2025 and up to 140 jobs in September 2026 [3][2]. No figure was reported for the November 2026 cuts at Bendigo Bank [4].",
-  "in": 950,
-  "out": 87,
-  "ms": 35629,
-  "tries": 1,
-  "hits": [
-   {
-    "id": "i:finance",
-    "sha": "ab61b8cca91bb34de0cf8a265f6d9588a5332a12"
-   },
-   {
-    "id": "a:4413e511b3",
-    "sha": "dfd0a0b752dceb27dd488609ebefa166641bbed6"
-   },
-   {
-    "id": "a:9875e61ea1",
-    "sha": "dca87c719bff19461f70093c4110f3f8c61eb59f"
-   },
-   {
-    "id": "a:70b40992e8",
-    "sha": "e98e79bda63896d0745ddd05a58358649c5fb1ac"
-   },
-   {
-    "id": "a:909cacbb44",
-    "sha": "1a6e260bc03cabd44f028d025eda8574dcf384dc"
-   }
-  ]
- },
  "99242fcb082044": {
   "q": "What is happening at Westpac?",
   "raw": "Westpac has announced a total of 2,274 job cuts across various months since January 2025 [1]. The largest single round involved about 1,500 jobs in May 2025, while other cuts included about 200 jobs in September 2025 and about 190 jobs in February 2025 [1]. No specific job figure was reported for announcements in March 2026 or May 2026 [1].",
@@ -230,36 +200,6 @@
    {
     "id": "c:Officeworks",
     "sha": "2506ff433f27937cf7191a200b23febf392701b0"
-   }
-  ]
- },
- "1ad519597078a9": {
-  "q": "Rank employers by jobs cut",
-  "raw": "Since January 2025, ANZ cut the most jobs with 3,900, followed by NAB with 3,070 and Westpac with 2,274 [1]. The largest single announcement was ANZ cutting 3,500 jobs in September 2025, while NAB's 2,500 cuts were announced in October 2026 [2].",
-  "in": 1500,
-  "out": 93,
-  "ms": 34536,
-  "tries": 1,
-  "hits": [
-   {
-    "id": "o:companies",
-    "sha": "4c2ad5c596334832c2722233465ecfa88f66e572"
-   },
-   {
-    "id": "o:all",
-    "sha": "1a1c810964d5339770c05a366f029b25525f45e6"
-   },
-   {
-    "id": "a:b55e2d0cc9:8",
-    "sha": "d951054f208233c31d27546c85a3dff196d8c033"
-   },
-   {
-    "id": "y:2025",
-    "sha": "927b8f65501bbdbd8e5fe3bcfa219a0da733de19"
-   },
-   {
-    "id": "i:other",
-    "sha": "f42b74729a59429afa16e9ca147ae3210786921c"
    }
   ]
  },
@@ -1599,246 +1539,6 @@
    }
   ]
  },
- "12a3aeb25094c8": {
-  "q": "Which universities and government agencies have cut the most jobs?",
-  "raw": "The Tasmanian Government cut the most jobs with 1,700, followed by the Victorian Public Service with 1,350 and the WA Government with 1,000 [1]. Among universities, the University of Wollongong had 272 cuts and the University of Melbourne had 179 cuts [1].",
-  "in": 802,
-  "out": 75,
-  "ms": 24078,
-  "tries": 2,
-  "hits": [
-   {
-    "id": "i:public",
-    "sha": "59984ececd9c0296058d069992aaa454facf9ba2"
-   },
-   {
-    "id": "a:4095c85c53",
-    "sha": "203adcfc64d1fd4f7de45bf32f0017da10739084"
-   },
-   {
-    "id": "a:c2f05ecba0",
-    "sha": "a810fac2b6cdc421cb47852c241218c62d85083e"
-   },
-   {
-    "id": "a:082eb73ae4",
-    "sha": "baa25759be6979b5a575f1844527b6c8b52e87ce"
-   },
-   {
-    "id": "a:f71ce1f82d",
-    "sha": "15ddf2ffd2a46cf3ea8c7cbd2330bc9035279fe2"
-   }
-  ]
- },
- "86fc944020b1ee": {
-  "q": "Which manufacturers have cut the most jobs?",
-  "raw": "Based on the sources provided, Whyalla Steelworks cut the most jobs with 600 positions announced, followed by GFG Alliance with 350 cuts [1]. The total number of confirmed job cuts in manufacturing and food processing since January 2025 is 2,961 [1].",
-  "in": 861,
-  "out": 66,
-  "ms": 11529,
-  "tries": 2,
-  "hits": [
-   {
-    "id": "i:manufacturing",
-    "sha": "a2b18e847025f1c13273f884744af526c5f26c3a"
-   },
-   {
-    "id": "a:787537ebb5",
-    "sha": "e90dd67b6be1581a3afd568fb9f3e99a522bc37f"
-   },
-   {
-    "id": "a:87beb52164",
-    "sha": "a873f1866d1a40e6b5090c55805dd3f1255f8731"
-   },
-   {
-    "id": "a:7ab4204203",
-    "sha": "12b9fb7a0a5db0f281be3b3ffa64a0e23560a2a7"
-   },
-   {
-    "id": "a:c07179737b",
-    "sha": "43cec02d2515f67e537ce1a63fb1cc88b71b67f0"
-   }
-  ]
- },
- "566c6ddb5f4d18": {
-  "q": "Which retailers have cut the most jobs?",
-  "raw": "David Jones has cut the most jobs with 1,749 positions lost, followed by Mosaic Brands with 900 cuts [1]. Other significant reductions include Jeanswest with 600 jobs, Barbeques Galore with 500, and Cue and Bunnings each with 350 [1].",
-  "in": 1030,
-  "out": 71,
-  "ms": 25363,
-  "tries": 1,
-  "hits": [
-   {
-    "id": "i:retail",
-    "sha": "4995e0a7bfa97dc2f76d0aa16912984befd04964"
-   },
-   {
-    "id": "a:f18b526d7b",
-    "sha": "f88145f43b1ac66408adba728b2f32e878667029"
-   },
-   {
-    "id": "a:5cb6c3802e",
-    "sha": "9d6ae469c30f8b6ca886b6b17c7cbfb1fb6af05c"
-   },
-   {
-    "id": "a:5cb6c3802e:1",
-    "sha": "8c2f67779e9d9a25d3816686920bb75091623afe"
-   },
-   {
-    "id": "a:ba37ea8177",
-    "sha": "0a9c6a99f7d1adc294fe950559f311508ba147a5"
-   }
-  ]
- },
- "bae496831f9ba7": {
-  "q": "Which tech and media companies have cut the most jobs?",
-  "raw": "According to the industry round-up, Telstra has cut the most jobs with 1,300 positions since January 2025 [1]. Southern Cross Media (Seven) follows with 300 cuts, while Optus and Envato each announced 200 job reductions [1].",
-  "in": 824,
-  "out": 64,
-  "ms": 11522,
-  "tries": 2,
-  "hits": [
-   {
-    "id": "i:tech",
-    "sha": "351565746fa3a3b160b3fff460eacccbf382f2ed"
-   },
-   {
-    "id": "a:48f02c5f9a",
-    "sha": "cb6248ef0ed14bdf3dfbda4cb837afce7c397260"
-   },
-   {
-    "id": "c:oOh!media",
-    "sha": "a06429d81d66f3176995eba68346e7a8d6a465dd"
-   },
-   {
-    "id": "a:3611d0d0f5",
-    "sha": "b0eb6ca4c64b3a7f5b58b5854c66a4a214f97f02"
-   },
-   {
-    "id": "a:d36e7a934a",
-    "sha": "e97219fa22be754f2d9b5c32c08fd5b5bf7c323b"
-   }
-  ]
- },
- "e2b4b2f0f6617f": {
-  "q": "Which banks and finance firms have cut the most jobs?",
-  "raw": "ANZ has cut the most jobs with 3,900, followed by NAB with 3,070 and Westpac with 2,274 [1]. Bendigo Bank is also reported to be cutting up to 140 jobs in September 2026 [2].",
-  "in": 900,
-  "out": 66,
-  "ms": 49096,
-  "tries": 1,
-  "hits": [
-   {
-    "id": "i:finance",
-    "sha": "ab61b8cca91bb34de0cf8a265f6d9588a5332a12"
-   },
-   {
-    "id": "a:4413e511b3",
-    "sha": "dfd0a0b752dceb27dd488609ebefa166641bbed6"
-   },
-   {
-    "id": "a:fd39193a0d",
-    "sha": "bf461a740e60d963501eaf5b87c02d471e682499"
-   },
-   {
-    "id": "a:909cacbb44",
-    "sha": "1a6e260bc03cabd44f028d025eda8574dcf384dc"
-   },
-   {
-    "id": "a:70b40992e8",
-    "sha": "e98e79bda63896d0745ddd05a58358649c5fb1ac"
-   }
-  ]
- },
- "8634726bdbc916": {
-  "q": "Which mining and energy companies have cut the most jobs?",
-  "raw": "BHP has cut the most jobs with 1,150 positions announced since January 2025, followed by Mount Gibson Iron with 450 and Santos with 400 [1]. Other significant cutters include AGL and Yancoal, each with 300 jobs, and EnergyAustralia with 250 [1].",
-  "in": 934,
-  "out": 76,
-  "ms": 52371,
-  "tries": 1,
-  "hits": [
-   {
-    "id": "i:resources",
-    "sha": "08652c8258120f162d6363dae053f379ff97a54a"
-   },
-   {
-    "id": "a:36f770c346",
-    "sha": "d0fc7d8b6047264aaa45cf3b6fbf9badb6adf5bb"
-   },
-   {
-    "id": "a:a6c15bf613",
-    "sha": "a323541b20a8f9af1bb66a60ae89b2e22014dd16"
-   },
-   {
-    "id": "a:36f770c346:1",
-    "sha": "8cc33835968e5ceab30b5f04b3ed88ecb9f7361c"
-   },
-   {
-    "id": "a:820f5dbbab",
-    "sha": "d5e20029fc6190fd002e2adff1b6dce88d25e246"
-   }
-  ]
- },
- "4cda3f1f43a7d3": {
-  "q": "Which transport and construction companies have cut the most jobs?",
-  "raw": "Qantas has cut the most jobs in this sector with 850 positions announced since January 2025 [1]. Downer follows with 100 job cuts reported in May 2025 [1][5], while XL Express accounted for 200 cuts [1]. No specific job figures were reported for Transurban, Aurizon, or Lendlease [2][3][4].",
-  "in": 698,
-  "out": 88,
-  "ms": 44358,
-  "tries": 1,
-  "hits": [
-   {
-    "id": "i:transport",
-    "sha": "8bb640dcc7a0b2b9678c895c8cb0bd8bc7e48773"
-   },
-   {
-    "id": "a:9c1528b177",
-    "sha": "2baa4807b0e19f38f45300e11acb993ed6505184"
-   },
-   {
-    "id": "a:8171a560bd",
-    "sha": "ef3b2afc04c4b974a6a08935c001ed53bae60641"
-   },
-   {
-    "id": "a:88144a9a0a",
-    "sha": "c516e22e066c0a826801028de9175173e2bcedc4"
-   },
-   {
-    "id": "a:b696ee1696",
-    "sha": "5fce51f79d317be0da2a04f639364509c1371567"
-   }
-  ]
- },
- "bc4b0f9e626735": {
-  "q": "Which health employers have cut the most jobs?",
-  "raw": "Annecto cut the most jobs with 900 positions, followed by Montu with 50 and St John WA with 90 [1]. These figures are based on announcements made since January 2025 where specific job numbers were reported [1].",
-  "in": 718,
-  "out": 57,
-  "ms": 10416,
-  "tries": 2,
-  "hits": [
-   {
-    "id": "i:health",
-    "sha": "951d0ac8c4fda6a29a9bfbe0d7e06c73ad12227c"
-   },
-   {
-    "id": "a:5fdf2238a9",
-    "sha": "3d8d11bfefdaa882decc7743a59032f74ab4bd72"
-   },
-   {
-    "id": "a:4d3556aa8a",
-    "sha": "7e1b3d8276cbb624b5d27e285e3cdad0ec216534"
-   },
-   {
-    "id": "s:Q",
-    "sha": "baa3b4d7dc0939fd0470941afbc53ab9ed1a55e5"
-   },
-   {
-    "id": "a:470cbe8012",
-    "sha": "46660f85aa5aa38bd1b356d2fa89ad27db4c84b8"
-   }
-  ]
- },
  "0750a9b1c5ffcf": {
   "q": "Which employers are closing sites?",
   "raw": "Employers closing sites include David Jones, Mosaic Brands, Menulog, Lincraft, and Whyalla Steelworks, with specific job figures reported for David Jones (1,749), Mosaic Brands (900), Menulog (120), and Lincraft (300) [1][2][3][4][5]. Other named employers undergoing closures or site reductions in the records are Cue, Ferrari Formalwear, Woolworths, Suncorp, Tarac, Komatsu, Fantastic Furniture, Liberty Bell Bay, Yancoal, Mineral Resources, Lactalis, Dicky Bill, AKD, Menulog, Tomago Aluminium, and Barbeques Galore [1].",
@@ -2016,6 +1716,156 @@
    {
     "id": "a:d6f6737343:1",
     "sha": "57bb7bfdaa0eec45c6a7c07d02e52b102e893a94"
+   }
+  ]
+ },
+ "aa9db45c62760c": {
+  "q": "Which industry has cut the most jobs?",
+  "raw": "The Finance, insurance & professional services industry has cut the most jobs with 12,629 positions lost since January 2025 [2]. This figure is higher than the next largest sector, Public sector & education, which lost 6,682 jobs [2].",
+  "in": 1120,
+  "out": 61,
+  "ms": 58649,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "o:companies",
+    "sha": "4c2ad5c596334832c2722233465ecfa88f66e572"
+   },
+   {
+    "id": "o:all",
+    "sha": "1a1c810964d5339770c05a366f029b25525f45e6"
+   },
+   {
+    "id": "i:other",
+    "sha": "f42b74729a59429afa16e9ca147ae3210786921c"
+   },
+   {
+    "id": "i:transport",
+    "sha": "8bb640dcc7a0b2b9678c895c8cb0bd8bc7e48773"
+   },
+   {
+    "id": "i:resources",
+    "sha": "08652c8258120f162d6363dae053f379ff97a54a"
+   }
+  ]
+ },
+ "126a43b50ab2e5": {
+  "q": "Which industries are losing jobs?",
+  "raw": "Australia is seeing significant job losses in finance, insurance and professional services, followed by the public sector and education, retail, hospitality and gaming, mining, energy and resources, manufacturing and food processing, technology, telecom and media, transport, construction and logistics, and health and community services [2]. Specific cuts have also been reported in the manufacturing and food processing industry with 78 jobs at SunRice and in mining with 70 jobs at QCoal [3][5].",
+  "in": 992,
+  "out": 98,
+  "ms": 36420,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "o:companies",
+    "sha": "4c2ad5c596334832c2722233465ecfa88f66e572"
+   },
+   {
+    "id": "o:all",
+    "sha": "1a1c810964d5339770c05a366f029b25525f45e6"
+   },
+   {
+    "id": "a:7d1e32e5b4",
+    "sha": "96fcb437365f0fcfbe6bb54a5c44bfe4faed9427"
+   },
+   {
+    "id": "a:63ddc8c0e7",
+    "sha": "ececfe07e8a811ba24235154fd6283609c9b49d2"
+   },
+   {
+    "id": "a:92033f3384",
+    "sha": "547f5e7afd4486684162d61eefd4ea9133d696bd"
+   }
+  ]
+ },
+ "a40c33b94bcdfe": {
+  "q": "Where are job vacancies rising?",
+  "raw": "Job vacancies are rising fastest in the mining industry, which saw a +27.9% increase, followed by other services with a +26.6% rise [1]. These figures represent the change in vacancies over the year to the September quarter 2026 [1].",
+  "in": 1119,
+  "out": 60,
+  "ms": 60090,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "s:vacancies",
+    "sha": "5a4f8769d5981141d4362352e55b607a85515f86"
+   },
+   {
+    "id": "s:wages",
+    "sha": "bead0173cc4bdbd7dec37bef74d3430b13954838"
+   },
+   {
+    "id": "s:filled_jobs",
+    "sha": "bc91fd592a27e1a62df221e2e6ec1bc513611ff0"
+   },
+   {
+    "id": "s:all",
+    "sha": "445b7b5742ec4143e95f6711e6b06185fec29990"
+   },
+   {
+    "id": "s:S",
+    "sha": "4cfe6479506bce30b75d48d0fd612e162862ae9f"
+   }
+  ]
+ },
+ "f15e5de5498ab5": {
+  "q": "What is happening at NAB?",
+  "raw": "Since January 2025, NAB has made six announcements totaling 3,070 jobs, with the largest cut of about 2,500 jobs reported in October 2026 [1]. Headlines for the October 2026 cuts linked the reductions to AI, though the employer stated they were not about AI and later agreed to no forced redundancies before Christmas [2]. Some announcements in January and August 2026 did not report specific job figures [4][5].",
+  "in": 1019,
+  "out": 109,
+  "ms": 22628,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "c:NAB",
+    "sha": "c3d6b8fda46c9120bfe5a45425903b2affd2e284"
+   },
+   {
+    "id": "a:b55e2d0cc9:6",
+    "sha": "82689d4e6568220d8b8eab68ae4a3bfc4912e364"
+   },
+   {
+    "id": "a:b55e2d0cc9:7",
+    "sha": "496015d7df52013a0fa4dec89fee38b38fa70f7a"
+   },
+   {
+    "id": "a:0dca2f0cae",
+    "sha": "23ea134369536ccd42ffb292c690ae351e786cda"
+   },
+   {
+    "id": "a:67455fe822",
+    "sha": "91f62433b5d4819ae6fc6d02cb03d49425364ca6"
+   }
+  ]
+ },
+ "42131d0a1eac7b": {
+  "q": "What is happening at Commonwealth Bank?",
+  "raw": "Commonwealth Bank has announced a total of 1,075 job cuts across various months since January 2025 [1]. While a plan to cut 45 jobs in July 2025 was later dropped and reversed in August 2025, other cuts totaling about 105 jobs in May 2025 and about 100 jobs in April 2026 were confirmed [2][4]. These reductions are primarily attributed to an AI push and a broader simplification strategy within the bank's technology and frontline services divisions [4][5].",
+  "in": 1090,
+  "out": 125,
+  "ms": 70251,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Commonwealth Bank",
+    "sha": "46f7ec013c134b3b3e9074e46af6cbacae825d11"
+   },
+   {
+    "id": "a:fd39193a0d",
+    "sha": "bf461a740e60d963501eaf5b87c02d471e682499"
+   },
+   {
+    "id": "a:b8dc4334b0",
+    "sha": "50a7bb2e2c105752f87407ad3395bf460d6dacb9"
+   },
+   {
+    "id": "a:445fb69113",
+    "sha": "127a5591873c529228b995c6a2a7fc0b82d8ce97"
+   },
+   {
+    "id": "a:e7fe803643",
+    "sha": "7805ecfe96cd23969bdebc614e117edbe7cb6825"
    }
   ]
  }
