@@ -1,37 +1,30 @@
-/* Collects what the video shows from a real run: node video/data.mjs > video/data.js */
+/* Collects what the film shows from a real edition: node video/data.mjs > video/data.js
+   It follows one story, given as its employer and month, and one question that has a written answer. */
 import fs from 'node:fs';
 import path from 'node:path';
 import * as ort from '../site/roster/model/ort.wasm.bundle.min.mjs';
-import { Embedder, Index, search, verify, words, monthName } from '../site/roster/rag.js';
+import { Embedder, Index, search, verify, monthName } from '../site/roster/rag.js';
 
-import { art } from '../site/roster/art.js';
-
+const [WHO, WHEN, Q] = process.argv.length > 4 ? process.argv.slice(2) : ['Cue', '2026-12', 'Is the fashion chain Cue closing?'];
 const at = f => path.join(import.meta.dirname, '..', f), read = f => JSON.parse(fs.readFileSync(at(f), 'utf8')), M = 'site/roster/model/';
-const corpus = read('site/data/corpus.json'), ann = read('site/data/announcements.json'), arts = read('data/articles.json'), heads = read('site/data/headlines.json'), store = read('data/headlines.json'), answers = read('site/data/answers.json'), score = read('site/data/search-score.json');
+const corpus = read('site/data/corpus.json'), ann = read('site/data/announcements.json'), heads = read('site/data/headlines.json'), answers = read('site/data/answers.json'), pix = read('site/data/pictures.json'), edition = read('site/data/edition.json');
+
+const ev = ann.events.find(e => e.company === WHO && e.month === WHEN), h = heads.items[ev.id], pic = pix.photos[pix.stories[ev.id]], a = answers.answers.find(x => x.q === Q);
+if (!a || h.by !== 'model' || !pic) throw new Error('this story needs a written headline, a photo and a written answer');
 ort.env.wasm.numThreads = 1; ort.env.logLevel = 'error';
 const emb = new Embedder(ort, await ort.InferenceSession.create(fs.readFileSync(at(M + 'minilm-q8.onnx'))), fs.readFileSync(at(M + 'vocab.txt'), 'utf8'));
-const vec = new Int8Array(fs.readFileSync(at('site/data/vectors.bin'))), index = new Index(corpus, vec);
+const index = new Index(corpus, new Int8Array(fs.readFileSync(at('site/data/vectors.bin')))), r = await search(index, emb, Q);
+if (r.hits.map(x => x.chunk.id).join() !== a.hits.join()) throw new Error('the search now finds other passages than the answer was written from');
+const chunk = id => corpus.chunks.find(c => c.id === id), check = verify(a.say.map(s => s.text).join(' '), a.hits.map(id => ({ chunk: chunk(id) })), index.names, Q);
+if (check.some(s => !s.ok)) throw new Error('the answer no longer passes the check');
 
-const Q = 'Which bank has cut the most jobs?', r = await search(index, emb, Q), a = answers.answers.find(x => x.q === Q);
-if (!a) throw new Error('no recorded answer for ' + Q);
-const row = ([i, s]) => ({ i, id: corpus.chunks[i].id, title: corpus.chunks[i].title, s: +s.toFixed(3) });
-const list = Array.isArray(arts) ? arts : Object.values(arts.articles || arts);
-const real = ann.events.flatMap(e => e.sources.map(s => ({ t: s.title, p: s.publisher, d: s.date }))).filter(s => s.t.length > 34 && s.t.length < 74 && !/\s(a|an|the|th|of|and|for|to|in)$/i.test(s.t));
-const show = 'Bunnings', ev = ann.events.find(e => e.company === show && e.month === '2026-11'), h = heads.items[ev.id], c = corpus.chunks.find(x => x.event === ev.id), ci = corpus.chunks.indexOf(c);
-const pix = read('site/data/pictures.json'), free = Object.values(pix.photos), pic = f => ({ src: `../site/data/pics/${f.id}-l.webp`, by: f.by, lic: f.lic.replace('-', '\u2011').replaceAll(' ', '\u00a0'), what: f.what, year: f.year, focus: f.focus, company: f.company });
-const drawn = Object.keys(pix.scenes).find(c => c === 'Canva') || Object.keys(pix.scenes)[0];
-const kinds = {}; corpus.chunks.forEach(x => kinds[x.kind] = (kinds[x.kind] || 0) + 1);
-const terms = [...new Set((c.title + ' ' + c.text).toLowerCase().match(/[a-z]{4,}/g))].map(w => [w, words(w)[0]]).filter(([, s]) => s && index.df.has(s)).map(([w, s]) => [w, index.df.get(s)]);
-const pool = corpus.chunks.map((x, i) => x.industry === r.understood.industry);
-const refused = Object.values(store).flatMap(v => v.tries.filter(t => t.refused.length).map(t => ({ company: v.company, h: t.headline, why: t.refused[0], then: v.by === 'model' ? v.headline : null })));
+const whole = ann.events.flatMap(e => e.sources.map(s => ({ t: s.title, p: s.publisher, d: s.date }))).filter(s => s.t.length > 34 && s.t.length < 70 && !/\s(a|an|the|th|of|and|for|to|in)$/i.test(s.t));
+const same = {}; ev.sources.forEach(s => (same[s.title] = same[s.title] || []).push(s.publisher));
 
 console.log('window.D=' + JSON.stringify({
-  collected: ann.article_count, held: list.length, relevant: ann.relevant_article_count, events: ann.events.map(e => e.sources.length), since: monthName(corpus.first),
-  feed: real.filter((_, i) => i % Math.floor(real.length / 60) === 0).slice(0, 60),
-  sub: { company: show, reports: ev.sources.map(s => ({ t: s.title, p: s.publisher })), h, model: heads.model, written: heads.written, outlet: heads.outlet }, refused,
-  passage: { title: c.title, text: c.text, vec: [...vec.slice(ci * 384, ci * 384 + 384)], terms }, kinds, total: corpus.chunks.length, order: corpus.chunks.map(x => x.kind[0]),
-  q: Q, pool, poolN: r.pool, filters: r.filters, dense: r.dense.slice(0, 5).map(row), sparse: r.sparse.slice(0, 5).map(row), denseN: r.dense.length, sparseN: r.sparse.length,
-  merged: r.order.slice(0, 9).map(f => ({ title: f.chunk.title, id: f.chunk.id, meaning: f.meaning || 0, words: f.words || 0, scope: f.scope || 0, score: +f.score.toFixed(4) })), hits: r.hits.map(x => ({ title: x.chunk.title, id: x.chunk.id, text: x.chunk.text })),
-  answer: a, check: verify(a.say.map(s => s.text).join(' '), a.hits.map(id => ({ chunk: corpus.chunks.find(x => x.id === id) })), index.names, Q), score: { n: score.questions, rows: score.rows.map(x => [x.name, x.hit]), fresh: score.fresh }, answers: answers.answers.length,
-  pic: { lead: pic(pix.photos[pix.stories[ev.id]]), more: ['Rio Tinto', 'Qantas', 'CSL', 'Coles', 'Westpac'].map(c => free.find(f => f.company === c && f.id !== pix.stories[ev.id])).filter(Boolean).slice(0, 3).map(pic), n: free.length, stories: Object.values(pix.stories).filter(id => pix.photos[id]).length, all: ann.events.length, drawn: { company: drawn, svg: art(pix.scenes[drawn], drawn) } },
+  date: edition.date, since: monthName(corpus.first), collected: ann.article_count, relevant: ann.relevant_article_count, events: ann.events.map(e => e.sources.length), mine: ann.events.indexOf(ev),
+  feed: whole.filter((_, i) => i % Math.floor(whole.length / 40) === 0).slice(0, 40),
+  story: { company: ev.company, month: monthName(ev.month), reports: Object.entries(same).map(([t, p]) => ({ t, p: p.length > 1 ? p.slice(0, -1).join(', ') + ' and ' + p.at(-1) : p[0] })), n: ev.sources.length, date: ev.date, headline: h.headline, model: heads.model,
+    pic: { src: `../site/data/pics/${pic.id}-l.webp`, by: pic.by, lic: pic.lic, what: pic.what, year: pic.year, focus: pic.focus } },
+  q: Q, passages: corpus.chunks.length, hits: r.hits.map(x => ({ i: corpus.chunks.indexOf(x.chunk), title: x.chunk.title, text: x.chunk.text })), say: a.say,
 }) + ';');

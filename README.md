@@ -142,6 +142,8 @@ To look for more photos, list employers and search words in `data/scout/ask.json
 
 In the browser, `site/roster/rag.js` does the searching: the question is matched by meaning and by words, the rankings are merged, and the best five passages are shown. It is the same file the daily tests run. Readers can also connect a model on their own computer (Ollama, LM Studio, llama.cpp) to answer any other question.
 
+The film on the "How this paper is made" page is drawn from the real data. To record it again, start a web server in `site/`, run `node video/data.mjs > video/data.js`, `node video/shots.js <address of roster/> <story id> "<question>"` and `node video/render.js film site/roster/how.mp4`. It follows one story and one question, chosen at the top of `video/data.mjs`.
+
 `site/roster/model/` also holds ONNX Runtime Web (MIT), so the page loads no code from other sites.
 
 ## Layouts
