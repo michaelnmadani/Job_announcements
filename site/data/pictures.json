@@ -1625,18 +1625,6 @@
    "file": "File:Manchester Unity Building against grey skies, Melbourne.jpg",
    "what": "The Manchester Unity Building, Melbourne, built by a forerunner of Australian Unity"
   },
-  "6d818fca74": {
-   "id": "6d818fca74",
-   "page": "https://commons.wikimedia.org/wiki/File:VH-TCA_NZAA_8721_(9222824524)_(3).jpg",
-   "by": "Noel Jones",
-   "lic": "CC BY-SA 2.0",
-   "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "year": 2013,
-   "focus": "50% 50%",
-   "company": "Tasman Cargo Airlines",
-   "file": "File:VH-TCA NZAA 8721 (9222824524) (3).jpg",
-   "what": "Picture recorded for Tasman Cargo Airlines on Wikidata"
-  },
   "1333900fdc": {
    "id": "1333900fdc",
    "page": "https://commons.wikimedia.org/wiki/File:University_of_Canberra_1.jpg",
@@ -1696,6 +1684,18 @@
    "file": "File:Peter Warren Automotive 17.jpg",
    "what": "Picture recorded for Peter Warren Automotive on Wikidata",
    "focus": "50% 50%"
+  },
+  "6d818fca74": {
+   "id": "6d818fca74",
+   "page": "https://commons.wikimedia.org/wiki/File:VH-TCA_NZAA_8721_(9222824524)_(3).jpg",
+   "by": "Noel Jones",
+   "lic": "CC BY-SA 2.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "year": 2013,
+   "focus": "50% 50%",
+   "company": "Tasman Cargo Airlines",
+   "file": "File:VH-TCA NZAA 8721 (9222824524) (3).jpg",
+   "what": "Picture recorded for Tasman Cargo Airlines on Wikidata"
   }
  },
  "stories": {
