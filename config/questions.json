@@ -111,9 +111,9 @@
    ]
   },
   {
-   "q": "What did ANZ announce in August 2025?",
+   "q": "What did ANZ announce in September 2025?",
    "want": [
-    "a:ANZ|2025-08"
+    "a:ANZ|2025-09"
    ]
   },
   {
@@ -228,7 +228,7 @@
   {
    "q": "airline pilots losing their jobs",
    "want": [
-    "a:DHL's Tasman Cargo Airlines"
+    "a:Tasman Cargo Airlines"
    ]
   },
   {

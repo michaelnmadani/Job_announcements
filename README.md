@@ -13,7 +13,7 @@ Data refreshes every day through GitHub Actions and the page is published with G
 |---|---|---|
 | Jobs gained / lost | ABS *Labour Force, Australia* (dataflow `ABS:LF`) | Free SDMX API at `data.api.abs.gov.au`, no key. Employed persons, month-on-month change. Seasonally adjusted for Australia and the six states; trend for NT and ACT (the ABS publishes no seasonally adjusted series for them). |
 | Announcements | Google News RSS search (Australian edition), plus GDELT as a second index | Free, no key. Filtered to an allowlist of verified publishers in `config/sources.json`: national and metro news, wire services, trade press, unions, regulators, ASX. |
-| Company channels | `config/companies.json` | About 180 tracked employers with industry, aliases, website, ASX page and LinkedIn page. Articles published on a company's own domain are accepted as sources; the links are shown in the pinned panel. |
+| Company channels | `config/companies.json` | About 265 tracked employers with industry, aliases, website, ASX page and LinkedIn page. Articles published on a company's own domain are accepted as sources; the links are shown in the pinned panel. |
 
 ABS figures come out monthly, roughly three weeks after the reference month, so the most recent
 one or two columns show announcements before the matching employment figure exists.
@@ -23,8 +23,9 @@ one or two columns show announcements before the matching employment figure exis
 * **Social media posts are not scraped.** LinkedIn has no public API and X's is paid. The page links
   to each tracked company's official channels instead, and company statements are picked up when
   they are reported or published on the company's own site.
-* **Job figures are as reported in headlines**, not audited. For multinationals only figures that
-  the headline ties to Australia are used.
+* **Job figures are as reported in headlines**, not audited. Only confirmed Australian cuts are
+  counted. Jobs at risk, worldwide figures, figures from a single newsletter, and cuts an employer has
+  denied, dropped or averted are shown with a label and kept out of every total.
 * Announced cuts are small next to monthly labour-market flows and often take months to occur.
   The two charts share a time axis for context; they do not show cause.
 
@@ -35,7 +36,13 @@ pipeline/fetch_abs.py      ABS API            -> site/data/employment.json
 pipeline/fetch_news.py     news feeds         -> data/articles.json        (grows daily, de-duplicated)
 pipeline/build_events.py   articles -> events -> site/data/announcements.json
 pipeline/llm.py            optional Claude pass: written summaries, Australian job figure, themes
+pipeline/figures.py        reads a job figure, and how sure it is, from one headline
+pipeline/stories.py        keeps each story's id and first-printed day as coverage grows
+pipeline/edition.py        picks the lead, the front page and what is new -> site/data/edition.json
+pipeline/paper.py          the newspaper: pictures, search index, headlines, answers
+pipeline/pages.py          one small web page and share picture per story, and the RSS feed
 pipeline/run.py            runs all of the above (the daily entry point)
+pipeline/gate.py           the last check before publishing
 site/                      static page (no build step, no dependencies)
 .github/workflows/daily.yml   daily schedule, commits data, deploys Pages
 ```
@@ -54,10 +61,26 @@ by Claude, which drops false positives, separates Australian from global job fig
 short summary and themes. Results are cached in `data/llm_cache.json`, so a daily run only
 sends events that are new or have new coverage. The first run sends the whole history.
 
+## Corrections
+
+`config/corrections.json` has the last word on any story. Each entry names a story `id`, a `date`, what to `set` (for example `jobs`, `status`, `ai`, `date`), and a `reader` line that is printed in the Corrections column and on the story. `"drop": true` removes a story. An entry without an `id` is only printed. Readers report errors through GitHub issues.
+
+`tests/headlines.json` holds headlines that were once misread, with the right reading. `python pipeline/check_headlines.py` checks them, and a push that breaks one is not published. Add a line when you find a new one.
+
+## When it runs
+
+Twice a night, at 14:17 and 19:17 UTC; GitHub usually starts scheduled runs three or four hours late. A push rebuilds from stored data without collecting news. After each run `gate.py` checks that the files agree with each other, that a scheduled run has not lost stories, and that the pages open in a browser. If it fails, the last good data is published again and the run is marked as failed. When the news search itself does not finish, the front page says so.
+
 ## Running it
 
 ```bash
 python pipeline/run.py
+```
+
+Without asking anyone for news:
+
+```bash
+python pipeline/run.py --no-collect
 ```
 
 ```bash
@@ -94,12 +117,14 @@ Only the Python standard library is needed unless you use the Claude step (`pip 
 
 ## The newspaper: The Daily Roster
 
-`site/roster/` is a newspaper front page for each month, with a search desk that answers questions from the records. `pipeline/paper.py` sets it every day, after the data is in:
+`site/roster/` is a newspaper with the latest 15 stories on its front page, an issue for each past month, a timeline for each employer, and a search desk that answers questions from the records. `pipeline/paper.py` sets it every day, after the data is in:
 
 1. `build_corpus.py` turns the announcements into short passages, plus round-ups (by employer, industry, month, year and theme) and ABS figures. Code adds up every total, so the model never has to.
 2. `rag.mjs index` embeds the passages with all-MiniLM-L6-v2 (Apache 2.0, reduced to 8 bits, in `site/roster/model/`). `rag.mjs score` runs the test questions in `config/questions.json` and writes `site/data/search-score.json`.
-3. `headlines.py` has a local model, Qwen 3.5 9B (Apache 2.0), write each headline from the outlets' headlines. `grounding.py` checks every number and word against them. After failed tries the paper prints an outlet's own headline, credited. To turn a headline down by hand, add it to `config/spiked.json`.
-4. `rag.mjs answers` records answers for about 125 likely questions. Each sentence must cite a passage that contains its figures and names, or it is dropped.
+3. `headlines.py` has a local model, Qwen 3.5 9B (Apache 2.0), write each headline from the outlets' headlines. Stories about a dispute or denial always run under an outlet's own headline. `grounding.py` checks every number and word against them. After failed tries the paper prints an outlet's own headline, credited. To turn a headline down by hand, add it to `config/spiked.json`.
+4. `rag.mjs answers` records answers for about 125 likely questions. Each sentence must cite a passage that contains its figures and names, or it is dropped. An answer stays in print while the passages it cites are unchanged.
+
+Questions that ask for a count, a total or the latest news are not left to the model: `sum()` in `site/roster/rag.js` works them out from the records in the browser.
 
 `local_llm.py` runs the model with llama.cpp in Docker. The weights come from Docker Hub, pinned by digest. Set `LLM_URL` to use a server you already have. Only headlines and answers whose sources changed are written again, within `MODEL_MINUTES` (default 40); the rest wait for the next run.
 

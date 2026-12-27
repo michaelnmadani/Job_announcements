@@ -13,12 +13,13 @@ import hashlib
 import html
 import json
 import re
+import sys
 import time
 import urllib.parse
 from datetime import date, datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 
-from common import CONFIG, RAW, http_get, load_json, save_json
+from common import CONFIG, RAW, SYDNEY, http_get, load_json, save_json
 
 GN = "https://news.google.com/rss/search?q={q}&hl=en-AU&gl=AU&ceid=AU:en"
 GDELT = ("https://api.gdeltproject.org/api/v2/doc/doc?query={q}&mode=artlist"
@@ -35,6 +36,9 @@ QUERIES = [
 ]
 STATE_QUERIES = ["New South Wales", "Victoria", "Queensland", "South Australia",
                  "Western Australia", "Tasmania", "Northern Territory", "Canberra"]
+
+
+ENOUGH = 0.8        # share of searches that must answer before a collection counts as done
 
 
 def norm_domain(url):
@@ -81,7 +85,7 @@ def google_news(query):
         if title.endswith(" - " + publisher):
             title = title[: -len(publisher) - 3]
         try:
-            published = parsedate_to_datetime(tag("pubDate")).date().isoformat()
+            published = parsedate_to_datetime(tag("pubDate")).astimezone(SYDNEY).date().isoformat()
         except (TypeError, ValueError):
             continue
         yield {"title": title, "url": tag("link"), "domain": norm_domain(src.group(1)),
@@ -98,13 +102,23 @@ def gdelt(query, span="7d"):
         if a.get("language") != "English" or not a.get("seendate"):
             continue
         yield {"title": a["title"].strip(), "url": a["url"], "domain": norm_domain(a["url"]),
-               "published": datetime.strptime(a["seendate"][:8], "%Y%m%d").date().isoformat(),
+               "published": datetime.strptime(a["seendate"][:15] + "+0000", "%Y%m%dT%H%M%S%z").astimezone(SYDNEY).date().isoformat(),
                "via": "gdelt"}
 
 
-def collect(queries, store, allow, pause=1.0, gdelt_span=None):
-    added = 0
+GIVE_UP = 5         # refusals in a row, after which asking again would only make it worse
+
+
+def collect(queries, store, allow, pause=1.0, gdelt_span=None, tally=None):
+    """tally counts the searches that answered: {"ok": 0, "total": 0}."""
+    added, refused = 0, 0
+    queries = list(queries)
+    if tally:
+        tally["total"] += len(queries)
     for q in queries:
+        if refused == GIVE_UP:
+            print(f"  {GIVE_UP} searches in a row were refused; stopping")
+            break
         feeds = [gdelt(q, gdelt_span)] if gdelt_span else [google_news(q)]
         for feed in feeds:
             try:
@@ -118,7 +132,11 @@ def collect(queries, store, allow, pause=1.0, gdelt_span=None):
                     store[aid] = {**art, "id": aid, "publisher": meta["publisher"],
                                   "source_type": meta["type"]}
                     added += 1
+                refused = 0
+                if tally:
+                    tally["ok"] += 1
             except RuntimeError as exc:
+                refused += 1
                 print("  feed failed:", exc)
         time.sleep(pause)
     return added
@@ -172,7 +190,8 @@ def main():
         qs = [f"{q} when:{args.days}d" for q in QUERIES]
         qs += [f"redundancies OR \"job cuts\" OR layoffs {s} when:{args.days}d" for s in STATE_QUERIES]
         qs += [f"{q} when:{args.days}d" for q in watch_queries()]
-        collect(qs, store, allow, pause=0.5)
+        tally = {"ok": 0, "total": 0}
+        collect(qs, store, allow, pause=0.5, tally=tally)
         collect(["(redundancies OR \"job cuts\" OR layoffs) sourcecountry:AS"], store, allow,
                 gdelt_span=f"{args.days}d")
 
@@ -180,6 +199,14 @@ def main():
     save_json(path, {"updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
                      "articles": arts})
     print(f"articles: {before} -> {len(arts)}")
+    if not args.backfill_from:
+        now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        good = tally["ok"] >= ENOUGH * tally["total"]
+        was = load_json(RAW / "collect.json", {})
+        save_json(RAW / "collect.json", {"tried": now, "finished": now if good else was.get("finished"), **tally})
+        print(f"searches answered: {tally['ok']} of {tally['total']}")
+        if not good:
+            sys.exit("too few news searches answered for a complete edition")
 
 
 if __name__ == "__main__":

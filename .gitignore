@@ -3,3 +3,6 @@ __pycache__/
 .venv/
 video/data.js
 video/shots/
+site/roster/story/
+site/roster/feed.xml
+site/roster/card.jpg

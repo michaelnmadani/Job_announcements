@@ -21,18 +21,18 @@
   "transport": "airline|airport|freight|logistics|trucking|rail|port\\b|shipping|builder|construction|developer|courier|bus\\b|ferry"
  },
  "themes": {
-  "AI & automation": "\\bai\\b|artificial intelligence|automat|robot|chatbot|machine learning",
-  "Offshoring & outsourcing": "offshor|overseas|outsourc|\\bindia\\b|philippines|manila",
-  "Cost cutting": "cost|saving|efficien|budget|profit|margin|belt|austerity|deficit|black hole",
-  "Restructure": "restructur|reorganis|overhaul|shake-up|shakeup|simplif|transform|streamlin|operating model|review",
-  "Closure": "clos|shut|mothball|wind down|wind-down|cease|exit|pull out|pulls out",
-  "Insolvency": "administrat|liquidat|collaps|receiver|insolven|goes bust|bankrupt",
-  "Merger & acquisition": "merger|merge|takeover|acquisition|acquire|integration|buyout|sale\\b|sold\\b",
-  "Weak demand & market conditions": "demand|downturn|slump|prices?\\b|tariff|market|sales fall|weak|slowdown|glut",
-  "Government funding & policy": "funding|government|minister|policy|student cap|levy|subsid|bailout|taxpayer|public service",
-  "Energy & input costs": "energy|gas price|power price|electricity|input cost",
-  "Union response": "union|strike|fair work|consultation|\\bfsu\\b|\\bcpsu\\b|\\bnteu\\b|\\bamwu\\b|\\bawu\\b|\\bmeaa\\b|\\btwu\\b",
-  "Regional impact": "\\btown\\b|community|regional|rural"
+  "AI & automation": "\\bai\\b(?! (?:start-?ups?|company|firm|scribe|team|joint venture))|artificial intelligence|\\bautomat(?:ion|ing|ed|es?)\\b(?! (?:redundancy )?e-?mails?)|\\brobots?\\b|chatbots?|machine learning",
+  "Offshoring & outsourcing": "\\boffshor|\\boutsourc|\\bto india\\b|\\bin india\\b|\\bindia\\b.{0,20}\\bvietnam|philippines|\\bmanila\\b|\\bvietnam\\b",
+  "Cost cutting": "cost[- ]cutting|\\bcut(?:s|ting)? costs?\\b|\\bcosts?\\b(?! (?:\\d|up to|of living|hundreds|\\w+ jobs))|\\bsavings?\\b|\\befficienc|\\bausterity\\b|black hole|\\bdeficit\\b",
+  "Restructure": "restructur|reorganis|\\boverhaul|shake-?up|simplif|streamlin|operating model",
+  "Closure": "\\bto close\\b|\\bcloses?\\b|\\bclosures?\\b|\\bclosing\\b|\\bshut(?:s|ting|down|ters)?\\b|mothball|wind(?:ing)?[- ]down|\\bceases?\\b",
+  "Insolvency": "\\badministrat(?:ion|ors?)\\b|liquidat|\\bcollaps|receivership|insolven|goes bust|bankrupt",
+  "Merger & acquisition": "\\bmergers?\\b|\\bmerge[ds]?\\b|takeover|acquisition|\\bacquires?\\b|\\bacquired\\b|\\bintegration\\b|buyout",
+  "Weak demand & market conditions": "\\bdemand\\b|downturn|\\bslump|tariff|sales fall|\\bweak|slowdown|\\bglut\\b|market conditions",
+  "Government funding & policy": "\\bfunding\\b|student caps?\\b|visa changes|\\bsubsid|\\bbailout|state budget|federal budget|budget cuts",
+  "Energy & input costs": "gas prices?|power prices?|electricity|energy (?:costs?|prices?)|input costs?",
+  "Union response": "\\bunions?\\b|\\bstrikes?\\b|fair work|\\bfsu\\b|\\bcpsu\\b|\\bnteu\\b|\\bamwu\\b|\\bawu\\b|\\bmeaa\\b|\\btwu\\b",
+  "Regional impact": "\\bregional (?!express)|\\btowns?\\b|\\brural\\b"
  },
  "states": {
   "NSW": "new south wales|sydney|newcastle|wollongong|illawarra|hunter valley|port kembla|tomago|central coast|broken hill|dubbo|wagga|albury|tamworth",

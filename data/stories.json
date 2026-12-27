@@ -1,0 +1,3473 @@
+{
+ "stories": {
+  "84a00062fc": {
+   "company": "University of Canberra",
+   "month": "2025-01",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "bf7de8d5683c24"
+   ],
+   "log": {}
+  },
+  "f3148cc351": {
+   "company": "University of Wollongong",
+   "month": "2025-01",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "907629a01986db"
+   ],
+   "log": {}
+  },
+  "2055936813": {
+   "company": "Vow",
+   "month": "2025-01",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "35ed157405e24f"
+   ],
+   "log": {}
+  },
+  "309905abaa": {
+   "company": "GFG Alliance",
+   "month": "2025-01",
+   "first_printed": "2025-01-15",
+   "reports": [
+    "fc23fba2130038",
+    "e4c96e6a587c62",
+    "79e6d8c33aef97"
+   ],
+   "log": {}
+  },
+  "82da712877": {
+   "company": "Wesfarmers",
+   "month": "2025-01",
+   "first_printed": "2025-01-21",
+   "reports": [
+    "00281c6f928481",
+    "60de558eb799c1"
+   ],
+   "log": {}
+  },
+  "3611d0d0f5": {
+   "company": "Australian Community Media",
+   "month": "2025-01",
+   "first_printed": "2025-01-22",
+   "reports": [
+    "57a2105dcc8b07"
+   ],
+   "log": {}
+  },
+  "c7268e3ce8": {
+   "company": "Mosaic Brands",
+   "month": "2025-01",
+   "first_printed": "2025-01-22",
+   "reports": [
+    "01809f7db81e61",
+    "e10acb76e935cd",
+    "27443db254c871",
+    "9792d4ad3efb50",
+    "f256b935f696fd"
+   ],
+   "log": {}
+  },
+  "b273b5944d": {
+   "company": "Katunga Fresh",
+   "month": "2025-01",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "08a1706065303c"
+   ],
+   "log": {}
+  },
+  "909cacbb44": {
+   "company": "People First Bank",
+   "month": "2025-02",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "288031f9de3a71"
+   ],
+   "log": {}
+  },
+  "418217b72e": {
+   "company": "Australian National University",
+   "month": "2025-02",
+   "first_printed": "2025-02-07",
+   "reports": [
+    "bbf9ed091b69c3"
+   ],
+   "log": {}
+  },
+  "63ddc8c0e7": {
+   "company": "Salesforce",
+   "month": "2025-02",
+   "first_printed": "2025-02-07",
+   "reports": [
+    "0c0ea479eb3d88"
+   ],
+   "log": {}
+  },
+  "96e3ccfeaf": {
+   "company": "Woolworths",
+   "month": "2025-02",
+   "first_printed": "2025-02-12",
+   "reports": [
+    "cee8baeb23d1e4",
+    "16ee807de6e325",
+    "32b6a1d68abbf7"
+   ],
+   "log": {}
+  },
+  "e77a820b43": {
+   "company": "EY",
+   "month": "2025-02",
+   "first_printed": "2025-02-13",
+   "reports": [
+    "a7bc2d10540cfe",
+    "4943b86b2202e1",
+    "d6771d0dac0b63"
+   ],
+   "log": {}
+  },
+  "eafb038121": {
+   "company": "Rio Tinto",
+   "month": "2025-02",
+   "first_printed": "2025-02-19",
+   "reports": [
+    "52a0742b4eb33a"
+   ],
+   "log": {}
+  },
+  "62e918329f": {
+   "company": "Westpac",
+   "month": "2025-02",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "146684c3dfb46d",
+    "671a0d5e500456"
+   ],
+   "log": {}
+  },
+  "748b93d8ae": {
+   "company": "AMP",
+   "month": "2025-02",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "caae5fea840d5f"
+   ],
+   "log": {}
+  },
+  "9bbc589e48": {
+   "company": "Oceania Glass",
+   "month": "2025-02",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "6b21755c04d4ba"
+   ],
+   "log": {}
+  },
+  "b8dc4334b0": {
+   "company": "Commonwealth Bank",
+   "month": "2025-03",
+   "first_printed": "2025-03-05",
+   "reports": [
+    "e232da9e056e58"
+   ],
+   "log": {}
+  },
+  "589343cc9f": {
+   "company": "University of Wollongong",
+   "month": "2025-03",
+   "first_printed": "2025-03-12",
+   "reports": [
+    "15c5d18bf20414",
+    "b36db93e22c1ec"
+   ],
+   "log": {}
+  },
+  "6156f36d5b": {
+   "company": "Coca-Cola Europacific Partners",
+   "month": "2025-03",
+   "first_printed": "2025-03-24",
+   "reports": [
+    "d5ec3a3eee479a"
+   ],
+   "log": {}
+  },
+  "1c9fe7e44b": {
+   "company": "Jeanswest",
+   "month": "2025-03",
+   "first_printed": "2025-03-25",
+   "reports": [
+    "c07185bcf92324",
+    "3b841603e86aab",
+    "f3ae4f7b35dd0c",
+    "43d6a264adeb4f",
+    "bfa3b3081e6f6f"
+   ],
+   "log": {}
+  },
+  "d344720c8b": {
+   "company": "Canva",
+   "month": "2025-04",
+   "first_printed": "2025-04-03",
+   "reports": [
+    "df767bafe68961",
+    "6adb5ddf042414"
+   ],
+   "log": {}
+  },
+  "dbd94bf6bd": {
+   "company": "Scyne",
+   "month": "2025-04",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "0e3558df271636"
+   ],
+   "log": {}
+  },
+  "e50fa2cf8b": {
+   "company": "Mosaic Brands",
+   "month": "2025-04",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "fbfb3296d4f742"
+   ],
+   "log": {}
+  },
+  "88b6997862": {
+   "company": "University of Technology Sydney",
+   "month": "2025-04",
+   "first_printed": "2025-04-13",
+   "reports": [
+    "5b0d6827e8a8f0"
+   ],
+   "log": {}
+  },
+  "e78a0840de": {
+   "company": "Foxtel",
+   "month": "2025-04",
+   "first_printed": "2025-04-30",
+   "reports": [
+    "8e7e8afd498c35"
+   ],
+   "log": {}
+  },
+  "b696ee1696": {
+   "company": "Downer",
+   "month": "2025-05",
+   "first_printed": "2025-05-01",
+   "reports": [
+    "00b130f76f3b44"
+   ],
+   "log": {}
+  },
+  "a1b5b8521a": {
+   "company": "Bega",
+   "month": "2025-05",
+   "first_printed": "2025-05-06",
+   "reports": [
+    "74803f840050f7",
+    "400adab243ef4f"
+   ],
+   "log": {}
+  },
+  "9c1528b177": {
+   "company": "Transurban",
+   "month": "2025-05",
+   "first_printed": "2025-05-07",
+   "reports": [
+    "e8158b7c451109"
+   ],
+   "log": {}
+  },
+  "1fb08e939b": {
+   "company": "Fortescue",
+   "month": "2025-05",
+   "first_printed": "2025-05-13",
+   "reports": [
+    "8a7035b42f69a8",
+    "11b542cadf5edd",
+    "5220e38a1dbffd"
+   ],
+   "log": {}
+  },
+  "b5993a8cf0": {
+   "company": "Microsoft",
+   "month": "2025-05",
+   "first_printed": "2025-05-13",
+   "reports": [
+    "f561efe5c270c1",
+    "83c45d23b8e3fb"
+   ],
+   "log": {}
+  },
+  "0759e1c3c9": {
+   "company": "University of Tasmania",
+   "month": "2025-05",
+   "first_printed": "2025-05-15",
+   "reports": [
+    "5bd24d3e277735",
+    "cd460f79e201ca"
+   ],
+   "log": {}
+  },
+  "0704889b73": {
+   "company": "Bankwest",
+   "month": "2025-05",
+   "first_printed": "2025-05-18",
+   "reports": [
+    "e4d2494a33305e"
+   ],
+   "log": {}
+  },
+  "fd39193a0d": {
+   "company": "Commonwealth Bank",
+   "month": "2025-05",
+   "first_printed": "2025-05-19",
+   "reports": [
+    "45e05e0115fb87"
+   ],
+   "log": {}
+  },
+  "ea8dbb1465": {
+   "company": "Westpac",
+   "month": "2025-05",
+   "first_printed": "2025-05-20",
+   "reports": [
+    "1a8e4312713ffc",
+    "268d914e648da7",
+    "2adf6bda1d667d",
+    "3e55294aad190d",
+    "732e6e13581098",
+    "ff58399dcc763e",
+    "8367b5b49d6991"
+   ],
+   "log": {}
+  },
+  "470cbe8012": {
+   "company": "Healthscope",
+   "month": "2025-05",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "2aaee1931f7d1a"
+   ],
+   "log": {}
+  },
+  "e34c4a1445": {
+   "company": "BHP",
+   "month": "2025-05",
+   "first_printed": "2025-05-26",
+   "reports": [
+    "c4c18028672e10"
+   ],
+   "log": {}
+  },
+  "c5896c2831": {
+   "company": "Victorian Public Service",
+   "month": "2025-06",
+   "first_printed": "2025-06-02",
+   "reports": [
+    "bf18a1a11b9a86"
+   ],
+   "log": {}
+  },
+  "fa0d6c692f": {
+   "company": "Macquarie University",
+   "month": "2025-06",
+   "first_printed": "2025-06-03",
+   "reports": [
+    "f5f40036ef94d0",
+    "3cd149272e756c",
+    "c5584caa1e456d"
+   ],
+   "log": {}
+  },
+  "716d4ced25": {
+   "company": "ABC",
+   "month": "2025-06",
+   "first_printed": "2025-06-10",
+   "reports": [
+    "7ad51a8eb5e2e2",
+    "eea78272e8234c",
+    "2f8402bd6bdfbb",
+    "db61423c1c750e"
+   ],
+   "log": {}
+  },
+  "669e9d5024": {
+   "company": "Qantas",
+   "month": "2025-06",
+   "first_printed": "2025-06-10",
+   "reports": [
+    "f0eba2b92aa05b",
+    "cc881cca4da213",
+    "7733df03b873be"
+   ],
+   "log": {}
+  },
+  "91d6f7341a": {
+   "company": "Network Ten",
+   "month": "2025-06",
+   "first_printed": "2025-06-16",
+   "reports": [
+    "7a1f388be885ad"
+   ],
+   "log": {}
+  },
+  "b8a7e0c17f": {
+   "company": "Origin Energy",
+   "month": "2025-06",
+   "first_printed": "2025-06-20",
+   "reports": [
+    "169c00f3d5ae7f"
+   ],
+   "log": {}
+  },
+  "a7cf421f75": {
+   "company": "Australian National University",
+   "month": "2025-07",
+   "first_printed": "2025-07-02",
+   "reports": [
+    "250551f44e7e99"
+   ],
+   "log": {}
+  },
+  "820f5dbbab": {
+   "company": "Chevron",
+   "month": "2025-07",
+   "first_printed": "2025-07-02",
+   "reports": [
+    "1d7053ef6dc20f"
+   ],
+   "log": {}
+  },
+  "7e9d59aa87": {
+   "company": "University of Technology Sydney",
+   "month": "2025-07",
+   "first_printed": "2025-07-02",
+   "reports": [
+    "14c1155c95fb9c"
+   ],
+   "log": {}
+  },
+  "7f1a6c8bb3": {
+   "company": "Santos",
+   "month": "2025-07",
+   "first_printed": "2025-07-03",
+   "reports": [
+    "09f84344d12b33"
+   ],
+   "log": {}
+  },
+  "c84b7abbd3": {
+   "company": "University of Tasmania",
+   "month": "2025-07",
+   "first_printed": "2025-07-03",
+   "reports": [
+    "ef6944cf715dc5"
+   ],
+   "log": {}
+  },
+  "921bd2693a": {
+   "company": "REA Group",
+   "month": "2025-07",
+   "first_printed": "2025-07-04",
+   "reports": [
+    "8edf8cdde893e6"
+   ],
+   "log": {}
+  },
+  "09b0ebdde9": {
+   "company": "Telstra",
+   "month": "2025-07",
+   "first_printed": "2025-07-08",
+   "reports": [
+    "730e04192e7e77",
+    "c413b7416d8ab5",
+    "40b9bc0175431a",
+    "40cbd00ded2c9b",
+    "6b154fca7de674"
+   ],
+   "log": {}
+  },
+  "8598bdb9e7": {
+   "company": "Bega",
+   "month": "2025-07",
+   "first_printed": "2025-07-10",
+   "reports": [
+    "a97d378d9ed2a8",
+    "3d77f6f3bee7d4"
+   ],
+   "log": {}
+  },
+  "239f8e5dcc": {
+   "company": "St John WA",
+   "month": "2025-07",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "55868d4b1331c8",
+    "f3e52a72449adc"
+   ],
+   "log": {}
+  },
+  "e7fe803643": {
+   "company": "Commonwealth Bank",
+   "month": "2025-07",
+   "first_printed": "2025-07-18",
+   "reports": [
+    "2ab2753ffdb155",
+    "2e5e3b3db4730f",
+    "74e672ed53f410",
+    "c598079022e8ab",
+    "b0fd9fa66b6d2a"
+   ],
+   "log": {}
+  },
+  "6a94b7c9c6": {
+   "company": "NSW Department of Customer Service",
+   "month": "2025-07",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "d77287c56a2a70"
+   ],
+   "log": {}
+  },
+  "5ee735f3e1": {
+   "company": "NSW Government",
+   "month": "2025-07",
+   "first_printed": "2025-07-22",
+   "reports": [
+    "1c56f2a79a8824",
+    "d0ce226b11e56f",
+    "c4ef034925de02",
+    "2d8ea1e28cd2e2",
+    "f27d5add8d119c",
+    "1aa0f027007fe8",
+    "73048106b5b306"
+   ],
+   "log": {}
+  },
+  "1867e75991": {
+   "company": "Glencore",
+   "month": "2025-07",
+   "first_printed": "2025-07-23",
+   "reports": [
+    "ce2bc099054ef2"
+   ],
+   "log": {}
+  },
+  "b82cb26ac8": {
+   "company": "WiseTech Global",
+   "month": "2025-07",
+   "first_printed": "2025-07-23",
+   "reports": [
+    "8f90909157f32a"
+   ],
+   "log": {}
+  },
+  "c6f18f1681": {
+   "company": "Australian National University",
+   "month": "2025-07",
+   "first_printed": "2025-07-30",
+   "reports": [
+    "a772b0839d8a3f",
+    "bb0b11786ddb6a",
+    "d6c7869808cc8d"
+   ],
+   "log": {}
+  },
+  "1d936638be": {
+   "company": "Atlassian",
+   "month": "2025-07",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "aae1d7a1e8a4db"
+   ],
+   "log": {}
+  },
+  "702dfddfb2": {
+   "company": "Bupa",
+   "month": "2025-07",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "4ce65d28e73be2",
+    "7caf7a86bc6084",
+    "9bd1c988346da2"
+   ],
+   "log": {}
+  },
+  "78ea2e5d86": {
+   "company": "Fortescue",
+   "month": "2025-08",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "d4bb45e7a25017"
+   ],
+   "log": {}
+  },
+  "bd096f3566": {
+   "company": "XL Express",
+   "month": "2025-08",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "89686e4dd179b5"
+   ],
+   "log": {}
+  },
+  "4d3556aa8a": {
+   "company": "Annecto",
+   "month": "2025-08",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "0b8557d99cb217"
+   ],
+   "log": {}
+  },
+  "76552e2b80": {
+   "company": "Victorian Public Service",
+   "month": "2025-08",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "bbe099477fa1ea"
+   ],
+   "log": {}
+  },
+  "8171a560bd": {
+   "company": "Aurizon",
+   "month": "2025-08",
+   "first_printed": "2025-08-18",
+   "reports": [
+    "7d751394a668ed"
+   ],
+   "log": {}
+  },
+  "c07179737b": {
+   "company": "CSL",
+   "month": "2025-08",
+   "first_printed": "2025-08-18",
+   "reports": [
+    "7cbe9585228207",
+    "9845c7fe0bb2a8",
+    "a6e45f78f3c8ec",
+    "cc1b793b27027e"
+   ],
+   "log": {}
+  },
+  "faeb50dc41": {
+   "company": "Commonwealth Bank",
+   "month": "2025-08",
+   "first_printed": "2025-08-20",
+   "reports": [
+    "351c0f1d45712e",
+    "cd361b1438a1f1",
+    "1f2a90a996c9d3",
+    "6e67cb469aaa49",
+    "afd682ab370ae3",
+    "f8a581c332c498",
+    "427881e9337f10",
+    "c6d10663fa8b40"
+   ],
+   "log": {}
+  },
+  "ddffb2d7ed": {
+   "company": "NSW Government",
+   "month": "2025-08",
+   "first_printed": "2025-08-21",
+   "reports": [
+    "cc321c38464972"
+   ],
+   "log": {}
+  },
+  "2cb59de54b": {
+   "company": "HSBC Australia",
+   "month": "2025-08",
+   "first_printed": "2025-08-24",
+   "reports": [
+    "cf3659209f4c3e"
+   ],
+   "log": {}
+  },
+  "f3bd9f1271": {
+   "company": "Museums Victoria",
+   "month": "2025-08",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "9d128ca2e58f12",
+    "b1899c42050495"
+   ],
+   "log": {}
+  },
+  "b76532c173": {
+   "company": "Bank of Queensland",
+   "month": "2025-09",
+   "first_printed": "2025-09-01",
+   "reports": [
+    "94baba728b8104",
+    "aeebd4c8f7bb2a",
+    "f589d91668f86c"
+   ],
+   "log": {}
+  },
+  "d1675735cb": {
+   "company": "University of Technology Sydney",
+   "month": "2025-09",
+   "first_printed": "2025-09-03",
+   "reports": [
+    "5ebd0ae2bbf5dd",
+    "6c2667b96b8150",
+    "1170beb632ef4a",
+    "c91d220313dead",
+    "a1597a3fe36323"
+   ],
+   "log": {}
+  },
+  "e57b7ec04b": {
+   "company": "ANZ",
+   "month": "2025-09",
+   "first_printed": "2025-08-19",
+   "reports": [
+    "1b2493dfac5306",
+    "59f2331612c23b",
+    "aaf25548dacbd5",
+    "b75c95e56aa334",
+    "e215c7226e18e1",
+    "f1869811e2395e",
+    "0af28dd6a5cb8c",
+    "16d0a5fc43ebb0",
+    "670a7ff1aa49bc",
+    "28b65792e4ced5",
+    "1dbc21f650f71c",
+    "201193b1583336",
+    "665e755622d090",
+    "6bbc68eefbfc08",
+    "99316af53fb6a9",
+    "ed73002bcc9a79",
+    "043dd039a8d0ce",
+    "0d3a256525b96a",
+    "4da7af026674b0",
+    "5c0b57305949f6",
+    "64735382883ea9",
+    "8172dbe2be67b6",
+    "9d9d2eee834bcf",
+    "c83434b6f15a94",
+    "ec87f18b440552",
+    "f81447794a29ea",
+    "f88645e127a2fa",
+    "21a0c3f5e6682e",
+    "4716135962bc9c",
+    "4ccc348dcc606e",
+    "1a83ab724493e8",
+    "70d89eaa3ed617",
+    "a9b56f6c535ef8",
+    "4122d1a2e6d598",
+    "2948726e325ba0",
+    "8628b494be4c5f",
+    "3c535d736a8468"
+   ],
+   "log": {}
+  },
+  "e584304f7f": {
+   "company": "NAB",
+   "month": "2025-09",
+   "first_printed": "2025-09-09",
+   "reports": [
+    "405bf1e84b4273",
+    "90c88751c45064",
+    "ac335350d698c0",
+    "e57c6165c0bee9",
+    "3b42cb8e56b698",
+    "c0e00380ff7c63",
+    "77ffd5233906a5"
+   ],
+   "log": {}
+  },
+  "9875e61ea1": {
+   "company": "Bendigo Bank",
+   "month": "2025-09",
+   "first_printed": "2025-09-10",
+   "reports": [
+    "bb6c3beed254f9",
+    "b46817446d0e0c",
+    "d74314e0506390"
+   ],
+   "log": {}
+  },
+  "b9a21afbb1": {
+   "company": "BHP",
+   "month": "2025-09",
+   "first_printed": "2025-09-16",
+   "reports": [
+    "2d2449060de7d2",
+    "6dc99501812767",
+    "b348df214c7d86",
+    "df857d24702c1c",
+    "13ccb0ec4ebb80",
+    "3c4e6037e7f99b",
+    "b1d2dee1baf4ff",
+    "dd7dbde7c22c53",
+    "18f20384654402"
+   ],
+   "log": {}
+  },
+  "70edc6b6b4": {
+   "company": "Australian National University",
+   "month": "2025-09",
+   "first_printed": "2025-09-17",
+   "reports": [
+    "2f4c796a2a99b8",
+    "a9b12c5e4ea962",
+    "ab58b203d5f7a2",
+    "c295f6e69d7f5a"
+   ],
+   "log": {}
+  },
+  "902e892794": {
+   "company": "Rio Tinto",
+   "month": "2025-09",
+   "first_printed": "2025-09-19",
+   "reports": [
+    "acb42d52986698"
+   ],
+   "log": {}
+  },
+  "c2f05ecba0": {
+   "company": "Flinders University",
+   "month": "2025-09",
+   "first_printed": "2025-09-22",
+   "reports": [
+    "21c62256b61c7b"
+   ],
+   "log": {}
+  },
+  "98bdde035d": {
+   "company": "Westpac",
+   "month": "2025-09",
+   "first_printed": "2025-09-23",
+   "reports": [
+    "a59c01c5f5be42",
+    "e7dfe5662a842f",
+    "272a8e8d184637",
+    "733fc4f291df8d",
+    "a41a45f15f4b7c",
+    "afef95a47fee59",
+    "c449dce22fc47e",
+    "fd2854b3387379"
+   ],
+   "log": {}
+  },
+  "65eb220c6c": {
+   "company": "Accenture",
+   "month": "2025-09",
+   "first_printed": "2025-09-25",
+   "reports": [
+    "aa599a7733a6f4",
+    "497c017f461f89"
+   ],
+   "log": {}
+  },
+  "3607696546": {
+   "company": "Alcoa",
+   "month": "2025-09",
+   "first_printed": "2025-09-29",
+   "reports": [
+    "3e3bb5ad3cc233",
+    "f2b91d325c8c26"
+   ],
+   "log": {}
+  },
+  "6d4ff14fc2": {
+   "company": "Nike store franchisee",
+   "month": "2025-09",
+   "first_printed": "2025-09-30",
+   "reports": [],
+   "log": {}
+  },
+  "4ccda7eea5": {
+   "company": "Art Gallery of NSW",
+   "month": "2025-10",
+   "first_printed": "2025-10-15",
+   "reports": [
+    "e858efbc4eb4ee",
+    "d5f2da7df7f381"
+   ],
+   "log": {}
+  },
+  "8579b0f49d": {
+   "company": "Commonwealth Bank",
+   "month": "2025-10",
+   "first_printed": "2025-10-02",
+   "reports": [
+    "be0184cece4f35",
+    "a6e68380d6520a",
+    "94bdbad660cfc6"
+   ],
+   "log": {}
+  },
+  "b412dea87a": {
+   "company": "Qantas",
+   "month": "2025-10",
+   "first_printed": "2025-10-02",
+   "reports": [
+    "6fce582a49567c"
+   ],
+   "log": {}
+  },
+  "30d2e365da": {
+   "company": "Kenworth",
+   "month": "2025-10",
+   "first_printed": "2025-10-13",
+   "reports": [
+    "1a4ba1dcd0f10f"
+   ],
+   "log": {}
+  },
+  "8ae402deda": {
+   "company": "Bank of Queensland",
+   "month": "2025-10",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "56ac45194c76ba"
+   ],
+   "log": {}
+  },
+  "fe2aae1f84": {
+   "company": "Rio Tinto",
+   "month": "2025-10",
+   "first_printed": "2025-10-18",
+   "reports": [
+    "3c4e0d5410deda"
+   ],
+   "log": {}
+  },
+  "70c8d0e6ee": {
+   "company": "BHP",
+   "month": "2025-10",
+   "first_printed": "2025-10-21",
+   "reports": [
+    "bde6deadbff3c9",
+    "0b45dce020fafd"
+   ],
+   "log": {}
+  },
+  "0e5cde106d": {
+   "company": "Mount Gibson Iron",
+   "month": "2025-10",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "85af747e473df0",
+    "a5204deae809c8"
+   ],
+   "log": {}
+  },
+  "0d659ce4b6": {
+   "company": "Target",
+   "month": "2025-10",
+   "first_printed": "2025-10-23",
+   "reports": [
+    "429cae0e7305c5"
+   ],
+   "log": {}
+  },
+  "a0cd29e725": {
+   "company": "Amazon",
+   "month": "2025-10",
+   "first_printed": "2025-10-27",
+   "reports": [
+    "5d87a64be3da71",
+    "6459677b48345a",
+    "e191abe23c85d9",
+    "0200c29f39fe3b"
+   ],
+   "log": {}
+  },
+  "a7d9048a5e": {
+   "company": "Tomago Aluminium",
+   "month": "2025-10",
+   "first_printed": "2025-10-27",
+   "reports": [
+    "3e71dfcf9b9a8e"
+   ],
+   "log": {}
+  },
+  "83a28c204b": {
+   "company": "Westpac",
+   "month": "2025-10",
+   "first_printed": "2025-10-27",
+   "reports": [
+    "4a0b7d9a39db89",
+    "3bc3033b27ff9d"
+   ],
+   "log": {}
+  },
+  "9cde520369": {
+   "company": "Flinders University",
+   "month": "2025-10",
+   "first_printed": "2025-10-29",
+   "reports": [
+    "fc7eb0a9a0c199"
+   ],
+   "log": {}
+  },
+  "74b61935ae": {
+   "company": "AGL",
+   "month": "2025-10",
+   "first_printed": "2025-10-30",
+   "reports": [
+    "45108ec1f4c3d7",
+    "87483a41a6643a",
+    "491606c4b0557f"
+   ],
+   "log": {}
+  },
+  "b28639c476": {
+   "company": "ANZ",
+   "month": "2025-10",
+   "first_printed": "2025-10-30",
+   "reports": [
+    "8391f47e221b53",
+    "97b6b38b68962d",
+    "395f09c618ac59",
+    "44e5414d5b1496",
+    "5de1a16a3ba684"
+   ],
+   "log": {}
+  },
+  "a963a37216": {
+   "company": "South32",
+   "month": "2025-11",
+   "first_printed": "2025-11-03",
+   "reports": [
+    "e946932c0f9201"
+   ],
+   "log": {}
+  },
+  "ccec65e84f": {
+   "company": "Nine",
+   "month": "2025-11",
+   "first_printed": "2025-11-10",
+   "reports": [
+    "4d0483fa45530a",
+    "b1706246b1accd",
+    "175b9f8b0d49df",
+    "d7e920ac0206a9",
+    "259baed3c738d0",
+    "cf3b66bc990b08",
+    "a39a0308e113ba",
+    "4e810090567646"
+   ],
+   "log": {}
+  },
+  "d1a48c6e4a": {
+   "company": "Menulog",
+   "month": "2025-11",
+   "first_printed": "2025-11-11",
+   "reports": [
+    "9bd36dc1190df2",
+    "1809e768e5e5ef",
+    "7fe10933e2d6cd",
+    "087a0fd9706520",
+    "c7bc2b83350a92"
+   ],
+   "log": {}
+  },
+  "878e2c37aa": {
+   "company": "CSIRO",
+   "month": "2025-11",
+   "first_printed": "2025-11-17",
+   "reports": [
+    "13d2736efb2a77",
+    "7b8730c3ca4799",
+    "e768f0a549a732",
+    "f4c7fa5e519803",
+    "316933dcce3565",
+    "813b5ddf0c2cc9",
+    "02115cd31b1de7",
+    "a9446e2fe31b16"
+   ],
+   "log": {}
+  },
+  "4f8912af7e": {
+   "company": "Rio Tinto",
+   "month": "2025-11",
+   "first_printed": "2025-11-17",
+   "reports": [
+    "c4693550af2c92",
+    "07b6ad8bdc81d1",
+    "e31749992e6f43"
+   ],
+   "log": {}
+  },
+  "9413eb158d": {
+   "company": "AKD",
+   "month": "2025-11",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "2f1bea19daf21d"
+   ],
+   "log": {}
+  },
+  "946b4a2920": {
+   "company": "Culture Amp",
+   "month": "2025-11",
+   "first_printed": "2025-11-20",
+   "reports": [
+    "5f1178c2536101"
+   ],
+   "log": {}
+  },
+  "f5b6826af5": {
+   "company": "EnergyAustralia",
+   "month": "2025-11",
+   "first_printed": "2025-11-25",
+   "reports": [
+    "9a9bf8eab8e080"
+   ],
+   "log": {}
+  },
+  "5bc93bca6e": {
+   "company": "Australian Public Service",
+   "month": "2025-11",
+   "first_printed": "2025-11-26",
+   "reports": [
+    "798c1b3070ddbb"
+   ],
+   "log": {}
+  },
+  "bbbdfbfbed": {
+   "company": "State Library Victoria",
+   "month": "2025-11",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "bbb385eb4e2b79",
+    "7c41fdd9b588e3",
+    "9e96c19b53948d",
+    "2b21e6fa24579e"
+   ],
+   "log": {}
+  },
+  "75eeb298ae": {
+   "company": "University of Technology Sydney",
+   "month": "2025-11",
+   "first_printed": "2025-11-27",
+   "reports": [
+    "63274129c2fed8"
+   ],
+   "log": {}
+  },
+  "92033f3384": {
+   "company": "QCoal",
+   "month": "2025-11",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "38cacd6e3fec0c"
+   ],
+   "log": {}
+  },
+  "0ebc13c6ac": {
+   "company": "Dicky Bill",
+   "month": "2025-11",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "15178800b6e26a"
+   ],
+   "log": {}
+  },
+  "ca6e680d77": {
+   "company": "Bank of Queensland",
+   "month": "2025-12",
+   "first_printed": "2025-12-02",
+   "reports": [
+    "90b0a326b6f3b2",
+    "214d7074e293b1"
+   ],
+   "log": {}
+  },
+  "9de6054028": {
+   "company": "Zone RV",
+   "month": "2025-12",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "3623af457a2d3b",
+    "36bef8835a6588",
+    "b386c575feb938"
+   ],
+   "log": {}
+  },
+  "0e75f031d3": {
+   "company": "Victorian Public Service",
+   "month": "2025-12",
+   "first_printed": "2025-12-04",
+   "reports": [
+    "fbd130faef5c47",
+    "0a82f92ed6bc9b",
+    "adefb405bc35b6",
+    "ba96f5131b236b",
+    "ac89b04ee31794"
+   ],
+   "log": {}
+  },
+  "bf38a8cb5b": {
+   "company": "Bendigo Bank",
+   "month": "2025-12",
+   "first_printed": "2025-12-04",
+   "reports": [
+    "e2c66b81e57df4"
+   ],
+   "log": {}
+  },
+  "5b743d6e8f": {
+   "company": "Qantas",
+   "month": "2025-12",
+   "first_printed": "2025-12-05",
+   "reports": [
+    "e5047ea02233d4",
+    "e7017822658155",
+    "c894a98e638538"
+   ],
+   "log": {}
+  },
+  "4ccd470fa4": {
+   "company": "Glencore",
+   "month": "2025-12",
+   "first_printed": "2025-12-08",
+   "reports": [
+    "7fdbb504de363c"
+   ],
+   "log": {}
+  },
+  "1699a2704b": {
+   "company": "David Jones",
+   "month": "2025-12",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "c6e6f641620dfe"
+   ],
+   "log": {}
+  },
+  "b318ae5044": {
+   "company": "MA Services Group",
+   "month": "2025-12",
+   "first_printed": "2025-12-23",
+   "reports": [
+    "d9d992bd1adafe",
+    "d15164cc831964",
+    "d5e9fb96799fac"
+   ],
+   "log": {}
+  },
+  "5b94b7b670": {
+   "company": "University of Technology Sydney",
+   "month": "2026-01",
+   "first_printed": "2026-01-04",
+   "reports": [
+    "1192b4666115fc"
+   ],
+   "log": {}
+  },
+  "bbbb2970f6": {
+   "company": "People First Bank",
+   "month": "2026-01",
+   "first_printed": "2026-01-15",
+   "reports": [
+    "c307007b3b300e"
+   ],
+   "log": {}
+  },
+  "d77a02fb50": {
+   "company": "Lactalis",
+   "month": "2026-01",
+   "first_printed": "2026-01-20",
+   "reports": [
+    "b7e98cc22ec625",
+    "dbc315a4fc5907",
+    "15f7ff64b535f6"
+   ],
+   "log": {}
+  },
+  "036ed0e13e": {
+   "company": "Network Ten",
+   "month": "2026-01",
+   "first_printed": "2026-01-21",
+   "reports": [
+    "67a8416910a8d3"
+   ],
+   "log": {}
+  },
+  "0421fd1047": {
+   "company": "ANZ",
+   "month": "2026-01",
+   "first_printed": "2026-01-22",
+   "reports": [
+    "a91d368b686a50",
+    "3024645c2e5f23",
+    "1b99dd4132f836"
+   ],
+   "log": {}
+  },
+  "f18b526d7b": {
+   "company": "Myer",
+   "month": "2026-01",
+   "first_printed": "2026-01-28",
+   "reports": [
+    "56e86eafe38327",
+    "bf3399b12c374b",
+    "097af75a73a73c",
+    "507ffa22b85679"
+   ],
+   "log": {}
+  },
+  "0dca2f0cae": {
+   "company": "NAB",
+   "month": "2026-01",
+   "first_printed": "2026-01-29",
+   "reports": [
+    "9e2dec1b2ec9ed",
+    "9b71e2a6656ef4",
+    "43bb618ffd630f"
+   ],
+   "log": {}
+  },
+  "d58550dd5e": {
+   "company": "Telstra",
+   "month": "2026-02",
+   "first_printed": "2026-02-10",
+   "reports": [
+    "56ae1445c65127",
+    "600a6c47f3122a",
+    "d4617d7bb4e479",
+    "ff9ee8e3e376ca",
+    "a9fb41b7378a02",
+    "d492bbd34c26a6",
+    "f53cd0c86b9dee"
+   ],
+   "log": {}
+  },
+  "735ca387fe": {
+   "company": "University of Technology Sydney",
+   "month": "2026-02",
+   "first_printed": "2026-02-11",
+   "reports": [
+    "adcf8a7ba5e3ae"
+   ],
+   "log": {}
+  },
+  "4f72fe0aa0": {
+   "company": "Barbeques Galore",
+   "month": "2026-02",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "473d2e837d272a",
+    "e08c84921e6cac"
+   ],
+   "log": {}
+  },
+  "3321a320b9": {
+   "company": "Crown Resorts",
+   "month": "2026-02",
+   "first_printed": "2026-02-13",
+   "reports": [
+    "5780d532f43b91"
+   ],
+   "log": {}
+  },
+  "397de948bb": {
+   "company": "Santos",
+   "month": "2026-02",
+   "first_printed": "2026-02-17",
+   "reports": [
+    "38921e0a7293c3",
+    "1eff80acdd5af7",
+    "5faca0ce1687b9",
+    "917dde70957656",
+    "9b71e2a6656ef4"
+   ],
+   "log": {}
+  },
+  "9110aa589b": {
+   "company": "Matchbox Pictures",
+   "month": "2026-02",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "7e54c4c28c1136"
+   ],
+   "log": {}
+  },
+  "2d129b61cb": {
+   "company": "Qantas",
+   "month": "2026-02",
+   "first_printed": "2026-02-19",
+   "reports": [
+    "7a7ee5b8aee627",
+    "8dc5e450bb015f",
+    "01704ed0b20e2d"
+   ],
+   "log": {}
+  },
+  "2e911f407b": {
+   "company": "Commonwealth Bank",
+   "month": "2026-02",
+   "first_printed": "2026-02-23",
+   "reports": [
+    "51bc78481f491f",
+    "39a326582a84e8",
+    "426b5862de3ab9",
+    "6ecbf10a4dc402",
+    "751fbb912598a0",
+    "96a7275d1e87b4",
+    "120d35494b8ac5",
+    "6224dc7972d7c3"
+   ],
+   "log": {}
+  },
+  "4db116388d": {
+   "company": "Optus",
+   "month": "2026-02",
+   "first_printed": "2026-02-24",
+   "reports": [
+    "839a8e67e924a1",
+    "8f88c01038f5b6",
+    "f122a24142966d"
+   ],
+   "log": {}
+  },
+  "0004d43fd8": {
+   "company": "WiseTech Global",
+   "month": "2026-02",
+   "first_printed": "2026-02-24",
+   "reports": [
+    "51c71b5e141023",
+    "a0b99d226d4769",
+    "c9b0cb923901fb",
+    "247e5f10341b88",
+    "68479ad4597b8e",
+    "ac2a1f4b9e118c",
+    "341e94c3fefb4c",
+    "a29d15eaa890ba",
+    "333eaa19811d9a"
+   ],
+   "log": {}
+  },
+  "9be472496d": {
+   "company": "Block",
+   "month": "2026-02",
+   "first_printed": "2026-02-27",
+   "reports": [
+    "2ce3611ae66d0e",
+    "6f20959eeccbc0",
+    "744c439a8f5ef9",
+    "1e4b9ea1abaaac"
+   ],
+   "log": {}
+  },
+  "c9e30e60a5": {
+   "company": "Canva",
+   "month": "2026-03",
+   "first_printed": "2026-03-02",
+   "reports": [
+    "2c210e6b9779e9",
+    "60873a987957bd",
+    "dc2e40741f1129"
+   ],
+   "log": {}
+  },
+  "2688527892": {
+   "company": "Envato",
+   "month": "2026-03",
+   "first_printed": "2026-03-04",
+   "reports": [
+    "b01cf5ad9f7270",
+    "f8ea4e9d81cff1"
+   ],
+   "log": {}
+  },
+  "a24e2787fc": {
+   "company": "Tahmoor Coal",
+   "month": "2026-03",
+   "first_printed": "2026-03-06",
+   "reports": [
+    "1e791720ca72ab",
+    "e5d1e2f4627e44",
+    "2fcf566eb9dce5"
+   ],
+   "log": {}
+  },
+  "a055ac6e80": {
+   "company": "CSIRO",
+   "month": "2026-03",
+   "first_printed": "2026-03-09",
+   "reports": [
+    "e994f1ba2db48b"
+   ],
+   "log": {}
+  },
+  "5ea06e81a5": {
+   "company": "Atlassian",
+   "month": "2026-03",
+   "first_printed": "2026-03-11",
+   "reports": [
+    "1480a4af38cf45",
+    "22872e8c4645a9",
+    "5bca7447148bf1",
+    "1104fd91254142",
+    "3069dbca85757a",
+    "856cdd470bfdfa",
+    "9db824a58fcb41",
+    "c0f1714a9b8068",
+    "d7a43af5c2db61",
+    "f0f273faaeeac7",
+    "6cc05a6c7f93c6",
+    "660c63d32a4f8f",
+    "84a98b61a1042f",
+    "0f28d40778e246",
+    "992d650f092d46"
+   ],
+   "log": {}
+  },
+  "87beb52164": {
+   "company": "TasFoods",
+   "month": "2026-03",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "7fa0c90499e392"
+   ],
+   "log": {}
+  },
+  "80bbff7a7b": {
+   "company": "Westpac",
+   "month": "2026-03",
+   "first_printed": "2026-03-12",
+   "reports": [
+    "63f8d72049000b",
+    "ca2150fbeaefad",
+    "1c0e9873f9222e"
+   ],
+   "log": {}
+  },
+  "a03f60c5f7": {
+   "company": "Acenda",
+   "month": "2026-03",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "7e265a89b8955c"
+   ],
+   "log": {}
+  },
+  "a4770e558d": {
+   "company": "Crown Resorts",
+   "month": "2026-03",
+   "first_printed": "2026-03-17",
+   "reports": [
+    "463a593219baa4"
+   ],
+   "log": {}
+  },
+  "5fdf2238a9": {
+   "company": "Montu",
+   "month": "2026-03",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "9b497e6d184fa2"
+   ],
+   "log": {}
+  },
+  "472ae06cc8": {
+   "company": "NAB",
+   "month": "2026-03",
+   "first_printed": "2026-03-25",
+   "reports": [
+    "017e22c033b024",
+    "523c7832f08c86",
+    "c6ddd5485fb06f",
+    "d32dd14803ffbd",
+    "4805333880e43b"
+   ],
+   "log": {}
+  },
+  "29d9e39ead": {
+   "company": "Canva",
+   "month": "2026-03",
+   "first_printed": "2026-03-31",
+   "reports": [
+    "f26c3d94dc26cb"
+   ],
+   "log": {}
+  },
+  "02196afd49": {
+   "company": "Raptis",
+   "month": "2026-03",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "9d94201f1253a8",
+    "9f7bdcb0343f7b",
+    "5ed74765de7d30"
+   ],
+   "log": {}
+  },
+  "d6d87574e4": {
+   "company": "Foxtel",
+   "month": "2026-04",
+   "first_printed": "2026-04-01",
+   "reports": [
+    "9d1bb4cd1b1f9d"
+   ],
+   "log": {}
+  },
+  "76c1013e5c": {
+   "company": "Santos",
+   "month": "2026-04",
+   "first_printed": "2026-04-01",
+   "reports": [
+    "e10fcd96de5161"
+   ],
+   "log": {}
+  },
+  "ab19cc6c6a": {
+   "company": "Australian Public Service",
+   "month": "2026-04",
+   "first_printed": "2026-04-08",
+   "reports": [
+    "18b1e83d3146f4"
+   ],
+   "log": {}
+  },
+  "c96066c70c": {
+   "company": "Bendigo Bank",
+   "month": "2026-04",
+   "first_printed": "2026-04-08",
+   "reports": [
+    "7e228ccd7e765f",
+    "1b2290b2fe59b5",
+    "a5c425a23f797d",
+    "ccbad7b12c944e",
+    "79d483cd11b084",
+    "56e6e479ffac0a",
+    "cd7d8565aef4d3",
+    "e61829754d2680"
+   ],
+   "log": {}
+  },
+  "07eaff0bf1": {
+   "company": "Optus",
+   "month": "2026-04",
+   "first_printed": "2026-04-08",
+   "reports": [
+    "d82de3dd342643"
+   ],
+   "log": {}
+  },
+  "4fff2cb7fd": {
+   "company": "oOh!media",
+   "month": "2026-04",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "6b299118e9e753"
+   ],
+   "log": {}
+  },
+  "b02d7c1f25": {
+   "company": "Liberty Bell Bay",
+   "month": "2026-04",
+   "first_printed": "2026-04-16",
+   "reports": [
+    "d473e7d9a6a179"
+   ],
+   "log": {}
+  },
+  "1f3fe2767e": {
+   "company": "Newcastle Permanent",
+   "month": "2026-04",
+   "first_printed": "2026-04-20",
+   "reports": [
+    "595c1ba47ad58b"
+   ],
+   "log": {}
+  },
+  "778e22f1e5": {
+   "company": "Bankwest",
+   "month": "2026-04",
+   "first_printed": "2026-04-22",
+   "reports": [
+    "17d10032f0c933"
+   ],
+   "log": {}
+  },
+  "caf33bed57": {
+   "company": "Finder",
+   "month": "2026-04",
+   "first_printed": "2026-04-22",
+   "reports": [
+    "b77ecea7ba099f",
+    "d442ee8bb33acf"
+   ],
+   "log": {}
+  },
+  "a6c15bf613": {
+   "company": "Yancoal",
+   "month": "2026-04",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "cec4cf81d5e58c"
+   ],
+   "log": {}
+  },
+  "445fb69113": {
+   "company": "Commonwealth Bank",
+   "month": "2026-04",
+   "first_printed": "2026-04-23",
+   "reports": [
+    "0c567ac1c6cfa6",
+    "19ecb29b77b518",
+    "1feb0827c78e16",
+    "29b82b6ee5c3e1",
+    "bab9cdf2647aa0",
+    "2dfa599f5be359"
+   ],
+   "log": {}
+  },
+  "3cdd251737": {
+   "company": "Meta",
+   "month": "2026-04",
+   "first_printed": "2026-04-17",
+   "reports": [
+    "e56d1880157f20",
+    "7bcd648ee11307",
+    "88329b0aa83e1b",
+    "53565201a71393"
+   ],
+   "log": {}
+  },
+  "027916311e": {
+   "company": "Atlassian",
+   "month": "2026-04",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "abee7333cbff01",
+    "42590c073f77b4"
+   ],
+   "log": {}
+  },
+  "e27e228c6a": {
+   "company": "Home Affairs",
+   "month": "2026-04",
+   "first_printed": "2026-04-28",
+   "reports": [
+    "ac0941118d3fdd",
+    "5b0a0b10430197",
+    "b40e74686155a1",
+    "b000110ed21260"
+   ],
+   "log": {}
+  },
+  "d5b088222c": {
+   "company": "G8 Education",
+   "month": "2026-04",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "86e84487850178"
+   ],
+   "log": {}
+  },
+  "199cfc734b": {
+   "company": "Telstra",
+   "month": "2026-04",
+   "first_printed": "2026-04-29",
+   "reports": [
+    "a106c402f1ebb0"
+   ],
+   "log": {}
+  },
+  "0114fc5444": {
+   "company": "Nine",
+   "month": "2026-04",
+   "first_printed": "2026-04-30",
+   "reports": [
+    "3016773c5014ef",
+    "57b777969dbca5",
+    "e22332b2be1639",
+    "e68bbee519f841",
+    "a4d916837eda55",
+    "d9394d61e97c6e"
+   ],
+   "log": {}
+  },
+  "d4f1b085cf": {
+   "company": "Rio Tinto",
+   "month": "2026-05",
+   "first_printed": "2026-05-04",
+   "reports": [
+    "3250f5aa93c762",
+    "9400c5ae797a82"
+   ],
+   "log": {}
+  },
+  "76619f3c64": {
+   "company": "ANZ",
+   "month": "2026-05",
+   "first_printed": "2026-05-01",
+   "reports": [
+    "94b0bdd1749e23",
+    "b5614614e858d4"
+   ],
+   "log": {}
+  },
+  "efbbd1f985": {
+   "company": "WiseTech Global",
+   "month": "2026-05",
+   "first_printed": "2026-05-07",
+   "reports": [
+    "a4b4f68fa43323",
+    "89a7a0e9938c00",
+    "2258879a9466e3",
+    "e4a9b6a776885b",
+    "22722be3ba3a28",
+    "882ba70841f984",
+    "7d564d011b8791"
+   ],
+   "log": {}
+  },
+  "d6f6737343": {
+   "company": "CSIRO",
+   "month": "2026-05",
+   "first_printed": "2026-05-08",
+   "reports": [
+    "bae44fa64f10fe",
+    "caef318b6f6a25",
+    "c8bfe852f75fdb",
+    "ca9daa9b79ef8c",
+    "1fa3959a51fb57",
+    "2adee0ddffdfe4",
+    "010d07ea63447e"
+   ],
+   "log": {}
+  },
+  "dbeebf4750": {
+   "company": "NAB",
+   "month": "2026-05",
+   "first_printed": "2026-05-25",
+   "reports": [
+    "d918933b5a8e44",
+    "c5fe7e50e95d70"
+   ],
+   "log": {}
+  },
+  "c000250595": {
+   "company": "NSW Government",
+   "month": "2026-05",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "df2a81bd59575d"
+   ],
+   "log": {}
+  },
+  "69c13dfad9": {
+   "company": "Westpac",
+   "month": "2026-05",
+   "first_printed": "2026-05-12",
+   "reports": [
+    "74fcb319340f8a"
+   ],
+   "log": {}
+  },
+  "2130083c8f": {
+   "company": "LinkedIn",
+   "month": "2026-05",
+   "first_printed": "2026-05-15",
+   "reports": [
+    "1a5b9a00288529",
+    "dc650b04fce327",
+    "6f2846a6c0da70",
+    "dfc6a36042d2c2",
+    "b8fce1e159eda7"
+   ],
+   "log": {}
+  },
+  "48f02c5f9a": {
+   "company": "oOh!media",
+   "month": "2026-05",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "21dd49932975c2"
+   ],
+   "log": {}
+  },
+  "4de50f35f3": {
+   "company": "PwC",
+   "month": "2026-05",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "7a1dcb360254b3"
+   ],
+   "log": {}
+  },
+  "51f85bdb2e": {
+   "company": "Australian Unity",
+   "month": "2026-05",
+   "first_printed": "2026-05-19",
+   "reports": [
+    "573fba285ee441"
+   ],
+   "log": {}
+  },
+  "dec03b42ab": {
+   "company": "Virgin Australia",
+   "month": "2026-05",
+   "first_printed": "2026-05-19",
+   "reports": [
+    "dec8c868c7f72a"
+   ],
+   "log": {}
+  },
+  "3b46520dd5": {
+   "company": "Tasmanian Government",
+   "month": "2026-05",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "0da75dd1630082",
+    "ccf03798c2e981",
+    "e9f9ef9fbf19aa"
+   ],
+   "log": {}
+  },
+  "7291e01685": {
+   "company": "Telstra",
+   "month": "2026-05",
+   "first_printed": "2026-05-27",
+   "reports": [
+    "fdab80fe1f56ba"
+   ],
+   "log": {}
+  },
+  "6c01e6d1a8": {
+   "company": "Dashdot",
+   "month": "2026-05",
+   "first_printed": "2026-06-01",
+   "reports": [
+    "20831c7cbe594e",
+    "a42364626d3e72"
+   ],
+   "log": {}
+  },
+  "d4cd436683": {
+   "company": "Officeworks",
+   "month": "2026-05",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "9b5b7fb9b04137",
+    "bc58ade7fdf228",
+    "616dd149abc905"
+   ],
+   "log": {}
+  },
+  "4b456872b6": {
+   "company": "Lion",
+   "month": "2026-06",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "1d7d86ddafecc9",
+    "aad09d2849e4a0"
+   ],
+   "log": {}
+  },
+  "8789b3417e": {
+   "company": "G8 Education",
+   "month": "2026-06",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "28a2ce41fc6ebf"
+   ],
+   "log": {}
+  },
+  "1e5ab65b68": {
+   "company": "Sunshine Coast Council",
+   "month": "2026-06",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "67424acb05272e"
+   ],
+   "log": {}
+  },
+  "8913bf81f6": {
+   "company": "Deakin University",
+   "month": "2026-06",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "935ad341bf13dd",
+    "707b5ae8ea1c91",
+    "ffb81768ee6f17",
+    "00b2c1446443c9",
+    "1aea753863e5f8",
+    "7fe2abea2c17ce",
+    "da9ead56ad194c",
+    "542fdc051d569c"
+   ],
+   "log": {}
+  },
+  "e1ed8a589c": {
+   "company": "TasTAFE",
+   "month": "2026-06",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "a7d41a7b88fcb1"
+   ],
+   "log": {}
+  },
+  "e398d438d7": {
+   "company": "Barbeques Galore",
+   "month": "2026-06",
+   "first_printed": "2026-06-08",
+   "reports": [
+    "bb0fddce6dcf4e",
+    "507ee73743e929",
+    "b5f578cd41ab33",
+    "12770fa47ab36e",
+    "667aa820859bfd",
+    "0d118cbfa3ea09"
+   ],
+   "log": {}
+  },
+  "fdac4e59d8": {
+   "company": "Australian National University",
+   "month": "2026-06",
+   "first_printed": "2026-06-09",
+   "reports": [
+    "40d7329a1952cb"
+   ],
+   "log": {}
+  },
+  "4864b332ca": {
+   "company": "Woolworths",
+   "month": "2026-06",
+   "first_printed": "2026-06-09",
+   "reports": [
+    "8402bd8c928e5a",
+    "1203c924fd82bd",
+    "d396db21c117ea",
+    "1290cc246456a3"
+   ],
+   "log": {}
+  },
+  "2d8e884549": {
+   "company": "Southern Cross Media (Seven)",
+   "month": "2026-06",
+   "first_printed": "2026-06-10",
+   "reports": [
+    "74e49b40d93d79",
+    "94a4ec0994e2f2",
+    "f0a566d4de9a0a",
+    "ff2e38b2f43776",
+    "4d667a4d599607",
+    "550745ac135ea4",
+    "bc4362da09a29d",
+    "be71e3916c97dd",
+    "d62a2eaae5ba96",
+    "2bf2abbaa65dcf",
+    "72035459144dc5",
+    "afabf20eff046f"
+   ],
+   "log": {}
+  },
+  "96f2c3f86a": {
+   "company": "Zoos Victoria",
+   "month": "2026-06",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "e5d5bbf3ba3b5c",
+    "169016d714f362",
+    "8f4e8156c0cecd"
+   ],
+   "log": {}
+  },
+  "4cfc8dd498": {
+   "company": "M&C Saatchi",
+   "month": "2026-06",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "cbaf83c2bb8059",
+    "bfe53a5dbfd425"
+   ],
+   "log": {}
+  },
+  "f99a06521a": {
+   "company": "WIN Network",
+   "month": "2026-06",
+   "first_printed": "2026-06-11",
+   "reports": [
+    "9c928d9e3050d4",
+    "8b9a996fff82c1",
+    "9c94380dd3369a"
+   ],
+   "log": {}
+  },
+  "074cfd4bc7": {
+   "company": "Lincraft",
+   "month": "2026-06",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "8157d308a5b5fd"
+   ],
+   "log": {}
+  },
+  "d11349bd6a": {
+   "company": "Acenda",
+   "month": "2026-06",
+   "first_printed": "2026-06-18",
+   "reports": [
+    "a15f4ab2667b43",
+    "73d1a9adae28b8"
+   ],
+   "log": {}
+  },
+  "d60acad152": {
+   "company": "Mineral Resources",
+   "month": "2026-06",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "e4650345c814df"
+   ],
+   "log": {}
+  },
+  "a4e5516903": {
+   "company": "Culture Amp",
+   "month": "2026-06",
+   "first_printed": "2026-07-06",
+   "reports": [
+    "c2cc3de058e786",
+    "4f8c4ef915842e"
+   ],
+   "log": {}
+  },
+  "43e715014b": {
+   "company": "Yancoal",
+   "month": "2026-06",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "569159f2667b95"
+   ],
+   "log": {}
+  },
+  "309b0f1e9e": {
+   "company": "Forestry Corporation of NSW",
+   "month": "2026-07",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "e3f9c68c5469ba"
+   ],
+   "log": {}
+  },
+  "d36e7a934a": {
+   "company": "Microsoft",
+   "month": "2026-07",
+   "first_printed": "2026-07-06",
+   "reports": [
+    "260c04fef277f1",
+    "dd1e8179fa0140",
+    "3cdf043013f386",
+    "488873682c530c"
+   ],
+   "log": {}
+  },
+  "7ab4204203": {
+   "company": "SunRice",
+   "month": "2026-07",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "66ccbbd5436827"
+   ],
+   "log": {}
+  },
+  "2830f24753": {
+   "company": "Commonwealth Bank",
+   "month": "2026-07",
+   "first_printed": "2026-06-24",
+   "reports": [
+    "ecac5acb2872c7",
+    "07ae90bf4be080",
+    "3a5dc9d8a2f405",
+    "3b2b9ad0a41fbf",
+    "4e1159e4a741a0",
+    "a3a1e0f592282b",
+    "08d7aa7a296299",
+    "54eca1cd6d4b2b",
+    "d267fe94fa51e8"
+   ],
+   "log": {}
+  },
+  "951cde16fc": {
+   "company": "KPMG",
+   "month": "2026-07",
+   "first_printed": "2026-07-14",
+   "reports": [
+    "40c86e91e7540a",
+    "4da8d4b7265a69",
+    "4f318f4e175dc1",
+    "3cf59b662b6e34",
+    "8ae27fe16c24dc",
+    "02f970afeb2524",
+    "46f0764d403afe",
+    "b6cf7d02c38176",
+    "b3660a7d7eaba0",
+    "81bd6d64a77e35",
+    "27f52ed2027212",
+    "a1d81904988797",
+    "b9159004b329ec",
+    "145532b6d702ca",
+    "adb21cb86badc1",
+    "3793a016686ef1",
+    "519b7aaa36b6fe",
+    "69fc773ec39489",
+    "7007114179f8bf",
+    "c123d7c778ad30",
+    "e5fd490a4f325e",
+    "eada1d3bab4d86",
+    "fcbe354bad9ecb",
+    "e99798186b8842"
+   ],
+   "log": {}
+  },
+  "2b808a8dc8": {
+   "company": "Xero",
+   "month": "2026-07",
+   "first_printed": "2026-07-14",
+   "reports": [
+    "8c95c97c9d1e08"
+   ],
+   "log": {}
+  },
+  "cdc11a4548": {
+   "company": "Liberty Bell Bay",
+   "month": "2026-07",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "3a75594a7dc13d",
+    "5cfe469e641bcb",
+    "3e7787099d89a6",
+    "a07e080e2c25ac",
+    "7da6899a20ce7c"
+   ],
+   "log": {}
+  },
+  "53d1246353": {
+   "company": "Nine",
+   "month": "2026-07",
+   "first_printed": "2026-07-21",
+   "reports": [
+    "2ab652d1eb3030",
+    "47dafc9b232ccb",
+    "50a0cee71f4541",
+    "8790ba613fe2e7",
+    "fafa14e26e0f8f",
+    "bcf4dbded91f72"
+   ],
+   "log": {}
+  },
+  "787537ebb5": {
+   "company": "Opal",
+   "month": "2026-07",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "b8f0817274c976"
+   ],
+   "log": {}
+  },
+  "a445d0a6fc": {
+   "company": "CIT",
+   "month": "2026-08",
+   "first_printed": "2026-08-02",
+   "reports": [
+    "ca08820603700b",
+    "001e34ec4dc9da"
+   ],
+   "log": {}
+  },
+  "0feaf7e472": {
+   "company": "Herron Todd White",
+   "month": "2026-08",
+   "first_printed": "2026-08-04",
+   "reports": [
+    "37ebb512ba9229"
+   ],
+   "log": {}
+  },
+  "96d28efa9c": {
+   "company": "Qantas",
+   "month": "2026-08",
+   "first_printed": "2026-07-27",
+   "reports": [
+    "1ecf9960a38219",
+    "b1b3a553d00aec",
+    "23e8d09633df05"
+   ],
+   "log": {}
+  },
+  "ea7d190896": {
+   "company": "Coles",
+   "month": "2026-08",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "d577cd8461c0ad",
+    "0ae86ce9e71faf",
+    "21eba397971d49",
+    "3f366f9ac29474"
+   ],
+   "log": {}
+  },
+  "ef073af7b2": {
+   "company": "NSW Department of Customer Service",
+   "month": "2026-08",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "3908abbaa657b0"
+   ],
+   "log": {}
+  },
+  "ceb688da85": {
+   "company": "News Corp",
+   "month": "2026-08",
+   "first_printed": "2026-08-07",
+   "reports": [
+    "256f3bfcfb193b"
+   ],
+   "log": {}
+  },
+  "7d1e32e5b4": {
+   "company": "SunRice",
+   "month": "2026-08",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "38ffb92c12638a"
+   ],
+   "log": {}
+  },
+  "d37308e5d1": {
+   "company": "Zoos Victoria",
+   "month": "2026-08",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "9e5862317912de"
+   ],
+   "log": {}
+  },
+  "8e3ce5ce7b": {
+   "company": "Atlassian",
+   "month": "2026-08",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "470fe394bd363b"
+   ],
+   "log": {}
+  },
+  "f7f64375f6": {
+   "company": "Rio Tinto",
+   "month": "2026-08",
+   "first_printed": "2026-08-18",
+   "reports": [
+    "341672313a28f1"
+   ],
+   "log": {}
+  },
+  "67455fe822": {
+   "company": "NAB",
+   "month": "2026-08",
+   "first_printed": "2026-08-21",
+   "reports": [
+    "7a42bfb05b4456",
+    "92bcb28a0c2d6d"
+   ],
+   "log": {}
+  },
+  "6b87369075": {
+   "company": "WiseTech Global",
+   "month": "2026-08",
+   "first_printed": "2026-08-26",
+   "reports": [
+    "2e1d6af41711d4",
+    "3ef9f9b6e5982e"
+   ],
+   "log": {}
+  },
+  "7255c731c2": {
+   "company": "BHP",
+   "month": "2026-08",
+   "first_printed": "2026-08-27",
+   "reports": [
+    "aa3d0d07717d03"
+   ],
+   "log": {}
+  },
+  "20733ed419": {
+   "company": "Uber",
+   "month": "2026-09",
+   "first_printed": "2026-09-03",
+   "reports": [
+    "507ef91670563a",
+    "ede1c103a11f3d",
+    "00a744a0433f86",
+    "07f10dd1396b8f"
+   ],
+   "log": {}
+  },
+  "5d12601dda": {
+   "company": "ANZ",
+   "month": "2026-09",
+   "first_printed": "2026-09-12",
+   "reports": [
+    "31399b2f65db8b",
+    "79568d657c66ac",
+    "29fbe9ffaf1333",
+    "d58a9bb66f72c9",
+    "3f0a23290b9c67",
+    "aa18d5d92008a2",
+    "49d99b5eda2e45"
+   ],
+   "log": {}
+  },
+  "499b489ce3": {
+   "company": "Whyalla Steelworks",
+   "month": "2026-09",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "06d971c98ec43d",
+    "6c05d101e08454",
+    "781c2968456891",
+    "7c0632c9a45b8d",
+    "87561e5d41153e",
+    "8ffed8eb508471",
+    "91c7dfe045e69e",
+    "9dc4cc8fafef49",
+    "b7f757a9344280",
+    "1d27e0af72708b"
+   ],
+   "log": {}
+  },
+  "20a231fbe1": {
+   "company": "Cue",
+   "month": "2026-09",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "9fc4199ebc20ac"
+   ],
+   "log": {}
+  },
+  "493c051014": {
+   "company": "ABC",
+   "month": "2026-09",
+   "first_printed": "2026-09-17",
+   "reports": [
+    "4487cd3487a831"
+   ],
+   "log": {}
+  },
+  "6b29b57da7": {
+   "company": "Commonwealth Bank",
+   "month": "2026-09",
+   "first_printed": "2026-09-17",
+   "reports": [
+    "2e113c6392dcc0",
+    "3831870cf12521",
+    "91a2fe9ecc0556",
+    "a8d8e285e60351",
+    "16eff1014c0094",
+    "d9558eec3e430f"
+   ],
+   "log": {}
+  },
+  "4413e511b3": {
+   "company": "Bendigo Bank",
+   "month": "2026-09",
+   "first_printed": "2026-09-18",
+   "reports": [
+    "24f7a8eaf9d052",
+    "eab2ef104272b5",
+    "378f83a7313f76",
+    "3e81572782845c"
+   ],
+   "log": {}
+  },
+  "2e4dbcef4a": {
+   "company": "La Trobe University",
+   "month": "2026-09",
+   "first_printed": "2026-09-22",
+   "reports": [
+    "4f15e9c68e2c68"
+   ],
+   "log": {}
+  },
+  "4c6396d831": {
+   "company": "Kmart",
+   "month": "2026-09",
+   "first_printed": "2026-09-24",
+   "reports": [
+    "79892b398a49ee"
+   ],
+   "log": {}
+  },
+  "b9ec1c4f5b": {
+   "company": "Treasury Wine Estates",
+   "month": "2026-10",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "5b780dd0b1f7e3"
+   ],
+   "log": {}
+  },
+  "37e062b74e": {
+   "company": "OzCar",
+   "month": "2026-10",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "9c99823a66c9b4",
+    "0ed26ae09169d8"
+   ],
+   "log": {}
+  },
+  "c25324af33": {
+   "company": "Westpac",
+   "month": "2026-10",
+   "first_printed": "2026-10-09",
+   "reports": [
+    "afac1df8c6441b",
+    "aa737f60cd8f19",
+    "f18e4dcc1519b9",
+    "1cc80e22000d31",
+    "538756354521d5",
+    "2fb1178549aa27",
+    "c8da8215e16579",
+    "2f1877aba9842f",
+    "3504ba8a9f6b31",
+    "3dfc615820f12d",
+    "88ee5aef22d694",
+    "ac307c4cd2e309",
+    "d6b1032a86a2a5",
+    "65b582defcc67b",
+    "a70bda63821d93",
+    "4fcf342247a77d",
+    "23102fbc1fb8b0",
+    "2375e27743924c",
+    "4f1bbd1b07f09c"
+   ],
+   "log": {}
+  },
+  "36f770c346": {
+   "company": "BHP",
+   "month": "2026-10",
+   "first_printed": "2026-10-13",
+   "reports": [
+    "1caaa51523a808",
+    "b3f436e763181e",
+    "06372ec9d20659",
+    "c8501d46993a08",
+    "cb8aae3aae7d8e",
+    "fddea943133db2",
+    "6d8b04f59654da",
+    "6372498fb6c26d",
+    "d75af90c5afbb7"
+   ],
+   "log": {}
+  },
+  "4095c85c53": {
+   "company": "Charles Sturt University",
+   "month": "2026-10",
+   "first_printed": "2026-10-13",
+   "reports": [
+    "c4960cbcd34249"
+   ],
+   "log": {}
+  },
+  "a944709805": {
+   "company": "South32",
+   "month": "2026-10",
+   "first_printed": "2026-10-13",
+   "reports": [
+    "40a691058e3d8f"
+   ],
+   "log": {}
+  },
+  "afbaea4764": {
+   "company": "Whyalla Steelworks",
+   "month": "2026-10",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "4f6a19ba20bc19",
+    "05e0542a5f8795",
+    "856d7ed35893db"
+   ],
+   "log": {}
+  },
+  "fbedfd6298": {
+   "company": "Cue",
+   "month": "2026-10",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "75f63a5f8c2a94"
+   ],
+   "log": {}
+  },
+  "3909038390": {
+   "company": "Deloitte",
+   "month": "2026-10",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "4a12865c10f187",
+    "d866fdab8f5aed",
+    "679d353e73bd4a"
+   ],
+   "log": {}
+  },
+  "b55e2d0cc9": {
+   "company": "NAB",
+   "month": "2026-10",
+   "first_printed": "2026-10-19",
+   "reports": [
+    "38c316e8ee3293",
+    "403131aefdaf19",
+    "508de2e58da915",
+    "66faf1c0dbe2e7",
+    "70ee606233bc0b",
+    "95be9529285543",
+    "a0ba22103fb1e2",
+    "d1d74ccd41501a",
+    "e04258ecc05d8b",
+    "e936a70a7ca6cf",
+    "fac2218088b679",
+    "fc9d6e1fffb457",
+    "0cb1ebf7bfd6a2",
+    "0ea901c5d3978e",
+    "184584783a170b",
+    "296617b56d85c1",
+    "389be8bd3d2fc4",
+    "38b849d6ffaa29",
+    "44abec0af13165",
+    "59b7eb1edd842f",
+    "64b2ebd7329bd7",
+    "6e037211a50198",
+    "815049b6bfe137",
+    "86b15cc79f28b1",
+    "98e9507bf9aaf3",
+    "9ddd5999755553",
+    "a74b7c0b44f51d",
+    "ab12c2c4ceb7db",
+    "ac631d27db731b",
+    "ada6c21ee2e18c",
+    "b22da11e2129f5",
+    "ca61827b32fa4f",
+    "da8e4838e42ad1",
+    "ed3b4019755062",
+    "16cf9ed74335e9",
+    "4b8b53f067d3f0",
+    "e47ef83edb15fd",
+    "ecb78da6b1961a",
+    "92d3a40494e559",
+    "0d559112a5902e",
+    "1a70bd4b65e1e9",
+    "4ddea89109a52e",
+    "fdfc807ce65f66",
+    "3f05afa0c81c8c",
+    "c24404d4ce6c66",
+    "8b4a898a6d8860",
+    "3b01d3cf11313b",
+    "d024347553efe9",
+    "94b5c2900a3dbd",
+    "ca085ba442fdfb",
+    "d2fd71ba624094",
+    "4afa8f62f6636f",
+    "42690e1da80398",
+    "9c172996b24bcb",
+    "0b8ed475d465b9",
+    "38168f51789390",
+    "94cfb9f0c640e7",
+    "3a8209ec99aa11",
+    "9b23697de44ca6",
+    "ca2731f20ef286",
+    "54fa756179440f",
+    "ca3cf5b5827973",
+    "831ee10ce1aeaf",
+    "3802bef5de797d",
+    "905ad67c90b374",
+    "aa0bc552576602",
+    "f6097f3bc09849",
+    "0ed647ec3aae34",
+    "617d9dbc6fda4b",
+    "6ee2d28a3dbcbf",
+    "c6ef94af452f31",
+    "dcc2b0407e01fe",
+    "48f18f27fa8efb",
+    "24b6603b668c73"
+   ],
+   "log": {}
+  },
+  "c11e92a31c": {
+   "company": "EnergyAustralia",
+   "month": "2026-10",
+   "first_printed": "2026-10-27",
+   "reports": [
+    "ad509d4624c96b",
+    "49c5715fb84442",
+    "db40217c1f3aaf"
+   ],
+   "log": {}
+  },
+  "0e9dddfef7": {
+   "company": "Scyne",
+   "month": "2026-10",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "d7f991fac7abd5",
+    "714175d75b5881"
+   ],
+   "log": {}
+  },
+  "b080bbaffd": {
+   "company": "ING Australia",
+   "month": "2026-10",
+   "first_printed": "2026-10-29",
+   "reports": [
+    "1128d566f26ec7",
+    "0e0cab94671e0f",
+    "097a70dd9c4c1c",
+    "d3a946755357cd",
+    "9af341def02c20",
+    "74b1d713f0476c"
+   ],
+   "log": {}
+  },
+  "5e84c168d9": {
+   "company": "Fantastic Furniture",
+   "month": "2026-10",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "6d5c794d542d94"
+   ],
+   "log": {}
+  },
+  "aa9073bf85": {
+   "company": "KPMG",
+   "month": "2026-11",
+   "first_printed": "2026-11-01",
+   "reports": [
+    "a0f514109b799a",
+    "34d21f94f4237d",
+    "af24402993b1fc",
+    "e2a36ce2e1cb39",
+    "79ed4ab1356abb",
+    "df8cd7e58037e0",
+    "58c4a2a5eca7bf",
+    "900bac95e1d04c",
+    "f5154a970ffb6e",
+    "001e4db6c28277",
+    "26ac2cb7b632c6",
+    "6638f5cda0845c",
+    "922cdc97a98096",
+    "d85bb5a0f5cf3c",
+    "e141d717705db7",
+    "fec9b70251e7e4",
+    "454eff5cf055d9",
+    "76309ebb57b70c"
+   ],
+   "log": {}
+  },
+  "ea0d0e04f3": {
+   "company": "Canva",
+   "month": "2026-11",
+   "first_printed": "2026-11-03",
+   "reports": [
+    "15d63469d19d5e",
+    "35862a80286f02",
+    "85b31ba4a13878",
+    "85f85b33d03a27",
+    "9e49d0a7fbe322",
+    "d6f73354db282a",
+    "3bc2affe9caee5",
+    "476422abddf32b",
+    "786679b6dc583a",
+    "82940dec4cdcf3",
+    "c599a8fab19162",
+    "c8adb243ce0ace",
+    "f05c0dbeee29be",
+    "fffc4f344d6bfd",
+    "e45b1740c81d83",
+    "a32f48ecd0fad7",
+    "6aef32f05c8b17",
+    "e81c81d9e89eea"
+   ],
+   "log": {}
+  },
+  "0ccb4d06ac": {
+   "company": "David Jones",
+   "month": "2026-11",
+   "first_printed": "2026-11-03",
+   "reports": [
+    "2b23ac8f06cfa0",
+    "f0aefdd1193830",
+    "8d2e97bce2f1d5",
+    "d8e7c485a3fc7a",
+    "f238f4a413c80e",
+    "6f940420fb4887",
+    "e996772ee0f248",
+    "57d17f9f3dcf36",
+    "ac77a2a8f1d138",
+    "d85c5c0f394d73",
+    "0f4802f802601a",
+    "969dfed48cfb99",
+    "bded5b8593b1ec",
+    "d53e236c6a4cdd",
+    "2fbfb640646ad4",
+    "6eb58c1a0f9cdb",
+    "aaffd19bf47933",
+    "ef7b9ed7315f1e",
+    "f364c297177d84",
+    "476cc4cd2da598",
+    "4940a5a07844ff",
+    "6da6bf6f093ff0",
+    "70bf8a9f0b621b",
+    "75aa22cc53bfd4",
+    "83a6630db81add",
+    "93d43670c93050",
+    "9bb98d0d54e7be",
+    "f2983efe0c1fb2",
+    "1cdc51589f1bf4",
+    "8c535d0ab95277",
+    "0928fc481537fb",
+    "51013cb2c1085d",
+    "e0412568337d81",
+    "414be93fab9441",
+    "bc85a70d16f97a",
+    "29f4c2f9f0e560",
+    "4d716651e71030",
+    "60ffd0ce3e6c3b",
+    "6e161bc436cd16",
+    "b4a55c3242b37b",
+    "dfcaac8a36abd0",
+    "6facb95dc4afd3",
+    "9f261ee45361ca",
+    "34db511b921313",
+    "57027a983179c9",
+    "bda9652a62a738",
+    "6ad94f17dc6b64",
+    "1b2d6b2898c67c",
+    "b6135775fabbe5",
+    "3813a4f69c9f81",
+    "d82f36e5745c3a",
+    "05c5ef2b6f5a49",
+    "56857fe1937778",
+    "906d38f0bb4ea4",
+    "a87d8dd4ba195d",
+    "fb5a12f5790bb9"
+   ],
+   "log": {}
+  },
+  "fb429f8338": {
+   "company": "Woodside",
+   "month": "2026-11",
+   "first_printed": "2026-11-04",
+   "reports": [
+    "53f5532ab49af2",
+    "ea364ac471d84e",
+    "45a5d5eb4d55d8",
+    "59231fe67a3a8d",
+    "68e6c6f7ef752b",
+    "c0654f31befc18",
+    "f3484b5fb25b9f",
+    "047b7588de89a8"
+   ],
+   "log": {}
+  },
+  "1b947217ae": {
+   "company": "Heidi Health",
+   "month": "2026-11",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "2df1b629ff546d",
+    "890b487b828ea1",
+    "946b090a72fede",
+    "9c355ecc58be9d",
+    "c007857189398d",
+    "e2294c664f9630"
+   ],
+   "log": {}
+  },
+  "e2301a29a3": {
+   "company": "Officeworks",
+   "month": "2026-11",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "80170524fea54e"
+   ],
+   "log": {}
+  },
+  "650651e0d1": {
+   "company": "Qantas",
+   "month": "2026-11",
+   "first_printed": "2026-11-09",
+   "reports": [
+    "b74631eccc0c2f",
+    "d1433817db9465",
+    "fc36e3d6b02fd1",
+    "1d07d625480079",
+    "2094952a2fd8f6",
+    "52159d3681b52b",
+    "80c135ddd3dd6a",
+    "83cba5508d91f1",
+    "dee1b54b14546e",
+    "8eff807013143b",
+    "c89ffc1d91c802",
+    "af7639d2e66e93",
+    "83b2047cf5fbe2",
+    "bf90657fa58955"
+   ],
+   "log": {}
+  },
+  "a4ed6f02e9": {
+   "company": "Deakin University",
+   "month": "2026-11",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "8de5fc8350eb98",
+    "c45fa963492023"
+   ],
+   "log": {}
+  },
+  "3fb55847b2": {
+   "company": "Mirvac",
+   "month": "2026-11",
+   "first_printed": "2026-11-11",
+   "reports": [
+    "6c4eab7b6e23d8"
+   ],
+   "log": {}
+  },
+  "082eb73ae4": {
+   "company": "University of Melbourne",
+   "month": "2026-11",
+   "first_printed": "2026-11-11",
+   "reports": [
+    "806019a161f1b0"
+   ],
+   "log": {}
+  },
+  "70b40992e8": {
+   "company": "Bendigo Bank",
+   "month": "2026-11",
+   "first_printed": "2026-11-12",
+   "reports": [
+    "3197ec8da744bc"
+   ],
+   "log": {}
+  },
+  "757d47ba0c": {
+   "company": "Komatsu",
+   "month": "2026-11",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "73cefa7be03aad"
+   ],
+   "log": {}
+  },
+  "5cb6c3802e": {
+   "company": "Bunnings",
+   "month": "2026-11",
+   "first_printed": "2026-11-16",
+   "reports": [
+    "003e921e3602c2",
+    "08cda16120048b",
+    "28b1b47bd00d30",
+    "520c66a51c4244",
+    "26c754509b72d0",
+    "62c8fa056a71ef",
+    "5635aac6b0c83d"
+   ],
+   "log": {}
+  },
+  "93104301da": {
+   "company": "Capgemini",
+   "month": "2026-11",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "e3bc9b57647034"
+   ],
+   "log": {}
+  },
+  "88144a9a0a": {
+   "company": "Lendlease",
+   "month": "2026-11",
+   "first_printed": "2026-11-17",
+   "reports": [
+    "e8c3a3529fc230",
+    "ecddb3d616fa1e"
+   ],
+   "log": {}
+  },
+  "2f244fb690": {
+   "company": "Nine",
+   "month": "2026-11",
+   "first_printed": "2026-11-17",
+   "reports": [
+    "e6530e116a0cef",
+    "0f016b605401a9",
+    "c8d1c5201c8d41"
+   ],
+   "log": {}
+  },
+  "2ba9a0a2bf": {
+   "company": "General Pants Co",
+   "month": "2026-11",
+   "first_printed": "2026-11-19",
+   "reports": [
+    "d506bb47eb4c83",
+    "433ae7d83b1d12",
+    "525b2c77788081",
+    "5b9e5e7fd390f9",
+    "ec2cc135ab13fe",
+    "1ec93f9d1a1bbc",
+    "70fb065bdfdb84",
+    "9ec6974d3a07be"
+   ],
+   "log": {}
+  },
+  "8f00020a74": {
+   "company": "Tarac",
+   "month": "2026-11",
+   "first_printed": "2026-11-18",
+   "reports": [
+    "4d8608d81bb50a",
+    "7cf9931d9245d9"
+   ],
+   "log": {}
+  },
+  "f4e19fb692": {
+   "company": "PwC",
+   "month": "2026-11",
+   "first_printed": "2026-10-29",
+   "reports": [
+    "714175d75b5881",
+    "6832fc36f14858"
+   ],
+   "log": {}
+  },
+  "ba37ea8177": {
+   "company": "Peter Warren Automotive",
+   "month": "2026-11",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "f225c0b83e4e7d",
+    "5ddd10148fd49f"
+   ],
+   "log": {}
+  },
+  "2ad33b74e3": {
+   "company": "Deloitte",
+   "month": "2026-11",
+   "first_printed": "2026-11-26",
+   "reports": [
+    "266620a72dd7a9"
+   ],
+   "log": {}
+  },
+  "fb1454b8e4": {
+   "company": "Suncorp",
+   "month": "2026-11",
+   "first_printed": "2026-11-27",
+   "reports": [
+    "ae6823318f3d3b"
+   ],
+   "log": {}
+  },
+  "a50f8c5fd5": {
+   "company": "Fortescue",
+   "month": "2026-12",
+   "first_printed": "2026-12-02",
+   "reports": [
+    "111d7acd0e1f36"
+   ],
+   "log": {}
+  },
+  "067e1f397f": {
+   "company": "AMP",
+   "month": "2026-12",
+   "first_printed": "2026-12-04",
+   "reports": [
+    "fc5abc60f85dfa"
+   ],
+   "log": {}
+  },
+  "907f22bacc": {
+   "company": "NBN Co",
+   "month": "2026-12",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "bb795932e696ad"
+   ],
+   "log": {}
+  },
+  "b7a0992508": {
+   "company": "Visy",
+   "month": "2026-12",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "af21c3ef7053e1"
+   ],
+   "log": {}
+  },
+  "9859f4b451": {
+   "company": "Foxtel",
+   "month": "2026-12",
+   "first_printed": "2026-12-10",
+   "reports": [
+    "0b98ebd79ad25e"
+   ],
+   "log": {}
+  },
+  "df3a20b467": {
+   "company": "Salesforce",
+   "month": "2026-12",
+   "first_printed": "2026-12-10",
+   "reports": [
+    "9e308f7dd64a77"
+   ],
+   "log": {}
+  },
+  "cc23014b47": {
+   "company": "Woolworths",
+   "month": "2026-12",
+   "first_printed": "2026-12-10",
+   "reports": [
+    "0901787ef790fc"
+   ],
+   "log": {}
+  },
+  "4179ba5f43": {
+   "company": "Acenda",
+   "month": "2026-12",
+   "first_printed": "2026-12-15",
+   "reports": [
+    "76a6ca7a5b0224",
+    "aa4acc1b7f4b92"
+   ],
+   "log": {}
+  },
+  "2e1e3a39a5": {
+   "company": "Bunnings",
+   "month": "2026-12",
+   "first_printed": "2026-12-15",
+   "reports": [
+    "9a478219dd2f1b"
+   ],
+   "log": {}
+  },
+  "695a7b183a": {
+   "company": "Accenture",
+   "month": "2026-12",
+   "first_printed": "2026-12-16",
+   "reports": [
+    "6cbff2b3565a9d",
+    "fbd9708329d754"
+   ],
+   "log": {}
+  },
+  "18e81e8eeb": {
+   "company": "Ferrari Formalwear",
+   "month": "2026-12",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "2329bf756600ef"
+   ],
+   "log": {}
+  },
+  "f71ce1f82d": {
+   "company": "University of Wollongong",
+   "month": "2026-12",
+   "first_printed": "2026-12-17",
+   "reports": [
+    "2c5efd9618c442"
+   ],
+   "log": {}
+  },
+  "c039648ce8": {
+   "company": "Tasman Cargo Airlines",
+   "month": "2026-12",
+   "first_printed": "2026-12-18",
+   "reports": [
+    "96d2ed51cf0408"
+   ],
+   "log": {}
+  },
+  "8260a240cf": {
+   "company": "WA Government",
+   "month": "2026-12",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "2d7830c42dbbf4"
+   ],
+   "log": {}
+  },
+  "0c270d0132": {
+   "company": "ALDI",
+   "month": "2026-12",
+   "first_printed": "2026-12-27",
+   "reports": [
+    "ee5b3ba2323658"
+   ],
+   "log": {}
+  },
+  "c8089cd075": {
+   "company": "Cue",
+   "month": "2026-12",
+   "first_printed": "2026-12-22",
+   "reports": [
+    "2e2750d9af7644",
+    "3feebb373699af",
+    "be6f3c30c4d0cd",
+    "69f0e78af171c2",
+    "f741c0779ffc4b"
+   ],
+   "log": {
+    "2026-12-27": [
+     "69f0e78af171c2",
+     "f741c0779ffc4b"
+    ]
+   }
+  },
+  "c74e022999": {
+   "company": "Australian Public Service",
+   "month": "2026-12",
+   "first_printed": "2026-12-23",
+   "reports": [
+    "54e529dbbc8dd6"
+   ],
+   "log": {}
+  },
+  "569f97ad4b": {
+   "company": "Commonwealth Bank",
+   "month": "2026-05",
+   "first_printed": "2026-05-26",
+   "reports": [
+    "dba3dc9d944786",
+    "ed5d9509f826dd"
+   ],
+   "log": {},
+   "gone": true
+  },
+  "30e065e218": {
+   "company": "Commonwealth Bank",
+   "month": "2026-11",
+   "first_printed": "2026-11-16",
+   "reports": [
+    "963aa9191fde95",
+    "986c1908fe6aad"
+   ],
+   "log": {},
+   "gone": true
+  }
+ },
+ "retired": {
+  "a656c20c2b": {
+   "company": "NBN Co",
+   "month": "2026-06",
+   "to": "f99a06521a"
+  },
+  "8ffaae123b": {
+   "company": "Services Australia",
+   "month": "2026-11",
+   "to": "0ccb4d06ac"
+  },
+  "04ab6cf439": {
+   "company": "Origin Energy",
+   "month": "2026-02",
+   "to": null
+  },
+  "01744ae14b": {
+   "company": "McGrathNicol",
+   "month": "2026-03",
+   "to": "a24e2787fc"
+  },
+  "92f135e85c": {
+   "company": "Rio Tinto",
+   "month": "2026-11",
+   "to": null
+  },
+  "6b0c1192d2": {
+   "company": "Whyalla Steelworks",
+   "month": "2025-01",
+   "to": "309905abaa"
+  },
+  "2e4eefedfe": {
+   "company": "Macquarie",
+   "month": "2025-06",
+   "to": "fa0d6c692f"
+  },
+  "010fa195d3": {
+   "company": "Whyalla Steelworks",
+   "month": "2026-04",
+   "to": "b02d7c1f25"
+  },
+  "9c153591de": {
+   "company": "Seven West Media",
+   "month": "2025-10",
+   "to": null
+  },
+  "0cc1c20dbf": {
+   "company": "Seven West Media",
+   "month": "2026-06",
+   "to": "2d8e884549"
+  },
+  "8d3cb532e1": {
+   "company": "Southern Cross",
+   "month": "2026-06",
+   "to": "2d8e884549"
+  },
+  "a85711d4bb": {
+   "company": "Southern Cross Austereo",
+   "month": "2026-06",
+   "to": "2d8e884549"
+  },
+  "65b4ca4dbf": {
+   "company": "ASX",
+   "month": "2025-08",
+   "to": null
+  },
+  "03d5754af9": {
+   "company": "ASX",
+   "month": "2026-02",
+   "to": "0dca2f0cae"
+  },
+  "3367131b1d": {
+   "company": "ASX",
+   "month": "2026-04",
+   "to": null
+  },
+  "f526da1b69": {
+   "company": "ASX",
+   "month": "2026-07",
+   "to": null
+  },
+  "a117f20d4a": {
+   "company": "ASX",
+   "month": "2026-10",
+   "to": "c25324af33"
+  },
+  "5265e156d1": {
+   "company": "ASX",
+   "month": "2026-12",
+   "to": null
+  },
+  "c6c5e33b4e": {
+   "company": "Macquarie",
+   "month": "2025-10",
+   "to": null
+  },
+  "acaecf9e20": {
+   "company": "Commonwealth Bank",
+   "month": "2026-07",
+   "to": "2830f24753"
+  },
+  "139882e469": {
+   "company": "ING",
+   "month": "2026-11",
+   "to": "b080bbaffd"
+  },
+  "aa88d9cb49": {
+   "company": "Woolworths",
+   "month": "2025-05",
+   "to": null
+  },
+  "8faabccaa8": {
+   "company": "Microsoft",
+   "month": "2025-07",
+   "to": null
+  },
+  "8fc2b45f9e": {
+   "company": "Lion",
+   "month": "2025-09",
+   "to": null
+  },
+  "0c2cfe21b2": {
+   "company": "NSW Government",
+   "month": "2025-09",
+   "to": null
+  },
+  "b2b4230fd9": {
+   "company": "Endeavour Group",
+   "month": "2025-09",
+   "to": null
+  },
+  "3cabb6fef9": {
+   "company": "NSW Government",
+   "month": "2025-10",
+   "to": null
+  },
+  "87ecfb8b1d": {
+   "company": "NAB",
+   "month": "2025-10",
+   "to": null
+  },
+  "cf095b6373": {
+   "company": "Optus",
+   "month": "2025-10",
+   "to": null
+  },
+  "b359343cd8": {
+   "company": "CSIRO",
+   "month": "2026-01",
+   "to": null
+  },
+  "873aa5638c": {
+   "company": "Westpac",
+   "month": "2026-04",
+   "to": null
+  },
+  "569f97ad4b": {
+   "company": "Commonwealth Bank",
+   "month": "2026-05",
+   "to": null
+  },
+  "102298830c": {
+   "company": "ANZ",
+   "month": "2026-06",
+   "to": null
+  },
+  "0381577161": {
+   "company": "Qantas",
+   "month": "2026-08",
+   "to": null
+  },
+  "907f53d637": {
+   "company": "Macquarie",
+   "month": "2026-10",
+   "to": null
+  },
+  "3f34f11a41": {
+   "company": "AMP",
+   "month": "2026-10",
+   "to": null
+  },
+  "30e065e218": {
+   "company": "Commonwealth Bank",
+   "month": "2026-11",
+   "to": null
+  },
+  "5eda039738": {
+   "company": "Coles",
+   "month": "2026-11",
+   "to": null
+  },
+  "2d897ccee1": {
+   "company": "ANZ",
+   "month": "2026-12",
+   "to": null
+  },
+  "7a397ab04a": {
+   "company": "Canva",
+   "month": "2026-12",
+   "to": null
+  },
+  "8bf0b24c8c": {
+   "company": "Qantas",
+   "month": "2026-12",
+   "to": null
+  },
+  "e1e4a78737": {
+   "company": "NAB",
+   "month": "2026-12",
+   "to": null
+  }
+ }
+}

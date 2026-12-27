@@ -3,13 +3,23 @@ import json
 import time
 import urllib.error
 import urllib.request
+from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "config"
 DATA = ROOT / "site" / "data"
 RAW = ROOT / "data"   # working files that are not published
 UA = "Mozilla/5.0 (compatible; jobs-dashboard/1.0)"
+
+
+SYDNEY = ZoneInfo("Australia/Sydney")
+
+
+def sydney_today():
+    """The paper's date. The build runs on UTC, and most of its working day is tomorrow in Sydney."""
+    return datetime.now(SYDNEY).date().isoformat()
 
 
 def http_get(url, headers=None, timeout=60, retries=3):

@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import * as ort from '../site/roster/model/ort.wasm.bundle.min.mjs';
-import { Embedder, Index, search, prompt, verify, RULES, NOTHING, TOP, SCALE } from '../site/roster/rag.js';
+import { Embedder, Index, search, prompt, verify, sum, the, RULES, NOTHING, TOP, SCALE } from '../site/roster/rag.js';
 
 const ROOT = path.resolve(import.meta.dirname, '..'), at = (...p) => path.join(ROOT, ...p), read = f => JSON.parse(fs.readFileSync(f, 'utf8'));
 const save = (f, o) => fs.writeFileSync(f, JSON.stringify(o, null, 1) + '\n');
@@ -68,19 +68,28 @@ if (want('answers') || steps.includes('pending')) {
   const THEME = { 'AI & automation': 'Which job cuts are linked to AI?', 'Offshoring & outsourcing': 'Which job cuts are linked to offshoring?', Insolvency: 'Which employers collapsed into administration?', Closure: 'Which employers are closing sites?', 'Merger & acquisition': 'Which job cuts followed a merger?', 'Union response': 'Where have unions fought job cuts?' };
   const list = [...qs.filter(q => q.show), ...qs.filter(q => !q.show && !q.trap)].map(q => ({ q: q.q, show: !!q.show }));
   const more = [...E.filter(c => c.year).map(c => `What were the largest cuts in ${c.year}?`), ...E.filter(c => c.month).reverse().map(c => `What was announced in ${long(c.month)}?`), ...E.filter(c => c.id.startsWith('i:')).map(c => FIELD[c.industry]),
-    ...E.filter(c => c.theme).map(c => THEME[c.theme]), 'How many jobs have been cut in total?', 'Which industry has cut the most jobs?', 'Which industries are losing jobs?', 'Where are job vacancies rising?', 'Which industries have the slowest wage growth?',
-    ...E.filter(c => c.company).sort((a, b) => index.chunks.filter(x => x.company === b.company).length - index.chunks.filter(x => x.company === a.company).length).map(c => `What is happening at ${c.company.replace(/ \(.*/, '')}?`)];
+    ...E.filter(c => c.theme).map(c => THEME[c.theme]), 'Which job cuts were reversed?', 'Which jobs are at risk?', 'Which industry has cut the most jobs?', 'Which industries are losing jobs?', 'Where are job vacancies rising?', 'Which industries have the slowest wage growth?',
+    ...E.filter(c => c.company).sort((a, b) => index.chunks.filter(x => x.company === b.company).length - index.chunks.filter(x => x.company === a.company).length).map(c => `What is happening at ${the(c.company.replace(/ \(.*/, ''))}?`)];
   for (const q of more) if (q && !list.some(x => x.q === q)) list.push({ q, show: false });
-  const jobs = [];
+  const jobs = [], sha = t => crypto.createHash('sha1').update(t).digest('hex'), byId = Object.fromEntries(corpus.chunks.map(c => [c.id, c]));
   for (const x of list) {
+    if (sum(x.q, corpus, index.names)) continue;       // code answers these on the page, from the records
     const r = await search(index, embedder, x.q), p = prompt(r);
-    jobs.push({ ...x, r, p, key: crypto.createHash('sha1').update(VERSION + RULES + p).digest('hex').slice(0, 14) });
+    jobs.push({ ...x, r, p, key: sha(VERSION + RULES + p).slice(0, 14) });
   }
   // These questions were picked because the records cover them, so a decline is a miss: ask once more, and never print it.
   const none = t => t.startsWith(NOTHING.slice(0, -1)), HINT = '\n(The sources do cover this question. Start from the round-up.)';
   for (const [k, s] of Object.entries(store)) if (none(s.raw) && s.tries < 2) delete store[k];
-  const todo = jobs.filter(j => !store[j.key]);
-  console.log(`answers: ${jobs.length} questions, ${todo.length} to write`);
+  /* A new report changes some of the passages behind an answer. If none of the ones it cites has changed, and it still
+     passes every check, it stays in print until the model has written a new one. */
+  const old = j => { for (const s of Object.values(store)) {
+    if (s.q !== j.q || !s.hits || !s.hits.every(h => byId[h.id])) continue;
+    const hits = s.hits.map(h => ({ chunk: byId[h.id] })), v = verify(s.raw, hits, index.names, j.q);
+    if (v.some(x => x.ok && !x.none) && v.every(x => x.ok && !x.none && x.cites.every(n => sha(byId[s.hits[n - 1].id].text) === s.hits[n - 1].sha))) return { s, hits };
+  } };
+  for (const j of jobs) if (!store[j.key]) j.old = old(j);
+  const todo = jobs.filter(j => !store[j.key]).sort((a, b) => !!a.old - !!b.old || b.show - a.show);
+  console.log(`answers: ${jobs.length} questions, ${todo.length} to write, ${todo.filter(j => j.old).length} of them still covered by an earlier answer`);
   if (steps.includes('pending')) process.exit(todo.length ? 1 : 0);
   const ask = async (p, temperature) => {
     const t = Date.now(), res = await fetch(url + '/v1/chat/completions', { method: 'POST', headers: { 'content-type': 'application/json' }, signal: AbortSignal.timeout(300000),
@@ -98,21 +107,22 @@ if (want('answers') || steps.includes('pending')) {
         if (!a || bad(w) < bad(v)) { a = b; v = w; }
         if (!bad(v)) break;
       }
-      store[j.key] = { q: j.q, raw: a.text, in: a.in, out: a.out, ms: a.ms, tries };
+      store[j.key] = { q: j.q, raw: a.text, in: a.in, out: a.out, ms: a.ms, tries, hits: j.r.hits.map(h => ({ id: h.chunk.id, sha: sha(h.chunk.text) })) };
       console.log(`${String(++n).padStart(3)} ${(a.ms / 1000).toFixed(0)}s ${j.q}\n      ${v.map(x => (x.ok ? '' : `[REFUSED: ${x.why}] `) + x.text).join('\n      ')}`);
       if (n % 5 === 0) save(STORE, store);
     } };
     await Promise.all(Array.from({ length: +(process.env.MODEL_SLOTS || 1) }, worker));
     if (line.length) console.log(`out of time; ${line.length} left for the next run`);
   } finally {
-    save(STORE, Object.fromEntries(jobs.filter(j => store[j.key]).map(j => [j.key, store[j.key]])));
+    const keep = new Set(jobs.map(j => store[j.key] || (j.old && j.old.s)).filter(Boolean));
+    save(STORE, Object.fromEntries(Object.entries(store).filter(([, s]) => keep.has(s))));
   }
   const out = [], vec = []; let sentences = 0, refused = 0;
   for (const j of jobs) {
-    const s = store[j.key]; if (!s) continue;
-    const v = verify(s.raw, j.r.hits, index.names, j.q), good = v.filter(x => x.ok); sentences += v.length; refused += v.length - good.length;
+    const s = store[j.key] || (j.old && j.old.s); if (!s) continue;
+    const hits = store[j.key] ? j.r.hits : j.old.hits, v = verify(s.raw, hits, index.names, j.q), good = v.filter(x => x.ok); sentences += v.length; refused += v.length - good.length;
     if (!good.length || good[0].none) continue;
-    out.push({ q: j.q, show: j.show, say: good.map(x => ({ text: x.text, cites: x.cites })), refused: v.length - good.length, hits: j.r.hits.map(h => h.chunk.id), in: s.in, out: s.out, ms: s.ms });
+    out.push({ q: j.q, show: j.show, say: good.map(x => ({ text: x.text, cites: x.cites })), refused: v.length - good.length, hits: hits.map(h => h.chunk.id), in: s.in, out: s.out, ms: s.ms });
     vec.push(...(await embedder.embed(j.q)).map(x => Math.max(-127, Math.min(127, Math.round(x * SCALE)))));
   }
   save(at('site/data/answers.json'), { model: process.env.LLM_NAME || 'Qwen 3.5 9B', sentences, refused, answers: out });

@@ -5,9 +5,9 @@
  "rows": [
   {
    "name": "Words only (BM25)",
-   "hit": 0.775,
-   "first": 0.625,
-   "mrr": 0.6916666666666667,
+   "hit": 0.75,
+   "first": 0.6,
+   "mrr": 0.6520833333333333,
    "missed": [
     "Which industries are hiring?",
     "Which universities are cutting staff?",
@@ -17,6 +17,7 @@
     "What were the largest cuts in 2025?",
     "Which month this year was worst for job cuts?",
     "Did Canva lay people off because of AI?",
+    "government departments shedding public servants",
     "Which employers cut jobs in November 2026?"
    ]
   },
@@ -24,15 +25,15 @@
    "name": "Meaning only (vectors)",
    "hit": 0.725,
    "first": 0.575,
-   "mrr": 0.6216666666666666,
+   "mrr": 0.62375,
    "missed": [
     "Which industries are hiring?",
     "What was announced in June 2026?",
     "Compare job cuts at Qantas and Telstra",
     "Who is moving work to India?",
     "What was the biggest single announcement?",
-    "What did ANZ announce in August 2025?",
-    "NAB redundancies October 2026",
+    "Total job cuts announced so far",
+    "Which retailers collapsed into administration?",
     "What were the largest cuts in 2025?",
     "Which month this year was worst for job cuts?",
     "Which employers cut jobs in November 2026?",
@@ -41,22 +42,23 @@
   },
   {
    "name": "Both, merged",
-   "hit": 0.875,
-   "first": 0.725,
-   "mrr": 0.7725,
+   "hit": 0.85,
+   "first": 0.675,
+   "mrr": 0.72875,
    "missed": [
     "Compare job cuts at Qantas and Telstra",
     "What was the biggest single announcement?",
     "Which retailers collapsed into administration?",
     "What were the largest cuts in 2025?",
-    "Which month this year was worst for job cuts?"
+    "Which month this year was worst for job cuts?",
+    "Which employers cut jobs in November 2026?"
    ]
   },
   {
    "name": "Both + filters",
    "hit": 0.9,
-   "first": 0.725,
-   "mrr": 0.7883333333333333,
+   "first": 0.65,
+   "mrr": 0.7329166666666665,
    "missed": [
     "Compare job cuts at Qantas and Telstra",
     "What was the biggest single announcement?",
@@ -67,14 +69,14 @@
   {
    "name": "Both + filters + round-up vote",
    "hit": 1,
-   "first": 0.9,
-   "mrr": 0.9383333333333335,
+   "first": 0.85,
+   "mrr": 0.9145833333333334,
    "missed": []
   }
  ],
  "fresh": {
   "questions": 18,
   "hit": 15,
-  "first": 11
+  "first": 10
  }
 }

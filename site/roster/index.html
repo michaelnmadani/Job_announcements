@@ -3,23 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Daily Roster · Australian job cuts and hiring</title>
-<meta name="description" content="A daily newspaper of Australian job announcements. Headlines written by a local language model and checked against the reports; ask it anything and it answers from the records.">
+<title>The Daily Roster · Australian job cuts, every day</title>
+<meta name="description" content="A daily newspaper of Australian job announcements. Headlines written by a local language model and checked against the reports; ask a question and it answers from the records.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="The Daily Roster"><meta property="og:title" content="The Daily Roster"><meta property="og:description" content="Australian job cuts, closures and restructures, every day.">
+<meta property="og:url" content="https://michaelnmadani.github.io/Job_announcements/roster/"><meta property="og:image" content="https://michaelnmadani.github.io/Job_announcements/roster/card.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="The Daily Roster" href="feed.xml">
+<link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon.png"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#14161a">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Besley:wght@900&family=Libre+Caslon+Condensed:wght@500;700&family=Libre+Franklin:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap">
 <link rel="stylesheet" href="paper.css">
 </head>
 <body>
-<div class="strip band"><span id="today"></span><span><a href="../">Control room</a><a href="../designs/">All layouts</a><a href="#/how">How this paper is made</a></span></div>
-<header class="mast band">
+<a class="skip" href="#page" onclick="event.preventDefault();document.getElementById('page').focus()">Skip to the stories</a>
+<header>
+<div class="strip band"><span id="today"></span><span><a href="#/help">If you are losing your job</a><a class="wide" href="#/corrections">Corrections</a><a class="wide" href="#/how">How this paper is made</a></span></div>
+<div class="mast band">
   <div class="ear" id="earL"></div>
   <a class="name" href="#/">The Daily Roster</a>
   <div class="ear r" id="earR"></div>
+</div>
 </header>
 <nav class="sections band" id="sections" aria-label="Sections"></nav>
 <form class="desk band" id="desk" role="search">
   <label for="q">Ask the paper</label>
-  <div class="field"><input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Which bank has cut the most jobs?"><button>Search</button></div>
+  <div class="field"><input id="q" type="search" autocomplete="off" enterkeyhint="search" list="names" placeholder="Question or employer"><button>Search</button></div><datalist id="names"></datalist>
   <div class="tries" id="tries"></div>
 </form>
 <main id="page" tabindex="-1"><p class="wait">Going to press…</p></main>

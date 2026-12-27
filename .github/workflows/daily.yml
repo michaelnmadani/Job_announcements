@@ -2,10 +2,17 @@ name: Daily data refresh and publish
 
 on:
   schedule:
-    - cron: "17 19 * * *"   # 19:17 UTC = about 5-6am Australian eastern time, every day
+    # Times are UTC. GitHub starts scheduled runs hours late, often three or four, so the first one is early enough to
+    # have the paper out before breakfast in Sydney, and the second catches the morning's news and any failure of the first.
+    - cron: "17 14 * * *"
+    - cron: "17 19 * * *"
   workflow_dispatch:
+    inputs:
+      minutes:
+        description: "Minutes the local model may write for"
+        default: "40"
   push:
-    paths: ["site/**", "pipeline/**", "config/**", ".github/workflows/daily.yml"]
+    paths: ["site/**", "pipeline/**", "config/**", "tests/**", "requirements.txt", ".github/workflows/daily.yml"]
 
 permissions:
   contents: write
@@ -36,13 +43,25 @@ jobs:
         with:
           path: ~/.cache/jobs-paper/*.gguf
           key: qwen3.5-9b-q4-03b74727a860
+      - name: Test how headlines are read       # stops a code change that misreads job figures; a daily run only warns
+        continue-on-error: ${{ github.event_name != 'push' }}
+        run: python pipeline/check_headlines.py
       - name: Collect and process
         id: run
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # optional: enables written summaries
-          MODEL_MINUTES: ${{ github.event_name == 'push' && '10' || '40' }}   # a code change should go live quickly
-        run: python pipeline/run.py
+          MODEL_MINUTES: ${{ github.event_name == 'push' && '10' || inputs.minutes || '40' }}   # a code change should go live quickly
+        run: python pipeline/run.py ${{ github.event_name == 'push' && '--no-collect' || '' }}   # and asks nobody for news
+      - name: Check before printing
+        id: gate
+        continue-on-error: true
+        run: python pipeline/gate.py
+      - name: Put back the last good paper
+        if: steps.gate.outcome == 'failure'
+        run: |
+          git reset --quiet -- site/data data && git checkout -- site/data data && git clean -fdq -- site/data data
+          rm -rf site/roster/story && python pipeline/pages.py
       - uses: actions/cache/save@v4          # saved here, so that a source that is down does not cost another download
         if: steps.model.outputs.cache-hit != 'true'
         continue-on-error: true
@@ -66,10 +85,11 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
-      - name: Report a partial failure
-        if: steps.run.outcome == 'failure'
+      - name: Report a problem
+        if: steps.run.outcome == 'failure' || steps.gate.outcome == 'failure'
         run: |
-          echo "::error::A data source failed today; the site was published with the last good data for it."
+          [ "${{ steps.gate.outcome }}" != failure ] || echo "::error::Today's files did not pass the check, so the last good paper was published again."
+          [ "${{ steps.run.outcome }}" != failure ] || echo "::error::Part of the run failed; the site was published with the last good data for that part."
           exit 1
 
   publish:

@@ -1,0 +1,101 @@
+{
+ "_comment": "Headlines of the last 60 days with a job figure and no employer we could name. If one is a real Australian cut, add it to config/unnamed.json (or the employer to config/companies.json).",
+ "headlines": [
+  {
+   "date": "2026-12-18",
+   "publisher": "The Daily Telegraph",
+   "title": "Disability firm’s debt bomb leaves 200 jobs at risk",
+   "jobs": [
+    200
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "publisher": "NT News",
+   "title": "‘Forced’ out: 70 staff shunted as yum cha icon shuts",
+   "jobs": [
+    70
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "publisher": "The Daily Telegraph",
+   "title": "‘Forced’ out: 70 staff shunted as yum cha icon shuts",
+   "jobs": [
+    70
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "publisher": "The Australian",
+   "title": "‘Survival’: Car giant cuts 8k jobs, pay by 35pc",
+   "jobs": [
+    8000
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "publisher": "news.com.au",
+   "title": "‘Survival’: Car giant cuts 8k jobs, pay by 35pc",
+   "jobs": [
+    8000
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "publisher": "The Australian",
+   "title": "‘To a standstill’: Rail union threatens Melbourne strike over 500 secret job cuts",
+   "jobs": [
+    500
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "publisher": "The Canberra Times",
+   "title": "Job security has collapsed at this department - and 1400 staff want out",
+   "jobs": [
+    1400
+   ]
+  },
+  {
+   "date": "2026-11-16",
+   "publisher": "news.com.au",
+   "title": "‘It’s on’: Car giant loses $880m, cuts 4k jobs",
+   "jobs": [
+    4000
+   ]
+  },
+  {
+   "date": "2026-11-15",
+   "publisher": "news.com.au",
+   "title": "Bank boss grilled over 2500 job cuts",
+   "jobs": [
+    2500
+   ]
+  },
+  {
+   "date": "2026-11-06",
+   "publisher": "news.com.au",
+   "title": "Bloodbath as 1500 jobs gone in 48 hours",
+   "jobs": [
+    1500
+   ]
+  },
+  {
+   "date": "2026-11-05",
+   "publisher": "news.com.au",
+   "title": "Aussie energy giant to axe more than 500 jobs",
+   "jobs": [
+    500
+   ]
+  },
+  {
+   "date": "2026-11-01",
+   "publisher": "The Canberra Times",
+   "title": "As many as 80 more staff from this department could face the redundancy axe",
+   "jobs": [
+    80
+   ]
+  }
+ ]
+}

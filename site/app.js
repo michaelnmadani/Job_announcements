@@ -146,7 +146,7 @@
       ['Employment change, past 12 months', signed(yr, 0) + 'k', fmt(latest.employed) + 'k employed'],
       ['Unemployment rate', latest.unemployment_rate == null ? 'n/a' : latest.unemployment_rate.toFixed(1) + '%', mlabel(latest.month, true)],
       ['Announced job cuts, ' + span, fmt(jobs), 'reported figures only'],
-      ['Announcements, ' + span, fmt(events.length), noFig + ' with no job figure'],
+      ['Announcements, ' + span, fmt(events.length), noFig + ' with no counted figure'],
     ].map(t => `<div class="tile"><div class="k">${t[0]}</div><div class="v">${t[1]}</div><div class="d">${t[2]}</div></div>`).join('');
 
     // shared geometry

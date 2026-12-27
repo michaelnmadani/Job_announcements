@@ -1,5 +1,5 @@
 {
- "_comment": "Verified-source allowlist. Only articles published on these domains (or on a company's own domain in companies.json) are used. type: news | trade | official | union | wire",
+ "_comment": "Verified-source allowlist. Only articles published on these domains (or on a company's own domain in companies.json) are used. type: news | trade | official | union | wire | tip (one newsletter's tips: printed, never counted until someone else reports it)",
  "domains": {
   "abc.net.au": ["ABC News", "news"],
   "sbs.com.au": ["SBS News", "news"],
@@ -83,7 +83,7 @@
   "reneweconomy.com.au": ["RenewEconomy", "trade"],
   "foodanddrinkbusiness.com.au": ["Food & Drink Business", "trade"],
   "beefcentral.com": ["Beef Central", "trade"],
-  "theaussiecorporate.com": ["The Aussie Corporate", "trade"],
+  "theaussiecorporate.com": ["The Aussie Corporate", "tip"],
   "asx.com.au": ["ASX announcements", "official"],
   "fwc.gov.au": ["Fair Work Commission", "official"],
   "fairwork.gov.au": ["Fair Work Ombudsman", "official"],

@@ -10,11 +10,12 @@ import sys
 import time
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import date, timedelta
 
 import local_llm
-from build_events import STRICT_AU, job_figures
 from common import CONFIG, DATA, RAW, load_json, save_json
-from grounding import check, copied, tokens
+from figures import ASIDE, certain, job_figures
+from grounding import DOUBT, check, copied, tokens
 
 STORE = RAW / "headlines.json"      # everything written so far, with its tries
 JOBS = re.compile(r"\b(jobs?|roles?|positions?|staff|workers?|employees|people|pilots?|redundan\w+|lay-?offs?|laid|cut(s|ting)?|ax(e|es|ed|ing)|sack\w*|slash\w*|shed\w*|clos(e|es|ed|ing|ure|ures)|shut\w*|collaps\w+|administration|liquidat\w+|restructur\w+|offshor\w+|outsourc\w+|hir(e|es|ing)|workforce|headcount)\b", re.I)
@@ -23,6 +24,10 @@ WORLD = re.compile(r"\b(global(ly)?|world-?wide|across the world|around the worl
 SPIKED = load_json(CONFIG / "spiked.json")["headlines"]
 LEFT_OFF = load_json(CONFIG / "spiked.json")["standfirsts"]
 CLAIM = re.compile(r"\b(claim(s|ed)?|alleg\w+|accus\w+|union says|says union)\b", re.I)
+# A dispute in court or a denial is easy to get wrong in twelve words, so those stories run under an outlet's own headline.
+CAREFUL = re.compile(r"\b(sued?|sues|suing|lawsuit|class action|alleg\w+|accus\w+|court|tribunal|unlawful\w*|illegal\w*|sham|fraud|ICAC|discriminat\w+|den(?:y|ies|ied)|rul(?:es|ed) out|slams?|slammed)\b", re.I)
+SOON = re.compile(r"\b(?:next|this|last) (?:week|month|year)\b|\b(?:today|tomorrow|yesterday|tonight)\b", re.I)      # wrong by the time somebody reads it
+CUT_SHORT = re.compile(r"(?:…|\.\.\.|\b(?:a|an|the|of|and|or|for|from|with|its|to|in|on|at|as|by|after|amid|th))$", re.I)
 COMMON = {"with", "from", "that", "this", "have", "more", "amid", "after", "over", "into", "jobs", "roles", "staff", "workers", "cuts", "australia", "australian"}
 SOURCED = re.compile(r"\b(claim\w*|alleg\w+|accus\w+|says?|said|according|union|reports?|reported\w*|critics|staff say)\b", re.I)
 VERSION = 1                         # raise this to have every headline written again
@@ -49,13 +54,14 @@ def distinct(e):
 
 
 def key(e):
-    text = "|".join([str(VERSION), e["company"], str(e["jobs"]), *sorted(s["title"] for s in distinct(e))])
+    text = "|".join([str(VERSION), e["company"], str(e["jobs"]), *([e["status"], str(e["reported"])] if e["status"] else []), *sorted(s["title"] for s in distinct(e))])
     return hashlib.sha1(text.encode()).hexdigest()[:12]
 
 
 def fallback(e):
-    """The original headline that says most: one with this site's figure if there is one, then the longest."""
-    s = max(distinct(e), key=lambda s: (e["jobs"] in job_figures(s["title"]), len(s["title"]) < 110, len(s["title"])))
+    """The original headline that says most: a whole one that is about the cut, with this site's figure if there is one, then the longest."""
+    good = lambda t: (not CUT_SHORT.search(t.strip()), not ASIDE.search(t), JOBS.search(t) is not None, len(t) < 110)
+    s = max(distinct(e), key=lambda s: (not CUT_SHORT.search(s["title"].strip()), (e["jobs"] or e["reported"]) in job_figures(s["title"]), sum(good(s["title"])), len(s["title"])))
     return {"headline": s["title"], "standfirst": None, "by": "outlet", "outlet": s["publisher"]}
 
 
@@ -67,22 +73,28 @@ def names_employer(text, names):
 def context(e):
     """What the model's words are checked against."""
     reps = distinct(e)
-    extra = " ".join([e["company"], *(s["publisher"] + " " + s["date"] for s in reps), e["summary"] if e["signature"] == "manual" else "",
+    then = date.fromisoformat(e["date"])
+    extra = " ".join([e["company"], *((then.replace(day=1) + timedelta(days=d)).strftime("%B") for d in (-1, 0, 32)), *(s["publisher"] + " " + s["date"] for s in reps), e["summary"] if e["signature"] == "manual" else "",
+                      f"{e['jobs']:,}" if e["jobs"] else "",       # an editor's figure may be in no headline
                       "global globally worldwide" if e["company"] in GLOBAL else ""])
     return [s["title"] for s in reps], extra
+
+
+def careful(e):
+    """Is a fair share of the coverage about a dispute or a denial?"""
+    reps = distinct(e)
+    return sum(bool(CAREFUL.search(s["title"])) for s in reps) * 3 >= len(reps)
+
+
+SAY = {"at_risk": "The jobs are at risk. Nothing has been confirmed as cut, so say so.", "worldwide": "Any job figure is worldwide, not Australian. Say \"worldwide\" if you give it.",
+       "tip": "Only one newsletter has reported this. Write \"reported\" or \"reportedly\" if a report does.", "reversed": "The employer has dropped the plan. Say so if the reports do.",
+       "denied": "The employer denies this.", "averted": "The jobs were at risk when these reports ran.", "follow_up": "This is follow-up coverage of cuts announced earlier."}
 
 
 def alike(a, b):
     """The same words but for one swap, in the order given or not."""
     a, b = set(a.lower().split()), set(b.lower().split())
     return len(a & b) / len(a | b) >= 0.75
-
-
-def worldwide(e, titles, names):
-    """Does a global employer's only number lack any tie to Australia?"""
-    here = re.compile("|".join(rf"\b{re.escape(n)} Australia\b" for n in names) + r"|\bin Australia\b|\b(WA|NSW|SA|Victorian?|Queensland|Qld|Tasmanian?|Sydney|Melbourne|Brisbane|Perth|Adelaide|Canberra)\b")
-    return e["jobs"] is None and e["company"] in GLOBAL and any(job_figures(t) for t in titles) \
-        and not any(job_figures(t) and (STRICT_AU.search(t) or here.search(t)) for t in titles)
 
 
 def count(text, e, titles, names):
@@ -93,7 +105,7 @@ def count(text, e, titles, names):
     given = {n for t in titles for n in job_figures(t)}
     if len(given) > 1:
         return [f"the reports disagree on the number ({', '.join(f'{n:,}' for n in sorted(given))}); leave it out"]
-    if not WORLD.search(text) and worldwide(e, titles, names):
+    if not WORLD.search(text) and e["status"] == "worldwide":
         return ['the reports do not say that number is Australian; say "worldwide" if it is, or leave it out']
     return []
 
@@ -114,7 +126,7 @@ def claimed(text, titles):
 
 def lead_in(s, e, titles, names, extra):
     """Everything wrong with a summary."""
-    return check(s, titles, names, None, extra) + count(s, e, titles, names) + claimed(s, titles) + (["an editor left this out"] if any(alike(s, x) for x in LEFT_OFF) else [])
+    return check(s, titles, names, None, extra) + count(s, e, titles, names) + claimed(s, titles) + ([f'"{SOON.search(s).group(0)}" will be out of date'] if SOON.search(s) else []) + (["an editor left this out"] if any(alike(s, x) for x in LEFT_OFF) else [])
 
 
 def refuse(h, e, names):
@@ -129,8 +141,12 @@ def refuse(h, e, names):
         why.append("the verb after \"and\" does not match the first one; write it as 'confirms ... and axes ...'")
     if not JOBS.search(h) and all(JOBS.search(x["title"]) for x in e["sources"]):
         why.append("say what is happening to jobs")
+    if SOON.search(h):
+        why.append(f'"{SOON.search(h).group(0)}" will be out of date; give the month by name, or leave it out')
     if any(alike(h, s) for s in SPIKED):
         why.append("an editor turned this wording down; write it another way")
+    if e["status"] == "at_risk" and certain(h) and JOBS.search(h) and not DOUBT.search(h):
+        why.append("nothing is confirmed as cut; say the jobs are at risk")
     if len(h.split()) > 14:
         why.append("the headline is too long")
     return why
@@ -139,6 +155,8 @@ def refuse(h, e, names):
 def write(url, e, names, end=float("inf")):
     reps = distinct(e)
     titles, extra = context(e)
+    if careful(e):
+        return {**fallback(e), "tries": [], "careful": True}
     long = len(reps) >= MIN_REPORTS
     props = {"headline": {"type": "string", "maxLength": 120}}
     if long:
@@ -147,6 +165,7 @@ def write(url, e, names, end=float("inf")):
     # reports with a figure first, then the earliest; twelve is plenty
     show = sorted(reps, key=lambda s: (-len(job_figures(s["title"])), s["date"]))[:12]
     ask = f"Employer: {e['company']}\n" + (f"Job figure used on this site: {e['jobs']:,}\n" if e["jobs"] else "") + \
+          (f"Note: {SAY[e['status']]}\n" if e["status"] in SAY else "") + \
           "Reports:\n" + "\n".join(f"- {s['title']} ({s['publisher']}, {s['date']})" for s in show)
     tries, note, head, stand = [], "", None, None
     for n in range(3):
@@ -174,8 +193,12 @@ def write(url, e, names, end=float("inf")):
 
 
 def publish(events, store):
-    out = {e["id"]: {k: v for k, v in (store[key(e)] if key(e) in store else {**fallback(e), "waiting": True}).items() if k != "tries"}
-           for e in events}
+    def one(e):
+        r = store.get(key(e))
+        if not r:
+            return {**fallback(e), "waiting": True}
+        return {**fallback(e), **({"careful": True} if r.get("careful") else {})} if r["by"] == "outlet" else {k: v for k, v in r.items() if k != "tries"}
+    out = {e["id"]: one(e) for e in events}
     by = Counter(v["by"] for v in out.values())
     save_json(DATA / "headlines.json", {"model": local_llm.NAME, "written": by["model"], "outlet": by["outlet"], "items": out})
     return by
@@ -197,6 +220,9 @@ def run(limit=None, minutes=25):
         if old and old["by"] == "model" and (why := refuse(old["headline"], e, names(e))):
             print(f"withdrawn: {old['headline']} ({'; '.join(why)})")
             del store[key(e)]
+        elif old and old["by"] == "model" and careful(e):
+            print(f"left to an outlet: {old['headline']}")
+            store[key(e)] = {"company": e["company"], "month": e["month"], **fallback(e), "tries": [], "careful": True}
         elif old and old["by"] == "model" and old["standfirst"] and (why := lead_in(old["standfirst"], e, context(e)[0], names(e), context(e)[1])):
             print(f"summary left off: {old['standfirst']} ({'; '.join(why)})")
             old["standfirst"] = None

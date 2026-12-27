@@ -1,14 +1,35 @@
 {
  "model": "Qwen 3.5 9B",
- "written": 134,
- "outlet": 90,
+ "written": 179,
+ "outlet": 106,
  "items": {
-  "309905abaa": {
-   "company": "GFG Alliance",
+  "84a00062fc": {
+   "company": "University of Canberra",
    "month": "2025-01",
-   "headline": "GFG Alliance cuts at least 300 jobs at SA mining operations",
+   "headline": "University of Canberra to cut 52 teaching positions",
    "standfirst": null,
    "by": "model"
+  },
+  "f3148cc351": {
+   "company": "University of Wollongong",
+   "month": "2025-01",
+   "headline": "University of Wollongong confirms plans to axe 92 jobs",
+   "standfirst": null,
+   "by": "model"
+  },
+  "2055936813": {
+   "company": "Vow",
+   "month": "2025-01",
+   "headline": "Vow cuts 25 jobs as it narrows focus",
+   "standfirst": null,
+   "by": "model"
+  },
+  "309905abaa": {
+   "headline": "SA Energy Minister slams GFG over 350 iron mining job losses",
+   "standfirst": null,
+   "by": "outlet",
+   "outlet": "ABC News",
+   "careful": true
   },
   "82da712877": {
    "company": "Wesfarmers",
@@ -27,8 +48,22 @@
   "c7268e3ce8": {
    "company": "Mosaic Brands",
    "month": "2025-01",
-   "headline": "Mosaic Brands closes Rivers stores with up to 900 job cuts",
-   "standfirst": "The collapse involves the shutdown of 136 Rivers stores and the Australia-wide closure of Millers and Noni B outlets.",
+   "headline": "Mosaic Brands closes Rivers stores, affecting up to 900 jobs",
+   "standfirst": "The collapse involves the shutdown of the Rivers discount apparel retailer's last 136 stores across Australia.",
+   "by": "model"
+  },
+  "b273b5944d": {
+   "company": "Katunga Fresh",
+   "month": "2025-01",
+   "headline": "Katunga Fresh loses 120 jobs due to destructive tomato virus",
+   "standfirst": null,
+   "by": "model"
+  },
+  "909cacbb44": {
+   "company": "People First Bank",
+   "month": "2025-02",
+   "headline": "People First Bank to slash 100 jobs and close 18 bank branches",
+   "standfirst": null,
    "by": "model"
   },
   "418217b72e": {
@@ -39,8 +74,6 @@
    "by": "model"
   },
   "63ddc8c0e7": {
-   "company": "Salesforce",
-   "month": "2025-02",
    "headline": "Salesforce global job cuts hit Australian market",
    "standfirst": null,
    "by": "outlet",
@@ -54,12 +87,10 @@
    "by": "model"
   },
   "e77a820b43": {
-   "company": "EY",
-   "month": "2025-02",
-   "headline": "EY Australia to consider 'targeted restructuring' as difficult operating conditions persist",
+   "headline": "EY to cut about 100 staff, warns of ‘targeted restructuring’",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "Reuters"
+   "outlet": "Australian Financial Review"
   },
   "eafb038121": {
    "company": "Rio Tinto",
@@ -68,9 +99,27 @@
    "standfirst": null,
    "by": "model"
   },
+  "62e918329f": {
+   "headline": "Westpac slammed for offshoring 190 Aussie jobs: ‘Dangerous’",
+   "standfirst": null,
+   "by": "outlet",
+   "outlet": "Yahoo Finance Australia",
+   "careful": true
+  },
+  "748b93d8ae": {
+   "headline": "AMP offshoring Aussie jobs in ‘essential’ decision: ‘Cheaper labour costs’",
+   "standfirst": null,
+   "by": "outlet",
+   "outlet": "Yahoo Finance Australia"
+  },
+  "9bbc589e48": {
+   "company": "Oceania Glass",
+   "month": "2025-02",
+   "headline": "Oceania Glass loses more than 150 jobs as Dandenong factory closes",
+   "standfirst": null,
+   "by": "model"
+  },
   "b8dc4334b0": {
-   "company": "Commonwealth Bank",
-   "month": "2025-03",
    "headline": "'Some roles and work can change': CBA cuts 164 jobs from its technology division",
    "standfirst": null,
    "by": "outlet",
@@ -79,10 +128,9 @@
   "589343cc9f": {
    "company": "University of Wollongong",
    "month": "2025-03",
-   "headline": "'It's going to be very hard' for UOW to survive job cuts, founding professor says",
+   "headline": "University of Wollongong cuts up to 180 more jobs amid visa changes",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "Illawarra Mercury"
+   "by": "model"
   },
   "6156f36d5b": {
    "company": "Coca-Cola Europacific Partners",
@@ -105,9 +153,20 @@
    "standfirst": null,
    "by": "model"
   },
-  "88b6997862": {
-   "company": "University of Technology Sydney",
+  "dbd94bf6bd": {
+   "headline": "Consulting crash sees Scyne Advisory slash more jobs",
+   "standfirst": null,
+   "by": "outlet",
+   "outlet": "The Australian"
+  },
+  "e50fa2cf8b": {
+   "company": "Mosaic Brands",
    "month": "2025-04",
+   "headline": "Mosaic Brands to shut all 136 Rivers clothing stores by mid-April 2025",
+   "standfirst": null,
+   "by": "model"
+  },
+  "88b6997862": {
    "headline": "UTS restructure fraught with risks",
    "standfirst": null,
    "by": "outlet",
@@ -142,8 +201,6 @@
    "by": "model"
   },
   "1fb08e939b": {
-   "company": "Fortescue",
-   "month": "2025-05",
    "headline": "Fortescue cuts 90 green hydrogen jobs in Perth and Gladstone",
    "standfirst": null,
    "by": "outlet",
@@ -156,13 +213,6 @@
    "standfirst": null,
    "by": "model"
   },
-  "aa88d9cb49": {
-   "company": "Woolworths",
-   "month": "2025-05",
-   "headline": "Woolworths announces major price drop following job cuts",
-   "standfirst": null,
-   "by": "model"
-  },
   "0759e1c3c9": {
    "company": "University of Tasmania",
    "month": "2025-05",
@@ -171,18 +221,16 @@
    "by": "model"
   },
   "0704889b73": {
-   "company": "Bankwest",
-   "month": "2025-05",
-   "headline": "Bankwest to cut more than 160 jobs",
+   "headline": "More Bankwest jobs to go as owner CBA culls over 160 roles",
    "standfirst": null,
-   "by": "model"
+   "by": "outlet",
+   "outlet": "The West Australian"
   },
   "fd39193a0d": {
-   "company": "Commonwealth Bank",
-   "month": "2025-05",
-   "headline": "Commonwealth Bank axes 163 jobs after posting quarterly profit",
+   "headline": "CBA axes 163 jobs days after posting $2.6bn quarterly profit",
    "standfirst": null,
-   "by": "model"
+   "by": "outlet",
+   "outlet": "Finance Sector Union"
   },
   "ea8dbb1465": {
    "company": "Westpac",
@@ -191,17 +239,19 @@
    "standfirst": null,
    "by": "model"
   },
+  "470cbe8012": {
+   "headline": "Private hospital operator Healthscope collapses into receivership",
+   "standfirst": null,
+   "by": "outlet",
+   "outlet": "ABC News"
+  },
   "e34c4a1445": {
-   "company": "BHP",
-   "month": "2025-05",
    "headline": "BHP joins Rio Tinto in job cuts with 100 WA staff chopped",
    "standfirst": null,
    "by": "outlet",
    "outlet": "The West Australian"
   },
   "c5896c2831": {
-   "company": "Victorian Public Service",
-   "month": "2025-06",
    "headline": "Victorian public servants hit back at Labor’s planned job cuts with push to curb ‘executive bloat’ instead",
    "standfirst": null,
    "by": "outlet",
@@ -217,20 +267,17 @@
   "716d4ced25": {
    "company": "ABC",
    "month": "2025-06",
-   "headline": "ABC cuts 50 roles including Q+A and Innovation teams",
-   "standfirst": "The broadcaster confirms the changes are part of a wider restructure affecting digital teams.",
+   "headline": "ABC confirms 40 redundancies and end of Q+A amid restructuring",
+   "standfirst": null,
    "by": "model"
   },
   "669e9d5024": {
-   "company": "Qantas",
-   "month": "2025-06",
-   "headline": "Qantas to shut down Jetstar Asia with 500 jobs to go",
-   "standfirst": "The airline plans to redeploy planes to Australia while more than 500 employees are impacted.",
-   "by": "model"
+   "headline": "Qantas to shut down Jetstar Asia, redeploy planes to Australia; 500 jobs to go",
+   "standfirst": null,
+   "by": "outlet",
+   "outlet": "The Sydney Morning Herald"
   },
   "91d6f7341a": {
-   "company": "Network Ten",
-   "month": "2025-06",
    "headline": "Network 10 set to axe jobs in Adelaide newsroom",
    "standfirst": null,
    "by": "outlet",
@@ -244,24 +291,18 @@
    "by": "model"
   },
   "a7cf421f75": {
-   "company": "Australian National University",
-   "month": "2025-07",
    "headline": "'Awful': Amelia's in an ANU redundancy pool with two close colleagues",
    "standfirst": null,
    "by": "outlet",
    "outlet": "ABC News"
   },
   "820f5dbbab": {
-   "company": "Chevron",
-   "month": "2025-07",
    "headline": "First wave of WA job cuts under way at Chevron",
    "standfirst": null,
    "by": "outlet",
    "outlet": "The West Australian"
   },
   "7e9d59aa87": {
-   "company": "University of Technology Sydney",
-   "month": "2025-07",
    "headline": "'Helplessness': UTS staff risk jobs to raise concerns over $100m restructure",
    "standfirst": null,
    "by": "outlet",
@@ -270,21 +311,17 @@
   "7f1a6c8bb3": {
    "company": "Santos",
    "month": "2025-07",
-   "headline": "Santos reviews Port Bonython site with regional SA jobs at risk",
+   "headline": "Santos reviews Port Bonython site as regional SA jobs at risk",
    "standfirst": null,
    "by": "model"
   },
   "c84b7abbd3": {
-   "company": "University of Tasmania",
-   "month": "2025-07",
    "headline": "University of Tasmania confirms job cuts amid humanities restructure",
    "standfirst": null,
    "by": "outlet",
    "outlet": "ABC News"
   },
   "921bd2693a": {
-   "company": "REA Group",
-   "month": "2025-07",
    "headline": "REA Group makes redundancies as overseas competitor looms",
    "standfirst": null,
    "by": "outlet",
@@ -304,28 +341,39 @@
    "standfirst": null,
    "by": "model"
   },
-  "e7fe803643": {
-   "company": "Commonwealth Bank",
+  "239f8e5dcc": {
+   "company": "St John WA",
    "month": "2025-07",
-   "headline": "Commonwealth Bank cuts 45 jobs citing AI shift",
+   "headline": "St John WA axing 90 staff due to economic pressures",
    "standfirst": null,
    "by": "model"
   },
-  "5ee735f3e1": {
-   "company": "NSW Government",
+  "e7fe803643": {
+   "company": "Commonwealth Bank",
    "month": "2025-07",
-   "headline": "PSA draws battlelines over plan to axe 950 Transport for NSW jobs",
+   "headline": "Commonwealth Bank to cut 45 jobs in AI shift, draws union backlash",
+   "standfirst": null,
+   "by": "model"
+  },
+  "6a94b7c9c6": {
+   "headline": "NSW Department of Customer Service to axe up to 40 staff",
    "standfirst": null,
    "by": "outlet",
    "outlet": "The Mandarin"
   },
+  "5ee735f3e1": {
+   "company": "NSW Government",
+   "month": "2025-07",
+   "headline": "Transport for NSW set to slash 950 jobs",
+   "standfirst": null,
+   "by": "model"
+  },
   "1867e75991": {
    "company": "Glencore",
    "month": "2025-07",
-   "headline": "Glencore impasse threatens job losses",
+   "headline": "Glencore jobs at risk amid impasse over losses",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "The Australian"
+   "by": "model"
   },
   "b82cb26ac8": {
    "company": "WiseTech Global",
@@ -335,24 +383,53 @@
    "by": "model"
   },
   "c6f18f1681": {
-   "company": "Australian National University",
-   "month": "2025-07",
    "headline": "ANU calls time on forced redundancies after reaching ‘milestone’",
    "standfirst": null,
    "by": "outlet",
    "outlet": "Times Higher Education"
   },
-  "8faabccaa8": {
-   "company": "Microsoft",
+  "1d936638be": {
+   "company": "Atlassian",
    "month": "2025-07",
-   "headline": "Microsoft reveals 40 jobs most and least likely to be affected by AI as Aussie companies sack people for new tech",
+   "headline": "Atlassian job cuts savaged online by staff",
+   "standfirst": null,
+   "by": "model"
+  },
+  "702dfddfb2": {
+   "company": "Bupa",
+   "month": "2025-07",
+   "headline": "Bupa confirms cuts to 150 head office jobs",
+   "standfirst": null,
+   "by": "model"
+  },
+  "78ea2e5d86": {
+   "company": "Fortescue",
+   "month": "2025-08",
+   "headline": "Fortescue shifts mine safety roles to India",
+   "standfirst": null,
+   "by": "model"
+  },
+  "bd096f3566": {
+   "company": "XL Express",
+   "month": "2025-08",
+   "headline": "XL Express plunges into liquidation leaving 200 without jobs",
+   "standfirst": null,
+   "by": "model"
+  },
+  "4d3556aa8a": {
+   "company": "Annecto",
+   "month": "2025-08",
+   "headline": "Annecto folds with 900 jobs gone and workers owed $11m",
+   "standfirst": null,
+   "by": "model"
+  },
+  "76552e2b80": {
+   "headline": "Victorian government cuts 350 jobs in environment department restructure",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "Yahoo Finance Australia"
+   "outlet": "ABC News"
   },
   "8171a560bd": {
-   "company": "Aurizon",
-   "month": "2025-08",
    "headline": "Aurizon axes more jobs as net profit slides 25pc",
    "standfirst": null,
    "by": "outlet",
@@ -361,29 +438,17 @@
   "c07179737b": {
    "company": "CSL",
    "month": "2025-08",
-   "headline": "Australian pharmaceutical giant CSL to slash thousands of jobs, spin off vaccine business",
-   "standfirst": null,
-   "by": "outlet",
-   "outlet": "Nine"
-  },
-  "e57b7ec04b": {
-   "company": "ANZ",
-   "month": "2025-08",
-   "headline": "ANZ to cut 3,500 jobs in next year under new CEO",
-   "standfirst": "Reports say the bank is also mulling cuts of up to 5,000 roles as CEO Nuno Matos takes charge.",
+   "headline": "CSL to cut 15% of global workforce and spin off vaccine arm",
+   "standfirst": "The company plans to axe up to 3,000 employees worldwide as shares tumble.",
    "by": "model"
   },
   "faeb50dc41": {
-   "company": "Commonwealth Bank",
-   "month": "2025-08",
    "headline": "Commonwealth Bank backtracks on AI job cuts, apologises for 'error' as call volumes rise",
    "standfirst": null,
    "by": "outlet",
    "outlet": "ABC News"
   },
   "ddffb2d7ed": {
-   "company": "NSW Government",
-   "month": "2025-08",
    "headline": "Transport for NSW extends voluntary redundancy deadline",
    "standfirst": null,
    "by": "outlet",
@@ -396,29 +461,31 @@
    "standfirst": null,
    "by": "model"
   },
+  "f3bd9f1271": {
+   "company": "Museums Victoria",
+   "month": "2025-08",
+   "headline": "Museums Victoria to cut 55 jobs and raise ticket prices",
+   "standfirst": null,
+   "by": "model"
+  },
   "b76532c173": {
-   "company": "Bank of Queensland",
-   "month": "2025-09",
    "headline": "BOQ axing 200 jobs and offshoring half its Australian contact centre",
    "standfirst": null,
    "by": "outlet",
    "outlet": "Finance Sector Union"
   },
-  "8fc2b45f9e": {
-   "company": "Lion",
-   "month": "2025-09",
-   "headline": "Lion appoints first female CEO, restructures ANZ business",
-   "standfirst": null,
-   "by": "outlet",
-   "outlet": "Food & Drink Business"
-  },
   "d1675735cb": {
-   "company": "University of Technology Sydney",
-   "month": "2025-09",
-   "headline": "Law school merged, 160 jobs to go at UTS as major restructure revealed",
+   "headline": "Major Sydney university cuts 134 full-time jobs and more than 1000 subjects",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "Australian Financial Review"
+   "outlet": "Nine"
+  },
+  "e57b7ec04b": {
+   "company": "ANZ",
+   "month": "2025-09",
+   "headline": "ANZ to cut 3,500 jobs under new CEO Nuno Matos",
+   "standfirst": null,
+   "by": "model"
   },
   "e584304f7f": {
    "company": "NAB",
@@ -434,14 +501,6 @@
    "standfirst": "Reports indicate the cuts affect the technology division with 145 positions feared to be impacted.",
    "by": "model"
   },
-  "0c2cfe21b2": {
-   "company": "NSW Government",
-   "month": "2025-09",
-   "headline": "Minns overhauls NSW public service redundancy payments amid jobs cull",
-   "standfirst": null,
-   "by": "outlet",
-   "outlet": "The Mandarin"
-  },
   "b9a21afbb1": {
    "company": "BHP",
    "month": "2025-09",
@@ -453,20 +512,16 @@
    "company": "Australian National University",
    "month": "2025-09",
    "headline": "ANU walks back plans for forced redundancies after anonymous donation",
-   "standfirst": "The university says an anonymous donation has ended involuntary job cuts while Julie Bishop remains in the leadership role.",
+   "standfirst": null,
    "by": "model"
   },
   "902e892794": {
-   "company": "Rio Tinto",
-   "month": "2025-09",
    "headline": "Rio Tinto to join corporate culling season by axing executives",
    "standfirst": null,
    "by": "outlet",
    "outlet": "Australian Financial Review"
   },
   "c2f05ecba0": {
-   "company": "Flinders University",
-   "month": "2025-09",
    "headline": "Flinders University jobs under threat as news of proposed restructure spreads",
    "standfirst": null,
    "by": "outlet",
@@ -476,24 +531,14 @@
    "company": "Westpac",
    "month": "2025-09",
    "headline": "Westpac to cut 200 teller roles while adding lending positions",
-   "standfirst": "The bank says the move follows a shift to digital channels and includes new roles in home and business lending.",
+   "standfirst": null,
    "by": "model"
   },
   "65eb220c6c": {
-   "company": "Accenture",
-   "month": "2025-09",
    "headline": "Professional Life: Accenture Australia cuts workforce by 10pc",
    "standfirst": null,
    "by": "outlet",
    "outlet": "Australian Financial Review"
-  },
-  "b2b4230fd9": {
-   "company": "Endeavour Group",
-   "month": "2025-09",
-   "headline": "Katie Dally Departs Endeavour Group Amid Marketing Team Restructure",
-   "standfirst": null,
-   "by": "outlet",
-   "outlet": "B&T"
   },
   "3607696546": {
    "company": "Alcoa",
@@ -509,11 +554,18 @@
    "standfirst": "Seven Nike-branded stores close in Sydney after the franchisee collapses.",
    "by": "model"
   },
+  "4ccda7eea5": {
+   "company": "Art Gallery of NSW",
+   "month": "2025-10",
+   "headline": "Art Gallery of NSW axes 45 jobs including curators",
+   "standfirst": null,
+   "by": "model"
+  },
   "8579b0f49d": {
    "company": "Commonwealth Bank",
    "month": "2025-10",
-   "headline": "Commonwealth Bank advertising roles for redundant positions",
-   "standfirst": null,
+   "headline": "Commonwealth Bank advertises redundant roles in India",
+   "standfirst": "The bank is under pressure over the move while its boss defends offshoring Australian jobs.",
    "by": "model"
   },
   "b412dea87a": {
@@ -524,46 +576,34 @@
    "by": "model"
   },
   "30d2e365da": {
-   "company": "Kenworth",
-   "month": "2025-10",
    "headline": "Kenworth axes 250 jobs at Melbourne plant",
    "standfirst": null,
    "by": "outlet",
    "outlet": "7NEWS"
   },
-  "4ccda7eea5": {
-   "company": "Art Gallery",
-   "month": "2025-10",
-   "headline": "Art Gallery of NSW to axe 45 jobs including curators",
+  "8ae402deda": {
+   "headline": "Bank of Queensland rakes in $383 million, while workers face offshoring and cost-cutting",
    "standfirst": null,
-   "by": "model"
+   "by": "outlet",
+   "outlet": "Finance Sector Union"
   },
   "fe2aae1f84": {
-   "company": "Rio Tinto",
-   "month": "2025-10",
    "headline": "Simon Trott adds to speculation a major cull of Rio Tinto’s middle management is coming soon",
    "standfirst": null,
    "by": "outlet",
    "outlet": "The West Australian"
   },
-  "3cabb6fef9": {
-   "company": "NSW Government",
-   "month": "2025-10",
-   "headline": "NSW Government faces calls for inquiry into Transport for NSW job cull",
-   "standfirst": null,
-   "by": "model"
-  },
   "70c8d0e6ee": {
-   "company": "BHP",
-   "month": "2025-10",
-   "headline": "BHP says job cuts inevitable as mine scales back",
+   "headline": "BHP slams coal royalties as mine closure and more job cuts loom",
    "standfirst": null,
-   "by": "model"
+   "by": "outlet",
+   "outlet": "The Courier-Mail",
+   "careful": true
   },
-  "87ecfb8b1d": {
-   "company": "NAB",
+  "0e5cde106d": {
+   "company": "Mount Gibson Iron",
    "month": "2025-10",
-   "headline": "NAB reshuffles tech sector amid job cuts",
+   "headline": "Mount Gibson Iron closes Kimberley mine, 450 jobs to go",
    "standfirst": null,
    "by": "model"
   },
@@ -577,22 +617,14 @@
   "a0cd29e725": {
    "company": "Amazon",
    "month": "2025-10",
-   "headline": "Amazon plans to cut corporate jobs as it ramps up AI push",
+   "headline": "Amazon responds as global restructuring plan targets corporate staff",
    "standfirst": null,
    "by": "model"
-  },
-  "cf095b6373": {
-   "company": "Optus",
-   "month": "2025-10",
-   "headline": "Optus cuts staff perks and eyes Sydney campus sublease in bid to slash costs",
-   "standfirst": null,
-   "by": "outlet",
-   "outlet": "Capital Brief"
   },
   "a7d9048a5e": {
    "company": "Tomago Aluminium",
    "month": "2025-10",
-   "headline": "Tomago Aluminium warns closure could be only option",
+   "headline": "Tomago Aluminium warns closure could be only option for 1500 jobs",
    "standfirst": null,
    "by": "model"
   },
@@ -621,12 +653,10 @@
    "company": "ANZ",
    "month": "2025-10",
    "headline": "ANZ lays off 3500 workers amid restructuring and compliance costs",
-   "standfirst": "The bank flags a $721 million hit to second-half profit from restructuring and compliance costs.",
+   "standfirst": "The bank also flags a $721 million hit to second-half profit from restructuring and compliance costs.",
    "by": "model"
   },
   "a963a37216": {
-   "company": "South32",
-   "month": "2025-11",
    "headline": "South32 adds to Worsley cull with Perth HQ sackings",
    "standfirst": null,
    "by": "outlet",
@@ -642,7 +672,7 @@
   "d1a48c6e4a": {
    "company": "Menulog",
    "month": "2025-11",
-   "headline": "Menulog closes in Australia with 120 job cuts",
+   "headline": "Menulog closing in Australia with 120 job cuts",
    "standfirst": null,
    "by": "model"
   },
@@ -654,12 +684,17 @@
    "by": "model"
   },
   "4f8912af7e": {
-   "company": "Rio Tinto",
-   "month": "2025-11",
    "headline": "Rio Tinto to slash alumina production in Qld with 180 jobs affected",
    "standfirst": null,
    "by": "outlet",
    "outlet": "ABC News"
+  },
+  "9413eb158d": {
+   "company": "AKD",
+   "month": "2025-11",
+   "headline": "AKD loses more than 70 jobs in Gippsland sawmill closure",
+   "standfirst": null,
+   "by": "model"
   },
   "946b4a2920": {
    "company": "Culture Amp",
@@ -669,57 +704,74 @@
    "by": "model"
   },
   "f5b6826af5": {
-   "company": "EnergyAustralia",
-   "month": "2025-11",
    "headline": "EnergyAustralia scraps 100 jobs at Melbourne office in big shake-up",
    "standfirst": null,
    "by": "outlet",
    "outlet": "Nine"
   },
   "5bc93bca6e": {
-   "company": "Australian Public Service",
-   "month": "2025-11",
    "headline": "APS bosses told to find big savings, sparking fears of public service job losses",
    "standfirst": null,
    "by": "outlet",
    "outlet": "Region"
   },
+  "bbbdfbfbed": {
+   "headline": "State Library Victoria withdraws plan to axe 39 jobs",
+   "standfirst": null,
+   "by": "outlet",
+   "outlet": "The Australian"
+  },
   "75eeb298ae": {
-   "company": "University of Technology Sydney",
+   "headline": "UTS walks back course cut, redundancy plans, teaching degrees to stay",
+   "standfirst": null,
+   "by": "outlet",
+   "outlet": "The Sydney Morning Herald"
+  },
+  "92033f3384": {
+   "headline": "70 jobs gone as another Qld coal mine shuttered",
+   "standfirst": null,
+   "by": "outlet",
+   "outlet": "The Courier-Mail"
+  },
+  "0ebc13c6ac": {
+   "company": "Dicky Bill",
    "month": "2025-11",
-   "headline": "UTS walks back course cut and redundancy plans",
+   "headline": "Dicky Bill shutdown puts 180 people out of work",
    "standfirst": null,
    "by": "model"
   },
   "ca6e680d77": {
    "company": "Bank of Queensland",
    "month": "2025-12",
-   "headline": "Bank of Queensland workers reeling from new job cuts",
+   "headline": "Bank of Queensland outsources 48 more financial crime team jobs",
    "standfirst": null,
    "by": "model"
   },
-  "bf38a8cb5b": {
-   "company": "Bendigo Bank",
+  "9de6054028": {
+   "company": "Zone RV",
    "month": "2025-12",
+   "headline": "Zone RV collapses with 250 jobs at risk",
+   "standfirst": "The company is estimated to owe $40 million to customers, staff and suppliers.",
+   "by": "model"
+  },
+  "0e75f031d3": {
+   "company": "Victorian Public Service",
+   "month": "2025-12",
+   "headline": "Victorian Public Service to cut 1,000 jobs in cost-cutting mission",
+   "standfirst": "A review also calls for major restructuring and more than 2,000 jobs cut.",
+   "by": "model"
+  },
+  "bf38a8cb5b": {
    "headline": "Bendigo Bank’s quiet jobs cull shows banking’s long winter is here",
    "standfirst": null,
    "by": "outlet",
    "outlet": "Australian Financial Review"
   },
-  "0e75f031d3": {
-   "company": "Victorian Public Service",
-   "month": "2025-12",
-   "headline": "Victorian Public Service Review calls for major restructuring, more than 2,000 jobs cut",
+  "5b743d6e8f": {
+   "headline": "Hudson reveals major Qantas restructure, redundancies, as regional aviation shudders",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "HRD Australia"
-  },
-  "5b743d6e8f": {
-   "company": "Qantas",
-   "month": "2025-12",
-   "headline": "Qantas restructure includes redundancies and workers wait for bulk of $160m",
-   "standfirst": null,
-   "by": "model"
+   "outlet": "Crikey"
   },
   "4ccd470fa4": {
    "company": "Glencore",
@@ -728,36 +780,37 @@
    "standfirst": null,
    "by": "model"
   },
+  "1699a2704b": {
+   "headline": "David Jones to close two NSW stores",
+   "standfirst": null,
+   "by": "outlet",
+   "outlet": "Inside Retail"
+  },
   "b318ae5044": {
    "company": "MA Services Group",
    "month": "2025-12",
-   "headline": "Security giant MA Services Group collapses, threatening 1700 jobs",
+   "headline": "MA Services Group collapses with up to 1,700 jobs axed",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "Australian Financial Review"
+   "by": "model"
   },
   "5b94b7b670": {
-   "company": "University of Technology Sydney",
-   "month": "2026-01",
    "headline": "Cracks in VC’s grandiose UTS restructure",
    "standfirst": null,
    "by": "outlet",
    "outlet": "Australian Financial Review"
   },
   "bbbb2970f6": {
-   "company": "People First Bank",
-   "month": "2026-01",
-   "headline": "People First Bank says customers and staff are second as branches culled",
+   "headline": "Customers, staff second at People First Bank as branches culled",
    "standfirst": null,
-   "by": "model"
+   "by": "outlet",
+   "outlet": "The Australian"
   },
   "d77a02fb50": {
    "company": "Lactalis",
    "month": "2026-01",
-   "headline": "Lactalis to shut South Brisbane facility, costing up to 200 jobs",
+   "headline": "Lactalis to close South Brisbane factory with 202 jobs to go",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "Inside FMCG"
+   "by": "model"
   },
   "036ed0e13e": {
    "company": "Network Ten",
@@ -767,8 +820,6 @@
    "by": "model"
   },
   "0421fd1047": {
-   "company": "ANZ",
-   "month": "2026-01",
    "headline": "Australia's Finance Sector Union slams ANZ over job cuts at Suncorp Bank divisions",
    "standfirst": null,
    "by": "outlet",
@@ -784,23 +835,15 @@
   "0dca2f0cae": {
    "company": "NAB",
    "month": "2026-01",
-   "headline": "NAB axes consumer finance roles following Citi retail integration",
+   "headline": "NAB offshores chat roles and axes consumer finance roles",
    "standfirst": null,
    "by": "model"
-  },
-  "b359343cd8": {
-   "company": "CSIRO",
-   "month": "2026-01",
-   "headline": "CSIRO preens HQ amid job cuts",
-   "standfirst": null,
-   "by": "outlet",
-   "outlet": "The Australian"
   },
   "d58550dd5e": {
    "company": "Telstra",
    "month": "2026-02",
-   "headline": "Telstra to cut up to 650 roles as AI joint venture axes 209 jobs",
-   "standfirst": "The cuts involve an AI joint venture and some positions will be outsourced to India.",
+   "headline": "Telstra to axe up to 650 roles in mass redundancy round",
+   "standfirst": "The cuts include positions from an AI joint venture and some roles to be outsourced to India.",
    "by": "model"
   },
   "735ca387fe": {
@@ -809,6 +852,12 @@
    "headline": "University of Technology Sydney to cull more than 100 jobs",
    "standfirst": null,
    "by": "model"
+  },
+  "4f72fe0aa0": {
+   "headline": "Barbeques Galore: Iconic Australian retailer goes into receivership",
+   "standfirst": null,
+   "by": "outlet",
+   "outlet": "Nine"
   },
   "3321a320b9": {
    "company": "Crown Resorts",
@@ -820,13 +869,18 @@
   "397de948bb": {
    "company": "Santos",
    "month": "2026-02",
-   "headline": "Santos cuts 400 jobs and may sell assets",
+   "headline": "Santos culls 400 jobs and may sell assets",
+   "standfirst": null,
+   "by": "model"
+  },
+  "9110aa589b": {
+   "company": "Matchbox Pictures",
+   "month": "2026-02",
+   "headline": "Matchbox Pictures shutters with 30 jobs lost",
    "standfirst": null,
    "by": "model"
   },
   "2d129b61cb": {
-   "company": "Qantas",
-   "month": "2026-02",
    "headline": "‘Greedy’ Qantas slammed for bumper profits amid layoffs",
    "standfirst": null,
    "by": "outlet",
@@ -849,7 +903,7 @@
   "0004d43fd8": {
    "company": "WiseTech Global",
    "month": "2026-02",
-   "headline": "WiseTech Global to cut 2,000 jobs as AI transition ramps up",
+   "headline": "WiseTech Global to cut up to 2,000 jobs worldwide as AI transition ramps up",
    "standfirst": null,
    "by": "model"
   },
@@ -861,31 +915,25 @@
    "by": "model"
   },
   "c9e30e60a5": {
-   "company": "Canva",
-   "month": "2026-03",
    "headline": "Canva refutes job loss reports amid Leonardo.ai integration",
+   "standfirst": null,
+   "by": "outlet",
+   "outlet": "SmartCompany",
+   "careful": true
+  },
+  "2688527892": {
+   "headline": "Shutterstock-owned Envato to lay off 200 employees due to AI",
    "standfirst": null,
    "by": "outlet",
    "outlet": "SmartCompany"
   },
-  "2688527892": {
-   "company": "Envato",
-   "month": "2026-03",
-   "headline": "Envato to lay off 200 employees due to AI",
-   "standfirst": null,
-   "by": "model"
-  },
   "a24e2787fc": {
-   "company": "Tahmoor Coal",
-   "month": "2026-03",
    "headline": "McGrathNicol axes 238 workers at Gupta’s failed Tahmoor Coal",
    "standfirst": null,
    "by": "outlet",
    "outlet": "Australian Financial Review"
   },
   "a055ac6e80": {
-   "company": "CSIRO",
-   "month": "2026-03",
    "headline": "Looming CSIRO job cuts come at 'critical moment' for climate change action",
    "standfirst": null,
    "by": "outlet",
@@ -894,44 +942,64 @@
   "5ea06e81a5": {
    "company": "Atlassian",
    "month": "2026-03",
-   "headline": "First came the AI ‘teammates’, then the layoffs: the new reality for Atlassian staff now looking for work",
+   "headline": "Atlassian cuts 1,600 jobs worldwide in pivot to AI",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "The Guardian"
+   "by": "model"
+  },
+  "87beb52164": {
+   "company": "TasFoods",
+   "month": "2026-03",
+   "headline": "TasFoods collapses into administration putting 160 jobs at risk",
+   "standfirst": null,
+   "by": "model"
   },
   "80bbff7a7b": {
-   "company": "Westpac",
-   "month": "2026-03",
    "headline": "Westpac job cuts spread across bank as workers warn no role feels safe",
    "standfirst": null,
    "by": "outlet",
    "outlet": "Finance Sector Union"
   },
+  "a03f60c5f7": {
+   "headline": "Acenda job cuts mount as workers demand answers on merger restructure",
+   "standfirst": null,
+   "by": "outlet",
+   "outlet": "Finance Sector Union"
+  },
   "a4770e558d": {
-   "company": "Crown Resorts",
-   "month": "2026-03",
    "headline": "Crown Melbourne to cut 200 jobs amid 'challenging economic conditions'",
    "standfirst": null,
    "by": "outlet",
    "outlet": "Nine"
   },
+  "5fdf2238a9": {
+   "company": "Montu",
+   "month": "2026-03",
+   "headline": "Montu axes up to 50 jobs",
+   "standfirst": null,
+   "by": "model"
+  },
   "472ae06cc8": {
    "company": "NAB",
    "month": "2026-03",
-   "headline": "NAB to cut 170 jobs in business division amid offshore expansion",
-   "standfirst": "Reports indicate the cuts affect the business division while roles are added internationally.",
+   "headline": "NAB to cut 170 jobs as it shifts roles to India and Vietnam",
+   "standfirst": null,
    "by": "model"
   },
   "29d9e39ead": {
    "company": "Canva",
    "month": "2026-03",
-   "headline": "Canva job cut fears sparked by deleted Slack note",
+   "headline": "Canva sparks job cut fears in deleted Slack note",
    "standfirst": null,
    "by": "model"
   },
+  "02196afd49": {
+   "company": "Raptis",
+   "month": "2026-03",
+   "headline": "Raptis collapses as 200 jobs lost and hundreds more at risk",
+   "standfirst": "The Queensland seafood company folded hours before the Easter rush, with hundreds of workers impacted.",
+   "by": "model"
+  },
   "d6d87574e4": {
-   "company": "Foxtel",
-   "month": "2026-04",
    "headline": "DAZN-owned Foxtel slashes more jobs amid Kayo price hikes",
    "standfirst": null,
    "by": "outlet",
@@ -940,7 +1008,7 @@
   "76c1013e5c": {
    "company": "Santos",
    "month": "2026-04",
-   "headline": "Santos eyes relocation as SA jobs at risk",
+   "headline": "Santos SA jobs at risk as company eyes relocation",
    "standfirst": null,
    "by": "model"
   },
@@ -955,39 +1023,26 @@
    "company": "Bendigo Bank",
    "month": "2026-04",
    "headline": "Bendigo Bank axing jobs after signing new technology deals",
-   "standfirst": "The bank says this follows partnerships with Infosys and Genpact, while a union has called on the federal government to prevent further AI job losses.",
+   "standfirst": "The bank rebuffs pressure to reveal the staff impact of the outsourcing.",
    "by": "model"
   },
   "07eaff0bf1": {
-   "company": "Optus",
-   "month": "2026-04",
    "headline": "Optus cuts comms roles as NBN Co alumni move in",
    "standfirst": null,
    "by": "outlet",
    "outlet": "Mumbrella"
   },
+  "4fff2cb7fd": {
+   "headline": "Jobs axed at Ooh Media as retail media arm closed down",
+   "standfirst": null,
+   "by": "outlet",
+   "outlet": "Mumbrella"
+  },
   "b02d7c1f25": {
-   "company": "GFG Alliance",
-   "month": "2026-04",
-   "headline": "GFG Alliance workers told to take leave without pay or be sacked",
-   "standfirst": null,
-   "by": "model"
-  },
-  "3cdd251737": {
-   "company": "Meta",
-   "month": "2026-04",
-   "headline": "Meta to cut 10% of its workforce as Zuckerberg redirects billions toward AI",
+   "headline": "Liberty Bell Bay workers told to take leave without pay or be sacked",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "HRD Australia"
-  },
-  "873aa5638c": {
-   "company": "Westpac",
-   "month": "2026-04",
-   "headline": "Westpac should pause job cuts in risk control as mortgage fraud climbs",
-   "standfirst": null,
-   "by": "outlet",
-   "outlet": "Australian Financial Review"
+   "outlet": "ABC News"
   },
   "1f3fe2767e": {
    "company": "Newcastle Permanent",
@@ -1004,12 +1059,17 @@
    "by": "model"
   },
   "caf33bed57": {
-   "company": "Finder",
-   "month": "2026-04",
    "headline": "Finder sheds 54 more jobs in another global headcount cull",
    "standfirst": null,
    "by": "outlet",
    "outlet": "Startup Daily"
+  },
+  "a6c15bf613": {
+   "company": "Yancoal",
+   "month": "2026-04",
+   "headline": "Yancoal cuts production and workers at Collie mine",
+   "standfirst": null,
+   "by": "model"
   },
   "445fb69113": {
    "company": "Commonwealth Bank",
@@ -1018,6 +1078,19 @@
    "standfirst": null,
    "by": "model"
   },
+  "3cdd251737": {
+   "company": "Meta",
+   "month": "2026-04",
+   "headline": "Meta to cut 8000 jobs worldwide as it spends on AI",
+   "standfirst": null,
+   "by": "model"
+  },
+  "027916311e": {
+   "headline": "Atlassian restructures staff for AI era after redundancies",
+   "standfirst": null,
+   "by": "outlet",
+   "outlet": "Australian Financial Review"
+  },
   "e27e228c6a": {
    "company": "Home Affairs",
    "month": "2026-04",
@@ -1025,33 +1098,35 @@
    "standfirst": null,
    "by": "model"
   },
+  "d5b088222c": {
+   "headline": "G8 Education to close 40 childcare centres as occupancy slumps",
+   "standfirst": null,
+   "by": "outlet",
+   "outlet": "Australian Financial Review"
+  },
   "199cfc734b": {
-   "company": "Telstra",
-   "month": "2026-04",
    "headline": "Telstra International cutting jobs amid AI push",
    "standfirst": null,
    "by": "outlet",
    "outlet": "ACS Information Age"
   },
   "0114fc5444": {
-   "company": "Nine",
-   "month": "2026-04",
    "headline": "Nine Simplifies & Streamlines TV News Operation With 20 Jobs To Go",
    "standfirst": null,
    "by": "outlet",
    "outlet": "B&T"
   },
-  "76619f3c64": {
-   "company": "ANZ",
-   "month": "2026-05",
-   "headline": "ANZ axes thousands of roles as profit surges",
-   "standfirst": null,
-   "by": "model"
-  },
   "d4f1b085cf": {
    "company": "Rio Tinto",
    "month": "2026-05",
    "headline": "Mass job cuts loom for Rio Tinto's Perth iron ore workforce",
+   "standfirst": null,
+   "by": "model"
+  },
+  "76619f3c64": {
+   "company": "ANZ",
+   "month": "2026-05",
+   "headline": "ANZ axes thousands of roles as profit surges",
    "standfirst": null,
    "by": "model"
   },
@@ -1066,12 +1141,23 @@
    "company": "CSIRO",
    "month": "2026-05",
    "headline": "CSIRO confirms nearly 100 redundancies despite a $387 million funding injection",
-   "standfirst": "Scientists warn the cuts could mean Australia is unable to provide climate projections to global reports.",
+   "standfirst": "Scientists warn the cuts to climate science jobs could mean Australia cannot provide climate projections to global reports.",
+   "by": "model"
+  },
+  "dbeebf4750": {
+   "headline": "NAB plans 1,000 more India, Vietnam hires as Australian job cuts continue",
+   "standfirst": null,
+   "by": "outlet",
+   "outlet": "People Matters ANZ"
+  },
+  "c000250595": {
+   "company": "NSW Government",
+   "month": "2026-05",
+   "headline": "NSW Transport staff placed on 'mobility' in row over blowout",
+   "standfirst": null,
    "by": "model"
   },
   "69c13dfad9": {
-   "company": "Westpac",
-   "month": "2026-05",
    "headline": "Westpac cuts jobs in wealth arm amid long-running simplification push",
    "standfirst": null,
    "by": "outlet",
@@ -1080,7 +1166,20 @@
   "2130083c8f": {
    "company": "LinkedIn",
    "month": "2026-05",
-   "headline": "LinkedIn hits Australia with job cuts as global cull claims 875 roles",
+   "headline": "LinkedIn cuts 5% of staff worldwide despite record revenue",
+   "standfirst": null,
+   "by": "model"
+  },
+  "48f02c5f9a": {
+   "headline": "Ooh Media confirms 82 redundancies as it slashes costs",
+   "standfirst": null,
+   "by": "outlet",
+   "outlet": "Mumbrella"
+  },
+  "4de50f35f3": {
+   "company": "PwC",
+   "month": "2026-05",
+   "headline": "PwC Australia sends more roles to Manila hub",
    "standfirst": null,
    "by": "model"
   },
@@ -1092,30 +1191,19 @@
    "by": "model"
   },
   "dec03b42ab": {
-   "company": "Virgin Australia",
-   "month": "2026-05",
    "headline": "Virgin Australia cuts corporate staff as costs spiral for airlines",
    "standfirst": null,
    "by": "outlet",
    "outlet": "The Sydney Morning Herald"
   },
-  "dbeebf4750": {
-   "company": "NAB",
+  "3b46520dd5": {
+   "company": "Tasmanian Government",
    "month": "2026-05",
-   "headline": "NAB plans India, Vietnam hires as Australian jobs cut",
-   "standfirst": null,
-   "by": "model"
-  },
-  "569f97ad4b": {
-   "company": "Commonwealth Bank",
-   "month": "2026-05",
-   "headline": "Commonwealth Bank boss warns of job losses from AI",
+   "headline": "Tasmanian Government plans to slash 1,700 jobs",
    "standfirst": null,
    "by": "model"
   },
   "7291e01685": {
-   "company": "Telstra",
-   "month": "2026-05",
    "headline": "Telstra’s AI dream has begun - with over 100 job cuts",
    "standfirst": null,
    "by": "outlet",
@@ -1123,18 +1211,56 @@
   },
   "6c01e6d1a8": {
    "company": "Dashdot",
-   "month": "2026-06",
+   "month": "2026-05",
    "headline": "Dashdot collapses and cuts 40 jobs",
    "standfirst": null,
    "by": "model"
   },
+  "d4cd436683": {
+   "company": "Officeworks",
+   "month": "2026-05",
+   "headline": "Officeworks ships hundreds of jobs to India and Philippines",
+   "standfirst": null,
+   "by": "model"
+  },
+  "4b456872b6": {
+   "company": "Lion",
+   "month": "2026-06",
+   "headline": "James Boags Brewery to close Tasmanian production after 145 years",
+   "standfirst": null,
+   "by": "model"
+  },
+  "8789b3417e": {
+   "headline": "G8 Education makes mass redundancies across its childcare business",
+   "standfirst": null,
+   "by": "outlet",
+   "outlet": "The Aussie Corporate"
+  },
+  "1e5ab65b68": {
+   "headline": "Sunshine Coast Council hikes rates, slashes 130 jobs as costs spiral",
+   "standfirst": null,
+   "by": "outlet",
+   "outlet": "ABC News"
+  },
+  "8913bf81f6": {
+   "company": "Deakin University",
+   "month": "2026-06",
+   "headline": "Deakin University pulls restructure plan and apologises to staff",
+   "standfirst": null,
+   "by": "model"
+  },
+  "e1ed8a589c": {
+   "headline": "TasTAFE plans to cut 118 full-time jobs by 2030, documents show",
+   "standfirst": null,
+   "by": "outlet",
+   "outlet": "ABC News"
+  },
   "e398d438d7": {
    "company": "Barbeques Galore",
    "month": "2026-06",
-   "headline": "Barbeques Galore collapses with 62 stores to shut, 500 jobs axed after rescue deal fails",
+   "headline": "Barbeques Galore to close with 62 stores shutting and up to 500 jobs lost",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "7NEWS"
+   "by": "model"
   },
   "fdac4e59d8": {
    "company": "Australian National University",
@@ -1146,7 +1272,7 @@
   "4864b332ca": {
    "company": "Woolworths",
    "month": "2026-06",
-   "headline": "Woolworths moves corporate jobs offshore to cut costs",
+   "headline": "Woolworths to offshore corporate and IT jobs in cost-cutting move",
    "standfirst": null,
    "by": "model"
   },
@@ -1157,13 +1283,32 @@
    "standfirst": "Reports indicate female talent is taking the brunt of the cuts while the company plans to use AI to write news articles.",
    "by": "model"
   },
-  "f99a06521a": {
-   "company": "WIN Network",
+  "96f2c3f86a": {
+   "company": "Zoos Victoria",
    "month": "2026-06",
+   "headline": "Zoos Victoria plans to cut up to 70 jobs",
+   "standfirst": null,
+   "by": "model"
+  },
+  "4cfc8dd498": {
+   "company": "M&C Saatchi",
+   "month": "2026-06",
+   "headline": "M&C Saatchi cuts at least 20 Australian roles",
+   "standfirst": null,
+   "by": "model"
+  },
+  "f99a06521a": {
    "headline": "Win set to axe 16 jobs from NBN News",
    "standfirst": null,
    "by": "outlet",
    "outlet": "AdNews"
+  },
+  "074cfd4bc7": {
+   "company": "Lincraft",
+   "month": "2026-06",
+   "headline": "Lincraft to close remaining stores and cut 300 jobs",
+   "standfirst": null,
+   "by": "model"
   },
   "d11349bd6a": {
    "company": "Acenda",
@@ -1172,50 +1317,73 @@
    "standfirst": null,
    "by": "model"
   },
-  "2830f24753": {
-   "company": "Commonwealth Bank",
+  "d60acad152": {
+   "company": "Mineral Resources",
    "month": "2026-06",
-   "headline": "Commonwealth Bank cuts 176 technology and engineering roles",
+   "headline": "Mineral Resources mine closure to cost 100 jobs",
    "standfirst": null,
    "by": "model"
   },
-  "102298830c": {
-   "company": "ANZ",
-   "month": "2026-06",
-   "headline": "ANZ sued by tech manager who claims redundancy was payback",
+  "a4e5516903": {
+   "headline": "Culture Amp cuts 70 jobs — 9% of its workforce — in third round of layoffs in three years",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "The Australian"
+   "outlet": "Capital Brief"
   },
-  "a4e5516903": {
-   "company": "Culture Amp",
+  "43e715014b": {
+   "company": "Yancoal",
+   "month": "2026-06",
+   "headline": "Yancoal mine closure sees almost 300 jobs to go",
+   "standfirst": null,
+   "by": "model"
+  },
+  "309b0f1e9e": {
+   "company": "Forestry Corporation of NSW",
    "month": "2026-07",
-   "headline": "Culture Amp announces further job cuts of 70 positions",
+   "headline": "Forestry Corporation of NSW axes more than 30 state forestry jobs",
    "standfirst": null,
    "by": "model"
   },
   "d36e7a934a": {
    "company": "Microsoft",
    "month": "2026-07",
-   "headline": "Microsoft cuts 4,800 jobs as it revamps Xbox in latest wave of mass layoffs",
+   "headline": "Microsoft cuts 4800 jobs worldwide amid shift to AI",
+   "standfirst": "The layoffs affect Australian offices as the company revamps Xbox and moves into artificial intelligence.",
+   "by": "model"
+  },
+  "7ab4204203": {
+   "company": "SunRice",
+   "month": "2026-07",
+   "headline": "SunRice jobs at risk as company winds back",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "The Guardian"
+   "by": "model"
+  },
+  "2830f24753": {
+   "company": "Commonwealth Bank",
+   "month": "2026-07",
+   "headline": "Commonwealth Bank cuts 176 tech roles and swaps offshore staff for AI",
+   "standfirst": "A union claims the bank readvertised redundant roles in India while AI rollout affects contractor call centre jobs.",
+   "by": "model"
   },
   "951cde16fc": {
    "company": "KPMG",
    "month": "2026-07",
-   "headline": "KPMG Australia to cut hundreds of jobs following audit scandal",
-   "standfirst": "Reports also indicate plans to reduce partner pay and sack dozens of partners.",
+   "headline": "KPMG Australia to cut almost 400 jobs after audit scandal",
+   "standfirst": "Reports also indicate the firm plans to reduce partner pay.",
    "by": "model"
   },
   "2b808a8dc8": {
-   "company": "Xero",
-   "month": "2026-07",
    "headline": "Xero Australia offers redundancy package to underperforming staff",
    "standfirst": null,
    "by": "outlet",
    "outlet": "HRD Australia"
+  },
+  "cdc11a4548": {
+   "company": "Liberty Bell Bay",
+   "month": "2026-07",
+   "headline": "Liberty Bell Bay smelter closes immediately with 217 jobs axed",
+   "standfirst": null,
+   "by": "model"
   },
   "53d1246353": {
    "company": "Nine",
@@ -1224,13 +1392,11 @@
    "standfirst": "The cuts affect metro mastheads as part of a restructure to drive a digital push.",
    "by": "model"
   },
-  "96d28efa9c": {
-   "company": "Qantas",
-   "month": "2026-07",
-   "headline": "Unlawfully sacked Qantas workers to wait almost six years for compensation",
+  "787537ebb5": {
+   "headline": "Maryvale paper mill cuts 84 jobs, blaming Victorian government for lack of timber",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "The Sydney Morning Herald"
+   "outlet": "ABC News"
   },
   "a445d0a6fc": {
    "company": "CIT",
@@ -1240,12 +1406,31 @@
    "by": "model"
   },
   "0feaf7e472": {
-   "company": "Valuer Herron Todd White",
-   "month": "2026-08",
    "headline": "Valuer Herron Todd White to cut 40 roles as it consolidates operations",
    "standfirst": null,
    "by": "outlet",
    "outlet": "Australian Financial Review"
+  },
+  "96d28efa9c": {
+   "headline": "Qantas mulls offshoring up to 1000 jobs to India in AI deal",
+   "standfirst": null,
+   "by": "outlet",
+   "outlet": "The Sydney Morning Herald",
+   "careful": true
+  },
+  "ea7d190896": {
+   "company": "Coles",
+   "month": "2026-08",
+   "headline": "Coles confirms it is moving jobs offshore to create the future",
+   "standfirst": "The company confirms it is moving jobs offshore to create the future and has landed a deal with Accenture.",
+   "by": "model"
+  },
+  "ef073af7b2": {
+   "company": "NSW Department of Customer Service",
+   "month": "2026-08",
+   "headline": "Customer Service NSW under fire over plan to cut 80 positions",
+   "standfirst": null,
+   "by": "model"
   },
   "ceb688da85": {
    "company": "News Corp",
@@ -1254,13 +1439,32 @@
    "standfirst": null,
    "by": "model"
   },
+  "7d1e32e5b4": {
+   "company": "SunRice",
+   "month": "2026-08",
+   "headline": "SunRice blames Commonwealth water policy for 78 job losses",
+   "standfirst": null,
+   "by": "model"
+  },
+  "d37308e5d1": {
+   "company": "Zoos Victoria",
+   "month": "2026-08",
+   "headline": "Zoos Victoria educators on the line in proposed job cuts",
+   "standfirst": null,
+   "by": "model"
+  },
+  "8e3ce5ce7b": {
+   "headline": "Atlassian’s $1.4bn splurge amid 1600 job cuts",
+   "standfirst": null,
+   "by": "outlet",
+   "outlet": "news.com.au"
+  },
   "f7f64375f6": {
    "company": "Rio Tinto",
    "month": "2026-08",
-   "headline": "Rio Tinto making 900 people redundant by the end of the year",
+   "headline": "Rio Tinto making 900 people redundant by year end",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "The Aussie Corporate"
+   "by": "model"
   },
   "67455fe822": {
    "company": "NAB",
@@ -1277,35 +1481,37 @@
    "by": "model"
   },
   "7255c731c2": {
-   "company": "BHP",
-   "month": "2026-08",
    "headline": "BHP to sack WA iron ore workers amid tech expansion",
    "standfirst": null,
    "by": "outlet",
    "outlet": "The West Australian"
   },
-  "0381577161": {
-   "company": "Qantas",
-   "month": "2026-08",
-   "headline": "Unemployed and unpaid: What the fate of sacked Qantas workers tells us",
-   "standfirst": null,
-   "by": "outlet",
-   "outlet": "The Sydney Morning Herald"
-  },
   "20733ed419": {
    "company": "Uber",
    "month": "2026-09",
-   "headline": "Uber Australia staff caught up in global job cuts",
+   "headline": "Uber cuts 3300 jobs worldwide including Australian staff",
    "standfirst": null,
    "by": "model"
   },
   "5d12601dda": {
    "company": "ANZ",
    "month": "2026-09",
-   "headline": "After axing 3500 jobs, ANZ chief’s grand plan has a long way to go",
+   "headline": "ANZ plans to restructure 400 tech roles via offshoring",
+   "standfirst": null,
+   "by": "model"
+  },
+  "499b489ce3": {
+   "company": "Whyalla Steelworks",
+   "month": "2026-09",
+   "headline": "Whyalla Steelworks cuts 600 jobs as blast furnace closes for good",
+   "standfirst": "Reports note the closure affects major operations and locals worry for the future.",
+   "by": "model"
+  },
+  "20a231fbe1": {
+   "headline": "Major Australian fashion brands Cue and Veronika Maine enter administration",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "The Age"
+   "outlet": "Nine"
   },
   "493c051014": {
    "company": "ABC",
@@ -1322,35 +1528,41 @@
    "by": "model"
   },
   "4413e511b3": {
-   "company": "Bendigo Bank",
-   "month": "2026-09",
    "headline": "Bendigo Bank to slash up to 140 jobs as outsourcing ramps up",
    "standfirst": null,
    "by": "outlet",
    "outlet": "Australian Financial Review"
   },
   "2e4dbcef4a": {
-   "company": "La Trobe University",
-   "month": "2026-09",
    "headline": "La Trobe University announces voluntary redundancies",
    "standfirst": null,
    "by": "outlet",
    "outlet": "The Aussie Corporate"
   },
   "4c6396d831": {
-   "company": "Kmart",
-   "month": "2026-09",
    "headline": "Kmart celebrates AI, axes staff",
    "standfirst": null,
    "by": "outlet",
    "outlet": "news.com.au"
   },
-  "c25324af33": {
-   "company": "Westpac",
+  "b9ec1c4f5b": {
+   "company": "Treasury Wine Estates",
    "month": "2026-10",
-   "headline": "Westpac cuts around 140 roles as Catalyst programme triggers restructure",
-   "standfirst": "The cuts are part of a rolling restructuring, with a spokesperson saying the latest moves are not AI-driven.",
+   "headline": "Treasury Wine Estates to axe 170 jobs at Penfolds",
+   "standfirst": null,
    "by": "model"
+  },
+  "37e062b74e": {
+   "headline": "Used car giant OzCar plunges into administration, 90 workers sacked",
+   "standfirst": null,
+   "by": "outlet",
+   "outlet": "Nine"
+  },
+  "c25324af33": {
+   "headline": "Westpac cuts over 250 roles in latest restructuring phase",
+   "standfirst": null,
+   "by": "outlet",
+   "outlet": "Retail Banker International"
   },
   "36f770c346": {
    "company": "BHP",
@@ -1373,48 +1585,57 @@
    "standfirst": null,
    "by": "model"
   },
-  "b55e2d0cc9": {
-   "company": "NAB",
+  "afbaea4764": {
+   "headline": "White knights emerge for 600 retrenched Whyalla workers",
+   "standfirst": null,
+   "by": "outlet",
+   "outlet": "The Advertiser"
+  },
+  "fbedfd6298": {
+   "company": "Cue",
    "month": "2026-10",
-   "headline": "NAB to cut up to 2,500 jobs in cost overhaul",
+   "headline": "More than half of remaining Cue stores to shut",
    "standfirst": null,
    "by": "model"
   },
-  "907f53d637": {
-   "company": "Macquarie",
+  "3909038390": {
+   "company": "Deloitte",
    "month": "2026-10",
-   "headline": "Macquarie Oil Traders Leave as Bank Restructures Commodity Units",
-   "standfirst": null,
-   "by": "outlet",
-   "outlet": "Bloomberg"
+   "headline": "Deloitte cuts 170 jobs in outsourcing refocus",
+   "standfirst": "The redundancies are part of a refocus on outsourcing as the troubled week worsens for the firm.",
+   "by": "model"
   },
-  "3f34f11a41": {
-   "company": "AMP",
+  "b55e2d0cc9": {
+   "company": "NAB",
    "month": "2026-10",
-   "headline": "AMP takeover talks build as bank considers restructure",
+   "headline": "NAB plans to cut up to 2,500 jobs in corporate overhaul",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "The Australian"
+   "by": "model"
   },
   "c11e92a31c": {
-   "company": "EnergyAustralia",
-   "month": "2026-10",
    "headline": "EnergyAustralia to cut 150 roles in cost-driven restructure",
    "standfirst": null,
    "by": "outlet",
    "outlet": "HRD Australia"
   },
+  "0e9dddfef7": {
+   "company": "Scyne",
+   "month": "2026-10",
+   "headline": "Scyne Advisory axes staff in Canberra Infrastructure and Transformation teams",
+   "standfirst": null,
+   "by": "model"
+  },
   "b080bbaffd": {
    "company": "ING Australia",
    "month": "2026-10",
-   "headline": "ING Australia part of global wholesale bank restructure affecting 400 roles",
-   "standfirst": "The bank says speculation on staff impact is 'premature'.",
+   "headline": "ING Australia confirms wholesale bank restructure with 400 global job cuts",
+   "standfirst": "The bank says speculation on staff impact is 'premature' and the cuts affect its global corporate and institutional teams.",
    "by": "model"
   },
-  "f4e19fb692": {
-   "company": "PwC",
+  "5e84c168d9": {
+   "company": "Fantastic Furniture",
    "month": "2026-10",
-   "headline": "PwC confirms redundancies in Data and AI team and Scyne",
+   "headline": "Fantastic Furniture shuts last Australian factory, 100 jobs axed",
    "standfirst": null,
    "by": "model"
   },
@@ -1426,25 +1647,37 @@
    "by": "model"
   },
   "ea0d0e04f3": {
-   "company": "Canva",
-   "month": "2026-11",
-   "headline": "Canva to cut more than 1000 jobs in ‘hardest moment’ of its history",
+   "headline": "Canva job cuts affect 1,271 roles in first redundancy round",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "The Age"
+   "outlet": "HRD Australia"
   },
   "0ccb4d06ac": {
    "company": "David Jones",
    "month": "2026-11",
-   "headline": "David Jones plans to cut 1500 staff as store closures loom",
-   "standfirst": "The retailer also plans to close 19 stores and cut an additional 60 head office roles.",
+   "headline": "David Jones plans to cut up to 1749 staff",
+   "standfirst": "A union says nearly 1700 staff have been handed redundancy notices as the retailer faces store closures.",
    "by": "model"
   },
   "fb429f8338": {
    "company": "Woodside",
    "month": "2026-11",
-   "headline": "Woodside cuts 500 jobs in global workforce as leadership changes",
-   "standfirst": "The company also announced a new dividend policy while the Treasurer defended the sector.",
+   "headline": "Woodside to cut more than 500 jobs worldwide",
+   "standfirst": null,
+   "by": "model"
+  },
+  "1b947217ae": {
+   "company": "Heidi Health",
+   "month": "2026-11",
+   "headline": "Heidi Health cuts over 100 jobs as two co-founders step back",
+   "standfirst": null,
+   "by": "model"
+  },
+  "e2301a29a3": {
+   "company": "Officeworks",
+   "month": "2026-11",
+   "headline": "Officeworks moving more support office work to India and Philippines",
+   "standfirst": null,
    "by": "model"
   },
   "650651e0d1": {
@@ -1454,10 +1687,16 @@
    "standfirst": null,
    "by": "model"
   },
+  "a4ed6f02e9": {
+   "headline": "Deakin University set to hand out voluntary redundancies",
+   "standfirst": null,
+   "by": "outlet",
+   "outlet": "Geelong Advertiser"
+  },
   "3fb55847b2": {
    "company": "Mirvac",
    "month": "2026-11",
-   "headline": "Mirvac cutting over 100 people in Development before Christmas",
+   "headline": "Mirvac cutting over 100 people in Development",
    "standfirst": null,
    "by": "model"
   },
@@ -1469,9 +1708,16 @@
    "by": "model"
   },
   "70b40992e8": {
-   "company": "Bendigo Bank",
+   "headline": "Bendigo Bank allegedly running ‘spill and fill’ job cuts on risk and compliance teams",
+   "standfirst": null,
+   "by": "outlet",
+   "outlet": "HR Leader",
+   "careful": true
+  },
+  "757d47ba0c": {
+   "company": "Komatsu",
    "month": "2026-11",
-   "headline": "Bendigo Bank allegedly running 'spill and fill' job cuts",
+   "headline": "Komatsu to close NSW mining equipment plant costing 265 jobs",
    "standfirst": null,
    "by": "model"
   },
@@ -1482,13 +1728,12 @@
    "standfirst": null,
    "by": "model"
   },
-  "30e065e218": {
-   "company": "Commonwealth Bank",
+  "93104301da": {
+   "company": "Capgemini",
    "month": "2026-11",
-   "headline": "CBA's Matt Comyn tells employers to provide AI training before layoffs",
+   "headline": "Capgemini Australia redundancies with about 100 more let go",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "HRD Australia"
+   "by": "model"
   },
   "88144a9a0a": {
    "company": "Lendlease",
@@ -1498,12 +1743,16 @@
    "by": "model"
   },
   "2f244fb690": {
-   "company": "Nine",
-   "month": "2026-11",
    "headline": "Nine job cuts, with all staff mandated back in the office four days a week in 2027",
    "standfirst": null,
    "by": "outlet",
    "outlet": "The Aussie Corporate"
+  },
+  "2ba9a0a2bf": {
+   "headline": "General Pants collapses into administration, almost 500 jobs at risk",
+   "standfirst": null,
+   "by": "outlet",
+   "outlet": "HRD Australia"
   },
   "8f00020a74": {
    "company": "Tarac",
@@ -1512,28 +1761,25 @@
    "standfirst": null,
    "by": "model"
   },
-  "2ba9a0a2bf": {
-   "company": "General Pants Co",
+  "f4e19fb692": {
+   "company": "PwC",
    "month": "2026-11",
-   "headline": "General Pants Co enters administration, putting 500 jobs at risk",
-   "standfirst": null,
-   "by": "outlet",
-   "outlet": "SBS News"
-  },
-  "5eda039738": {
-   "company": "Coles",
-   "month": "2026-11",
-   "headline": "Coles targets $1 billion savings, rules out more job cuts",
-   "standfirst": null,
-   "by": "outlet",
-   "outlet": "Inside Retail"
-  },
-  "2ad33b74e3": {
-   "company": "Deloitte",
-   "month": "2026-11",
-   "headline": "Deloitte Australia reaches 100 redundancies in Technology and Transformation",
+   "headline": "PwC confirms redundancies hit about seven people in Data and AI team",
    "standfirst": null,
    "by": "model"
+  },
+  "ba37ea8177": {
+   "company": "Peter Warren Automotive",
+   "month": "2026-11",
+   "headline": "Peter Warren Automotive cuts 200 jobs as Chinese brands move in",
+   "standfirst": null,
+   "by": "model"
+  },
+  "2ad33b74e3": {
+   "headline": "Deloitte Australia redundancies reach 100 people across Technology and Transformation in November",
+   "standfirst": null,
+   "by": "outlet",
+   "outlet": "The Aussie Corporate"
   },
   "fb1454b8e4": {
    "company": "Suncorp",
@@ -1543,33 +1789,28 @@
    "by": "model"
   },
   "a50f8c5fd5": {
-   "company": "Fortescue",
-   "month": "2026-12",
    "headline": "Fortescue poised to slash Pilbara jobs",
    "standfirst": null,
    "by": "outlet",
    "outlet": "The West Australian"
   },
   "067e1f397f": {
-   "company": "AMP",
-   "month": "2026-12",
    "headline": "AMP announces restructure – Urgent FSU info session today",
    "standfirst": null,
    "by": "outlet",
    "outlet": "Finance Sector Union"
   },
-  "2d897ccee1": {
-   "company": "ANZ",
+  "907f22bacc": {
+   "company": "NBN Co",
    "month": "2026-12",
-   "headline": "ANZ office days rise to three or four full days a week from April 2027, after job cuts and restructures",
+   "headline": "NBN Co redundancies affect 200 employees before Christmas",
    "standfirst": null,
-   "by": "outlet",
-   "outlet": "The Aussie Corporate"
+   "by": "model"
   },
-  "7a397ab04a": {
-   "company": "Canva",
+  "b7a0992508": {
+   "company": "Visy",
    "month": "2026-12",
-   "headline": "Canva rules out AI replacement as job cuts proceed",
+   "headline": "Visy mandates five days on site for all staff",
    "standfirst": null,
    "by": "model"
   },
@@ -1581,22 +1822,19 @@
    "by": "model"
   },
   "df3a20b467": {
-   "company": "Salesforce",
-   "month": "2026-12",
    "headline": "Salesforce redundancies in Sydney from 31 January are unconfirmed",
    "standfirst": null,
    "by": "outlet",
    "outlet": "The Aussie Corporate"
   },
   "cc23014b47": {
-   "company": "Woolworths",
-   "month": "2026-12",
-   "headline": "Woolworths cyber attack shuts online shopping and Norwest support office",
+   "headline": "Woolworths cyber attack shuts online shopping and its Norwest support office, as finance roles go to India",
    "standfirst": null,
-   "by": "model"
+   "by": "outlet",
+   "outlet": "The Aussie Corporate"
   },
   "4179ba5f43": {
-   "company": "Acenda Life",
+   "company": "Acenda",
    "month": "2026-12",
    "headline": "Acenda Life redundancies affect about 100 roles as merger wraps up",
    "standfirst": null,
@@ -1605,53 +1843,53 @@
   "2e1e3a39a5": {
    "company": "Bunnings",
    "month": "2026-12",
-   "headline": "Bunnings cuts about 230 tech jobs with handover to TCS",
+   "headline": "Bunnings to cut about 230 tech roles with handover to TCS",
    "standfirst": null,
    "by": "model"
   },
   "695a7b183a": {
-   "company": "Accenture",
-   "month": "2026-12",
-   "headline": "Accenture Australia plans another round of redundancies in February, a",
+   "headline": "Accenture Australia plans another round of redundancies in February",
    "standfirst": null,
    "by": "outlet",
    "outlet": "The Aussie Corporate"
   },
-  "f71ce1f82d": {
-   "company": "University of Wollongong",
-   "month": "2026-12",
-   "headline": "University of Wollongong to cut more jobs despite calls to halt process",
+  "18e81e8eeb": {
+   "headline": "Ferrari Formalwear collapses after 60 years with all stores to close immediately",
    "standfirst": null,
-   "by": "model"
+   "by": "outlet",
+   "outlet": "7NEWS"
+  },
+  "f71ce1f82d": {
+   "headline": "UOW to cut more jobs despite calls to halt a process 'tainted' by ICAC evidence",
+   "standfirst": null,
+   "by": "outlet",
+   "outlet": "Illawarra Mercury",
+   "careful": true
   },
   "c039648ce8": {
-   "company": "DHL's Tasman Cargo Airlines",
-   "month": "2026-12",
    "headline": "DHL's Tasman Cargo Airlines to cut 30 pilot jobs and its fleet from th",
    "standfirst": null,
    "by": "outlet",
    "outlet": "The Aussie Corporate"
   },
-  "8bf0b24c8c": {
-   "company": "Qantas",
-   "month": "2026-12",
-   "headline": "Qantas workers who were illegally sacked receive Christmas compensation",
-   "standfirst": null,
-   "by": "model"
-  },
-  "e1e4a78737": {
-   "company": "NAB",
-   "month": "2026-12",
-   "headline": "FSU member looks to ‘next chapter’ after NAB’s ‘horrendous’ restructure",
+  "8260a240cf": {
+   "headline": "Nearly 1000 public servants take redundancy, 500 more to go",
    "standfirst": null,
    "by": "outlet",
-   "outlet": "Finance Sector Union"
+   "outlet": "The West Australian"
+  },
+  "0c270d0132": {
+   "company": "ALDI",
+   "month": "2026-12",
+   "headline": "ALDI offshoring IT finance HR and buying roles",
+   "standfirst": null,
+   "by": "model"
   },
   "c8089cd075": {
    "company": "Cue",
    "month": "2026-12",
-   "headline": "Cue to shut down next month with 350 jobs to go",
-   "standfirst": null,
+   "headline": "Cue Clothing collapses with all stores set to close and 350 jobs lost",
+   "standfirst": "The fashion chain collapses as a Christmas blow for the retailer.",
    "by": "model"
   },
   "c74e022999": {

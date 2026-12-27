@@ -32,8 +32,8 @@ will would could may might can cannot not no than then also both each every all 
 around nearly almost least most only just still yet so if since until because due through within including
 cut cuts cutting job jobs role roles position positions staff worker workers employee employees people workforce redundancy redundancies redundant
 layoff layoffs axe axes axed shed sheds slash slashes loss losses lose loses lost go going sack sacked remove removed affect affected affecting
-plan plans planned planning set expect expected report reports reported reporting say says said tell told according outlet outlets coverage
-announce announces announced announcement confirm confirms confirmed face faces facing see sees make makes made making number numbers figure figures range ranging
+plan plans planned planning set expect expected report reports reported reporting according outlet outlets coverage
+announce announces announced announcement face faces facing see sees make makes made making number numbers figure figures range ranging
 receive receives received get gets continue continues proceed proceeds indicate indicates show shows suggest suggests note notes
 company firm employer business group australia australian australias part follow follows following total up-to one several various different differ differs vary varies
 result resulting impact impacted impacts involve involves include includes move moves week day days weeks give given unspecified detail details""".split())
@@ -104,8 +104,12 @@ def loaded(sources):
     return {w for w in inside - outside - FREE_STEMS if len(w) > 2}
 
 
+PRESS = re.compile(r"\b(reports|outlets|headlines|coverage|newspapers) (?:say|says|said|told|tell|confirm|confirmed)\b", re.I)
+
+
 def check(text, sources, names=(), jobs=None, extra=""):
     """Reasons the text is not supported by the sources; an empty list means it passed."""
+    text = PRESS.sub(r"\1", text)        # "reports say" is about the press; anyone else "said" it only if a report has them saying it
     src = " . ".join([*sources, *names, extra])
     why = []
     have = numbers(src) | number_words(src)
