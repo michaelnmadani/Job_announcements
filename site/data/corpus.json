@@ -1,12 +1,12 @@
 {
- "built": "2026-12-27T10:09:27+00:00",
- "reports": 951,
- "collected": 5421,
- "relevant": 1102,
+ "built": "2026-12-27T18:55:40+00:00",
+ "reports": 952,
+ "collected": 5429,
+ "relevant": 1103,
  "announcements": 285,
  "first": "2025-01",
  "last": "2026-12",
- "today": "2026-12-27",
+ "today": "2026-12-28",
  "employers": {
   "University of Canberra": [
    "University of Canberra"
@@ -7269,7 +7269,7 @@
    "id": "a:c8089cd075",
    "kind": "announcement",
    "title": "Cue, December 2026",
-   "text": "Cue, December 2026. Industry: retail, hospitality and gaming. About 350 jobs, going by the headlines. Reports: \"Fashion chain Cue to shut down next month [January 2027]; 350 jobs to go\" (The Sydney Morning Herald, The Age and Brisbane Times, 22 December 2026). \"Christmas blow as Australian retailer Cue Clothing collapses\" (7NEWS, 22 December 2026). \"Cue rescue collapses: All stores to close, staff axed in wind-down\" (The Australian, 22 December 2026).",
+   "text": "Cue, December 2026. Industry: retail, hospitality and gaming. About 350 jobs, going by the headlines. Reports: \"Fashion chain Cue to shut down next month [January 2027]; 350 jobs to go\" (The Sydney Morning Herald, The Age and WAtoday, 22 December 2026). \"Christmas blow as Australian retailer Cue Clothing collapses\" (7NEWS, 22 December 2026). \"Cue rescue collapses: All stores to close, staff axed in wind-down\" (The Australian, 22 December 2026).",
    "event": "c8089cd075",
    "company": "Cue",
    "industry": "retail",

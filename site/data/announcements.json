@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:09:27+00:00",
+ "updated": "2026-12-27T18:55:40+00:00",
  "industries": {
   "finance": "Finance, insurance & professional services",
   "resources": "Mining, energy & resources",
@@ -11,8 +11,8 @@
   "transport": "Transport, construction & logistics",
   "other": "Other / unclassified"
  },
- "article_count": 5421,
- "relevant_article_count": 1102,
+ "article_count": 5429,
+ "relevant_article_count": 1103,
  "events": [
   {
    "id": "84a00062fc",
@@ -14433,7 +14433,7 @@
   },
   {
    "id": "c8089cd075",
-   "signature": "6e966d4ffab7",
+   "signature": "c6b6cc48a36c",
    "company": "Cue",
    "tracked": true,
    "industry": "retail",
@@ -14450,7 +14450,7 @@
     "Closure",
     "Insolvency"
    ],
-   "summary": "5 reports from The Sydney Morning Herald, The Age, 7NEWS, Brisbane Times and others; about 350 jobs reported. Key headlines: Fashion chain Cue to shut down next month; 350 jobs to go | Christmas blow as Australian retailer Cue Clothing collapses | Cue rescue collapses: All stores to close, staff axed in wind-down",
+   "summary": "6 reports from The Sydney Morning Herald, The Age, 7NEWS, WAtoday and others; about 350 jobs reported. Key headlines: Fashion chain Cue to shut down next month; 350 jobs to go | Christmas blow as Australian retailer Cue Clothing collapses | Cue rescue collapses: All stores to close, staff axed in wind-down",
    "summary_method": "headline digest",
    "links": {},
    "sources": [
@@ -14472,6 +14472,13 @@
      "title": "Christmas blow as Australian retailer Cue Clothing collapses",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMHNkRmFWZEl4NVZPb3ZzWHp1SUZTSjhYU3FNekZtM1BqV2Y2ZWRfNldlMzRlUjBENW5tNGV2eExRSTgydXNzenU2R1hWdzFnSEhUZ3p4aERxczBWSjMzMjlhRmRncS1GSlFpWW5ocWxFYWV3VXdNUnJ6OERvREpncmlxX2FJbkpqc2Z1TTB2YVNreUZGWENoM29PUVZGWlRQOWNF0gGoAUFVX3lxTE9uMDRSMHI0VWp4eXdQQzJqTWo3Y1k5TnRsYkdxRmVMMGR3SWF5djBzWW0xSDJuSzV0cVJoOEwzMmRhRWtUblBFS0VzNzV3SUw4YXUxdHc2MXowVmF2NTFhQUFOc25JUHE5T0xoOTY2QS0zcEZoaGVUUjVkMjh6VDBMcy1HNXdLYVU1YnZiYk9rT2tqd2ZYREZiTTFfWkg4NE5VZWZiNm5xUQ?oc=5",
      "publisher": "7NEWS",
+     "type": "news",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Fashion chain Cue to shut down next month; 350 jobs to go",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNblY3X0JvbEt5LVRrSEhnUGYyREtTaFh0My1HRlpFUVhBVW9rLWYzY2lyc1BZRFVtV2NwdTlXMHh0aExKTUNyamZKN0Rla0l4SmY1eDdkREJlYkJkQlBBVVgwckU2ekExNVRBUjZjZVJyaHNraU10VC14YnU4RHIyNmhBelpXSnRtQUwyWXBOVzV4eDFkckVOOG9XUFpsd0s3Y1NBZUVKMVpxWXRyc0tNWEtUdFFQYnZFUXZQbFRFMm0?oc=5",
+     "publisher": "WAtoday",
      "type": "news",
      "date": "2026-12-22"
     },

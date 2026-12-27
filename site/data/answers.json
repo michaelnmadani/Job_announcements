@@ -1,7 +1,7 @@
 {
  "model": "Qwen 3.5 9B",
- "sentences": 291,
- "refused": 18,
+ "sentences": 292,
+ "refused": 17,
  "answers": [
   {
    "q": "What is happening at Westpac?",
@@ -327,13 +327,19 @@
    "show": false,
    "say": [
     {
-     "text": "Yes, the fashion chain Cue is closing with about 350 jobs to go as all stores shut down in January 2027 [2].",
+     "text": "Yes, the fashion chain Cue is closing, with reports stating that all stores will shut down in January 2027 [2].",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "text": "This collapse involves approximately 350 job cuts across the retail, hospitality, and gaming industries [2].",
      "cites": [
       2
      ]
     }
    ],
-   "refused": 1,
+   "refused": 0,
    "hits": [
     "c:Cue",
     "a:c8089cd075",
@@ -341,9 +347,9 @@
     "a:20a231fbe1",
     "t:Closure"
    ],
-   "in": 914,
-   "out": 61,
-   "ms": 25848
+   "in": 915,
+   "out": 51,
+   "ms": 53985
   },
   {
    "q": "What happened to the Nike shops in Sydney?",
@@ -2889,28 +2895,34 @@
    "show": false,
    "say": [
     {
-     "text": "Cue is facing a collapse with about 350 jobs to go as all stores are set to close in January 2027 [2].",
+     "text": "Cue is closing all its stores and axing about 350 jobs as the company collapses [3].",
      "cites": [
-      2
+      3
      ]
     },
     {
-     "text": "This follows earlier reports in September 2026 where jobs were described as at risk after the company entered administration [4].",
+     "text": "This decision follows the retailer entering administration in September 2026, which put those positions at risk [4].",
      "cites": [
       4
+     ]
+    },
+    {
+     "text": "The closures affect the retail, hospitality, and gaming industries [1].",
+     "cites": [
+      1
      ]
     }
    ],
    "refused": 0,
    "hits": [
     "c:Cue",
-    "a:c8089cd075",
     "a:fbedfd6298",
+    "a:c8089cd075",
     "a:20a231fbe1"
    ],
-   "in": 635,
-   "out": 59,
-   "ms": 17005
+   "in": 636,
+   "out": 62,
+   "ms": 44877
   },
   {
    "q": "What is happening at Bunnings?",
