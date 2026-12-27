@@ -1,8 +1,137 @@
 {
  "model": "Qwen 3.5 9B",
- "sentences": 8,
- "refused": 1,
+ "sentences": 46,
+ "refused": 3,
  "answers": [
+  {
+   "q": "Which bank has cut the most jobs?",
+   "show": true,
+   "say": [
+    {
+     "text": "ANZ has cut the most jobs with 3,900 positions announced since January 2025 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Bendigo Bank also reported cuts of about 145 jobs in September 2025 and up to 140 jobs in September 2026 [3][2].",
+     "cites": [
+      3,
+      2
+     ]
+    },
+    {
+     "text": "No figure was reported for the November 2026 cuts at Bendigo Bank [4].",
+     "cites": [
+      4
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "i:finance",
+    "a:4413e511b3",
+    "a:9875e61ea1",
+    "a:70b40992e8",
+    "a:909cacbb44"
+   ],
+   "in": 950,
+   "out": 87,
+   "ms": 35629
+  },
+  {
+   "q": "What is happening at Westpac?",
+   "show": true,
+   "say": [
+    {
+     "text": "Westpac has announced a total of 2,274 job cuts across various months since January 2025 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "The largest single round involved about 1,500 jobs in May 2025, while other cuts included about 200 jobs in September 2025 and about 190 jobs in February 2025 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "No specific job figure was reported for announcements in March 2026 or May 2026 [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "c:Westpac",
+    "a:ea8dbb1465",
+    "a:ea8dbb1465:1",
+    "a:80bbff7a7b",
+    "a:98bdde035d"
+   ],
+   "in": 1152,
+   "out": 109,
+   "ms": 70708
+  },
+  {
+   "q": "Why is Bunnings letting tech people go?",
+   "show": true,
+   "say": [
+    {
+     "text": "Bunnings is cutting jobs because it is moving technology roles offshore to India and the Philippines as part of an AI-driven push [2].",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "text": "The retailer is also outsourcing work to TCS teams in those countries [3].",
+     "cites": [
+      3
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "c:Bunnings",
+    "a:5cb6c3802e",
+    "a:2e1e3a39a5",
+    "a:5cb6c3802e:1"
+   ],
+   "in": 760,
+   "out": 45,
+   "ms": 24317
+  },
+  {
+   "q": "Which cuts have been blamed on artificial intelligence?",
+   "show": true,
+   "say": [
+    {
+     "text": "A total of 3,016 jobs across 11 announcements have been linked to AI or automation since January 2025, with the largest cuts being 850 at Qantas and 650 at Telstra [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Specific instances include 2,000 global cuts at WiseTech Global in February 2026 and 1,600 cuts at Atlassian in March 2026, both cited as part of AI strategies [2][4].",
+     "cites": [
+      2,
+      4
+     ]
+    }
+   ],
+   "refused": 1,
+   "hits": [
+    "t:AI & automation",
+    "a:0004d43fd8:1",
+    "a:b55e2d0cc9:8",
+    "a:5ea06e81a5",
+    "a:09b0ebdde9"
+   ],
+   "in": 1464,
+   "out": 149,
+   "ms": 45551
+  },
   {
    "q": "Where are wages rising fastest?",
    "show": true,
@@ -62,6 +191,66 @@
    "ms": 48671
   },
   {
+   "q": "What was announced in June 2026?",
+   "show": true,
+   "say": [
+    {
+     "text": "In June 2026, there were 17 job cut announcements totaling 2,204 reported jobs, with the largest being 500 at Barbeques Galore [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Specific cuts included 300 jobs at Southern Cross Media and 300 at Lincraft, while Woolworths announced hundreds of corporate jobs would be offshored without an exact figure [1][5].",
+     "cites": [
+      1,
+      5
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "m:2026-06",
+    "a:f99a06521a",
+    "a:2d8e884549:1",
+    "a:d60acad152",
+    "a:4864b332ca"
+   ],
+   "in": 998,
+   "out": 89,
+   "ms": 16103
+  },
+  {
+   "q": "Compare job cuts at Qantas and Telstra",
+   "show": true,
+   "say": [
+    {
+     "text": "Qantas announced a total of 850 job cuts in November 2026, while Telstra reported a total of 1,300 job cuts across multiple announcements since January 2025 [1][2].",
+     "cites": [
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Both companies cited an AI-driven overhaul as the reason for their respective reductions [4][3].",
+     "cites": [
+      4,
+      3
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "c:Qantas",
+    "c:Telstra",
+    "a:09b0ebdde9",
+    "a:650651e0d1"
+   ],
+   "in": 952,
+   "out": 70,
+   "ms": 22789
+  },
+  {
    "q": "What is the unemployment rate?",
    "show": true,
    "say": [
@@ -83,6 +272,318 @@
    "in": 1085,
    "out": 34,
    "ms": 38315
+  },
+  {
+   "q": "What was the biggest single announcement?",
+   "show": false,
+   "say": [
+    {
+     "text": "The biggest single announcement was ANZ cutting 3,500 jobs in September 2025 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Other major single announcements included NAB with 2,500 jobs in October 2026 and David Jones with 1,749 jobs in November 2026 [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "o:all",
+    "o:companies",
+    "c:Salesforce",
+    "c:Network Ten",
+    "c:Officeworks"
+   ],
+   "in": 964,
+   "out": 69,
+   "ms": 22978
+  },
+  {
+   "q": "Rank employers by jobs cut",
+   "show": false,
+   "say": [
+    {
+     "text": "Since January 2025, ANZ cut the most jobs with 3,900, followed by NAB with 3,070 and Westpac with 2,274 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "The largest single announcement was ANZ cutting 3,500 jobs in September 2025, while NAB's 2,500 cuts were announced in October 2026 [2].",
+     "cites": [
+      2
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "o:companies",
+    "o:all",
+    "a:b55e2d0cc9:8",
+    "y:2025",
+    "i:other"
+   ],
+   "in": 1500,
+   "out": 93,
+   "ms": 34536
+  },
+  {
+   "q": "What did ANZ announce in September 2025?",
+   "show": false,
+   "say": [
+    {
+     "text": "ANZ announced about 3,500 job cuts in September 2025 as part of a new strategy [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 1,
+   "hits": [
+    "a:e57b7ec04b:4",
+    "a:e57b7ec04b:5",
+    "c:ANZ",
+    "m:2025-09"
+   ],
+   "in": 975,
+   "out": 61,
+   "ms": 21571
+  },
+  {
+   "q": "NAB redundancies October 2026",
+   "show": false,
+   "say": [
+    {
+     "text": "NAB announced plans to cut about 2,500 jobs in October 2026, though the bank later agreed to no forced redundancies before Christmas and moved some cuts to 2027 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "This figure was reported by multiple outlets including The Australian and HR Leader, with the employer stating the cuts were not linked to AI [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "The October 2026 review also lists NAB's 2,500 job cuts as the largest among 14 announcements that month [4].",
+     "cites": [
+      4
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "a:b55e2d0cc9:5",
+    "a:b55e2d0cc9:2",
+    "c:NAB",
+    "m:2026-10"
+   ],
+   "in": 1076,
+   "out": 110,
+   "ms": 31253
+  },
+  {
+   "q": "What happened to the Nike shops in Sydney?",
+   "show": false,
+   "say": [
+    {
+     "text": "Seven Nike-branded stores in Sydney closed after the franchisee that ran them collapsed, resulting in more than 100 staff losing their jobs [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "This event occurred in September 2025 and affected the retail industry in NSW [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "a:6d4ff14fc2",
+    "i:retail",
+    "a:1699a2704b"
+   ],
+   "in": 654,
+   "out": 53,
+   "ms": 15581
+  },
+  {
+   "q": "Has the CSIRO been losing scientists?",
+   "show": false,
+   "say": [
+    {
+     "text": "Yes, CSIRO has announced job cuts affecting about 350 research jobs [3].",
+     "cites": [
+      3
+     ]
+    },
+    {
+     "text": "These cuts were reported in November 2025 and were described as part of a major overhaul and cost-cutting drive [3].",
+     "cites": [
+      3
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "c:CSIRO",
+    "a:d6f6737343",
+    "a:878e2c37aa",
+    "a:878e2c37aa:1",
+    "a:a055ac6e80"
+   ],
+   "in": 1010,
+   "out": 48,
+   "ms": 19815
+  },
+  {
+   "q": "Tomago smelter future",
+   "show": false,
+   "say": [
+    {
+     "text": "Tomago Aluminium announced that 1,500 jobs were at risk in October 2025 but have since been saved [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "A $2.5 billion deal announced in August 2026 keeps the smelter open [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "a:a7d9048a5e"
+   ],
+   "in": 336,
+   "out": 54,
+   "ms": 11581
+  },
+  {
+   "q": "What did unions say about bank restructures?",
+   "show": false,
+   "say": [
+    {
+     "text": "Unions reported that the Commonwealth Bank cut over 230 additional jobs and that total cuts surpassed 1,000 for 2026 [2].",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "text": "They also stated that the bank reversed a previous plan to cut 45 jobs after union backlash [4].",
+     "cites": [
+      4
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "a:67455fe822",
+    "a:6b29b57da7",
+    "a:c96066c70c",
+    "a:e7fe803643",
+    "a:fd39193a0d"
+   ],
+   "in": 1184,
+   "out": 58,
+   "ms": 24591
+  },
+  {
+   "q": "How much is pay going up in health care?",
+   "show": false,
+   "say": [
+    {
+     "text": "Pay in health care and social assistance rose 4.9% over the year to the September quarter 2026 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "No specific pay figure was reported for the broader health and community services sector in the provided records [5].",
+     "cites": [
+      5
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "s:Q",
+    "a:4d3556aa8a",
+    "s:K",
+    "s:N",
+    "i:health"
+   ],
+   "in": 809,
+   "out": 50,
+   "ms": 18142
+  },
+  {
+   "q": "Job vacancies in construction",
+   "show": false,
+   "say": [
+    {
+     "text": "There were 20,000 job vacancies in the construction industry in the September quarter 2026, which was up 2.6% over the year [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Additionally, the change in vacancies for construction over the year was +2.6% [3].",
+     "cites": [
+      3
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "s:E",
+    "s:I",
+    "s:vacancies",
+    "i:transport",
+    "s:C"
+   ],
+   "in": 925,
+   "out": 60,
+   "ms": 21466
+  },
+  {
+   "q": "Is mining employment growing?",
+   "show": false,
+   "say": [
+    {
+     "text": "Mining employment is growing, with filled jobs increasing by 3.1% to reach 240,700 in the September quarter 2026 [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "While the industry saw a 27.9% rise in job vacancies over the same period, a specific report from April 2026 noted that Yancoal's Collie mine was cutting production and workers without providing a total job figure [4][5].",
+     "cites": [
+      4,
+      5
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "s:B",
+    "s:filled_jobs",
+    "s:wages",
+    "a:a6c15bf613",
+    "s:vacancies"
+   ],
+   "in": 1072,
+   "out": 93,
+   "ms": 29695
   },
   {
    "q": "Which industries have the slowest wage growth?",

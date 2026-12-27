@@ -3,159 +3,206 @@
   "file": "File:University of Canberra 1.jpg"
  },
  "Vow": {
-  "file": null
+  "file": null,
+  "scene": "factory"
  },
  "Katunga Fresh": {
-  "file": null
+  "file": null,
+  "scene": "factory"
  },
  "Oceania Glass": {
-  "file": null
+  "file": null,
+  "scene": "factory"
  },
  "Scyne": {
-  "file": null
+  "file": null,
+  "scene": "office"
  },
  "Healthscope": {
-  "file": null
+  "file": null,
+  "scene": "office"
  },
  "St John WA": {
-  "file": null
+  "file": null,
+  "scene": "office"
  },
  "NSW Department of Customer Service": {
-  "file": null
+  "file": null,
+  "scene": "campus"
  },
  "Bupa": {
-  "file": null
+  "file": null,
+  "scene": "office"
  },
  "XL Express": {
-  "file": null
+  "file": null,
+  "scene": "truck"
  },
  "Annecto": {
-  "file": null
+  "file": null,
+  "scene": "factory"
  },
  "Museums Victoria": {
   "file": "File:Museums Victoria.jpg"
  },
  "Art Gallery of NSW": {
-  "file": null
+  "file": null,
+  "scene": "campus"
  },
  "Mount Gibson Iron": {
-  "file": null
+  "file": null,
+  "scene": "mine"
  },
  "AKD": {
-  "file": null
+  "file": null,
+  "scene": "factory"
  },
  "State Library Victoria": {
   "file": "File:Melbourne State Library.jpg"
  },
  "QCoal": {
-  "file": null
+  "file": null,
+  "scene": "mine"
  },
  "Dicky Bill": {
-  "file": null
+  "file": null,
+  "scene": "factory"
  },
  "Zone RV": {
-  "file": null
+  "file": null,
+  "scene": "factory"
  },
  "Matchbox Pictures": {
-  "file": null
+  "file": null,
+  "scene": "screens"
  },
  "TasFoods": {
-  "file": null
+  "file": null,
+  "scene": "factory"
  },
  "Montu": {
-  "file": null
+  "file": null,
+  "scene": "office"
  },
  "Raptis": {
-  "file": null
+  "file": null,
+  "scene": "factory"
  },
  "oOh!media": {
-  "file": null
+  "file": null,
+  "scene": "screens"
  },
  "Liberty Bell Bay": {
-  "file": null
+  "file": null,
+  "scene": "factory"
  },
  "Yancoal": {
-  "file": null
+  "file": null,
+  "scene": "mine"
  },
  "G8 Education": {
-  "file": null
+  "file": null,
+  "scene": "office"
  },
  "Tasmanian Government": {
-  "file": null
+  "file": null,
+  "scene": "campus"
  },
  "Officeworks": {
-  "file": null
+  "file": null,
+  "scene": "shop"
  },
  "Sunshine Coast Council": {
-  "file": null
+  "file": null,
+  "scene": "campus"
  },
  "Deakin University": {
   "file": "File:Deakin University Burwood Campus.jpg"
  },
  "TasTAFE": {
-  "file": null
+  "file": null,
+  "scene": "campus"
  },
  "Zoos Victoria": {
-  "file": null
+  "file": null,
+  "scene": "campus"
  },
  "M&C Saatchi": {
-  "file": null
+  "file": null,
+  "scene": "screens"
  },
  "Lincraft": {
-  "file": null
+  "file": null,
+  "scene": "shop"
  },
  "Mineral Resources": {
-  "file": null
+  "file": null,
+  "scene": "mine"
  },
  "Forestry Corporation of NSW": {
-  "file": null
+  "file": null,
+  "scene": "factory"
  },
  "SunRice": {
-  "file": null
+  "file": null,
+  "scene": "factory"
  },
  "Opal": {
-  "file": null
+  "file": null,
+  "scene": "factory"
  },
  "Herron Todd White": {
-  "file": null
+  "file": null,
+  "scene": "office"
  },
  "Whyalla Steelworks": {
-  "file": null
+  "file": null,
+  "scene": "factory"
  },
  "Treasury Wine Estates": {
-  "file": null
+  "file": null,
+  "scene": "factory"
  },
  "OzCar": {
-  "file": null
+  "file": null,
+  "scene": "shop"
  },
  "Fantastic Furniture": {
-  "file": null
+  "file": null,
+  "scene": "factory"
  },
  "Heidi Health": {
-  "file": null
+  "file": null,
+  "scene": "screens"
  },
  "Komatsu": {
-  "file": null
+  "file": null,
+  "scene": "factory"
  },
  "Capgemini": {
-  "file": null
+  "file": null,
+  "scene": "screens"
  },
  "Peter Warren Automotive": {
   "file": "File:Peter Warren Automotive 17.jpg"
  },
  "Visy": {
-  "file": null
+  "file": null,
+  "scene": "factory"
  },
  "Ferrari Formalwear": {
-  "file": null
+  "file": null,
+  "scene": "shop"
  },
  "Tasman Cargo Airlines": {
   "file": "File:VH-TCA NZAA 8721 (9222824524) (3).jpg"
  },
  "WA Government": {
-  "file": null
+  "file": null,
+  "scene": "campus"
  },
  "ALDI": {
-  "file": null
+  "file": null,
+  "scene": "shop"
  }
 }
