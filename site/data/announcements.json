@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:54:12+00:00",
+ "updated": "2026-12-28T23:51:55+00:00",
  "industries": {
   "finance": "Finance, insurance & professional services",
   "resources": "Mining, energy & resources",
@@ -11,8 +11,8 @@
   "transport": "Transport, construction & logistics",
   "other": "Other / unclassified"
  },
- "article_count": 5431,
- "relevant_article_count": 1103,
+ "article_count": 5444,
+ "relevant_article_count": 1105,
  "events": [
   {
    "id": "84a00062fc",
@@ -12535,13 +12535,13 @@
   },
   {
    "id": "0ccb4d06ac",
-   "signature": "6ab050e842be",
+   "signature": "823621889b24",
    "company": "David Jones",
    "tracked": true,
    "industry": "retail",
    "date": "2026-11-03",
    "month": "2026-11",
-   "last_reported": "2026-12-19",
+   "last_reported": "2026-12-28",
    "jobs": 1749,
    "reported": null,
    "status": null,
@@ -12556,7 +12556,7 @@
     "Insolvency",
     "Union response"
    ],
-   "summary": "56 reports from The Age, The Sydney Morning Herald, The Guardian, HRD Australia and others; about 1,749 jobs reported. Key headlines: David Jones to axe more than 1500 staff | David Jones to Cut 1,500 Jobs in Survival Fight, Union Says | Checking out: David Jones cutting 1500 staff",
+   "summary": "58 reports from The Age, The Sydney Morning Herald, The Guardian, HRD Australia and others; about 1,749 jobs reported. Key headlines: David Jones to axe more than 1500 staff | David Jones to Cut 1,500 Jobs in Survival Fight, Union Says | Checking out: David Jones cutting 1500 staff",
    "summary_method": "headline digest",
    "links": {
     "website": "https://www.davidjones.com"
@@ -12953,6 +12953,20 @@
      "publisher": "ABC News",
      "type": "news",
      "date": "2026-12-19"
+    },
+    {
+     "title": "David Jones closures: Nine shops including Hay Street Mall, Perth to close on December 28 as 2000 lose jobs",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVlBEQ1BQbWQ0blFqNGhycmhMSmU3b3lqTGFyVk8zM01RWHpJUzRmNi1qaW5KOE9Xa3djdlo1SEIwOXVJOVB4b0FYYzN4S0dZWFFQb04wb2J3azVBaFZ1MFhGNFNNNFBsSE5NcjBJOC1teWQyWjhwTk5KSEYyd2I2UHBGQ2RCbUVWeWJrbXNvVGhpcDhOSklyQTNFS05mcml2dGtQUm5VM2ZXMmp2WkVqTTdkcVBtMktWd0JOUzNHTzlEM1hmdkV0UTJZd21xdmZZSWtTcW16SmxyNXJ1WllfZWJ30gHnAUFVX3lxTE5UdmNHUmNLajJPNldvb1JaaHRKR041RWtOSVVnelp1SGZHV1Z0R01veVdNZV8wSENXbVd3cThxRFdQT3NIMy04NmNhUV8wSjUwRTAxdUQyWHpmdDBhVXE4SFc3Rk5TM0xUTk53UEdoaUxFZ1dESUxaS2l2bUk0UXdmbnRLN0RsdFNmX0hRQXl0dkdyUzg0SWVfMmp4N1kyRG1qaDd6cHJObHJsdm5wUWxndGZzeXlaSmxpeW1PT3VuMENsRHRDVUplRmpJRTdtTlp6Mng3MlhCbnZHRGYtRnM0azRsN3ozZw?oc=5",
+     "publisher": "The West Australian",
+     "type": "news",
+     "date": "2026-12-28"
+    },
+    {
+     "title": "‘Saying goodbye’: David Jones to close nine stores around Australia today",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb0xpSE9nM0otZkFic25qVy1FM3VfbkxnREN3V0ZCRW5YSmlsSlBNQmgzblFQZlZHUjBWVG16MmdWYkdUTVJTR0xyRkVmYTlpUURmaERZNDhkT2JvcG5ZdmI0c3RvT2pmSjV1aFEyU3JjX0hWdklOTzhBRGppQ1Jhem5xR0ZiQUNOWWlUNXhZeXhvSjFyRDVCcmJheERPZnJWeTVyZWoyaw?oc=5",
+     "publisher": "Nine",
+     "type": "news",
+     "date": "2026-12-28"
     }
    ],
    "corrections": [

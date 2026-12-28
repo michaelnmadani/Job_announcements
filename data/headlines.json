@@ -2920,32 +2920,6 @@
    }
   ]
  },
- "b5eaaf5d5c45": {
-  "company": "David Jones",
-  "month": "2026-11",
-  "headline": "David Jones plans to cut up to 1749 staff",
-  "standfirst": "A union says nearly 1700 staff have been handed redundancy notices as the retailer faces store closures.",
-  "by": "model",
-  "tries": [
-   {
-    "headline": "David Jones to cut 1500 staff before Christmas",
-    "refused": [
-     "the job figure should be 1,749",
-     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
-    ],
-    "standfirst": "A union says nearly 1700 staff have been handed redundancy notices as the retailer faces store closures.",
-    "standfirst_refused": []
-   },
-   {
-    "headline": "David Jones plans to cut up to 1749 staff",
-    "refused": [],
-    "standfirst": "Reports differ on the exact number, with some citing 1689 roles at risk or cuts before Christmas.",
-    "standfirst_refused": [
-     "the reports do not support the words \"exact\", \"citing\""
-    ]
-   }
-  ]
- },
  "c408f54148c2": {
   "company": "Canva",
   "month": "2026-11",
@@ -5961,6 +5935,33 @@
    {
     "headline": "University of Canberra to cut 52 teaching positions",
     "refused": []
+   }
+  ]
+ },
+ "8a71568e74cb": {
+  "company": "David Jones",
+  "month": "2026-11",
+  "headline": "David Jones to cut 1,749 jobs as store closures loom",
+  "standfirst": "A union says nearly 1700 staff have been handed redundancy notices as the retailer faces store closures.",
+  "by": "model",
+  "tries": [
+   {
+    "headline": "David Jones to cut 1500 staff before Christmas",
+    "refused": [
+     "the job figure should be 1,749",
+     "it copies a report almost word for word; open with the number, the place or the action instead, and use a different verb"
+    ],
+    "standfirst": "A union says nearly 1700 staff have been handed redundancy notices as the retailer faces store closures.",
+    "standfirst_refused": []
+   },
+   {
+    "headline": "David Jones to cut 1,749 jobs as store closures loom",
+    "refused": [],
+    "standfirst": "Nearly 1,700 staff have already been handed redundancy notices while the retailer faces customer losses to Myer.",
+    "standfirst_refused": [
+     "the reports do not support the word \"already\"",
+     "\"handed notice\" is only a claim in the reports; say who claims it"
+    ]
    }
   ]
  }

@@ -1,7 +1,7 @@
 {
  "model": "Qwen 3.5 9B",
- "sentences": 292,
- "refused": 17,
+ "sentences": 291,
+ "refused": 16,
  "answers": [
   {
    "q": "What is happening at Westpac?",
@@ -855,13 +855,13 @@
    "show": false,
    "say": [
     {
-     "text": "David Jones announced cuts of about 1,749 jobs in November 2026, which included 1,689 store staff and 60 head office roles [2].",
+     "text": "David Jones announced it would close stores and place about 1,749 jobs at risk in November 2026, including 1,689 store staff and 60 head office roles [2].",
      "cites": [
       2
      ]
     },
     {
-     "text": "The company also reported two store closures in December 2025 in NSW, though no specific job figure was given for that announcement [4].",
+     "text": "Earlier reports from December 2025 mentioned the closure of two NSW stores but did not provide a specific job figure [4].",
      "cites": [
       4
      ]
@@ -875,8 +875,8 @@
     "a:1699a2704b"
    ],
    "in": 855,
-   "out": 72,
-   "ms": 24748
+   "out": 74,
+   "ms": 13786
   },
   {
    "q": "newsroom job losses at Nine",
@@ -1718,22 +1718,18 @@
    "show": false,
    "say": [
     {
-     "text": "Between January 2025 and the reported dates, 20 announcements linked to insolvency were recorded, with the largest cuts involving David Jones [1].",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "text": "Other employers that collapsed into administration include MA Services Group, Mosaic Brands, Jeanswest, Barbeques Galore, Cue, Tahmoor Coal, Liberty Bell Bay, Ferrari Formalwear, General Pants Co, OzCar, Dashdot, Raptis, TasFoods, Zone RV, Nike store franchisee, XL Express, and Healthscope [1].",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "text": "Some of these, such as General Pants Co and TasFoods, had job figures described as \"at risk\" rather than confirmed cuts [2][4].",
+     "text": "Based on the reports, employers that collapsed into administration include General Pants Co [2], TasFoods [3], MA Services Group [4], and OzCar [5].",
      "cites": [
       2,
-      4
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "text": "The source data also lists Cue, Ferrari Formalwear, General Pants Co, David Jones, OzCar, Liberty Bell Bay, Barbeques Galore, Dashdot, Raptis, TasFoods, Tahmoor Coal, MA Services Group, Zone RV, Nike store franchisee, XL Express, Healthscope, and Jeanswest as the employers involved in insolvency announcements since January 2025 [1].",
+     "cites": [
+      1
      ]
     }
    ],
@@ -1741,13 +1737,13 @@
    "hits": [
     "t:Insolvency",
     "a:2ba9a0a2bf",
-    "a:b318ae5044",
     "a:87beb52164",
+    "a:b318ae5044",
     "a:37e062b74e"
    ],
-   "in": 1120,
-   "out": 140,
-   "ms": 31094
+   "in": 1106,
+   "out": 122,
+   "ms": 23527
   },
   {
    "q": "Which job cuts are linked to offshoring?",
@@ -2058,6 +2054,35 @@
    "ms": 32751
   },
   {
+   "q": "What is happening at David Jones?",
+   "show": false,
+   "say": [
+    {
+     "text": "About 1,749 jobs were cut at David Jones in November 2026 after the retailer entered administration, affecting 1,689 store staff and 60 head office roles [2][3].",
+     "cites": [
+      2,
+      3
+     ]
+    },
+    {
+     "text": "Store closures were also reported in December 2025 in NSW [4].",
+     "cites": [
+      4
+     ]
+    }
+   ],
+   "refused": 0,
+   "hits": [
+    "c:David Jones",
+    "a:0ccb4d06ac:7",
+    "a:0ccb4d06ac:3",
+    "a:1699a2704b"
+   ],
+   "in": 856,
+   "out": 65,
+   "ms": 12866
+  },
+  {
    "q": "What is happening at ANZ?",
    "show": false,
    "say": [
@@ -2085,30 +2110,6 @@
    "in": 1277,
    "out": 69,
    "ms": 32933
-  },
-  {
-   "q": "What is happening at David Jones?",
-   "show": false,
-   "say": [
-    {
-     "text": "David Jones entered administration in November 2026, resulting in about 1,749 job cuts across retail, hospitality, and gaming industries [1][2][3].",
-     "cites": [
-      1,
-      2,
-      3
-     ]
-    }
-   ],
-   "refused": 1,
-   "hits": [
-    "c:David Jones",
-    "a:0ccb4d06ac:7",
-    "a:0ccb4d06ac:3",
-    "a:1699a2704b"
-   ],
-   "in": 856,
-   "out": 82,
-   "ms": 14484
   },
   {
    "q": "What is happening at Canva?",

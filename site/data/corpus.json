@@ -1,12 +1,12 @@
 {
- "built": "2026-12-27T22:54:12+00:00",
- "reports": 952,
- "collected": 5431,
- "relevant": 1103,
+ "built": "2026-12-28T23:51:55+00:00",
+ "reports": 954,
+ "collected": 5444,
+ "relevant": 1105,
  "announcements": 285,
  "first": "2025-01",
  "last": "2026-12",
- "today": "2026-12-28",
+ "today": "2026-12-29",
  "employers": {
   "University of Canberra": [
    "University of Canberra"
@@ -6376,7 +6376,7 @@
    "id": "a:0ccb4d06ac:2",
    "kind": "announcement",
    "title": "David Jones, November 2026",
-   "text": "David Jones, November 2026. Industry: retail, hospitality and gaming. About 1,749 jobs: 1,689 store staff given notice and 60 head office roles. Places named: SA, WA. Reports: \"David Jones cuts 60 HQ roles as bidders circle\" (The Australian, 24 November 2026). \"David Jones to cut 60 head office jobs, with HR roles on the line\" (HRD Australia, 24 November 2026). \"Christmas nightmare: 450 jobs gone as David Jones Rundle Mall closes\" (The Advertiser, 17 December 2026). \"‘Alarming’: David Jones workers brace for job losses as store closures loom\" (The Age and The Sydney Morning Herald, 3 November 2026). \"David Jones goes into administration, with store closures expected and thousands of jobs at risk\" (The Guardian, 4 November 2026).",
+   "text": "David Jones, November 2026. Industry: retail, hospitality and gaming. About 1,749 jobs: 1,689 store staff given notice and 60 head office roles. Places named: SA, WA. Reports: \"David Jones cuts 60 HQ roles as bidders circle\" (The Australian, 24 November 2026). \"David Jones to cut 60 head office jobs, with HR roles on the line\" (HRD Australia, 24 November 2026). \"Christmas nightmare: 450 jobs gone as David Jones Rundle Mall closes\" (The Advertiser, 17 December 2026). \"David Jones closures: Nine shops including Hay Street Mall, Perth to close on December 28 as 2000 lose jobs\" (The West Australian, 28 December 2026). \"‘Alarming’: David Jones workers brace for job losses as store closures loom\" (The Age and The Sydney Morning Herald, 3 November 2026).",
    "event": "0ccb4d06ac",
    "company": "David Jones",
    "industry": "retail",
@@ -6400,7 +6400,7 @@
    "id": "a:0ccb4d06ac:3",
    "kind": "announcement",
    "title": "David Jones, November 2026",
-   "text": "David Jones, November 2026. Industry: retail, hospitality and gaming. About 1,749 jobs: 1,689 store staff given notice and 60 head office roles. Places named: SA, WA. Reports: \"David Jones staff face uncertain future as store closure reports mount\" (HRD Australia, 4 November 2026). \"Devastating scenes as David Jones collapses into administration\" (Nine, 5 November 2026). \"David Jones stores tipped to close as retailer enters administration\" (ABC News, 5 November 2026). \"David Jones enters administration, leaving thousands of jobs in limbo\" (HRD Australia, 5 November 2026). \"David Jones employees’ future unclear as retailer enters administration\" (HR Leader, 6 November 2026). \"Gift cards, jobs and Christmas plans: What David Jones’ collapse means for you\" (7NEWS, 6 November 2026).",
+   "text": "David Jones, November 2026. Industry: retail, hospitality and gaming. About 1,749 jobs: 1,689 store staff given notice and 60 head office roles. Places named: SA, WA. Reports: \"David Jones goes into administration, with store closures expected and thousands of jobs at risk\" (The Guardian, 4 November 2026). \"David Jones staff face uncertain future as store closure reports mount\" (HRD Australia, 4 November 2026). \"Devastating scenes as David Jones collapses into administration\" (Nine, 5 November 2026). \"David Jones stores tipped to close as retailer enters administration\" (ABC News, 5 November 2026). \"David Jones enters administration, leaving thousands of jobs in limbo\" (HRD Australia, 5 November 2026). \"David Jones employees’ future unclear as retailer enters administration\" (HR Leader, 6 November 2026).",
    "event": "0ccb4d06ac",
    "company": "David Jones",
    "industry": "retail",
@@ -6424,7 +6424,7 @@
    "id": "a:0ccb4d06ac:4",
    "kind": "announcement",
    "title": "David Jones, November 2026",
-   "text": "David Jones, November 2026. Industry: retail, hospitality and gaming. About 1,749 jobs: 1,689 store staff given notice and 60 head office roles. Places named: SA, WA. Reports: \"Half of all David Jones stores set to close as administrators wait for rescue bids\" (The West Australian, 10 November 2026). \"David Jones to close 19 stores and cut jobs\" (ABC News, 10 November 2026). \"David Jones shuts half its stores, thousands of staff in the lurch\" (Nine, 10 November 2026). \"David Jones's receiver reveals list of 19 stores set to close\" (ABC News, 10 November 2026). \"Three David Jones stores in Perth closing, with hundreds of jobs expected to be axed\" (The West Australian, 10 November 2026).",
+   "text": "David Jones, November 2026. Industry: retail, hospitality and gaming. About 1,749 jobs: 1,689 store staff given notice and 60 head office roles. Places named: SA, WA. Reports: \"Gift cards, jobs and Christmas plans: What David Jones’ collapse means for you\" (7NEWS, 6 November 2026). \"Half of all David Jones stores set to close as administrators wait for rescue bids\" (The West Australian, 10 November 2026). \"David Jones to close 19 stores and cut jobs\" (ABC News, 10 November 2026). \"David Jones shuts half its stores, thousands of staff in the lurch\" (Nine, 10 November 2026). \"David Jones's receiver reveals list of 19 stores set to close\" (ABC News, 10 November 2026). \"Three David Jones stores in Perth closing, with hundreds of jobs expected to be axed\" (The West Australian, 10 November 2026).",
    "event": "0ccb4d06ac",
    "company": "David Jones",
    "industry": "retail",
@@ -6521,6 +6521,30 @@
    "kind": "announcement",
    "title": "David Jones, November 2026",
    "text": "David Jones, November 2026. Industry: retail, hospitality and gaming. About 1,749 jobs: 1,689 store staff given notice and 60 head office roles. Places named: SA, WA. Reports: \"David Jones collapse: Blow for staff ahead of Christmas as administrators close another four stores\" (The West Australian, 17 December 2026). \"'Regrettable': four more David Jones stores to close\" (The Canberra Times and AAP, 17 December 2026). \"More David Jones stores to close after collapse\" (The New Daily, 17 December 2026). \"More bad news for retail workers with further David Jones stores to close\" (ABC News, 17 December 2026). \"David Jones store closures reach 23 in second redundancy wave\" (HRD Australia, 18 December 2026). \"End of an era as David Jones stores begin to close\" (ABC News, 19 December 2026).",
+   "event": "0ccb4d06ac",
+   "company": "David Jones",
+   "industry": "retail",
+   "month": "2026-11",
+   "date": "2026-11-03",
+   "jobs": 1749,
+   "reported": null,
+   "status": null,
+   "themes": [
+    "Closure",
+    "Insolvency",
+    "Union response"
+   ],
+   "ai": null,
+   "states": [
+    "SA",
+    "WA"
+   ]
+  },
+  {
+   "id": "a:0ccb4d06ac:9",
+   "kind": "announcement",
+   "title": "David Jones, November 2026",
+   "text": "David Jones, November 2026. Industry: retail, hospitality and gaming. About 1,749 jobs: 1,689 store staff given notice and 60 head office roles. Places named: SA, WA. Reports: \"‘Saying goodbye’: David Jones to close nine stores around Australia today\" (Nine, 28 December 2026).",
    "event": "0ccb4d06ac",
    "company": "David Jones",
    "industry": "retail",

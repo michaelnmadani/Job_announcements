@@ -733,32 +733,6 @@
    }
   ]
  },
- "939ba540af345f": {
-  "q": "What did David Jones announce?",
-  "raw": "David Jones announced cuts of about 1,749 jobs in November 2026, which included 1,689 store staff and 60 head office roles [2]. The company also reported two store closures in December 2025 in NSW, though no specific job figure was given for that announcement [4].",
-  "in": 855,
-  "out": 72,
-  "ms": 24748,
-  "tries": 1,
-  "hits": [
-   {
-    "id": "c:David Jones",
-    "sha": "66dcc2ef8004547e97f1dfcbd94440126e00d74c"
-   },
-   {
-    "id": "a:0ccb4d06ac:7",
-    "sha": "6d3c8db9154467eccf498aa40fa13fba72d4e1d6"
-   },
-   {
-    "id": "a:0ccb4d06ac:3",
-    "sha": "e64dc60de4f7c5ba65a2fa35182e38b3dd0ebe1e"
-   },
-   {
-    "id": "a:1699a2704b",
-    "sha": "1928c1dcd3f2385a21f3bdc95abba17ae4bd6a1f"
-   }
-  ]
- },
  "11624324fee6c9": {
   "q": "newsroom job losses at Nine",
   "raw": "Nine announced a total of 100 job cuts across its technology, telecommunications, and media industry since January 2025, with specific rounds reported in November 2025, April 2026, and July 2026 [1]. These cuts were driven by restructuring efforts to merge TV silos, streamline news operations, and address AI disruption affecting metro mastheads [2][3][4]. A further round of cuts was flagged in November 2026, though no specific figure was reported for that announcement [5].",
@@ -1539,36 +1513,6 @@
    }
   ]
  },
- "9aa804f873f5d9": {
-  "q": "Which employers collapsed into administration?",
-  "raw": "Between January 2025 and the reported dates, 20 announcements linked to insolvency were recorded, with the largest cuts involving David Jones [1]. Other employers that collapsed into administration include MA Services Group, Mosaic Brands, Jeanswest, Barbeques Galore, Cue, Tahmoor Coal, Liberty Bell Bay, Ferrari Formalwear, General Pants Co, OzCar, Dashdot, Raptis, TasFoods, Zone RV, Nike store franchisee, XL Express, and Healthscope [1]. Some of these, such as General Pants Co and TasFoods, had job figures described as \"at risk\" rather than confirmed cuts [2][4].",
-  "in": 1120,
-  "out": 140,
-  "ms": 31094,
-  "tries": 2,
-  "hits": [
-   {
-    "id": "t:Insolvency",
-    "sha": "2abaf54691bbfd2a5416dddd309466e5edbb0d24"
-   },
-   {
-    "id": "a:2ba9a0a2bf",
-    "sha": "055b75b0d5f19917e64cfdb4e24f6e43001e770f"
-   },
-   {
-    "id": "a:b318ae5044",
-    "sha": "73285b00c820f3b77b955db6c91e54b31ffbe2a5"
-   },
-   {
-    "id": "a:87beb52164",
-    "sha": "a873f1866d1a40e6b5090c55805dd3f1255f8731"
-   },
-   {
-    "id": "a:37e062b74e",
-    "sha": "f6222be55dd410d2d0f00d618d67e9712a506c3c"
-   }
-  ]
- },
  "e4856b4e8b1854": {
   "q": "Which job cuts are linked to offshoring?",
   "raw": "Since January 2025, 36 announcements linked to offshoring and outsourcing have been recorded, with 15 of them specifying a total of 6,301 jobs [1]. The largest single cut in this category is NAB's 2,500 jobs announced in October 2026 [1]. Specific examples include Bunnings cutting 350 jobs in November 2026 and Deloitte cutting 170 jobs in October 2026 [4][2].",
@@ -1866,32 +1810,6 @@
    {
     "id": "a:5d12601dda",
     "sha": "afd3e3a40ec4df488012ba41c0f38672f1af8760"
-   }
-  ]
- },
- "eea17c1eedec73": {
-  "q": "What is happening at David Jones?",
-  "raw": "David Jones entered administration in November 2026, resulting in about 1,749 job cuts across retail, hospitality, and gaming industries [1][2][3]. Approximately 1,689 store staff and 60 head office roles were given notice, with reports indicating the company is closing additional stores in states such as South Australia and Western Australia [2][3].",
-  "in": 856,
-  "out": 82,
-  "ms": 14484,
-  "tries": 2,
-  "hits": [
-   {
-    "id": "c:David Jones",
-    "sha": "66dcc2ef8004547e97f1dfcbd94440126e00d74c"
-   },
-   {
-    "id": "a:0ccb4d06ac:7",
-    "sha": "6d3c8db9154467eccf498aa40fa13fba72d4e1d6"
-   },
-   {
-    "id": "a:0ccb4d06ac:3",
-    "sha": "e64dc60de4f7c5ba65a2fa35182e38b3dd0ebe1e"
-   },
-   {
-    "id": "a:1699a2704b",
-    "sha": "1928c1dcd3f2385a21f3bdc95abba17ae4bd6a1f"
    }
   ]
  },
@@ -3336,6 +3254,88 @@
    {
     "id": "a:20a231fbe1",
     "sha": "073b1a46d6d6387af9ca27ac8727388bae914c2e"
+   }
+  ]
+ },
+ "7fa282b1861b9c": {
+  "q": "What is happening at David Jones?",
+  "raw": "About 1,749 jobs were cut at David Jones in November 2026 after the retailer entered administration, affecting 1,689 store staff and 60 head office roles [2][3]. Store closures were also reported in December 2025 in NSW [4].",
+  "in": 856,
+  "out": 65,
+  "ms": 12866,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "c:David Jones",
+    "sha": "66dcc2ef8004547e97f1dfcbd94440126e00d74c"
+   },
+   {
+    "id": "a:0ccb4d06ac:7",
+    "sha": "6d3c8db9154467eccf498aa40fa13fba72d4e1d6"
+   },
+   {
+    "id": "a:0ccb4d06ac:3",
+    "sha": "eb9c9e7b7258a234d79fc58bff840efa30f9ac0a"
+   },
+   {
+    "id": "a:1699a2704b",
+    "sha": "1928c1dcd3f2385a21f3bdc95abba17ae4bd6a1f"
+   }
+  ]
+ },
+ "16b9fcfeaa4943": {
+  "q": "What did David Jones announce?",
+  "raw": "David Jones announced it would close stores and place about 1,749 jobs at risk in November 2026, including 1,689 store staff and 60 head office roles [2]. Earlier reports from December 2025 mentioned the closure of two NSW stores but did not provide a specific job figure [4].",
+  "in": 855,
+  "out": 74,
+  "ms": 13786,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "c:David Jones",
+    "sha": "66dcc2ef8004547e97f1dfcbd94440126e00d74c"
+   },
+   {
+    "id": "a:0ccb4d06ac:7",
+    "sha": "6d3c8db9154467eccf498aa40fa13fba72d4e1d6"
+   },
+   {
+    "id": "a:0ccb4d06ac:3",
+    "sha": "eb9c9e7b7258a234d79fc58bff840efa30f9ac0a"
+   },
+   {
+    "id": "a:1699a2704b",
+    "sha": "1928c1dcd3f2385a21f3bdc95abba17ae4bd6a1f"
+   }
+  ]
+ },
+ "8551e0f3bc1e6d": {
+  "q": "Which employers collapsed into administration?",
+  "raw": "Based on the reports, employers that collapsed into administration include General Pants Co [2], TasFoods [3], MA Services Group [4], and OzCar [5]. The source data also lists Cue, Ferrari Formalwear, General Pants Co, David Jones, OzCar, Liberty Bell Bay, Barbeques Galore, Dashdot, Raptis, TasFoods, Tahmoor Coal, MA Services Group, Zone RV, Nike store franchisee, XL Express, Healthscope, and Jeanswest as the employers involved in insolvency announcements since January 2025 [1].",
+  "in": 1106,
+  "out": 122,
+  "ms": 23527,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "t:Insolvency",
+    "sha": "2abaf54691bbfd2a5416dddd309466e5edbb0d24"
+   },
+   {
+    "id": "a:2ba9a0a2bf",
+    "sha": "055b75b0d5f19917e64cfdb4e24f6e43001e770f"
+   },
+   {
+    "id": "a:87beb52164",
+    "sha": "a873f1866d1a40e6b5090c55805dd3f1255f8731"
+   },
+   {
+    "id": "a:b318ae5044",
+    "sha": "73285b00c820f3b77b955db6c91e54b31ffbe2a5"
+   },
+   {
+    "id": "a:37e062b74e",
+    "sha": "f6222be55dd410d2d0f00d618d67e9712a506c3c"
    }
   ]
  }
