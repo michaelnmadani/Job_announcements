@@ -327,13 +327,13 @@
    "show": false,
    "say": [
     {
-     "text": "Yes, the fashion chain Cue is closing, with reports stating that all stores will shut down in January 2027 [2].",
+     "text": "Yes, the fashion chain Cue is closing all its stores, which will result in about 350 job cuts [2].",
      "cites": [
       2
      ]
     },
     {
-     "text": "This collapse involves approximately 350 job cuts across the retail, hospitality, and gaming industries [2].",
+     "text": "This announcement was reported in December 2026 following the collapse of the business [2].",
      "cites": [
       2
      ]
@@ -347,9 +347,9 @@
     "a:20a231fbe1",
     "t:Closure"
    ],
-   "in": 915,
-   "out": 51,
-   "ms": 53985
+   "in": 947,
+   "out": 47,
+   "ms": 47986
   },
   {
    "q": "What happened to the Nike shops in Sydney?",
@@ -2896,13 +2896,13 @@
    "show": false,
    "say": [
     {
-     "text": "Cue is closing all its stores and axing about 350 jobs as the company collapses [3].",
+     "text": "Cue is closing all its stores and axing about 350 staff in December 2026 [3].",
      "cites": [
       3
      ]
     },
     {
-     "text": "This decision follows the retailer entering administration in September 2026, which put those positions at risk [4].",
+     "text": "This follows earlier reports in September 2026 that the company and Veronika Maine had entered administration with jobs at risk [4].",
      "cites": [
       4
      ]
@@ -2921,9 +2921,9 @@
     "a:c8089cd075",
     "a:20a231fbe1"
    ],
-   "in": 636,
-   "out": 62,
-   "ms": 44877
+   "in": 668,
+   "out": 70,
+   "ms": 41208
   },
   {
    "q": "What is happening at Bunnings?",

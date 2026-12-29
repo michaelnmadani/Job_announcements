@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:26:12+00:00",
+ "updated": "2026-12-29T21:15:37+00:00",
  "industries": {
   "finance": "Finance, insurance & professional services",
   "resources": "Mining, energy & resources",
@@ -11,8 +11,8 @@
   "transport": "Transport, construction & logistics",
   "other": "Other / unclassified"
  },
- "article_count": 5447,
- "relevant_article_count": 1105,
+ "article_count": 5452,
+ "relevant_article_count": 1106,
  "events": [
   {
    "id": "84a00062fc",
@@ -14447,13 +14447,13 @@
   },
   {
    "id": "c8089cd075",
-   "signature": "c6b6cc48a36c",
+   "signature": "cc2302671b9c",
    "company": "Cue",
    "tracked": true,
    "industry": "retail",
    "date": "2026-12-22",
    "month": "2026-12",
-   "last_reported": "2026-12-22",
+   "last_reported": "2026-12-23",
    "jobs": 350,
    "reported": null,
    "status": null,
@@ -14464,7 +14464,7 @@
     "Closure",
     "Insolvency"
    ],
-   "summary": "6 reports from The Sydney Morning Herald, The Age, 7NEWS, WAtoday and others; about 350 jobs reported. Key headlines: Fashion chain Cue to shut down next month; 350 jobs to go | Christmas blow as Australian retailer Cue Clothing collapses | Cue rescue collapses: All stores to close, staff axed in wind-down",
+   "summary": "7 reports from The Sydney Morning Herald, The Age, 7NEWS, WAtoday and others; about 350 jobs reported. Key headlines: Fashion chain Cue to shut down next month; 350 jobs to go | Long-standing Australian retailer Cue to close all stores, axe 350 staff | Christmas blow as Australian retailer Cue Clothing collapses",
    "summary_method": "headline digest",
    "links": {},
    "sources": [
@@ -14509,6 +14509,13 @@
      "publisher": "The Australian",
      "type": "news",
      "date": "2026-12-22"
+    },
+    {
+     "title": "Long-standing Australian retailer Cue to close all stores, axe 350 staff",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdktpa2R4dkNCUnQ3OXFWMFFCTmdRWTUxVEJ6NFdjMnE0VDRxUTFzZVNUaFd1MU1veFNKN0VLS1d1OGNEdUFQRmQtZHZjWEVLYVZvSVFJaldRc25CVUhObmN4YUpyYkRLOVZiYTFEU0ZHejkwR0dJSVRWNGM0QUZqRXlKZHNWSkNHbl9BTkpDdHBMMkNNUGlHeHVPemtDQQ?oc=5",
+     "publisher": "SmartCompany",
+     "type": "trade",
+     "date": "2026-12-23"
     }
    ],
    "first_printed": "2026-12-22"

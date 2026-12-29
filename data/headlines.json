@@ -2456,32 +2456,6 @@
    }
   ]
  },
- "b1e11d48c0fe": {
-  "company": "Cue",
-  "month": "2026-12",
-  "headline": "Cue Clothing collapses with all stores set to close and 350 jobs lost",
-  "standfirst": null,
-  "by": "model",
-  "tries": [
-   {
-    "headline": "Cue to shut all stores and axe 350 jobs next month",
-    "refused": [
-     "\"next month\" will be out of date; give the month by name, or leave it out"
-    ],
-    "standfirst": "The fashion chain collapses as a Christmas blow for the retailer.",
-    "standfirst_refused": []
-   },
-   {
-    "headline": "Cue Clothing collapses with all stores set to close and 350 jobs lost",
-    "refused": [],
-    "standfirst": "The fashion chain is shutting down next month, leaving staff axed in a company wind-down.",
-    "standfirst_refused": [
-     "the reports do not support the word \"leaving\"",
-     "\"next month\" will be out of date"
-    ]
-   }
-  ]
- },
  "eb7eaeb9d6fa": {
   "company": "ALDI",
   "month": "2026-12",
@@ -5961,6 +5935,31 @@
     "standfirst_refused": [
      "the reports do not support the word \"already\"",
      "\"handed notice\" is only a claim in the reports; say who claims it"
+    ]
+   }
+  ]
+ },
+ "e67e17c68a07": {
+  "company": "Cue",
+  "month": "2026-12",
+  "headline": "Cue to close all stores and axe 350 staff",
+  "standfirst": null,
+  "by": "model",
+  "tries": [
+   {
+    "headline": "Cue to close all stores and axe 350 staff",
+    "refused": [],
+    "standfirst": "The fashion chain plans to shut down next month after its rescue collapsed.",
+    "standfirst_refused": [
+     "\"next month\" will be out of date"
+    ]
+   },
+   {
+    "headline": "Cue to close all stores and axe 350 staff",
+    "refused": [],
+    "standfirst": "The fashion retailer collapses after failing to find a rescue deal for its stores.",
+    "standfirst_refused": [
+     "the reports do not support the words \"failing\", \"find\", \"deal\""
     ]
    }
   ]

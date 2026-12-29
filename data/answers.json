@@ -3201,62 +3201,6 @@
    }
   ]
  },
- "2e4d98a05ff1ba": {
-  "q": "Is the fashion chain Cue closing?",
-  "raw": "Yes, the fashion chain Cue is closing, with reports stating that all stores will shut down in January 2027 [2]. This collapse involves approximately 350 job cuts across the retail, hospitality, and gaming industries [2].",
-  "in": 915,
-  "out": 51,
-  "ms": 53985,
-  "tries": 1,
-  "hits": [
-   {
-    "id": "c:Cue",
-    "sha": "f4c42216604365fd149b74468c28aacbce176324"
-   },
-   {
-    "id": "a:c8089cd075",
-    "sha": "781d7841baaf7c5b0d52a7e3c87cb90fb75da203"
-   },
-   {
-    "id": "a:fbedfd6298",
-    "sha": "a9da3e4b1591eef62c77ac5346ae0b3e9142cc89"
-   },
-   {
-    "id": "a:20a231fbe1",
-    "sha": "073b1a46d6d6387af9ca27ac8727388bae914c2e"
-   },
-   {
-    "id": "t:Closure",
-    "sha": "8d9bffeff67fd554335c821ad394f5ad8926bf08"
-   }
-  ]
- },
- "59857ad11e2fd9": {
-  "q": "What is happening at Cue?",
-  "raw": "Cue is closing all its stores and axing about 350 jobs as the company collapses [3]. This decision follows the retailer entering administration in September 2026, which put those positions at risk [4]. The closures affect the retail, hospitality, and gaming industries [1].",
-  "in": 636,
-  "out": 62,
-  "ms": 44877,
-  "tries": 1,
-  "hits": [
-   {
-    "id": "c:Cue",
-    "sha": "f4c42216604365fd149b74468c28aacbce176324"
-   },
-   {
-    "id": "a:fbedfd6298",
-    "sha": "a9da3e4b1591eef62c77ac5346ae0b3e9142cc89"
-   },
-   {
-    "id": "a:c8089cd075",
-    "sha": "781d7841baaf7c5b0d52a7e3c87cb90fb75da203"
-   },
-   {
-    "id": "a:20a231fbe1",
-    "sha": "073b1a46d6d6387af9ca27ac8727388bae914c2e"
-   }
-  ]
- },
  "7fa282b1861b9c": {
   "q": "What is happening at David Jones?",
   "raw": "About 1,749 jobs were cut at David Jones in November 2026 after the retailer entered administration, affecting 1,689 store staff and 60 head office roles [2][3]. Store closures were also reported in December 2025 in NSW [4].",
@@ -3336,6 +3280,62 @@
    {
     "id": "a:37e062b74e",
     "sha": "f6222be55dd410d2d0f00d618d67e9712a506c3c"
+   }
+  ]
+ },
+ "a0c0db784bed8a": {
+  "q": "Is the fashion chain Cue closing?",
+  "raw": "Yes, the fashion chain Cue is closing all its stores, which will result in about 350 job cuts [2]. This announcement was reported in December 2026 following the collapse of the business [2].",
+  "in": 947,
+  "out": 47,
+  "ms": 47986,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Cue",
+    "sha": "f4c42216604365fd149b74468c28aacbce176324"
+   },
+   {
+    "id": "a:c8089cd075",
+    "sha": "5f0cc922bae3d88f2f27a40f5480594065bd67a9"
+   },
+   {
+    "id": "a:fbedfd6298",
+    "sha": "a9da3e4b1591eef62c77ac5346ae0b3e9142cc89"
+   },
+   {
+    "id": "a:20a231fbe1",
+    "sha": "073b1a46d6d6387af9ca27ac8727388bae914c2e"
+   },
+   {
+    "id": "t:Closure",
+    "sha": "8d9bffeff67fd554335c821ad394f5ad8926bf08"
+   }
+  ]
+ },
+ "36f210b9165b6d": {
+  "q": "What is happening at Cue?",
+  "raw": "Cue is closing all its stores and axing about 350 staff in December 2026 [3]. This follows earlier reports in September 2026 that the company and Veronika Maine had entered administration with jobs at risk [4]. The closures affect the retail, hospitality, and gaming industries [1].",
+  "in": 668,
+  "out": 70,
+  "ms": 41208,
+  "tries": 1,
+  "hits": [
+   {
+    "id": "c:Cue",
+    "sha": "f4c42216604365fd149b74468c28aacbce176324"
+   },
+   {
+    "id": "a:fbedfd6298",
+    "sha": "a9da3e4b1591eef62c77ac5346ae0b3e9142cc89"
+   },
+   {
+    "id": "a:c8089cd075",
+    "sha": "5f0cc922bae3d88f2f27a40f5480594065bd67a9"
+   },
+   {
+    "id": "a:20a231fbe1",
+    "sha": "073b1a46d6d6387af9ca27ac8727388bae914c2e"
    }
   ]
  }
