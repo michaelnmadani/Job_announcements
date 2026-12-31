@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:30:05+00:00",
+ "updated": "2026-12-31T20:59:09+00:00",
  "articles": [
   {
    "title": "Adrian was ‘gutted’ to be underpaid by the Commonwealth Bank. He hopes new laws will protect workers",
@@ -54552,6 +54552,26 @@
    "source_type": "news"
   },
   {
+   "title": "Why staff cuts at SuniTAFE could hurt women, local businesses",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOSEJpazN4a1ZZbnQtVll5enZUMnVPdDFvcVota1FyVzk2MVF1cERVYVRWT3NFck81RDJWdjFqek9hd3NVeWFCYzdzYUg1MHFvNDBCV09mVjZXS1ZBY0xHbml6aTZwWERnWk1RS0xNaFM5NURfZ19DaEw3NnRIcU9WaUtNOHoxc0FaR29QdUp4clBOemhiTDlueHZmV25MNFVZZUowcTJrMnVRb20zbERfd0xDay1nYm5QNTlyMkV3R1pyZEx6SnY1ZWQ0X2ZyTnQtTmdXV0xiZm9RUk1uNTlBdmx5MWRFSDdQVU9veVh2WjJVUUZJRGNQdkRINjlYNWFoREhWV3lyeVlSVjF3R1lILXpOM1dCVUU?oc=5",
+   "domain": "heraldsun.com.au",
+   "published": "2026-12-30",
+   "via": "google-news",
+   "id": "8f380be8775eb4",
+   "publisher": "Herald Sun",
+   "source_type": "news"
+  },
+  {
+   "title": "How CarExpert 2026 Australian car market predictions held up",
+   "url": "https://www.perthnow.com.au/lifestyle/motoring/how-carexperts-2026-australian-car-market-predictions-held-up-c-23354599",
+   "domain": "perthnow.com.au",
+   "published": "2026-12-31",
+   "via": "gdelt",
+   "id": "023b41a87114b1",
+   "publisher": "PerthNow",
+   "source_type": "news"
+  },
+  {
    "title": "Soros gives control of family office to his non-profit, report says",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOR2pnbVVjRHJ4UjA3QjFmZ1l4Rnk5ZlVLQTJTb3RHNE8xdEZBVGJ6TklsTHpxaHNkVnVEY3QwYVdmem51YWEyS1JqZFRYSUNvRmJENVd6NGZVZEtGa3R1V3laN2NNeFkwU1lGeVVreGRWV3A2WTZCRTk1YnVsV2l3bThkMjduX3h5NFQ3NzlCY3JIckh3blZLMXRSWllGV2ZUdlpEdkdTMXpLUDFERlEyRXd6Vm5XOVd0NnN0bnBLM2tCQXJMX29RMkxrRQ?oc=5",
    "domain": "afr.com",
@@ -54559,6 +54579,66 @@
    "via": "google-news",
    "id": "22fe7f3b13d3bc",
    "publisher": "Australian Financial Review",
+   "source_type": "news"
+  },
+  {
+   "title": "'Negligent' PwC sued over client's $16 million tax bill",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZGVMbk9xU0ZYNFpZZWtCNkJZTllSU2x4MTlGQXhsVmlwSmxRb000Z01HNkFFNkdIM3FIc0ZhYzdyTUdGR2RnazVjUVo2bWpkRWtBbkZ4UkZTQ3ZteFI2aGdlQndCSHNkdjBDXzZjZ1ZLMnF1YjJHNFozNEZlMWlmdWZkSTZLZ1U?oc=5",
+   "domain": "au.finance.yahoo.com",
+   "published": "2026-12-31",
+   "via": "google-news",
+   "id": "23ac53d1cd6428",
+   "publisher": "Yahoo Finance Australia",
+   "source_type": "news"
+  },
+  {
+   "title": "Big banks accused of undercutting brokers with special deals",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd1E2MG9VdDhHeURWaGdudzlhdUQwLWlWT21CWlYwa3oxMzBGRTdMUXhVYlNuWS1KdVJGazlhZTNQZ1p5Zi04ZkE4b2NILWFaZjJ2Q2tEb3ZoZF9mV1JZaWNQUWRzbllZVEdVZmkyQVdIcGplWm1Pb2NCREJzWkVWNGxOUnZpSkQyaXQ2OHllRFlfZFhaQzM1Y2llMlhlNEhFYUp3Q2NDVzUyUUUyY1phNUNmeXJfcE9ybDlTMGFR?oc=5",
+   "domain": "brokernews.com.au",
+   "published": "2026-12-31",
+   "via": "google-news",
+   "id": "3d8b8da77ce684",
+   "publisher": "Australian Broker",
+   "source_type": "trade"
+  },
+  {
+   "title": "‘Disastrous’ number will ruin Australia’s 2027",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPR1J1cDVDZnhQZFU0aEU5Z252dC1taWdCbHR1bWFNdjhXTWdpMjRhd3N4d05nVXk1SnBMREdaUkt2X2k4d0lBSzQtX1lNUzhBVHkzYXZpZGZGVkFxR3hxcm5iTFU0aU1COW1PN0xyM0RhYkVkVGZpWkFYX1o0bE9VZ0ZDMWk0NkVPX1pYeUhGNjc4UmNoZ012cHFrQXVqZVdDYmQwQnBOOVNzMnNGeEk4TUdKNXc1ZXNXNHNxSmowRDZWTEo1amwxZWNyS3g3dnZvZ0ZFeGFfTUPSAd4BQVVfeXFMUGdRcXZTUDBDSzlkdUFmRnNyeUE2RFpUNnUwNWptRERKNjVwNjlJUGpncUthcGstUlpGYmdDb1E1WnY0M3RuekprRzdFUExNOFdmRUdub3VmNXN4Q1ZjdXdoWEk4WG9hQnFsdXNMTjdjWEJNSUpRN0xkWm1ZemtDcDZ1NGp3eTRkVWFtWUFvTTNFVWpxSXZEel9QYUNPYUYyZDJuaHhVQnN0THRsN002OUdhY1hzaUlObm14czNiOW5fS0dTWmFtTnlaVm9vajEzWXhTdTI1WGJpbHdkOFBB?oc=5",
+   "domain": "news.com.au",
+   "published": "2026-12-31",
+   "via": "google-news",
+   "id": "5d9e756db17950",
+   "publisher": "news.com.au",
+   "source_type": "news"
+  },
+  {
+   "title": "Bendigo mechanic goes bust allegedly owing workers, taxman thousands",
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOT05EYkJKSXdqTUR4akRRRlotb2tKZFY2eEtyRWxZemNCZzVmbGVGRUwtdDhhalNObGtUY1YteDNSZF9DQlZYQjlicTVZZ0NxRHRjU3c3Y3BrVUxzNW1SYWY0UmpGWXpJcUhqY3FUV1JOYmlWMFZyVVRUVVEyT3I2YnZISFJ3ZExLaVJQaXJwZkhkV2xTc2w3RmxHYzFreGIxeXN6eTF1MUxUMXNoQ1J6dm5oVWJweVpocWNqQ0hnWHNjeUFhM2o0aUJMWkZCTXoyX0JOLWxPNmxDd2ZLZHBUQk9aOW44YXU0LVlQZ1FCWTdINC1wMEViSzZTZDU2ODVXc1N1OTNuUXNDSFdUdllFUm1FNExsUGoyamNvd2NTQ2hDR1k?oc=5",
+   "domain": "heraldsun.com.au",
+   "published": "2026-12-31",
+   "via": "google-news",
+   "id": "99dba3e1f36b15",
+   "publisher": "Herald Sun",
+   "source_type": "news"
+  },
+  {
+   "title": "‘Glimpse into dark heart of US tech’, says Andrew Charlton",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZ0txdFh4X0ExaGVqMDgwbXR0cGNJbENPSEc2ek1uOHFFSjNRN3hUa2VrYlkyVzlITERxZVU1ekthaVVOOXNiUXg0NFBfOTcyWTlSODFTMFdFT0NKaVE0cXctQVAtZDh1SU1qMldFZy11MVZzajNZSTNrM1hueTJfY3locml1cG9GWnF1bG5MbHMzbUhGc3Z3SkN2aUEyNVFVM1M1Q3RRVUxjREozNWM1cGVQVHpDZlJhbGNkb0lhTHdIU0x4X1dpRjRaOWhpRFlPRnFYb0RpbmhLbTJ6cm51eVF3?oc=5",
+   "domain": "theaustralian.com.au",
+   "published": "2026-12-31",
+   "via": "google-news",
+   "id": "a5eaa8a77b0331",
+   "publisher": "The Australian",
+   "source_type": "news"
+  },
+  {
+   "title": "Labor abandons its 1.2m target for nation’s tech workforce",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNmRScEl3cHRLV2l1M1VTeWJsUmVFb2FTZUxacnhKNzhjZFpidnNiSDhEVEMtREZNblRXa0d6aW5SQWlKUlV1T0dQUXBla0lNRERnOXdacGtZNXhvRW5rd2hWRFo0YUlwNXhJTUM4MkhDT0RzNDNKSE1aaEFLNzd6R1hfc2dFTXZvekVoeEVkeTdjN19lVi1uZlZjUnUycVlBSXNTWlhvcnlNZENwUk9va2syZXZDaW1WUmFITWRhR3o0VUU0dWNCdXdqcnpHQm1mc2F3X3B4cVRjRHBRYjVQN0xhWDJ0RGM?oc=5",
+   "domain": "theaustralian.com.au",
+   "published": "2026-12-31",
+   "via": "google-news",
+   "id": "b9817785223f1a",
+   "publisher": "The Australian",
    "source_type": "news"
   },
   {
@@ -54570,6 +54650,26 @@
    "id": "bf4be6a7adbdd5",
    "publisher": "Commonwealth Bank",
    "source_type": "company"
+  },
+  {
+   "title": "Brittlenomics : 2026 was the year we realised how fragile the economy is",
+   "url": "https://www.abc.net.au/news/2026-12-31/2026-was-the-year-we-realised-how-fragile-the-economy-is/107533494",
+   "domain": "abc.net.au",
+   "published": "2026-12-31",
+   "via": "gdelt",
+   "id": "f01ee9d8548dc6",
+   "publisher": "ABC News",
+   "source_type": "news"
+  },
+  {
+   "title": "Last Post: Protesting against US action doesn’t make sense",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTURYNVJLZkFtVkJOdDhJZDk5Zy1GSHVqSWZUR1VqNGRJTWlRU3gxb2ZWQWF2OC1XcUR5TFFERUhNcXlMYW9EeUNuZ3RlaHBLSFU0aV9tQW5pNG9jeGhWUTVmMEZTM3JJamhhY2tyaFFsR1Z4TV83TUQ4N2R2cHlsUzJ3M3dBdmo3eDJSY0R1b0xBVUZZWEVaUGhpTVlza1pFNkJ2ZHJhdHlmdnNZcjh3dG9XcnprQ2FmMGhLSy1LazlLR0xyam9FV0VkTUpqdjQ0RFNac1BMcjVRakVrWTF1cURQRWRrSEE?oc=5",
+   "domain": "theaustralian.com.au",
+   "published": "2027-01-01",
+   "via": "google-news",
+   "id": "03721e0d401232",
+   "publisher": "The Australian",
+   "source_type": "news"
   }
  ]
 }

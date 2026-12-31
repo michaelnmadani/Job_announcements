@@ -583,29 +583,30 @@
    "show": false,
    "say": [
     {
-     "text": "November 2026 was the worst month for job cuts with 3,930 positions lost [1].",
+     "text": "No source provides enough data to determine which month this year was worst for job cuts, as the records only give totals since January 2025 or specific counts for January 2026 [2][4].",
      "cites": [
-      1
+      2,
+      4
      ]
     },
     {
-     "text": "This figure was followed closely by October 2026, which saw 3,830 cuts [1].",
+     "text": "The available information lists the largest single announcements by company and date, but does not rank months by total volume of cuts [2].",
      "cites": [
-      1
+      2
      ]
     }
    ],
    "refused": 0,
    "hits": [
-    "y:2026",
+    "o:companies",
+    "o:all",
     "a:4db116388d",
-    "a:b55e2d0cc9:8",
-    "a:f18b526d7b",
-    "m:2026-01"
+    "m:2026-01",
+    "s:B"
    ],
-   "in": 1301,
-   "out": 51,
-   "ms": 25611
+   "in": 1126,
+   "out": 72,
+   "ms": 35958
   },
   {
    "q": "Barbeques Galore",

@@ -471,36 +471,6 @@
    }
   ]
  },
- "c55160669561fb": {
-  "q": "Which month this year was worst for job cuts?",
-  "raw": "November 2026 was the worst month for job cuts with 3,930 positions lost [1]. This figure was followed closely by October 2026, which saw 3,830 cuts [1].",
-  "in": 1301,
-  "out": 51,
-  "ms": 25611,
-  "tries": 1,
-  "hits": [
-   {
-    "id": "y:2026",
-    "sha": "c52225e0b8e9032e7ae8d2171b893dd73c47fb22"
-   },
-   {
-    "id": "a:4db116388d",
-    "sha": "074aaef8db214dab4fe912dc702f44b366491bf4"
-   },
-   {
-    "id": "a:b55e2d0cc9:8",
-    "sha": "d951054f208233c31d27546c85a3dff196d8c033"
-   },
-   {
-    "id": "a:f18b526d7b",
-    "sha": "f88145f43b1ac66408adba728b2f32e878667029"
-   },
-   {
-    "id": "m:2026-01",
-    "sha": "de6d93164d95ec1e838c10c119840830cc175f06"
-   }
-  ]
- },
  "2d77b743506ef3": {
   "q": "Barbeques Galore",
   "raw": "Barbeques Galore announced approximately 500 job cuts in June 2026 after a rescue deal failed [2]. Earlier reports from February 2026 noted jobs were at risk but no specific figure was confirmed at that time [3].",
@@ -3336,6 +3306,36 @@
    {
     "id": "a:20a231fbe1",
     "sha": "073b1a46d6d6387af9ca27ac8727388bae914c2e"
+   }
+  ]
+ },
+ "588847ffd68b9c": {
+  "q": "Which month this year was worst for job cuts?",
+  "raw": "No source provides enough data to determine which month this year was worst for job cuts, as the records only give totals since January 2025 or specific counts for January 2026 [2][4]. The available information lists the largest single announcements by company and date, but does not rank months by total volume of cuts [2].",
+  "in": 1126,
+  "out": 72,
+  "ms": 35958,
+  "tries": 2,
+  "hits": [
+   {
+    "id": "o:companies",
+    "sha": "4c2ad5c596334832c2722233465ecfa88f66e572"
+   },
+   {
+    "id": "o:all",
+    "sha": "1a1c810964d5339770c05a366f029b25525f45e6"
+   },
+   {
+    "id": "a:4db116388d",
+    "sha": "074aaef8db214dab4fe912dc702f44b366491bf4"
+   },
+   {
+    "id": "m:2026-01",
+    "sha": "de6d93164d95ec1e838c10c119840830cc175f06"
+   },
+   {
+    "id": "s:B",
+    "sha": "d2e48ec574d58df0a837939d9244da1dc890b0f3"
    }
   ]
  }
